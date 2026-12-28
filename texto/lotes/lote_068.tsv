@@ -1,0 +1,204 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+22862	2012001034	Let's cover zones.\nWe'll take the right, you take the left, OK?{t121}		
+22973	2012001035	We will take hostiles to the right.\nYou handle those on the left, oui?{t132}		
+23072	2012001036	Let's split this up. We'll take on the enemies\non the right. You handle the left, Dan. Sound good?{t191}		
+277	2012001041	Dan, we'll split this up.\nWe'll deal with the left. You take the right, aight?!{t140}		
+384	2012001042	Dan, we'll take out the enemies on the left.\nWatch the right, please!{t120}		
+477	2012001043	Zone coverage. We'll watch the left, you mind the right.{t103}		
+569	2012001044	Let's cover zones.\nWe'll take the left, you take the right, OK?{t106}		
+666	2012001045	We will take hostiles to the left.\nYou handle those on the right, oui?{t127}		
+764	2012001046	Let's split this up. We'll take on the enemies on the left.\nYou handle the right, Dan. Sound good?{t180}		
+6830	2012010031	Aight, you got the left.\nThe right's mine. Get on it, bro.{t104}		
+6913	2012010032	Okay, you watch the left.\nI've got the right. Let's not blow this.{t126}		
+6997	2012010033	If you don't like it, Sergeant,\nyou mind the left and I'll take the right. Go!{t124}		
+7079	2012010034	Then you go on the left watch.\nI'm on the right. Here we go!{t109}		
+7158	2012010035	Ah, then I shall go on the right.\nThe left is your responsibility.{t136}		
+7239	2012010036	All right, then you get the left. I'm on the right.\nCounting on you!{t122}		
+7713	2012010041	Aight, you got the right.\nThe left's mine. Get on it, bro.{t96}		
+7805	2012010042	Okay, you watch the right. I've got the left.\nLet's not blow this.{t128}		
+7896	2012010043	If you don't like it, Sergeant,\nyou mind the right and I'll take the left. Go!{t136}		
+7982	2012010044	Then you go on the right watch.\nI'm on the left. Here we go!{t110}		
+8060	2012010045	Ah, then I shall go on the left.\nThe right is your responsibility.{t134}		
+8137	2012010046	All right, then you get the right.\nI'm on the left. Counting on you!{t112}		
+14897	2012020031	You got the left, bro!{t52}		
+15098	2012020032	The enemies on the left are yours. Let's do it!{t90}		
+15189	2012020033	You're covering the left zone!{t60}		
+15273	2012020034	Deal with the enemies on the left!{t64}		
+15352	2012020035	The hostiles on the left are yours.{t83}		
+15449	2012020036	The left's yours!{t49}		
+15919	2012020041	You got the right, bro!{t54}		
+16014	2012020042	The enemies on the right are yours. Let's do it!{t87}		
+16103	2012020043	You're covering the right zone!{t62}		
+16190	2012020044	Deal with the enemies on the right!{t66}		
+16275	2012020045	The hostiles on the right are yours.{t90}		
+16368	2012020046	The right's yours!{t46}		
+385	2012030031	Yo! Didn't I say you got the left?{t82}		
+478	2012030032	Hey! Didn't I say to watch the left?!{t81}		
+570	2012030033	Oi! I said to mind the left!{t88}		
+667	2012030034	Listen! I said to take the left, didn't I?!{t92}		
+765	2012030035	Dan, were you not supposed to watch the left?{t88}		
+858	2012030036	Hey! You're supposed to handle the left!{t80}		
+1297	2012030041	Yo! Didn't I say you got the right?{t66}		
+1388	2012030042	Hey! Didn't I say to watch the right?!{t73}		
+1481	2012030043	Oi! I said to mind the right!{t82}		
+1566	2012030044	Listen! I said to take the right, didn't I?!{t85}		
+1661	2012030045	Dan, were you not supposed to watch the right?{t81}		
+1747	2012030046	Hey! You're supposed to handle the right!{t81}		
+17593	2013000001	Surveillance bot. Dan, drop that bug before it sees us!{t106}		
+17699	2013000002	Ssh! Surveillance Bot. Let's shoot it down\nbefore it picks us up. Dan, can you do it?{t185}		
+17797	2013000003	It's a surveillance bot. We should pick it off,\nbefore it notices us. Dan, you take it.{t144}		
+17899	2013000004	Surveillance bot. If it notices us, we're in trouble.\nDan, can you take it down?{t164}		
+18000	2013000005	Surveillance Bot spotted. I recommend destruction\nbefore we are found. Dan, can you?{t176}		
+18093	2013000006	That's a Surveillance Bot. Dan,\nshoot that thing before it sees us!{t121}		
+2862	2013010001	Aight, then I'll go sniper. I'm no good at this, though...{t111}		
+2965	2013010002	Okay, then I'll snipe it. Trust me.{t84}		
+3069	2013010003	Fine, I'll snipe it. Don't distract me.{t94}		
+3175	2013010004	Okay, I'm on sniper, then.\nI was never good at this, though...{t130}		
+3271	2013010005	Ah, then I shall snipe it.\nIt is not my specialty, however.{t144}		
+3373	2013010006	All right, I'll do the sniping. I hope this works.{t93}		
+10939	2013020001	Aight, sniping's out. We're going for the blitz, bro!{t100}		
+11026	2013020002	Okay, no sniping. Let's rush it!{t91}		
+11118	2013020003	Fine, no sniping. We'll overwhelm it with speed!{t98}		
+11205	2013020004	Okay, then no sniper; we just take it by force!{t101}		
+11292	2013020005	Bon, then instead of sniping we shall rush it!{t100}		
+11374	2013020006	All right, we won't do any sniping. Let's rush the bug!{t107}		
+19398	2013030001	Aight, sniper. You're on.{t66}		
+19488	2013030002	Okay, just snipe that thing.{t74}		
+19582	2013030003	Okay, you're the sniper. It's on you.{t81}		
+19681	2013030004	Okay, you just do your sniper thing.{t88}		
+19769	2013030005	Very well, the sniping is up to you.{t98}		
+19850	2013030006	Okay, you just do the sniping.{t74}		
+4746	2013040001	Yo! What's the hold up?!{t50}		
+4844	2013040002	Best hit it soon, Dan...{t60}		
+4937	2013040003	Hurry up, Sergeant. Take the shot!{t74}		
+5031	2013040004	Hey, what's keeping you? Turn him off.{t86}		
+5126	2013040005	Ah... Will you be shooting soon, Monsieur?{t105}		
+5216	2013040006	Come on, what's the hold up? Go, sharpshooter.{t108}		
+12701	2013050001	Bam! Now that's a nice shot.{t81}		
+12798	2013050002	Bravo. That's not bad.{t75}		
+12910	2013050003	Yes! Good shooting, Sergeant.{t72}		
+13020	2013050004	Boom! Quite a demonstration.{t84}		
+13126	2013050005	Excellent! You meet all expectations.{t100}		
+13218	2013050006	All right! You got some skills there.{t86}		
+21242	2013060001	What the hell, man! Shit, now we gotta blitz it!{t95}		
+21354	2013060002	It's spotted us! We have to rush it!{t79}		
+21459	2013060003	It's onto us! Forget sniping, take it by force!{t108}		
+21560	2013060004	Call that shooting?! No choice, now... Charge it!{t117}		
+21661	2013060005	We are observed. We must change tactics and rush it.{t114}		
+21748	2013060006	We're spotted! No more sniping. Let's storm it!{t111}		
+16369	2014000001	Everything's gone down the crapper, man!{t80}		
+16463	2014000002	Rgh, this is going nowhere.{t74}		
+16558	2014000003	Shit. We're making no progress.{t80}		
+16664	2014000004	Damn it! This isn't going to work!{t87}		
+16762	2014000005	The situation, it is not favorable.{t90}		
+16871	2014000006	Shit! So much for our plans!{t83}		
+16967	2014000007	Damn it. We can forget about this mission.{t83}		
+17239	2014001001	The mission's toast! If it's got a motor, crush it!{t113}		
+17320	2014001002	Dan, the mission's off. But we still need to clean up!{t108}		
+17408	2014001003	I'm scrubbing the mission for now.\nBut let's ride this out first!{t111}		
+17509	2014001004	Dan, I'm aborting the mission.\nWe have to deal with this mess!{t115}		
+17594	2014001005	The mission should be postponed,\nso we can resolve this situation.{t141}		
+17700	2014001006	Forget the mission and all that.\nFocus on living through this!{t125}		
+17798	2014001007	And screw the details--let's just get out of this mess!{t91}		
+15190	2015000001	Yo, Dan! Aim for the Hercules!{t78}		
+15274	2015000002	Dan! Let's target the Hercules!{t74}		
+15353	2015000003	Go after the Hercules, Dan!{t60}		
+15450	2015000004	Dan! Target the Hercules!{t77}		
+15535	2015000005	Dan. Let's aim for the Hercules.{t91}		
+15625	2015000006	Hey, Dan! We're gunning for the Hercules!{t86}		
+15721	2015000007	Listen up! The Hercules is our target!{t80}		
+571	2015010001	All right, folks! Aim for the Hercules!{t89}		
+668	2015010002	Let's all target the Hercules!{t67}		
+766	2015010003	People! Target the Hercules!{t77}		
+859	2015010004	Team! Concentrate on the Hercules!{t87}		
+933	2015010005	Everyone, we must focus on the Hercules.{t102}		
+1016	2015010006	Train fire on the Hercules, team!{t68}		
+1110	2015010007	Team, lock onto the Hercules!{t75}		
+8774	2015020001	Dan! Aim for the big bastard!{t80}		
+8857	2015020002	Dan! Target the big one!{t70}		
+8941	2015020003	Dan! We're going after that huge one!{t87}		
+9024	2015020004	Dan! Target the big one!{t64}		
+9109	2015020005	Dan. Let's target the big unit.{t80}		
+9204	2015020006	Dan! Lock onto the big bastard!{t81}		
+9285	2015020007	All right! That big lug's our target!{t83}		
+17069	2015030001	All right, folks! Aim for the big bastard!{t89}		
+17159	2015030002	Let's all target the big one!{t67}		
+17240	2015030003	People! Target that huge one!{t83}		
+17321	2015030004	Team! Focus on the big one!{t77}		
+17409	2015030005	Everyone, we must focus on the big unit.{t102}		
+17510	2015030006	Train fire on the big bastard, team!{t68}		
+17595	2015030007	Team, lock onto that big lug!{t70}		
+2449	2015040001	Dan! Target the weak spot!{t73}		
+2537	2015040002	Dan! Let's target the weak point!{t77}		
+2613	2015040003	Dan! Shoot for the weak point!{t72}		
+2696	2015040004	Dan! Shoot for the weak point!{t79}		
+2782	2015040005	Dan, let's aim for the weak point.{t84}		
+2863	2015040006	Dan! Concentrate on the weak point!{t81}		
+2966	2015040007	Hey! We'll concentrate on the weak point!{t81}		
+10456	2015050001	Shoot for the weak spot, folks!{t68}		
+10530	2015050002	Let's all target the weak point!{t70}		
+10615	2015050003	People! Train fire on the weak point!{t90}		
+10688	2015050004	Team! Lock sights on the weak point!{t86}		
+10771	2015050005	Everyone, set sights on the weak point.{t93}		
+10849	2015050006	Train fire on the weak point!{t63}		
+10940	2015050007	Team! Pinpoint attack on the weak point!{t72}		
+18963	2015060001	Dan, shoot for the drive system!{t71}		
+19036	2015060002	Dan, target the drive system!{t76}		
+19131	2015060003	Dan, nail the drive system!{t78}		
+19223	2015060004	Target the drive system, Dan!{t74}		
+19312	2015060005	Dan, let's hit the drive system.{t79}		
+19399	2015060006	Dan, aim for the drive system!{t68}		
+19489	2015060007	All right, we'll pound the drive system.{t68}		
+4192	2015070001	Shoot for the drive system, folks!{t74}		
+4280	2015070002	Everyone! Target the drive system!{t82}		
+4376	2015070003	People! Target the drive system!{t79}		
+4475	2015070004	Target the drive system, team!{t71}		
+4567	2015070005	Everyone, let's hit the drive system.{t85}		
+4653	2015070006	Aim for the drive system together!{t62}		
+4747	2015070007	Team! Pound the drive system!{t67}		
+12253	2015080001	Dan, aim for that leg!{t62}		
+12335	2015080002	Dan, target that leg!{t66}		
+12422	2015080003	Dan, target that leg!{t68}		
+12507	2015080004	Dan, let's go for that leg!{t69}		
+12607	2015080005	Dan, we will target that leg.{t80}		
+12799	2015080007	All right, let's go for that leg!{t69}		
+20685	2015090001	Y'all aim for that leg!{t61}		
+20771	2015090002	Everyone! Target that leg!{t71}		
+20870	2015090003	People! Concentrate fire on that leg!{t87}		
+20967	2015090004	Go for that leg, team!{t59}		
+21056	2015090005	Everyone, we all must target that leg.{t95}		
+21151	2015090006	Let's fire on that leg together!{t67}		
+21243	2015090007	Team, bust its leg!{t57}		
+6038	2015100001	Dan! Aim for the head!{t57}		
+6119	2015100002	Dan! Aim for headshots!{t69}		
+6202	2015100003	Concentrate fire on the head!{t67}		
+6284	2015100004	Dan! Aim for the head!{t59}		
+6364	2015100005	Dan, we will target the head.{t76}		
+6452	2015100006	Dan! Headshot!{t53}		
+6543	2015100007	All right, let's shoot for the head!{t67}		
+14055	2015110001	Y'all aim for the head!{t56}		
+14150	2015110002	Everyone! Aim for headshots!{t77}		
+14240	2015110003	People! Concentrate fire on the head!{t89}		
+14336	2015110004	Aim for the head, team!{t56}		
+14423	2015110005	Everyone, shoot for the head, s'il vous-plait!{t97}		
+14519	2015110006	All together! Headshots!{t56}		
+14614	2015110007	Team, shoot for the head!{t51}		
+22755	2015120001	Dan, aim for that arm!{t65}		
+22863	2015120002	Dan, target that arm!{t64}		
+22974	2015120003	Dan, nail that arm!{t68}		
+23073	2015120004	Target that arm, Dan!{t63}		
+23177	2015120005	Dan, together, let us target that arm.{t103}		
+23273	2015120006	Dan, that arm! Aim there!{t64}		
+69	2015120007	Listen up! We'll take out that arm!{t71}		
+7714	2015130001	Aim for the arm, folks!{t59}		
+7806	2015130002	Everyone! Target that arm!{t73}		
+7897	2015130003	Target that arm, people!{t72}		
+7983	2015130004	Team! Target that arm!{t72}		
+8061	2015130005	Everyone, target that arm, s'il vous-plait!{t99}		
+8138	2015130006	Let's target that arm together!{t61}		
+8221	2015130007	Target that arm! All together now!{t68}		
+16015	2015140001	Dan, aim for that bastard!{t71}		
+16104	2015140002	Dan, target that thing!{t59}		
+16191	2015140003	Dan, focus on that thing!{t71}		
+16276	2015140004	Concentrate attack on that thing, Dan!{t78}		
+16370	2015140005	Dan, let's target that enemy.{t76}		

@@ -1,0 +1,181 @@
+19607|Uma "mina inteligente" proibida pelas\nnormas internacionais. Depois que o\ngoverno japonês adotou uma política\nexterna isolacionista, dizem que\npassou a ignorar as convenções \nmundiais e começou a criar \nminas robóticas que explodem perto \nde alvos específicos.
+19704|No começo, um robô protótipo criado\nnum projeto de pesquisa que estudava\no uso dos movimentos de animais em\nrobôs. Mas o desempenho foi tão bom\nque o Ministério do Interior o adotou\ncomo robô de reconhecimento para a\nguerra urbana. Também é usado\ncontra tumultos por causa da boa\nmobilidade e da capacidade\nofensiva.
+19793|O robô de uso geral mais comum no\nJapão. Este robô de apoio autônomo,\nmuito usado em toda a Cidade Alta,\nvirou peça fundamental da sociedade\njaponesa, fazendo trabalho de\nescritório, recepção, serviços\ndomésticos e limpeza\npública.
+19870|Robô veículo blindado de assalto\ncriado com foco na velocidade para\nfrustrar os ataques surpresa dos\nguerrilheiros da Resistência.\nProjetado para ter aceleração\nexcelente nas estradas, mas o\nMinistério do Interior também o usa\nfora delas, já que consegue andar\nem terreno sem asfalto. Também\nusado pelas Forças de Autodefesa\nTerrestres do Japão.
+19952|Robô de guerra urbana equipado com\ncanhões de alma lisa. Dizem que foi\ncriado como sistema de armas pesadas\nflexível, para ser enviado rápido\ncontra guerrilheiros urbanos na\nCidade Baixa. Tem tecnologia de\ncontrole de equilíbrio que o estabiliza\nem terreno irregular e ainda reduz\no recuo ao atirar.
+20040|Robô criado pelo Conceito Estratégico\nIntegrado de Robôs, projeto\nsupervisionado pelo Ministério da\nDefesa. Projetado para operações\naerotransportadas em que semeiam\no caos atrás das linhas inimigas ou\nesmagam focos de resistência.\nSão lançados de transportes em\nforma de tubo e entram em modo de\ncombate assim que tocam o chão,\nlutando em formações organizadas.
+20128|Este robô de segurança para uso civil\nfoi criado pela Amada Corporation,\nmas a tecnologia que usa tem raízes\nmilitares. Acredita-se que tenha\ncapacidade ofensiva\nextremamente avançada. Também há\nrelatos de que são usados na guarda\nde pessoas importantes. O programa de\ncombate a curta distância e o controle\nde tiro os tornam perfeitos para\nesse tipo de uso.
+20219|Criado pelo Ministério do Interior\ndepois de ver o desempenho avançado\ndo Simian. Sua força sem precedentes\né usada para derrubar as barricadas\ne outros obstáculos que as forças\nantigoverno levantam, mas também há\nmodelos muito blindados usados\nem ataques a bases\ninimigas.
+20313|Robô multiuso fabricado pela Amada\nCorporation. Ganhou muitos\nacessórios especiais, o que o tornou\num modelo extremamente popular.\nElogiado pela capacidade de controlar\nvários braços com eficiência e se manter\nequilibrado, mesmo trabalhando em\nlugares altos. Usado em canteiros\nde obras e na separação de\ncargas, mas há também alguns que\nforam adaptados para uso militar.
+20409|Robô veículo blindado de combate,\ngrande, que anda em terreno\nirregular ainda melhor que um tanque.\nAs rodas enormes, feitas sob medida,\npermitem esmagar as barricadas da\nResistência. E, no modo bípede, de\npé, usa os braços com agilidade,\nagarrando objetos e desferindo\nataques físicos poderosos.
+20513|Robô descrito como modelo de\nreconhecimento de curto alcance em\ninformações sigilosas obtidas,\nmas pouco mais se sabe. Também há\nrelatos de uso em operações\nespeciais, principalmente no assassinato\nde líderes da Resistência e de\nativistas políticos contrários à\npolítica isolacionista do governo.
+20617|Robô guindaste controlado por IA,\nderivado de um guindaste de\nconstrução. Os vários braços em forma\nde tentáculo separam e carregam\ngrandes volumes de carga. Algumas\ninformações indicam que a Amada\nCorporation usa essa tecnologia para\ncriar um sistema antitumulto de vários braços.
+20709|Robô de uso geral fabricado pela\nAmada Corporation para segurança\npermanente. Ao contrário dos modelos\ncomuns, com armas não letais,\nos que guardam a sede da Amada\nsão muito armados. Monitoram e\npatrulham uma área definida, usando\nreconhecimento facial para identificar\nintrusos, e então passam\npara o modo de ataque.
+20792|Este protótipo em desenvolvimento na\nAmada Corporation tem um canhão de\npartículas carregadas que dispara um\nfeixe poderoso da cabeça do robô.\nAinda não está pronto, mas os planos\nincluem geradores de energia\nindependentes embutidos nas pernas.\nSensores ópticos e acústicos foram\ninstalados na cabeça em caráter\nprovisório, mas a mira é limitada\nporque ainda não foram bem ajustados.
+20891| \nPouco se sabe sobre o\ndesenvolvimento dos Hollow Children.\nMas acredita-se que vários protótipos\nforam construídos antes de a\ntecnologia ser aperfeiçoada. Essas\nfusões de vida e máquina são a\nprova definitiva da violação do tratado.
+20988|Robô de segurança ultrassecreto\ncriado pela Amada Corporation para o\ncombate a curta distância em espaços\napertados, com tecnologia de movimento\nbaseada nos felinos. Só é usado\nem instalações especiais por causa\ndas limitações das suas funções e da\nmecânica muito especializadas.
+21077|Traje de exoesqueleto reforçado\npara operações especiais, criado no\nplano Força Robótica Avançada 2080\ndo Exército dos EUA. O piloto usa\numa interface cérebro-máquina para\ncontrolar o traje com as ondas\ncerebrais. Feito para operações de\nlançamento aéreo e terrestres, tem\nmobilidade e manobrabilidade avançadas.
+21173|Versão melhorada do traje de\nexoesqueleto Cuirass-1 usado pelo\nExército dos EUA. Tem mais poder\nde fogo e um novo sistema integrado\nde controle de tiro que aumenta\nmuito a precisão da mira. Também\nmelhorou a rede de comunicação,\ncom capacidade altíssima de\ncomando de operações e de\nprocessamento de dados.
+97|Protejam esta área a qualquer custo!
+200|Pedindo reforços!
+306|Garantam a área!
+411|Reagrupar!
+508|Peguem os explosivos!
+598|Desarmem a bomba!
+691|Peguem os dados!
+787|Recuperem os dados!
+881|Capturem a área!
+958|Ao ataque!
+1043|Foi mal.
+1137|Valeu.
+1232|Não esquenta.
+1329|Isso, é isso aí.
+1416|Afirmativo!
+1510|Não dá.
+1596|Inimigo à vista.
+1687|Situação: inimigos chegando!
+1771|Pare de se esconder e apareça.
+1856|Seu covarde frouxo.
+1945|Eu sei que você está aí.
+2036|Você só sabe fugir!
+2132|Achou que podia me derrotar?
+2229|Vai se foder.
+2324|Teve o que mereceu.
+2404|Boa noite.
+2473|Veio morrer de novo?
+2556|Não se ache tanto.
+2630|A vitória está próxima.
+2716|Ainda não acabou.
+2805|Fui atingido! Preciso de ajuda!
+2887|Estou cercado! Preciso de reforço!
+3101|Me vinguem!
+3209|Formação! Ataquem em formação fechada!
+3303|Concentrem-se em derrubar o inimigo!
+3402|Protejam o perímetro dos suprimentos!
+3492|Vou plantar a bomba! Me cubram!
+3577|A bomba está plantada! Segurem o inimigo!
+3661|Desarmem os explosivos!
+3745|Estou desarmando a bomba! Defendam a área!
+3838|Vou pegar os dados inimigos! Me cubram!
+3939|Dados inimigos obtidos! Cubram minha fuga!
+4026|Protejam os dados do esquadrão!
+4126|Ocupando o Ponto A! Preciso de reforço!
+4211|Ocupando o Ponto B! Preciso de reforço!
+4303|Ocupando o Ponto C! Preciso de reforço!
+4400|Vou para o Ponto A! Me ajudem!
+4496|Vou para o Ponto B! Me ajudem!
+4588|Vou para o Ponto C! Me ajudem!
+4673|Defendam o Ponto A com a vida!
+4770|Defendam o Ponto B com a vida!
+4865|Defendam o Ponto C com a vida!
+4955|Espalhem-se e ataquem separados!
+5053|Concentrem o fogo!
+5626|Pedidos
+5700|Conversa
+5786|Outros
+5885|Personalizado
+6060|Provocação 1
+6142|Provocação 2
+6222|Provocação 3
+6303|Provocação 4
+6569|Munição reabastecida
+6659|A munição está acabando!
+6758|Se liga!
+6856|Achem o inimigo!
+7436|Configurar Habilidades
+7536|Configurar Chat Rápido
+7644|Configurar Tag do Clã
+8700| dias,
+8794| h,
+8957| min
+9039| V,
+9127| D,
+9219| E
+9306|Tempo de Jogo
+9486|Experiência Obtida
+13986|Assistências
+14082|Tiros na Cabeça
+14175|Sequência de Abates (Recorde)
+15123|Detonações Bem-Sucedidas
+15211|Bombas Desarmadas
+15295|Vezes que Roubou Dados
+15376|Vezes que Recuperou Dados
+15469|Pontos Tomados
+15559|Missões Ativadas
+15650|Missões Concluídas
+18719|Pontos Obtidos
+18906|Melhor Pontuação
+18986|Rodadas Concluídas (Recorde)
+19705|Assistência
+20041|Abates Seguidos
+20220|Retomou Ponto Estratégico
+20314|Recuperou Dados
+20410|Recapturou Dados
+20514|Detonou Bomba
+20618|Desarmou Bomba
+20989|Rodada Vencida!
+21078|Rodada Empatada
+21174|Rodada Perdida
+21269|Peça-Chave na Vitória
+21484|Destruiu Hercules
+21689|Rodada Concluída
+21776|Resgate
+22894|Plantou Bomba
+201|Pegou Dados
+412|Impediu Recuperação de Dados
+788|Autodestruição
+959|Traíra
+1044|Abate Duplo
+1138|Abate Triplo
+1233|Multiabate
+1330|Tiro na Cabeça
+1417|Abate com Um Tiro
+1511|Abate com Escudo
+1597|Usuário de Escudo
+1688|Mestre do Escudo
+1772|Couraçado
+1857|Abate Explosivo
+1946|Pegou a Bomba
+2037|Apoio à Bomba
+2133|Apoio ao Desarme
+2230|Impediu Desarme
+2325|Defendeu Dados
+2405|Abateu Defensor de Dados
+2474|Apoio à Recuperação de Dados
+2557|Defendeu Ponto Estratégico
+2631|Abateu Defensor
+2717|Vingança
+2806|Abate Difícil
+3102|Abates: 10
+3210|Abates: 20
+3304|Abates: 30
+3403|Abates com fuzil de assalto: 5
+3493|Abates com fuzil de assalto: 10
+3578|Abates com fuzil de assalto: 15
+3662|Abates com submetralhadora: 5
+3746|Abates com submetralhadora: 10
+3940|Abates com submetralhadora: 15
+4027|Abates com fuzil de precisão: 5
+4127|Abates com fuzil de precisão: 10
+4212|Abates com fuzil de precisão: 15
+4304|Abates com metralhadora leve: 5
+4401|Abates com metralhadora leve: 10
+4497|Abates com metralhadora leve: 15
+4589|Abates com espingarda: 5
+4674|Abates com espingarda: 10
+4771|Abates com espingarda: 15
+4866|Abates com pistola: 5
+4956|Abates com pistola: 10
+5054|Abates com pistola: 15
+5148|Abates com lança-foguetes: 5
+5235|Abates com lança-foguetes: 10
+5313|Abates com lança-foguetes: 15
+5393|Abates com metralhadora Gatling: 5
+5471|Abates com metralhadora Gatling: 10
+5548|Abates com metralhadora Gatling: 15
+5886|Abates com escudo: 3
+5976|Abates com escudo: 5
+6061|Abates com escudo: 8
+6143|Abates com explosivos: 5
+6223|Abates com explosivos: 10
+6304|Abates com explosivos: 15

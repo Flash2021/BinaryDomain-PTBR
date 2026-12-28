@@ -1,0 +1,159 @@
+3360|O sistema de comunicação voltou ao normal.\nPeço desculpas pelo transtorno.{t158}
+3546|A recepção tá melhorando.\nA gente deve conseguir se ouvir agora.{t115}
+7702|Vocês estão mais ou menos na metade do caminho. Aguentem firme.{t102}
+7972|Gostaria de informar que o senhor percorreu\ncerca de metade do caminho.{t130}
+8053|Vocês tão mais ou menos na metade. Continuem assim.{t108}
+12157|Há um elevador mais adiante. Não falta muito agora.{t84}
+12415|O senhor verá um ascenseur em breve.\nTenha paciência, s'il vous plaît.{t140}
+12495|Vocês tão chegando num elevador. Quase lá.{t99}
+16953|Cuidado, agora. Inimigos à frente.{t68}
+17230|Confirmei inimigos à frente. Prossigam com cautela.{t127}
+17312|Inimigos à frente. Cuidado.{t72}
+21735|Inimigos indo na sua direção. Tenham cuidado!{t72}
+22031|Confirmei inimigos se movendo na sua direção.\nVocês devem ter cuidado.{t145}
+22129|Ei, tem inimigo indo na direção de vocês. Fiquem espertos!{t105}
+3260|Vocês estão entre inimigos! Cuidado, agora!{t79}
+3547|Parece que vocês estão presos entre forças inimigas.\nProssigam com cautela.{t159}
+3632|Tem inimigo dos dois lados!\nAcham que dão conta?{t105}
+7885|Tem certeza de que estão bem?! Eles cercaram vocês!{t86}
+8125|O inimigo cercou vocês.{t77}
+8212|Uou! Eles cercaram vocês!{t90}
+8766|Que blindagem resistente...!{t64}
+9016|A blindagem é bastante reforçada...\nÉ... muito bem fabricada.{t154}
+9100|Puta merda, é resistente demais!{t80}
+9625|Dan! É perigoso demais enfrentá-lo de frente!{t92}
+9857|Senhor, não é aconselhável abordar o inimigo pela frente.{t130}
+10106|Dan! A gente não devia enfrentar ele de frente!{t84}
+10610|Ufa... Você o derrubou, mas... Não se arrisque tanto...{t125}
+10844|O senhor desafiou todas as estatísticas, monsieur.\nEstou, como vocês dizem, "pasmo".{t171}
+10933|Uou... Você derrubou ele de frente...\nVocê é demais mesmo...{t152}
+12323|Onde estamos?{t42}
+12695|Que lugar é esse?{t57}
+17231|Olhe só todos esses robôs.\nDeve ser algum tipo de depósito.{t122}
+17501|Parece ser um depósito.\nCreio que os robôs aqui estão sendo preparados para envio.{t189}
+22346|Até eu acho perturbador estar entre\ntantos robôs sem vida.{t142}
+22448|É? Queria ter tempo pra roubar um.{t104}
+3548|Vocês estão quase chegando ao laboratório.{t57}
+3805|O senhor está se aproximando do laboratório.{t88}
+3904|Vocês tão quase no laboratório.{t57}
+8126|Vou destrancar a porta para vocês.{t54}
+8388|Liberarei a trava da porta para o senhor.{t91}
+8476|Vou destrancar a porta pra vocês.{t67}
+12496|Este deve ser o laboratório. É melhor começarmos a procurar, rápido.{t109}
+12902|Então esse é o laboratório. Vamos ver o que dá pra achar.{t109}
+17401|Não estamos sozinhos! Eu devia saber que iam nos emboscar!{t94}
+17787|Ah, merda, temos companhia!{t84}
+22130|Parece que primeiro lutamos, depois procuramos!{t88}
+22548|A gente procura depois.\nPrimeiro tem uns circuitos pra queimar.{t113}
+4000|Inimigo derrotado. Muito bem.{t89}
+4093|Beleza, acabou. Ufa...{t105}
+8213|Até onde posso ver, todos estes são robôs de mercado.{t103}
+8665|Pra mim, todos esses parecem robôs de mercado.{t80}
+12792|Não parece que vamos encontrar dados\nsobre os Hollow Children aqui.{t102}
+13209|Duvido que a gente vá achar dados\nsobre os Hollow Children aqui.{t98}
+17690|Está na escuta? Parece não haver\ndados aqui. Algum outro lugar promissor?{t157}
+18083|Tá aí?\nPelo jeito não tem dado nenhum aqui. Mais alguma sugestão?{t149}
+22449|Bem, há um enorme andar de P&D que pode ser acessado\npor um elevador à sua frente.{t123}
+22744|O ascenseur à frente leva a um enorme andar de P&D.{t123}
+22844|Bom, tem um elevador à frente que leva vocês\npra um andar de P&D enorme.{t137}
+4001|Talvez encontrem os dados que procuramos lá.{t77}
+4272|Creio que esse seja o local mais promissor agora.{t117}
+4367|Eu diria que esse é o lugar mais promissor a essa altura.{t103}
+8477|Entendido. Estamos a caminho. Só para confirmar,\npegamos o elevador à frente, certo?{t143}
+8846|Beleza, vamos pra lá agora.\nA gente pega o elevador à frente, né?{t131}
+13011|Certo. Apenas tenham cuidado.\nE me chamem pelo rádio se precisarem de algo.{t114}
+13297|Afirmativo. Prossigam com cautela.\nPodem me chamar pelo rádio de novo se precisarem de ajuda.{t157}
+13378|Isso. Me chamem pelo rádio quando precisarem. Boa sorte.{t118}
+17788|Tsc, está totalmente fechado. Dá para fazer alguma coisa?{t101}
+18084|Parece estar totalmente fechado.\nHá alguma forma de liberar a barreira?{t159}
+18175|Ei, tá bloqueado.\nComo a gente vai passar por isso?{t111}
+22654|Acho que consigo abrir para vocês. Um segundo.{t77}
+22962|Creio que conseguiria liberar a barreira. Um momento.{t116}
+23059|Devo conseguir abrir daqui. Espera aí.{t93}
+4094|Receio que não haja nada que eu possa fazer. Tentem outro caminho.{t97}
+4465|Parece estar totalmente bloqueado.\nO senhor deve escolher outra rota.{t129}
+4556|Foi mal, não tem nada que eu possa fazer.\nVocês vão ter que achar outro caminho.{t126}
+8666|Muito bem, então.{t35}
+8932|Entendido. Encontraremos outra rota.{t82}
+9017|Se você diz.{t48}
+13298|Certo, deve estar aberto agora.{t64}
+13564|Barreira liberada. Peço desculpas pela espera.{t120}
+13657|Beleza, abri.{t64}
+18085|O inimigo. E está vindo para cá.{t68}
+18336|Unidades inimigas vindo nesta direção.{t75}
+18418|Merda, tem companhia vindo pra cá!{t73}
+22963|Não dá para abrir isso mais rápido?!{t72}
+23265|Quanto tempo falta para liberar a barreira?{t110}
+60|Vai abrir isso ainda hoje?!{t81}
+4368|Espere. Só mais um pouco!{t65}
+4647|Levará só mais um momento. Aguardem.{t97}
+4739|Não me apressa! Tô quase conseguindo!{t74}
+8933|Droga. Parece que estamos encurralados.{t67}
+9197|Parece que não há escapatória.{t85}
+9276|Merda, a gente tá encurralado.{t71}
+13379|Vamos enquanto ainda podemos!{t61}
+13658|Devemos ir agora, enquanto podemos.{t85}
+13854|Vamos agora, rápido!{t65}
+18257|Está perigoso demais aqui. Vamos andando.{t82}
+18513|Arriscamo-nos ao permanecer aqui.\nRecomendo que nos movamos imediatamente.{t150}
+18601|A gente tá frito se ficar aqui. Vamos andando.{t97}
+23165|Estou cansada deste lugar.\nÉ bom que os dados dos Hollow Children estejam nesse andar de P&D.{t145}
+4930|Garanto que vai ser ou os dados, ou uma emboscada daquelas.{t111}
+9366|A probabilidade de encontrarmos tanto os dados\nquanto uma emboscada em grande escala é alta.{t161}
+13565|O plano de sempre:\nlidar com o que vier e tentar não parecer surpresa.{t131}
+18876|Aquele andar pra onde a gente vai... Espero que a gente ache os dados\ndo programa Hollow Children lá.{t159}
+5210|A gente vai simplesmente esmagar eles,\nque nem fez todas as outras vezes.{t120}
+467|Todos bem? Que bom ver vocês de novo.{t99}
+753|Fico aliviado em encontrá-los ilesos.\nEncontro concluído.{t129}
+850|Ei, que bom finalmente reencontrar vocês.{t105}
+5121|Certo, vamos.{t55}
+5368|Vamos agora.{t55}
+5445|Bom, vamos andando.{t74}
+4186|Este lugar é um labirinto, não dá para distinguir um lugar\ndo outro. Estaríamos perdidos sem o sistema de navegação.{t196}
+8667|Mas vamos acabar cercados por reforços\nse formos descuidados.{t111}
+13210|Sinto que as coisas foram bem até agora,\nmas não sei quanto tempo isso vai durar.{t133}
+17991|Só tenho a sensação de que algo ruim está para acontecer.{t92}
+22845|E os meus instintos costumam acertar nesse\ntipo de coisa. Então fique alerta.{t127}
+4273|Sinto que as coisas foram bem até agora,\nmas não sei quanto tempo isso vai durar.{t139}
+18176|Dan, qual é o problema? Controle-se.{t98}
+23060|Tenho a sensação de que algo ruim está para acontecer.{t80}
+9101|Sei o que quer dizer. Precisamos ter cuidado aqui.{t101}
+18419|E a minha intuição costuma acertar nesse\ntipo de coisa. Fique atento.{t150}
+61|Por favor, não. Não é hora, e...{t103}
+13757|Algo errado? Controle-se.{t100}
+9456|O que isso quer dizer?\nControle-se.{t121}
+468|Você não me engana. Você também estaria perdido sem ele.{t99}
+5211|Mas vamos acabar cercados por reforços\nse formos descuidados.{t110}
+9626|Não precisa se desculpar.\nEu também estaria perdida sem ele.{t122}
+18957|Eu sei. E o mesmo vale para você.\nNós dois precisamos manter o controle.{t145}
+654|Vamos acabar cercados por reforços\nse formos descuidados.{t108}
+5369|Dan, não. Estamos trabalhando.{t76}
+14506|Dan, está me escutando? Vamos, concentre-se.{t112}
+925|Do que você está falando? Preciso que se concentre.{t109}
+10367|Porra, uma mudança de paisagem ia bem.{t67}Acha que a gente fez a coisa certa\nusando o sistema de navegação, né?{t96}
+15089|Mas não vai se acomodar.{t35}Eles ainda podem cair em cima da gente\ncom reforço se a gente não tomar cuidado.{t107}
+19760|Por algum motivo, duvido que vá ser moleza.{t93}
+1472|Só tô com um mau pressentimento.\nMe deixa nervoso. Fica alerta, beleza?{t125}
+6028|Claro, as coisas foram bem até agora.{t87}
+10611|Mas duvido que vá ser moleza do começo ao fim.{t97}
+20016|Ei, calma. Segura a onda.{t76}
+1740|Por algum motivo, duvido que vá ser moleza.{t91}
+6275|Só tô com um mau pressentimento. Me deixa nervoso.\nFica alerta, beleza?{t123}
+10764|Pode apostar.\nPor algum motivo, duvido que vá ser moleza.{t129}
+20197|Qual é o problema? Segura a onda, cara.{t81}
+10845|O que isso quer dizer? Segura a onda, cara.{t97}
+2095|Qual é a sua? O que foi que eu disse?{t88}
+6732|Só não vai se acomodar. Eles ainda podem cair em cima da gente\ncom reforço se a gente não tomar cuidado.{t162}
+11111|Pode apostar. Então não vai se acomodar.{t75}Eles ainda podem cair em cima da gente\ncom reforço se a gente não tomar cuidado.{t97}
+15911|Cara, qual é a de vocês, ianques? Chega de piada ruim.{t126}
+20589|Só não vai se acomodar.{t40}Eles ainda podem cair em cima da gente\ncom reforço se a gente não tomar cuidado.{t100}
+2291|Porra, chega! Cala a boca, não tenho paciência pra isso.{t135}
+6906|Ei, tá me ouvindo? ...Esquece.{t93}
+11283|Só não vai se acomodar. Eles ainda podem cair em cima da gente\ncom reforço se a gente não tomar cuidado.{t147}
+20858|O que você tá tentando dizer? ...Esquece.{t98}
+16359|Olhe isto.\nAcho que podemos acessar o sistema deles com este terminal.{t115}
+21046|Talvez possamos encontrar dados\nsobre os Hollow Children assim.{t92}
+3059|Parece bom pra mim. Dan, tenta aí.{t83}
+7605|Dan, ande logo e use aquele terminal.{t78}
+11965|Parece que a sua busca\nativou uma trava de segurança.{t116}
+16954|Bah, nada feito, né?\nVamos ver se tem outros terminais que dê pra usar.{t171}

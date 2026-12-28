@@ -1,0 +1,203 @@
+22862|Vamos cobrir por zonas.\nA gente fica com a direita, você com a esquerda, beleza?{t121}
+22973|Nós cuidaremos dos hostis à direita.\nO senhor cuida dos da esquerda, oui?{t132}
+23072|Vamos dividir isso. A gente pega os inimigos\nda direita. Você cuida da esquerda, Dan. Pode ser?{t191}
+277|Dan, vamos dividir isso.\nA gente cuida da esquerda. Você pega a direita, beleza?!{t140}
+384|Dan, nós acabamos com os inimigos da esquerda.\nVigie a direita, por favor!{t120}
+477|Cobertura por zonas. Nós vigiamos a esquerda, você cuida da direita.{t103}
+569|Vamos cobrir por zonas.\nA gente fica com a esquerda, você com a direita, beleza?{t106}
+666|Nós cuidaremos dos hostis à esquerda.\nO senhor cuida dos da direita, oui?{t127}
+764|Vamos dividir isso. A gente pega os inimigos da esquerda.\nVocê cuida da direita, Dan. Pode ser?{t180}
+6830|Beleza, a esquerda é sua.\nA direita é minha. Manda ver, mano.{t104}
+6913|Certo, você vigia a esquerda.\nEu fico com a direita. Não vamos estragar isso.{t126}
+6997|Se não gosta, sargento,\ncuide da esquerda que eu fico com a direita. Vá!{t124}
+7079|Então você vigia a esquerda.\nEu fico na direita. Lá vamos nós!{t109}
+7158|Ah, então irei pela direita.\nA esquerda é responsabilidade sua.{t136}
+7239|Beleza, então a esquerda é sua. Eu fico com a direita.\nConto com você!{t122}
+7713|Beleza, a direita é sua.\nA esquerda é minha. Manda ver, mano.{t96}
+7805|Certo, você vigia a direita. Eu fico com a esquerda.\nNão vamos estragar isso.{t128}
+7896|Se não gosta, sargento,\ncuide da direita que eu fico com a esquerda. Vá!{t136}
+7982|Então você vigia a direita.\nEu fico na esquerda. Lá vamos nós!{t110}
+8060|Ah, então irei pela esquerda.\nA direita é responsabilidade sua.{t134}
+8137|Beleza, então a direita é sua.\nEu fico com a esquerda. Conto com você!{t112}
+14897|A esquerda é sua, mano!{t52}
+15098|Os inimigos da esquerda são seus. Vamos lá!{t90}
+15189|Você cobre a zona da esquerda!{t60}
+15273|Cuida dos inimigos da esquerda!{t64}
+15352|Os hostis da esquerda são seus.{t83}
+15449|A esquerda é sua!{t49}
+15919|A direita é sua, mano!{t54}
+16014|Os inimigos da direita são seus. Vamos lá!{t87}
+16103|Você cobre a zona da direita!{t62}
+16190|Cuida dos inimigos da direita!{t66}
+16275|Os hostis da direita são seus.{t90}
+16368|A direita é sua!{t46}
+385|Ô! Eu não falei que a esquerda era sua?{t82}
+478|Ei! Eu não disse para vigiar a esquerda?!{t81}
+570|Ei! Eu disse para cuidar da esquerda!{t88}
+667|Escuta! Eu falei pra ficar com a esquerda, não falei?!{t92}
+765|Dan, o senhor não deveria vigiar a esquerda?{t88}
+858|Ei! Você devia cuidar da esquerda!{t80}
+1297|Ô! Eu não falei que a direita era sua?{t66}
+1388|Ei! Eu não disse para vigiar a direita?!{t73}
+1481|Ei! Eu disse para cuidar da direita!{t82}
+1566|Escuta! Eu falei pra ficar com a direita, não falei?!{t85}
+1661|Dan, o senhor não deveria vigiar a direita?{t81}
+1747|Ei! Você devia cuidar da direita!{t81}
+17593|Robô de vigilância. Dan, derruba esse inseto antes que ele veja a gente!{t106}
+17699|Shh! Robô de vigilância. Vamos derrubá-lo\nantes que ele nos detecte. Dan, consegue?{t185}
+17797|É um robô de vigilância. Devemos abatê-lo\nantes que nos perceba. Dan, fica por sua conta.{t144}
+17899|Robô de vigilância. Se ele perceber a gente, tamo encrencados.\nDan, consegue derrubar ele?{t164}
+18000|Robô de vigilância avistado. Recomendo destruí-lo\nantes que sejamos descobertos. Dan, pode fazê-lo?{t176}
+18093|Aquilo é um robô de vigilância. Dan,\natira nessa coisa antes que ela veja a gente!{t121}
+2862|Beleza, então eu vou de atirador. Mas eu não sou bom nisso...{t111}
+2965|Certo, então eu atiro de longe. Confie em mim.{t84}
+3069|Muito bem, eu atiro de longe. Não me distraia.{t94}
+3175|Beleza, então eu fico de atiradora.\nMas eu nunca fui boa nisso...{t130}
+3271|Ah, então eu atirarei de longe.\nNo entanto, não é a minha especialidade.{t144}
+3373|Beleza, eu faço o tiro de longe. Espero que dê certo.{t93}
+10939|Beleza, nada de tiro de longe. A gente vai na blitz, mano!{t100}
+11026|Certo, sem tiro de longe. Vamos com tudo!{t91}
+11118|Muito bem, sem tiro de longe. Vamos sobrepujá-lo com velocidade!{t98}
+11205|Beleza, então nada de atirador; a gente pega na força!{t101}
+11292|Bon, então em vez de atirar de longe, vamos com tudo!{t100}
+11374|Beleza, nada de tiro de longe. Vamos pra cima do inseto!{t107}
+19398|Beleza, atirador. É com você.{t66}
+19488|Certo, apenas acerte aquela coisa de longe.{t74}
+19582|Muito bem, você é o atirador. É com você.{t81}
+19681|Beleza, você faz a sua parte de atirador.{t88}
+19769|Muito bem, o tiro fica por sua conta.{t98}
+19850|Beleza, você faz o tiro.{t74}
+4746|Ô! Qual é a demora?!{t50}
+4844|É melhor acertar logo, Dan...{t60}
+4937|Depressa, sargento. Atire!{t74}
+5031|Ei, o que tá te segurando? Desliga ele.{t86}
+5126|Ah... O senhor vai atirar em breve, monsieur?{t105}
+5216|Qual é, por que a demora? Vai, atirador.{t108}
+12701|Bam! Isso é que é tiro.{t81}
+12798|Bravo. Nada mau.{t75}
+12910|Isso! Belo tiro, sargento.{t72}
+13020|Bum! Que demonstração.{t84}
+13126|Excelente! Correspondeu a todas as expectativas.{t100}
+13218|Beleza! Você tem habilidade.{t86}
+21242|Que porra é essa, cara! Merda, agora a gente tem que ir na blitz!{t95}
+21354|Ele nos viu! Temos que ir com tudo!{t79}
+21459|Ele nos detectou! Esqueçam o tiro de longe, peguem-no na força!{t108}
+21560|Isso é tiro?! Não tem jeito, agora... Pra cima dele!{t117}
+21661|Fomos observados. Devemos mudar de tática e ir com tudo.{t114}
+21748|Fomos vistos! Chega de tiro de longe. Vamos pra cima!{t111}
+16369|Foi tudo pra merda, cara!{t80}
+16463|Argh, isso não está levando a lugar nenhum.{t74}
+16558|Merda. Não estamos fazendo progresso nenhum.{t80}
+16664|Droga! Isso não vai funcionar!{t87}
+16762|A situação não é favorável.{t90}
+16871|Merda! Lá se foram os nossos planos!{t83}
+16967|Droga. Pode esquecer essa missão.{t83}
+17239|A missão já era! Se tem motor, esmaga!{t113}
+17320|Dan, a missão foi cancelada. Mas ainda temos que limpar a área!{t108}
+17408|Vou cancelar a missão por ora.\nMas vamos aguentar isto primeiro!{t111}
+17509|Dan, tô abortando a missão.\nA gente tem que dar um jeito nessa bagunça!{t115}
+17594|A missão deveria ser adiada,\npara que possamos resolver esta situação.{t141}
+17700|Esquece a missão e tudo mais.\nConcentra em sair vivo dessa!{t125}
+17798|E foda-se os detalhes, vamos só sair dessa bagunça!{t91}
+15190|Ô, Dan! Mira no Hercules!{t78}
+15274|Dan! Vamos mirar no Hercules!{t74}
+15353|Vá atrás do Hercules, Dan!{t60}
+15450|Dan! Mira no Hercules!{t77}
+15535|Dan. Miremos no Hercules.{t91}
+15625|Ei, Dan! A gente vai atrás do Hercules!{t86}
+15721|Escutem! O Hercules é o nosso alvo!{t80}
+571|Beleza, pessoal! Mirem no Hercules!{t89}
+668|Vamos todos mirar no Hercules!{t67}
+766|Pessoal! Mirem no Hercules!{t77}
+859|Equipe! Concentrem no Hercules!{t87}
+933|Todos, devemos nos concentrar no Hercules.{t102}
+1016|Fogo no Hercules, equipe!{t68}
+1110|Equipe, travem a mira no Hercules!{t75}
+8774|Dan! Mira no desgraçado grandão!{t80}
+8857|Dan! Mire no grandão!{t70}
+8941|Dan! Vamos atrás daquele enorme!{t87}
+9024|Dan! Mira no grandão!{t64}
+9109|Dan. Miremos na unidade grande.{t80}
+9204|Dan! Trava a mira no desgraçado grandão!{t81}
+9285|Beleza! Aquele grandalhão é o nosso alvo!{t83}
+17069|Beleza, pessoal! Mirem no desgraçado grandão!{t89}
+17159|Vamos todos mirar no grandão!{t67}
+17240|Pessoal! Mirem naquele enorme!{t83}
+17321|Equipe! Concentrem no grandão!{t77}
+17409|Todos, devemos nos concentrar na unidade grande.{t102}
+17510|Fogo no desgraçado grandão, equipe!{t68}
+17595|Equipe, travem a mira naquele grandalhão!{t70}
+2449|Dan! Mira no ponto fraco!{t73}
+2537|Dan! Vamos mirar no ponto fraco!{t77}
+2613|Dan! Atire no ponto fraco!{t72}
+2696|Dan! Atira no ponto fraco!{t79}
+2782|Dan, miremos no ponto fraco.{t84}
+2863|Dan! Concentra no ponto fraco!{t81}
+2966|Ei! A gente vai concentrar no ponto fraco!{t81}
+10456|Mirem no ponto fraco, pessoal!{t68}
+10530|Vamos todos mirar no ponto fraco!{t70}
+10615|Pessoal! Fogo no ponto fraco!{t90}
+10688|Equipe! Mira no ponto fraco!{t86}
+10771|Todos, mirem no ponto fraco.{t93}
+10849|Fogo no ponto fraco!{t63}
+10940|Equipe! Ataque preciso no ponto fraco!{t72}
+18963|Dan, mira no sistema de tração!{t71}
+19036|Dan, mire no sistema de tração!{t76}
+19131|Dan, acerte o sistema de tração!{t78}
+19223|Mira no sistema de tração, Dan!{t74}
+19312|Dan, acertemos o sistema de tração.{t79}
+19399|Dan, mira no sistema de tração!{t68}
+19489|Beleza, a gente vai martelar o sistema de tração.{t68}
+4192|Mirem no sistema de tração, pessoal!{t74}
+4280|Todos! Mirem no sistema de tração!{t82}
+4376|Pessoal! Mirem no sistema de tração!{t79}
+4475|Mirem no sistema de tração, equipe!{t71}
+4567|Todos, vamos acertar o sistema de tração.{t85}
+4653|Mirem juntos no sistema de tração!{t62}
+4747|Equipe! Martelem o sistema de tração!{t67}
+12253|Dan, mira naquela perna!{t62}
+12335|Dan, mire naquela perna!{t66}
+12422|Dan, mire naquela perna!{t68}
+12507|Dan, vamos pegar aquela perna!{t69}
+12607|Dan, miraremos naquela perna.{t80}
+12799|Beleza, vamos pegar aquela perna!{t69}
+20685|Mirem naquela perna, galera!{t61}
+20771|Todos! Mirem naquela perna!{t71}
+20870|Pessoal! Concentrem o fogo naquela perna!{t87}
+20967|Peguem aquela perna, equipe!{t59}
+21056|Todos, devemos mirar naquela perna.{t95}
+21151|Vamos atirar juntos naquela perna!{t67}
+21243|Equipe, quebrem a perna dele!{t57}
+6038|Dan! Mira na cabeça!{t57}
+6119|Dan! Tiros na cabeça!{t69}
+6202|Concentre o fogo na cabeça!{t67}
+6284|Dan! Mira na cabeça!{t59}
+6364|Dan, miraremos na cabeça.{t76}
+6452|Dan! Na cabeça!{t53}
+6543|Beleza, vamos mirar na cabeça!{t67}
+14055|Mirem na cabeça, galera!{t56}
+14150|Todos! Tiros na cabeça!{t77}
+14240|Pessoal! Concentrem o fogo na cabeça!{t89}
+14336|Mirem na cabeça, equipe!{t56}
+14423|Todos, mirem na cabeça, s'il vous plaît!{t97}
+14519|Todos juntos! Na cabeça!{t56}
+14614|Equipe, mirem na cabeça!{t51}
+22755|Dan, mira naquele braço!{t65}
+22863|Dan, mire naquele braço!{t64}
+22974|Dan, acerte aquele braço!{t68}
+23073|Mira naquele braço, Dan!{t63}
+23177|Dan, juntos, miremos naquele braço.{t103}
+23273|Dan, aquele braço! Mira ali!{t64}
+69|Escutem! A gente vai acabar com aquele braço!{t71}
+7714|Mirem no braço, pessoal!{t59}
+7806|Todos! Mirem naquele braço!{t73}
+7897|Mirem naquele braço, pessoal!{t72}
+7983|Equipe! Mirem naquele braço!{t72}
+8061|Todos, mirem naquele braço, s'il vous plaît!{t99}
+8138|Vamos mirar juntos naquele braço!{t61}
+8221|Mirem naquele braço! Todos juntos agora!{t68}
+16015|Dan, mira naquele desgraçado!{t71}
+16104|Dan, mire naquela coisa!{t59}
+16191|Dan, concentre-se naquela coisa!{t71}
+16276|Concentra o ataque naquela coisa, Dan!{t78}
+16370|Dan, miremos naquele inimigo.{t76}

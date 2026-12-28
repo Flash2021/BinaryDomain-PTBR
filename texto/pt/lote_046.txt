@@ -1,0 +1,183 @@
+17044|Eles exploram qualquer sinal de fraqueza ao máximo.\nE, no fim, nem ajudam muito.{t135}
+21827|Então não me culpe por esta bagunça, certo?{t74}
+3343|Não seja condescendente, sargento. \nEu dispenso a sua camaradagem americana.{t156}
+17214|Que diabos isso quer dizer? Ah, que seja.{t86}
+8200|O senhor continua não fazendo sentido.{t77}
+17575|Dá pra acreditar nessa merda? Bela rota segura.{t112}
+22327|É isso que dá quando o Charlie decide\nque dá pra confiar na yakuza.{t116}
+3885|A gente dá uma fortuna pra eles e, em troca, ganha isso.\nÓtimo trabalho.{t132}
+8462|Bom, acho que reclamar não vai ajudar. Dan,\nimagino que você esteja acostumado com apertos assim?{t171}
+12887|Ha, é isso que eu quero ouvir. Beleza, vamos.\nA gente precisa pegar aqueles jet skis no metrô.{t198}
+17774|Lá se vão os bravos americanos salvando os nossos rabos.{t104}
+22536|Beleza, vamos.\nA gente precisa pegar aqueles jet skis no metrô.{t108}
+4081|Do que você tá falando? A não ser que você tenha marcado\naquela reunião, não precisa pedir desculpa.{t137}
+13196|Chega de atrevimento, sargento.\nGuarda essa língua pra você.{t116}
+22832|Que gentileza a sua.\nPuta merda, isso que é falar sem pensar.{t149}
+4353|Beleza, vamos.\nA gente precisa pegar aqueles jet skis no metrô.{t113}
+8835|O quê, uma mulher não merece nem uma resposta?{t88}
+18160|Que foi isso? Às vezes você fala cada lenga-lenga.{t120}
+4450|O quê, isso parece seguro pra você?{t72}
+9003|Só pode estar brincando.\nOs reforços provavelmente já estão a caminho.{t137}
+13642|Mas imagino que você esteja acostumado com apertos assim?{t85}
+18407|Você tá me escutando?\nEu já disse que a culpa foi do Charlie.{t134}
+53|Enfim, a gente tem problemas maiores agora.{t90}
+4724|Mas imagino que você esteja acostumado com apertos assim?{t91}
+9267|Bom, isso foi bem fraco.{t58}
+13745|Você não tá acostumado com apertos assim?{t75}
+18590|Isso era pra me fazer sentir melhor?\nIsso aqui não é bem um passeio no parque.{t140}
+4917|Não entendo uma palavra do que você diz.\nSe controla.{t112}
+13838|E a yakuza chama isso de rota segura.\nÉ isso que dá confiar neles.{t142}
+18685|O Charlie fez uma bela bagunça.{t71}
+257|Mesmo assim, reclamar não vai nos levar a lugar nenhum.\nDan, está pronto? Temos que continuar.{t164}
+5010|Certo, vamos. Precisamos chegar\nàqueles jet skis no metrô.{t104}
+9445|Então o que você sugere? Quanto mais ficarmos por aqui,\nmais reforços eles vão mandar.{t126}Estamos sem opções.{t67}
+14038|Certo, vamos.\nPrecisamos chegar àqueles jet skis no metrô.{t117}
+18779|Acalme-se. Preciso que se concentre,\nou podemos todos morrer aqui.{t118}
+457|Quanto mais ficarmos por aqui, mais reforços\neles vão mandar. Estamos sem opções.{t143}
+9613|Preciso que você seja mais positivo! Quanto mais ficarmos\npor aqui, mais reforços eles vão mandar.{t135}Estamos sem opções.{t62}
+19022|Obrigada. Agora vamos,\nprecisamos chegar àqueles jet skis no metrô.{t124}
+742|Dan, está escutando? Por favor, preciso que se concentre.{t113}
+9844|O quê? Deixe para lá. Preciso que se concentre.{t108}
+19201|Nunca imaginei que fosse ouvir você defendendo o Charlie.{t87}
+919|Mesmo assim, reclamar não vai nos levar a lugar nenhum.\nDan, está pronto? Temos que continuar.{t172}
+5514|Você não está escutando.\nEu já disse que a culpa foi do Charlie.{t112}
+10008|Mesmo assim, reclamar não vai nos levar a lugar nenhum.\nDan, está pronto? Temos que continuar.{t154}
+14595|Bem, isso certamente é uma abordagem direta.\nNão espere que eu caia de joelhos.{t143}
+19468|Olhe em volta, Dan.\nNão é hora para isso, e temos que continuar.{t114}
+1091|Desculpe, o quê? Ah, deixe para lá.{t99}
+13839|Esse lugar liga mesmo aos níveis de cima?\nSério?{t121}
+13939|Este lugar é algo fora do comum.{t85}
+14128|Isso aqui vai mesmo levar a gente aos níveis de cima?{t85}
+18591|Tomara que esse tal de Mifune não esteja passando a perna na gente.{t108}
+18686|Mas é mesmo possível chegar aos níveis de cima\ndaqui?{t118}
+18867|Não tenho tanta certeza disso.{t58}
+366|Chegamos até aqui.\nTemos que acreditar e seguir em frente.{t109}
+458|Estou dolorosamente ciente das suas dúvidas,\nmas não temos escolha a não ser seguir em frente.{t134}
+551|A gente tem que acreditar e seguir em frente.\nNão dá pra voltar agora.{t102}
+13940|É um campo minado do caralho! Cuida do seu rabo!{t114}
+14039|Cuidado com as minas, pessoal!{t67}
+14129|Por Deus, minas! Fiquem longe delas!{t88}
+14313|Eles minaram o canal! Cuidado!{t91}
+9692|Merda! A porra da comporta tá fechando. Acelera!{t134}
+9768|A comporta está fechando! Andem logo!{t90}
+9845|Mais rápido! A maldita comporta está fechando!{t95}
+9930|Mais rápido, pessoal, antes que a comporta feche!{t105}
+5361|Agora tem blindado atrás da gente?! Merda!{t121}
+5435|Droga. Quais são as chances de sobreviver a essa?!{t101}
+5515|Podem ser o inimigo,\nmas que armamento impressionante!{t118}
+5592|Como a gente vai derrubar\numa coisa daquelas?{t90}
+10832|Isso aí!{t53}
+10917|Acelera!{t33}
+11010|Mais rápido!{t41}
+11095|Beleza!{t61}
+15517|Isso é demais!{t64}
+15609|Isso é ótimo! Valeu muito a pena!{t84}
+15694|Eu poderia me acostumar com isso!{t64}
+15796|Esse vento é uma delícia!{t67}
+20272|Uoooaaa!{t77}
+20370|Iaaaaah!{t52}
+20474|Uoooaaa!{t61}
+20574|Iaaaaah!{t50}
+1900|Eu sempre preferi chuveiro a banheira.{t105}
+1996|Estou encharcada agora! Não é o meu dia.{t114}
+2079|Espero não pegar um resfriado!{t59}
+2184|Ha ha! Que refrescante!{t97}
+6521|Gerônimo!{t67}
+6621|Apertem os cintos!{t42}
+6715|Preparar para decolar!{t64}
+6810|Lá vai!{t61}
+10918|Merda! Já chegaram? E agora?{t109}
+11011|Eles não desistem nunca? Qual é o plano?{t90}
+11096|Por Deus! Não perderam tempo. Alguma ideia?{t111}
+11186|Eles tão cercando a gente! O que a gente faz?{t93}
+15695|Vira à direita!{t49}
+15797|Vire à direita!{t39}
+15894|Desvie para a direita!{t46}
+15993|Desvia pra direita!{t49}
+20371|Vira à esquerda!{t54}
+20575|Vire à esquerda!{t44}
+20668|Desvie para a esquerda!{t50}
+20753|Desvia pra esquerda!{t48}
+2080|Eles vão encher a gente de bala!{t59}
+2185|Eles estão abrindo fogo!{t56}
+2283|Fogo inimigo! Atenção!{t77}
+2367|Eles vão atirar!{t61}
+6716|Atenção!{t47}
+6978|Desvia, desvia!{t59}
+11187|Não deu. A gente tá encurralado que nem rato, porra!{t108}
+11275|Se não fizermos alguma coisa, já era.{t77}
+11359|Isso não é bom... Parece que estamos em desvantagem.{t79}
+11439|Ah, inferno, que chance a gente tem contra isso?!{t110}
+12578|Que porra é essa?\nIsso é um equipamento e tanto.{t125}
+12675|Está brincando?\nEles não estão economizando nada.{t101}
+12779|Nunca imaginei que mandariam algo assim atrás de nós.{t93}
+12888|Eu tô vendo coisas ou aquilo tá mesmo atrás da gente?{t99}
+17387|Madeira! Cuidado, irmão!{t96}
+17489|Está caindo! Cuidado!{t68}
+17576|Cuidado com aquele pilar!{t58}
+17675|Dan! Cuidado!{t56}
+22215|Não para, ô! Continua pisando fundo!{t84}
+22328|Se pararmos, morremos! Continuem correndo!{t95}
+22437|Temos que escapar! Nem pensem em parar!{t93}
+22537|É demais pra gente.\nNão para, a gente tem que escapar!{t111}
+3702|Merda! Agora uns drones aéreos do caralho?!\nNunca falta emoção!{t161}
+3791|Agora eles vieram em peso.\nVamos dar uma recepção calorosa.{t119}
+3886|Eles não estão mais se contendo.\nDevem gostar muito de nós.{t115}
+3984|Eles não estão poupando gastos.\nParece filme de ação de orçamento milionário.{t131}
+12676|Cuidado! Eles vão encher a gente de bala!{t85}
+12780|Eles estão abrindo fogo! Cuidado!{t78}
+12889|Fogo inimigo! Atenção!{t68}
+13105|Cuidado! Eles tão começando a atirar!{t90}
+17577|A gente parte pra cima deles de cabeça, é isso!{t87}
+17676|Passamos direto por eles, é claro!{t75}
+17775|Não parem! Vamos romper as fileiras deles!{t88}
+17876|Se eles querem briga, a gente leva a briga até eles!{t93}
+22538|He he! Toma essa, suas vadias!{t98}
+22645|Ufa. Vamos continuar assim!{t63}
+22731|Bom trabalho! Mantenham a velocidade máxima!{t86}
+22833|Certo! Vamos manter essa velocidade!{t86}
+3985|Dan, anda logo! Não fica enrolando numa hora dessas!{t125}
+4082|Dan, você está ficando para trás!\nVamos deixá-lo aqui se não conseguir acompanhar!{t131}
+4172|Lento demais, Dan! Não temos tempo para passeio turístico!{t111}
+4264|Dan, você tá lento demais!\nContinua assim e a gente te deixa pra trás!{t127}
+12992|Temos que acelerar, pessoal!{t73}
+13106|Continuem! A toda velocidade!{t78}
+13197|Preparem-se para voar! Ao ataque!{t86}
+13284|Todo mundo pronto?! Salto enorme à frente!{t97}
+17877|Uoooooooaaaaah!{t65}
+17981|Iaaaaaaaah!{t83}
+18068|Uooooooou!{t63}
+18161|Iaaaaaaaah!{t50}
+8922|Lá está a nossa saída!{t69}
+9004|O fim da linha está logo à frente!{t65}
+9088|Aquilo lá na frente é a saída?!{t59}
+9179|Lá está, a nossa saída!{t88}
+9769|Ali!\nEstá vendo aquela estação de esgoto, Dan?{t82}
+9846|Olhe, ali, Dan.\nUma estação de esgoto.{t83}
+9931|Olha, Dan. É uma estação de esgoto.{t73}
+10594|Ela se liga à Cidade Alta por um sistema de drenagem.\nParece que podemos subir por ali. Vamos.{t182}
+10675|Ela se liga à Cidade Alta por um sistema de drenagem.\nParece que podemos subir por ali. Vamos.{t153}
+10750|Ela se liga à Cidade Alta por um sistema de drenagem.\nTalvez dê pra subir por ali. Vamos.{t177}
+11440|Merda! Pelo jeito eles estavam esperando a gente.\nPesadelo do caralho!{t145}
+11519|Eles não vão nos dar trégua. Isso é ruim!{t108}
+11683|É o mesmo helicóptero de antes?!\nA gente não vai aguentar muito mais!{t142}
+16257|Vamos nos proteger para pensar num plano!\nVamos!{t113}
+16341|Certo, vamos nos proteger para traçar um plano.\nSigam-me!{t128}
+16442|Beleza, vamos nos proteger e conversar sobre a estratégia. Por aqui!{t127}
+19914|Dan! Aqui tem um Stinger! Isso vai ser útil!{t96}
+20093|Um Stinger, Dan! Com certeza vai causar estrago!{t103}
+20185|Dan, é um Stinger! Deve derrubar aquele desgraçado!{t137}
+1643|Dan! Achei um Stinger! Vem cá!{t95}
+1814|Dan! Há um Stinger aqui! Venha imediatamente!{t93}
+1901|Dan! Achei um Stinger! Vem cá, rápido!{t101}
+6179|Dan! O que você tá fazendo, cara? Traz esse rabo pra cá!{t115}
+6261|Dan?! O que está fazendo?! Venha aqui!{t90}
+6346|Dan! Por que a demora?! Venha aqui agora!{t100}
+6426|Dan! O que tá te segurando?! Vem cá!{t85}
+10676|Dan, derruba aquele helicóptero com esse Stinger!{t112}
+20094|Eu e a Faye vamos nos separar e acabar com o resto,\nbeleza?{t112}
+1997|Escute, Dan, o plano é este.{t57}
+6522|Você usa o Stinger para derrubar o helicóptero.{t87}
+11012|O Bo e eu vamos nos separar e acabar com a ralé. Entendido?!{t88}
+1998|Eu e a Rachael vamos nos separar e acabar com o resto,\nbeleza?{t121}
+15994|A Faye e eu vamos nos separar e acabar com a ralé.\nEntendido?!{t101}

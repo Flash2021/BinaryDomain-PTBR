@@ -1,0 +1,292 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+14375	51941	You're pretty indecisive, aren't you?\nIt always takes you so long to answer.{t125}How about a quick decision for a change?{t75}		
+15309	51951	You always decide like bam, on the spot.\nThat's cool without being flash.{t156}		
+20054	52001	Ungh!{t23}		
+20998	52011	Gah!{t29}		
+21980	52021	Ugh!{t29}		
+23016	52031	Ah!{t56}		
+800	52041	Shit!{t31}		
+1701	52051	Uuh...{t68}		
+2570	52061	Hah hah...{t140}		
+3589	52071	Argh...{t66}		
+4512	52081	Hah... hah...{t73}		
+5403	52091	Huh!{t25}		
+6312	52101	Hah!{t24}		
+7186	52111	Hrgh!{t60}		
+8087	52121	Yah!		
+8169	52122	Ha!{t32}		
+9048	52131	Reloading!{t43}		
+9894	52141	No ammo!{t42}		
+10711	52151	Try this on for size!{t58}		
+10800	52152	Fire!{t37}		
+17350	52221	That was pretty good!{t48}		
+17445	52222	You're not half bad!{t53}		
+17542	52223	Nice!{t39}		
+17835	52224	That'll do!{t38}		
+17940	52225	Oh, you're good!{t46}		
+18456	52231	I'm absolutely speechless!{t82}		
+18555	52232	Wow! Where did that come from?!{t82}		
+18648	52233	Dan, check you out!{t59}		
+19347	52241	Sorry for all the trouble.{t62}		
+19432	52242	I owe you one!{t46}		
+19523	52243	Thanks for the help!{t45}		
+19624	52244	Thanks.{t36}		
+20236	52251	I'll make it up to you later!{t56}		
+20330	52252	That was a close one. Thanks!{t63}		
+20428	52253	Phew... Thanks, Dan.{t76}		
+21283	52261	You're useless.{t50}		
+21394	52262	You call yourself a man?{t67}		
+21497	52263	Is that the best you can manage?{t68}		
+21597	52264	Try pulling some weight around here!{t77}		
+22280	52271	There's nothing worse than a man who's all talk.{t96}		
+22400	52272	Get out of here. You're worthless.{t91}		
+22493	52273	Hey, you better step your game up!{t78}		
+23	52281	Hey, watch it!{t46}		
+110	52282	Owww! You're walking on thin ice!{t87}		
+214	52283	Hey, are you trying to kill me?!{t65}		
+318	52284	Hey, what're you trying to do?!{t58}		
+1055	52291	Yankee dog! You shot me again!{t155}		
+1149	52292	Which side are you on, anyway?!\nWhy do you keep shooting me?!{t119}		
+1958	52301	Hold on, I'll be right there!{t60}		
+2048	52302	Are you all right? I'll be right there!{t82}		
+2819	52311	Ack... Looks like I blew it.{t92}		
+2900	52312	This is bad... I can't move.{t103}		
+3008	52313	Need some help here.{t57}		
+3848	52321	DAN!!!{t38}		
+3948	52322	Bo!!!{t36}		
+4037	52323	Charlie!!!{t39}		
+4135	52324	Rachael!!!{t39}		
+4223	52325	Cain!!!{t37}		
+4316	52326	Shindo!!!{t45}		
+4781	52331	Enemy ahead!{t39}		
+4881	52332	Enemy right!{t37}		
+4970	52333	Enemy left!{t39}		
+5068	52334	Enemy behind!{t43}		
+5160	52335	Enemy above!{t40}		
+5247	52336	Enemy below!{t41}		
+5323	52337	Enemy twelve o'clock!{t56}		
+5404	52338	Enemy three o'clock!{t54}		
+5480	52339	Enemy nine o'clock!{t55}		
+5639	52341	Pull back a bit! I can't cover you from here!{t87}		
+5714	52342	Don't go so far ahead!{t57}		
+6486	52351	Watch out!{t35}		
+6671	52352	Run!{t34}		
+7449	52361	I've taken too many hits.\nI have to rest a bit.{t94}		
+7552	52362	I've taken a lot of damage.\nLet me rest a little.{t102}		
+8341	52371	Thanks for waiting!{t48}		
+8429	52372	I'm okay now. Back for more!{t98}		
+9232	52381	Looking good!{t40}		
+9316	52382	I'd say it's going in our favor!{t69}		
+9397	52383	Let's finish them off quickly!{t65}		
+10145	52391	Don't give up yet!{t42}		
+10235	52392	This isn't looking good.{t56}		
+10311	52393	Let's blast our way out of here!{t63}		
+10969	52401	That'll show them!{t42}		
+11053	52402	Yes!{t35}		
+11148	52403	That'll do!{t41}		
+11236	52404	Yes!{t39}		
+11321	52405	Ha ha!{t53}		
+11815	52411	Hee hee! That was easy!{t78}		
+11907	52412	That was so easy it was boring!{t73}		
+12009	52413	Heh heh. They're no match for me!{t81}		
+12842	52421	Better watch it next time!{t54}		
+12951	52422	You owe me one! I'll collect later!{t74}		
+13797	52431	They're the real deal.{t64}		
+13898	52432	We're outmatched.{t50}		
+13998	52433	Why you...!{t46}		
+14092	52434	A powerful enemy.{t54}		
+14747	52441	This is insanity!{t57}		
+14845	52442	We're history unless we do something fast.{t84}		
+14929	52443	This is bad. We better do something.{t78}		
+15756	52451	This is it, Dan! You have to hang in there!{t92}		
+15849	52452	We're almost there! Hang in there!{t80}		
+15955	52453	The enemy's faltering! Hang in there!{t84}		
+16704	52461	They're all bunched up! Toss a grenade!{t86}		
+17632	52471	That sniper behind us is nothing but trouble.\nBetter take him out first!{t142}		
+18649	52481	Use your RPG! None of my weapons have any effect!{t110}		
+19524	52491	I was afraid this might happen.\nMaybe you'll listen next time.{t126}		
+19625	52492	See what happens when you don't listen to me?{t69}		
+20429	52501	Call it women's intuition,\nbut that went exactly as I planned!{t120}		
+20533	52502	Was that a perfect plan or what?!\nSave the thank you gifts for later!{t135}		
+22494	52521	I didn't see this coming. Guess I blew that one.{t111}		
+22596	52522	That was some seriously bad advice on my part.{t100}		
+12952	52671	There's no more time!{t58}		
+13166	52672	Hurry!{t36}		
+14930	52691	Look sharp! It's not over yet!{t70}		
+15040	52692	Look! It's still in this!{t65}		
+15850	52701	Hm? Don't push me.{t70}		
+15956	52702	Hey, that's dangerous.{t57}		
+16056	52703	Er, do you mind?!{t57}		
+16909	52711	Oh, no, it's onto us!{t69}		
+17004	52712	Tsk, the enemy found us.{t67}		
+17836	52721	Now, while it can't move!{t70}		
+17941	52722	Now's our chance! It's not moving!{t77}		
+18735	52731	The enemy fell for it! Now's our chance!{t88}		
+18829	52732	Now, while the enemy's distracted!{t74}		
+19808	52741	What the--? That's not going to work.{t80}		
+19884	52742	Damnit! That'll never work.{t73}		
+20721	52751	Try aiming first!{t59}		
+20805	52752	What were you trying to hit, solider boy?{t79}		
+21697	52761	Now! It's got the enemy confused!{t88}		
+21785	52762	Now, Dan, while the enemy's all confused!{t88}		
+22795	52771	Oh, no! It didn't work!{t67}		
+22903	52772	Nothing happened. Guess it didn't work.{t84}		
+516	52781	Dan, use it to shield you from gunfire!{t90}		
+607	52782	A shield! Use it to deflect gunfire!{t92}		
+1424	52791	Do it!{t35}		
+1521	52792	Fire!{t38}		
+2414	52801	Hey, keep it down!{t56}		
+2484	52802	Quiet! The enemy'll hear us!{t77}		
+2571	52803	Don't make a sound!{t52}		
+3315	52811	*sigh* I'm sick of babysitting you.{t86}		
+3410	52812	Hey, did you forget where we are?{t63}		
+3503	52813	Are you insane? This is no time to mess around.{t102}		
+5161	52831	We have company! Look sharp!{t61}		
+5324	52832	Hope you're ready for some company!{t61}		
+5405	52833	Heads up! The enemy!{t56}		
+6072	52841	Clear.{t36}		
+6943	52851	Follow me.{t37}		
+7837	52861	This way!{t34}		
+7927	52862	Let's go!{t36}		
+8803	52871	Where do you think you're going?!{t51}		
+8884	52872	Hey, this way!{t47}		
+9662	52881	You want me to just leave you here?!{t61}		
+9736	52882	Let's get going!{t41}		
+14278	52931	I nearly died back there.\nIt's because you ignored me, Mr. Survivor.{t155}		
+14376	52932	Not offering help to dying partners is your policy,\nI guess, Mr. Survivor. I'll keep that in mind.{t149}		
+15225	52941	You take too much time answering questions.\nWe don't have that time on the battlefield.{t170}		
+16139	52951	You always answer instantly, but...\nDo you really think before replying?{t153}		
+20903	53001	Ungh!{t28}		
+21893	53011	Gah!{t32}		
+22904	53021	Angh!{t31}		
+702	53031	Urph!{t62}		
+1608	53041	Ah, hell!{t41}		
+2485	53051	Uuh...{t31}		
+3504	53061	Hah hah...{t190}		
+4415	53071	Argh...{t50}		
+5325	53081	Hah... hah...{t81}		
+6230	53091	Huh!{t28}		
+7107	53101	Hah!{t26}		
+8015	53111	Hngh!{t77}		
+8966	53121	Yah!{t33}		
+9049	53122	Ha!{t36}		
+9813	53131	Reloading!{t36}		
+10641	53141	No ammo!{t36}		
+11488	53151	Take this!{t39}		
+11647	53152	Fire!{t35}		
+18293	53221	Let's keep more of that coming!{t51}		
+18372	53222	You're doing a fine job!{t47}		
+18457	53223	You're better than I thought!{t49}		
+18556	53224	I knew I could count on you!{t53}		
+18650	53225	Good man!{t38}		
+19166	53231	Excellent! Far better than I expected!{t86}		
+19260	53232	Ha ha ha! Well done!{t71}		
+19348	53233	Absolutely brilliant, Sergeant!{t72}		
+20055	53241	To think you'd save me.{t64}		
+20143	53242	Sorry... Sorry...{t61}		
+20237	53243	Thanks for the help!{t41}		
+20331	53244	I owe you one.{t43}		
+21190	53251	Sorry to have troubled you like that.{t57}		
+21284	53252	I appreciate the help!{t52}		
+21395	53253	Thank you. I thought it was all over.{t75}		
+22181	53261	Worthless Yank!{t55}		
+22281	53262	Is that the best you can do?{t63}		
+22401	53263	All talk and no action, are we?{t61}		
+22495	53264	You need to get serious here!{t63}		
+23214	53271	Keep that up and your new nickname\nwill be the Casualty!{t97}		
+24	53272	You better start making yourself useful around here!{t94}		
+111	53273	Stop playing around and fight, Sergeant!{t89}		
+969	53281	Watch it, you Yankee bastard!{t61}		
+1056	53282	Hey, do I look like the enemy to you?!{t74}		
+1150	53283	You're really trying to kill me, aren't you?{t69}		
+1243	53284	Oi! Are you trying to kill me?!{t82}		
+1870	53291	Oi! Pay attention! You're shooting me again!{t98}		
+1959	53292	You're aiming for me, aren't you?!\nAren't you done shooting me yet?{t101}		
+2728	53301	I'm coming for you! Don't give up!{t70}		
+2820	53302	You okay? I'm coming!{t57}		
+3673	53311	Seems I'm in a bit of a fix here.{t66}		
+3849	53312	Not good... I can't move...{t71}		
+3949	53313	Need a little help here...{t50}		
+4690	53321	DAN!!!{t39}		
+4782	53322	Bo!!!{t38}		
+4882	53323	Faye!!!{t35}		
+4971	53324	Rachael!!!{t35}		
+5069	53325	Cain!!!{t36}		
+5561	53331	Look out! Hostiles dead ahead!{t64}		
+5640	53332	Look out! Hostiles to our right!{t63}		
+5715	53333	Look out! Hostiles to our left!{t63}		
+5800	53334	Look out! Hostiles behind us!{t66}		
+5899	53335	Look out! Hostiles above us!{t64}		
+5989	53336	Look out! Hostiles below us!{t68}		
+6073	53337	Enemy at twelve o'clock!{t52}		
+6152	53338	Enemy at three o'clock!{t55}		
+6231	53339	Enemy at nine o'clock!{t56}		
+6395	53341	You're jutting out to far! Pull back!{t70}		
+6487	53342	Don't move so far ahead!{t60}		
+7357	53351	Look out!{t36}		
+7450	53352	Get outta there!{t47}		
+8252	53361	I've taken too many shots.\nI'm pulling back for now.{t118}		
+8342	53362	I've sustained some serious damage.\nI need to rest.{t141}		
+9138	53371	Sorry. I'm back now.{t60}		
+9233	53372	I'm back. Rejoining the fight.{t71}		
+10056	53381	Stay focused. Almost done!{t71}		
+10146	53382	The battle's ours if we keep this up!{t67}		
+10236	53383	Time to finish them off!{t53}		
+10878	53391	Bloody bastards!{t52}		
+10970	53392	We better do something quickly!{t61}		
+11054	53393	Never surrender!{t50}		
+11727	53401	All right!{t36}		
+11816	53402	That's how it's done!{t48}		
+11908	53403	Ha ha ha!{t40}		
+12010	53404	Did you see that?!{t44}		
+12103	53405	How'd you like that?!{t54}		
+12741	53411	They're only scrap-heads after all!{t68}		
+12843	53412	Ha ha ha! What a pushover!{t70}		
+12953	53413	That'll teach you!{t41}		
+13703	53421	I don't have time for this sort of rubbish.{t70}		
+13798	53422	You look like you could use a holiday!{t68}		
+14652	53431	Not good!{t39}		
+14748	53432	Shit!{t33}		
+14846	53433	They're good...!{t44}		
+14931	53434	Bloody hell.{t41}		
+15665	53441	Robotic bastards!{t66}		
+15757	53442	It just keeps getting worse!{t64}		
+15851	53443	Christ! This is not good!{t57}		
+16598	53451	This is the turning point! Gut it out!{t85}		
+16705	53452	We're almost done! Dig in!{t68}		
+16800	53453	The enemy's weakening! Be resilient!{t83}		
+17543	53461	Take that pack of hostiles out with a grenade!{t86}		
+18458	53471	Eliminate that sniper hiding behind us before it's too late!{t101}		
+19433	53481	My weapons have no effect! Give your RPG a go!{t99}		
+20332	53491	Heh heh heh...\nSeems I'm the fool for letting you call the shots.{t120}		
+20430	53492	This is what happens when you ignore my advice!\nBloody Yank!{t124}		
+21285	53501	A picture-perfect plan!\nJust sit back and let me call the shots!{t123}		
+21396	53502	Exactly as I'd planned! Amazing, aren't I?!{t98}		
+112	53521	I didn't see this coming. Quite unexpected...{t91}		
+215	53522	Shit! That was a major miscalculation on my part.{t104}		
+13899	53671	Hurry! Time's short!{t62}		
+13999	53672	Hurry, Sergeant!{t45}		
+15758	53691	Oi, this is not over yet!{t83}		
+15852	53692	It's still active! Look sharp!{t79}		
+16801	53701	Stop pushing back there.{t61}		
+16910	53702	Oi! No pushing.{t60}		
+17005	53703	You won't be shoving me into live fire today.{t62}		
+17736	53711	Christ, we've been spotted!{t67}		
+17837	53712	The enemy's on to us!{t53}		
+18651	53721	Now! Give it a volley!{t65}		
+18736	53722	Now's our chance to destroy it!{t65}		
+19626	53731	Stupid robot! Fire!{t77}		
+19718	53732	It's working! Go!{t62}		
+20534	53741	It didn't work! Christ!{t71}		
+20631	53742	Dan, that won't do the trick!{t76}		
+21498	53751	Throw it AT the target, Sergeant!{t85}		
+21598	53752	Christ, that's not the target!{t81}		
+22702	53761	Right, the enemy is out of control! Go!{t97}		
+22796	53762	The enemy is confused! Now's our chance!{t96}		
+420	53771	Christ! It didn't have any effect!{t82}		
+517	53772	Dan, I don't think it worked!{t74}		
+1337	53781	Dan! That can deflect gunfire!{t83}		
+1425	53782	A shield! The rounds will bounce right off you.{t87}		
+2242	53791	Mow them down!{t58}		
+2415	53792	Fire!{t44}		
+3219	53801	Shhhh! The hostiles'll hear us!{t73}		

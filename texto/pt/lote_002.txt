@@ -1,0 +1,317 @@
+16983|Amada Corp. - Área de Sucata 2
+17084|Amada Corp. - Elevador
+17172|Amada Corp. - Andar de P&D
+17253|Amada Corp. - Terraço 1
+17331|Amada Corp. - Terraço 2
+17424|Prédio Administrativo da Amada
+17523|Amada Corp. - Capela 1
+17612|Amada Corp. - Capela 2
+17716|Amada Corp. - Sala da I.A. 1
+17817|Amada Corp. - Sala da I.A. 2
+17922|Amada Corp. - Sala da I.A. 3
+18017|Epílogo
+12085|Procurar uma partida criada por outros jogadores.
+12180|Hospedar uma partida para outros entrarem.
+13147|Selecione uma sala para entrar.
+14074|Partida aberta a qualquer um. Todas as classificações e estatísticas são registradas.
+14168|Partida privada, só com convite. Classificações e estatísticas não são registradas.
+15020|Selecione as regras.
+15116|Seleção de fase.
+15205|Alterar a opção de fogo amigo.
+15290|Defina o nome da sala.
+15370|Criar uma partida com as condições selecionadas.
+16482|Procurar uma partida para entrar sem definir requisitos.
+16984|Jogar o Modo Versus Online.
+17085|Jogar o Modo INVASÃO.
+17173|Jogar o Modo Batalha na Xbox LIVE.
+18199|Definir regras detalhadas.
+22772|SOWSAR-17
+22880|Akagi-74
+22990|RAOW-R8
+23086|Raiden-80
+23192|HIG-PDW44
+1|Akagi-77
+87|Jugland R93
+191|Yamato-50
+296|RAOW-SR1
+400|Hoga Type 69
+496|M-489 SAW
+586|Akagi-78
+680|HIG-S8
+781|Yamato-51
+873|RAOW-S7
+950|Soldado 38P
+1034|Shinano-80
+1127|LE-18
+1222|Yamato-0
+1319|Granada de Fragmentação
+1406|Bomba Adesiva
+1502|Bomba Remota
+1587|Claymore
+1681|Granada de Chaff
+1764|Granada de Fumaça
+1847|Isca Holográfica
+2028|HEMWL-3.8
+2124|Nagato-79
+2219|OROCHI G6
+2316|IKAZUCHI M6
+2396|MCGM-76
+2465|Escudo à Prova de Balas
+2550|Kit de Primeiros Socorros
+2624|Granada de Atordoamento
+4204|Fuzil de assalto totalmente automático.\nPouca potência, mas também pouco recuo.
+4295|Fuzil de assalto automático com rajadas de 3 tiros.\nAlta potência, mas muito recuo.
+4392|Fuzil de assalto de ponta com recuo mínimo,\nalta cadência de tiro e pente pequeno.
+4488|Tido como o fuzil de assalto mais potente,\nmas tem recuo altíssimo.
+4581|Submetralhadora com alta cadência de tiro,\nboa potência e muito recuo.
+4668|Submetralhadora com pente grande e pouca\npotência, para tiroteios prolongados.
+4764|Fuzil de precisão semiautomático. Elogiado\npelo pouco recuo e pela alta precisão.
+4860|Fuzil de precisão de ferrolho. Poder ofensivo\naltíssimo, mas muito recuo.
+5048|Fuzil de precisão com recuo minimizado.\nTiro semiautomático e pente grande.
+5143|Fuzil de precisão de ferrolho personalizado de Kurosawa.\nAlta potência e recarga rápida.
+5231|Metralhadora leve com alta cadência de tiro.\nAlto poder de ataque e muito recuo.
+5307|Metralhadora leve com pente grande.\nAlto poder de ataque e muito recuo.
+5387|Espingarda de bombeamento.\nAlto poder de ataque e alcance maior.
+5465|Espingarda de bombeamento com poder devastador.\nBate forte, mas tem pouco alcance.
+5542|Espingarda automática. Pouca munição,\nmas atira em sequência rápida.
+5620|Pistola padrão.\nUma escolha confiável para qualquer situação.
+5696|Pistola potente, mas com\npouca munição e muito recuo.
+5783|Pistola-metralhadora com alta cadência de tiro.\nTem modo automático, mas muito recuo.
+5882|Famosa por ser a pistola mais potente\nque existe, mas tem recuo excessivo.
+5972|Explosivo de arremesso com temporizador.\nCausa dano considerável.
+6056|Gruda na superfície onde é lançada e explode\nno tempo marcado. Causa dano pesado.
+6136|Explosivo de arremesso ativado por um\ndetonador. Causa dano pesado.
+6217|Explode quando inimigos entram no raio da explosão.\nCausa dano enorme.
+6297|Explosivo de arremesso que explode no impacto,\nconfundindo os inimigos.
+6381|Explosivo de arremesso que explode no impacto,\nbloqueando a visão.
+6468|Depois de lançado, projeta um holograma\npara distrair os inimigos.
+6564|Lança-foguetes potentíssimo.\nCarrega um único foguete.
+6657|Lança-foguetes potente de tiro repetido.\nCarrega dois foguetes.
+6754|Arma especial com cadência de tiro máxima.\nO peso reduz a mobilidade de quem usa.
+6852|Arma móvel que dispara pequenos mísseis.\nO peso reduz a mobilidade de quem usa.
+6929|Lançador de mísseis equipado com\ntrava de mira automática no alvo.
+7014|Escudo frontal de defesa contra projéteis.\nO peso reduz a mobilidade de quem usa.
+7093|Permite voltar da beira\nda morte.
+7173|Explosivo de arremesso que detona no\nimpacto e atordoa os inimigos próximos.
+13040|Campanha
+13148|Online
+13234|Opções
+13319|Xbox LIVE
+13979|Continuar o último jogo.
+14075|Começar um novo jogo.
+14169|Selecione um save para continuar o jogo.
+14260|Selecione um capítulo para jogar.
+14359|Selecione um capítulo para carregar e jogar de novo.
+14443|Selecione um capítulo para carregar.
+14539|Selecione uma cena para carregar.
+14636|Selecione um espaço para salvar.
+14730|Selecione um espaço para carregar.
+14916|Dificuldade fácil.
+15021|Dificuldade padrão.
+15117|Dificuldade para jogadores experientes de tiro em terceira pessoa.
+15206|Dificuldade para jogadores confiantes nas próprias habilidades.
+15371|Enfrente o chefe intermediário, Grand Lancer, neste modo.
+15464|Enfrente o chefe aranha gigante, Arachnid, neste modo.
+15829|Modo iniciante com mira facilitada.
+15939|Modo intermediário para quem já joga tiro em terceira pessoa.
+16122|Modo hardcore para especialistas em tiro em terceira pessoa.
+16386|Modo para jogadores que não estão acostumados com os controles de tiro em terceira pessoa.\nPor padrão, a Assistência na Mira fica ligada para ajudar a mirar nos inimigos.
+16483|Modo para jogadores que conhecem os controles em terceira pessoa.\nEsta é a dificuldade padrão do jogo.
+16579|Modo para veteranos de tiro em terceira pessoa.\nPrepare-se para ação total!
+16686|O desafio supremo.\nSó para quem quer provar o verdadeiro inferno do combate.
+13876|
+14830|Selecione uma classe.
+15291|Jogadores na partida.
+15372|Confirme os lados.
+15739|Aguarde um momento enquanto o anfitrião configura a partida.
+16782|Adicione equipamentos em "Adicionar Equipamento". Isso custa pontos. Selecione "Pronto" quando estiver pronto para entrar em ação.
+16985|Selecione "Pronto" quando estiver pronto para entrar em ação.
+17717|Selecione um item para comprar.
+18805|Resultados de todas as rodadas.
+18977|Iniciando a partida.
+19239|Voltando para a seleção de classe.
+19412|Controles, opções de chat de voz etc.
+19601|Sair da partida.
+19787|Resultados da rodada.
+19863|Estatísticas da rodada.
+20122|Experiência obtida.
+20305|Selecione a fase.
+20508|Pressione [[KIGOU:BTN_PS3_START]] para tentar de novo.
+20610|Aguardando o anfitrião.
+297|Teste o reconhecimento de voz para ver se ele entende direito o que você diz.
+401|Veja as palavras que o reconhecimento de voz entende e confira os resultados com um teste de reconhecimento de voz.
+497|Você pode ajustar a pontuação de reconhecimento aceita. Faça isso depois de testar o reconhecimento de voz.
+587|Ajuste o volume do ruído de fundo para que os sons do ambiente e a música do jogo não sejam captados.
+1223|Você pode fazer um teste de reconhecimento de voz selecionando uma palavra.
+15465|Selecione a função que deseja usar.
+15645|Selecione quem vai levar.
+15740|Selecione uma arma para melhorar.
+15830|Selecione um item para melhorar.
+16484|Status e habilidades dos aliados.
+16580|Veja dados diversos.
+16687|Voltar ao checkpoint anterior.
+16890|Ajuste os controles, a tela etc.
+16986|Sair e voltar à Tela de Título.
+17425|Selecione um personagem para ver o status.
+17524|Este é o status do personagem.
+18354|Selecione uma habilidade.
+18439|Equipe uma habilidade.
+18534|Personalize uma habilidade.
+18629|Salve as alterações feitas nas habilidades.
+18714|Selecione uma nanomáquina do inventário e coloque-a numa habilidade.
+18806|Mova uma nanomáquina colocada.
+18898|Retire uma nanomáquina colocada.
+18978|Selecione nanomáquinas na lista à direita para montar as habilidades que você coletou. Selecione nanomáquinas colocadas para retirá-las.
+19051|Selecione um lugar para colocar a nanomáquina.
+19144|Selecione uma nanomáquina para mover.
+19240|Selecione para onde mover a nanomáquina.
+19329|Selecione uma nanomáquina para retirar.
+20306|Selecione uma fase para jogar.
+21164|Ajuste os controles.
+21261|Ajuste o brilho, a proporção da tela etc.
+21369|Ajuste diversas opções do jogo.
+21475|Teste o reconhecimento de voz e ajuste as opções.
+21678|Selecione um tipo de controle.
+21766|Defina a direção do controle da câmera.
+21874|Ajuste a velocidade do controle da câmera.
+21960|Liga/desliga a vibração.
+22054|Restaura os controles padrão.
+22157|Ajuste o brilho da tela.
+22257|Ajuste o brilho dos tons médios.
+22373|Ajuste o tamanho da imagem na tela.
+22471|Restaura as opções de tela padrão.
+22682|Liga/desliga a mira assistida nos inimigos e a assistência de câmera.
+22773|Restaura o volume do chat de voz padrão.
+22881|Restaura as opções de jogo padrão.
+22991|Define o volume do chat de voz no jogo online.
+23087|Define o volume do chat de voz na Xbox LIVE.
+23193|Liga/desliga os comandos de voz.
+2|Liga/desliga as legendas.
+88|Selecione um dispositivo de armazenamento.
+192|Altera a Assistência na Mira. "Iniciante" só está disponível na dificuldade MOLEZA. Com a "Assistência de Controle" LIGADA, a "Assistência na Mira" fica sempre em "Iniciante".
+402|Disponível só quando a Campanha está na dificuldade "MOLEZA". Quando LIGADA, a "Assistência na Mira" fica sempre em "Iniciante".
+498|Veja relatórios das missões da IRTA.
+588|Veja dados das armas.
+681|Veja dados dos robôs.
+951|Selecione o relatório que deseja ver.
+1407|Selecione a arma cujos dados deseja ver.
+1848|Selecione o robô cujos dados deseja ver.
+2798|Ativar o elevador
+2879|Apertar o botão
+2986|Usar arma fixa
+3092|Empurrar o tanque
+3199|Abrir a porta de aço
+3292|Atirar
+3391|Acessar a loja
+3737|Nadar
+3830|Agarrar
+4118|Pular por cima
+4205|Preparar lança-cabo
+4296|Atirar
+4393|Mirar
+4489|Pegar munição
+4582|Carregar munição
+4669|Montar
+4765|Avançar
+4861|Ré
+4951|Acelerar
+5049|Frear
+5144|Girar
+5308|Abaixar
+5466|Mover
+5543|Operar guindaste
+5973|Descer
+6057|Abaixar-se
+6137|Subir
+6218|Manter o equilíbrio
+6469|Tipo de controle
+7335|Pausa
+7430|Mostrar/ocultar info da equipe
+7529|Trocar de arma
+7734|Olhar
+8002|Mostrar comandos de voz
+8074|Recarregar\nRajada de Choque
+8325|Atirar
+8505|Esquivar/Esconder/Correr\nPular por cima
+8595|Pular por cima
+8790|Correr
+8872|Examinar\nPegar
+8954|Ataque corpo a corpo
+9035|Foco
+9123|Recarregar
+10040|Não atribuído
+11800|Inverter controle da câmera
+11889|Padrão
+11992|Inverter horizontal
+12086|Inverter vertical
+12181|Inverter vertical/horizontal
+12270|Sensibilidade da câmera
+12354|Vibração
+12438|Ligado
+12523|Desligado
+12624|Restaurar padrões
+12717|Estilo Assalto
+12819|Estilo Batedor
+12931|Tipo C
+13041|Tipo D
+16581|Brilho
+16688|Gama
+16784|Tamanho da tela
+18979|Legendas
+19413|Dispositivo de armazenamento
+19698|Assistência na Mira
+19864|Iniciante
+20034|Normal
+20405|Comandos de voz
+20701|Volume do chat de voz
+21165|Assistência de Controle
+21370|Selecione os membros da equipe.
+22576|Charlie
+193|Artilheiro Pesado
+299|Reconhecimento
+403|Operações Especiais
+499|Demolição
+589|Juggernaut
+682|Soldado
+1128|Metralhadora leve, Isca holográfica
+1224|Fuzil de precisão
+1320|Submetralhadora, Explosivos diversos
+1408|Espingarda, Lança-foguetes
+1503|Pistola-metralhadora
+1588|Fuzil de assalto, Granada
+2029|Muita resistência e poder de fogo
+2125|Atirador de elite
+2220|Especialista tático
+2317|Especialista em combate a curta distância
+2397|Drone de escudo pesado
+2466|Resistência
+2880|Americano
+2987|Chinesa
+3200|Britânico
+3392|Francês
+3482|Japonês
+3930|Nenhum save
+4020|Criar novo save
+4119|Apagar
+7530|Odaiba, Baía de Tóquio
+7636|Interior do dique
+7735|Dique, Baía de Tóquio
+7824|Favelas de Shibuya
+7912|Rotary (Bar)
+8003|Subterrâneo de Shibuya
+8075|Sala de Mifune
+8152|Tanque de Tratamento Oeste 1
+8235|Café com Terraço, Cidade Alta
+8326|Rodovia, Cidade Alta
+8413|Agrocentro, NAASO
+8506|Laboratório do Agrocentro, NAASO
+8596|Monotrilho, Cidade Alta
+8697|Plataforma da estação
+8791|Estacionamento subterrâneo
+8873|Base secreta da Resistência
+9036|Exterior da Amada Corp.
+9216|Sala de vigilância, Amada
+9303|Área de sucata, Amada
+9388|Andar de P&D, Amada
+9566|Capela, Amada
+9800|Dan chega a Odaiba e\ntenta se infiltrar no\ndique.

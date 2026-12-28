@@ -1,0 +1,155 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+18444	28693	5 critical condition kills in VS modes.		
+18540	28694	15 critical condition kills in VS modes.		
+19061	28700	Clear 5 INVASION rounds in a row.		
+19155	28701	Clear 10 INVASION rounds in a row.		
+19247	28702	Clear 15 INVASION rounds in a row.		
+19336	28703	Clear 20 INVASION rounds in a row.		
+19511	28704	Clear 25 INVASION rounds in a row.		
+19610	28705	Clear 30 INVASION rounds in a row.		
+19707	28706	Clear 35 INVASION rounds in a row.		
+19796	28707	Clear 40 INVASION rounds in a row.		
+19873	28708	Clear 45 INVASION rounds in a row.		
+19955	28709	Clear 50 INVASION rounds in a row.		
+10472	29600	Firepower (Lv. 2)		
+10547	29601	Firepower (Lv. 3)		
+10633	29602	Firepower (Lv. 4)		
+10704	29603	Firepower (Lv. 5)		
+10792	29604	Firepower (Lv. 6)		
+10867	29605	Firepower (Lv. 7)		
+10959	29606	Firepower (Lv. 8)		
+11314	29610	Rounds (Lv. 2)		
+11397	29611	Rounds (Lv. 3)		
+11479	29612	Rounds (Lv. 4)		
+11558	29613	Rounds (Lv. 5)		
+11637	29614	Rounds (Lv. 6)		
+12189	29620	Accuracy (Lv. 2)		
+12279	29621	Accuracy (Lv. 3)		
+12364	29622	Accuracy (Lv. 4)		
+12445	29623	Accuracy (Lv. 5)		
+12531	29624	Accuracy (Lv. 6)		
+13156	29630	Range (Lv. 2)		
+13242	29631	Range (Lv. 3)		
+13414	29632	Range (Lv. 4)		
+13505	29633	Range (Lv. 5)		
+13597	29634	Range (Lv. 6)		
+14178	29640	Rate of Fire (Lv. 2)		
+14269	29641	Rate of Fire (Lv. 3)		
+14366	29642	Rate of Fire (Lv. 4)		
+14450	29643	Rate of Fire (Lv. 5)		
+14546	29644	Rate of Fire (Lv. 6)		
+15126	29650	Shock Burst (Lv. 2)		
+15214	29651	Shock Burst (Lv. 3)		
+15298	29652	Shock Burst (Lv. 4)		
+15378	29653	Shock Burst (Lv. 5)		
+15472	29654	Shock Burst (Lv. 6)		
+16043	29660	Bosonic Charge (Lv. 2)		
+16130	29661	Bosonic Charge (Lv. 3)		
+16216	29662	Bosonic Charge (Lv. 4)		
+16296	29663	Bosonic Charge (Lv. 5)		
+16491	29664	Bosonic Charge (Lv. 6)		
+17092	29670	DAN  SOWSAR-17 SBMOD		
+17179	29671	BIG BO  Schwarzlose M-489 SAW		
+17260	29672	FAYE  Jugland R93		
+17338	29673	CHARLIE  HIG-PDW44		
+17432	29674	RACHAEL  HIG-S8		
+17532	29675	CAIN  LE-18		
+17621	29676	SHINDO  Akagi 74		
+18027	29680	Enhances the power of \neach shot.		
+18635	29687	Increases the number of \nrounds per magazine.		
+19062	29692	Enhances shot accuracy.		
+19708	29697	Enhances shot range.		
+20131	29702	Enhances the rate of fire.		
+20620	29707	Enhances the power of each \nShock Burst shot.		
+21079	29712	Increases the number of \ncharges stored in the \nBosonic gauge.		
+14451	29890	Magazine Size		
+14547	29891	Damage		
+14643	29892	Range		
+14737	29893	Accuracy		
+14837	29894	Fire Rate		
+15127	29897	 DMG		
+15215	29898	 M		
+15299	29899	 %		
+15379	29900	 SEC		
+15653	29903	Type: Normal		
+15747	29904	Type: G		
+15837	29905	Type: R		
+16297	29910	Reset to Normal Type.		
+16392	29911	Changes your Shock Burst so\nit creates a large shockwave\nupon impact.		
+16492	29912	Changes your Shock Burst so\nit homes in on the enemy.\nUpon impact it unleashses\na large shockwave.		
+1331	29995	[[KIGOU:BTN_CANCEL]] Cancel		
+1513	29997	OK		
+1775	30000	Return to the previous checkpoint?\n(All unsaved data will be lost.)		
+1859	30001	Return to the Main Menu?\n(All unsaved data will be lost.)		
+1949	30002	Restart from the selected chapter?\n(All unsaved data will be lost.)		
+2040	30003	Proceed with these member assignments?		
+2233	30005	Reset Noise Setting to default?		
+2328	30006	Reset "Recognition Threshold" to default?		
+2408	30007	Return to the previous checkpoint?		
+2476	30008	Return to the Main Menu?		
+2559	30009	Restart from the selected chapter?		
+2633	30010	\nReset all game control settings to default?		
+2719	30011	Reset all screen settings to defaults?		
+2809	30012	Reset all game settings to defaults?		
+2890	30013	Reset voice chat volume settings to default?		
+2997	30014	End the voice recognition test?		
+3105	30015	The selected storage device has been changed.\nReturning to the title screen.		
+3495	30018	Return to Skill Settings screen\nwithout saving changes?		
+3580	30019	Discard current skill changes?		
+3663	30020	Changes will not be saved unless you\nselect "Save skills" and confirm.\nDiscard changes and exit?		
+3748	30021	Save changes?		
+3840	30022	Return to Status screen \nwithout saving changes?		
+3942	30023	If you purchase this weapon, it will automatically replace\nthe one you already have equipped, and your current \nweapon will be discarded.\nIs this okay?		
+4029	30024	Accept changes?		
+4128	30025	Perform this upgrade?		
+4214	30026	Start the game?		
+4306	30027	Drop out? (Any unsaved data will be lost.)		
+4404	30028	If you return to Class Selection, your additional equipment\nwill be removed, and points you have used will be reset.\nIs this okay?		
+4500	30029	The host's connection has been lost.\nTransferring host functions.		
+4591	30030	Save data will be overwritten.\nContinue?		
+4676	30031	Delete this save data?		
+4774	30032	Load this Save Data?		
+5057	30035	Control Assist for Beginners\n\nControl Assist is meant for players with no third-person\nshooter experience. When enabled, it helps to target\nenemies and adjust your camera.\nThis feature is available only on CAKEWALK difficulty. You\ncan turn it ON/OFF by using the Pause Menu to select\n\n\n\n\n\n		
+5150	30036	\n\n\n\n\n\n\n"Options," and then "Game Settings." Once you are used to\nthe game's control scheme, we suggest turning this feature\noff to allow your skills to improve. Be sure to give higher\ndifficulty levels and online play a try!\n\nDo you want to enable Control Assist?		
+5473	30040	No voice input device		
+5550	30041	Voice input device connected		
+5629	30042	Voice input is now ON		
+5703	30043	Voice input is now OFF		
+5789	30044	To activate voice input, \nplease turn voice input setting ON.		
+6064	30047	No Microphone		
+6224	30048	Microphone connected		
+6387	30050	When you acquire nanomachines, you can make use\nof them by going to each character's Skill Settings\nunder their Status.		
+6571	30052	You got		
+6759	30054	nanomachines.		
+8160	30070	You got the SECUR-COM. With the SECUR-COM, you\nwill get updates to the IRTA Reports under your Data\nFiles.		
+8601	30075	In this mode, you can select and play any stage that you have\npreviously cleared. A new stage clear time can be set\nbut the progress is not saved.		
+9128	30080	CHAPTER SELECT unlocked.		
+9220	30081	NO MERCY difficulty unlocked.		
+10794	30100	You can speak into the microphone during gameplay\nto talk to your teammates. Hold down [[KIGOU:BTN_VOICECOMMANDS]] to check\nsome example words for various situations.		
+10869	30101	To see the list of words recognized in the game,\nview the "Recognized Words List" under "Voice\nSettings" in the Options menu.		
+10961	30102	There is currently no microphone connected.\nYou can play the game without one, but your ability\nto communicate with your team will be limited.		
+11043	30103	If your microphone is not connected, the icon above is\nshown in the upper-right corner of the screen. This will\nshow your microphone status when the game begins and\nwhen the microphone is connected or disconnected.		
+11138	30104	If your mic is connected but the "Voice Link Off" icon\nis shown, the game will not accept voice input. The\ngame only accepts voice input when the "Voice Link\nOn" icon is displayed.		
+11227	30105	During the game, your teammates will ask you\nquestions. When a teammate is waiting on a\nresponse, it will be shown as above. Consider the\nsituation, and then respond accordingly.		
+11316	30106	If you're unsure how to respond, press [[KIGOU:BTN_VOICECOMMANDS]].\nThis will display some example responses.		
+11399	30107	If you're unsure how to respond, press [[KIGOU:BTN_VOICECOMMANDS]].\nThis will display some example responses.\nIf your responses are not being properly recognized,\nrun the "Voice Recognition Test" under "Voice\nSettings" in the Options menu.		
+11480	30108	Please speak into the microphone. If you're unsure\nhow to respond, press [[KIGOU:BTN_VOICECOMMANDS]].\nThis will display some example responses.\nIf the microphone is not picking up your input,\nyour microphone volume may be set too low.\nPlease check your microphone and/or\nhardware settings.		
+11559	30109	If you attack one of your teammates, your trust level\nwith that teammate will drop. When your trust level\nis low, that teammate may not follow Dan's orders,\nand their combat effectiveness may decrease. Make\nsure to handle situations so you don't lose the trust\nfrom your teammates.		
+11638	30110	The equipped weapon and remaining ammo are\nshown as a gauge in the upper-right corner of the\nscreen. Be sure to reload before you run out of\nammunition!		
+11720	30111	The Shock Burst is an extremely powerful attack that\ndestroys enemies and obstacles. To build up the\nelectricity gauge, hold down [[KIGOU:BTN_SHOCKBURST]], then release it to\nactivate the attack. The Shock Burst can only be used\nwith Dan's unique assault rifle.		
+11896	30112	Useable in-game commands can be viewed in the\n"Recognized Word List" under "Voice Settings" in the\nOptions menu. Sometimes, teammates may refuse\nyour commands. They will find it harder to refuse an \norder if their trust in you is high and easier to refuse\nan order if their trust in you is low.		
+12190	30115	The Shock Burst can only be used with Dan's unique\nassault rifle. Please change to this assault rifle.		
+12635	30120	The player's assault rifle can build up energy that is then\nreleased as an extremely powerful attack called the Shock\nBurst.		
+12727	30121	Energy can be built up by collecting Bosonic Cells, or by\nfinding a Bosonic Charger.		
+12829	30122	Bosonic Cells may appear when enemies are defeated.\nChargers are located throughout stages.		
+12941	30123	During gameplay you will receive questions from\nyour teammates. Assess the situation and respond.\nIf you need examples of response types, \npress and hold [[KIGOU:BTN_VOICECOMMANDS]] to display them.		
+13049	30124	During gameplay you will receive questions from\nyour teammates. Assess the situation and respond.\nPress and hold [[KIGOU:BTN_VOICECOMMANDS]] to display available\nresponses and press the button for your response choice.		
+13158	30125	The game may pick up background noise and may\ncause your teammates to react to this.\nIf this is frequent please adjust the "NOISE THRESHOLD" \nwithin "VOICE SETTINGS" in "OPTIONS".		
+13244	30126	You can still play the game without voice input.\nTo do so turn "Voice Input" OFF within "GAME SETTINGS"\nin "OPTIONS." Press and hold [[KIGOU:BTN_VOICECOMMANDS]] to display available\nresponses and press the button for your response choice.		
+13599	30130	Press [[KIGOU:BTN_PS3_MARU]] within the blue gauge!		
+3496	32000	When this icon is displayed, the game is auto-saving \ndata. Please do not turn the PlayStation[[KIGOU:MARK_R_W]]3 system \noff during this time.		
+3581	32001	This game uses an autosave feature. \nPlease do not turn off your PC or close \nthe application when you see this icon.		
+3664	32002	Game data will not be saved if you are not signed in\nto your profile. Do you still want to start the game?		
+3749	32003	Game progress will not be saved because you are not\nsigned in to your profile. Do you want to sign in?		
+3841	32004	Game data will not be saved because you have not\nselected a storage device. Do you still want to start\nthe game?		
+4030	32006	Could not access storage device. Game data will not\nbe saved. Do you still want to start the game?		

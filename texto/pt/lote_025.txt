@@ -1,0 +1,258 @@
+3316|Silêncio!{t47}
+3411|Fale baixo!{t48}
+4136|Que diabos você está fazendo agora?{t71}
+4224|Ficou louco?! Estamos numa missão, lembra?!{t89}
+4317|O que está se passando nesse seu cérebro?{t68}
+5990|Inimigos! Fiquem espertos!{t55}
+6074|Inimigos! Todos prontos?!{t55}
+6153|Cuidado... inimigos!{t70}
+7751|Siga-me.{t42}
+8707|Aqui!{t39}
+8804|Vamos!{t39}
+9575|Vai a algum lugar?{t42}
+9663|Não, por aqui!{t44}
+10405|Devo simplesmente deixá-lo aqui?!{t50}
+10481|Pare de enrolar! Vamos!{t80}
+15136|Você não demonstrou muita preocupação enquanto eu sangrava.\nIsso vai afetar a nossa confiança.{t166}
+15226|Ah, se não é o sargento que ignorou tranquilamente\nseu comandante moribundo. Que admirável.{t209}
+16057|Você seria melhor como acadêmico. Sempre pensa a fundo\nquando lhe fazem uma pergunta.{t150}Na guerra, as decisões são exigidas na hora.{t99}
+17006|Você sempre responde rápido.\nIsso é bom. Mostra qualidade de liderança.{t152}
+21786|Ungh!{t29}
+608|Ack!{t24}
+1522|Urghh!{t30}
+2416|Que droga!{t57}
+3412|Ooh...{t34}
+4318|Hah hah...{t224}
+5248|Argh...{t59}
+6154|Hah... hah...{t171}
+7928|Hah!{t25}
+8805|Hrgh!{t52}
+9737|Yah!{t34}
+11405|Sem munição!{t49}
+12369|Toma essa!{t46}
+19072|Bom trabalho!{t50}
+19167|Você manda bem mesmo!{t62}
+19261|Quero ver mais disso!{t61}
+19349|Tô impressionada!{t46}
+19434|Brilhante!{t43}
+19967|Você é mesmo especial!{t68}
+20056|Incrível! Tô chocada, sério!{t95}
+20144|Você é o nosso cavaleiro de armadura brilhante!{t67}
+20999|Obrigada!{t43}
+21092|Desculpa dar tanto trabalho.{t80}
+21191|Agradeço muito!{t58}
+21286|Valeu.{t42}
+21981|Obrigada! Achei que tava acabada!{t98}
+22079|Eu sabia que podia contar com você.{t62}
+22182|Valeu! Um dia eu retribuo.{t102}
+23017|O que você tá fazendo?!{t56}
+23111|Para de ser um imprestável!{t74}
+23215|Você consegue fazer melhor que isso!{t53}
+25|Para de vadiar!{t66}
+703|Ei! Se vai fazer palhaçada, vai pra casa!{t95}
+970|O que há de errado com você?! Começa a fazer a sua parte!{t100}
+1057|Eu sei que você consegue! Agora luta!{t81}
+1784|Ei! Cuidado!{t50}
+1871|Ei, isso dói pra caramba, sabia?!{t69}
+1960|Já chega, antes que eu fique brava de verdade!{t116}
+2049|Ei, o que você tá tentando fazer?!{t64}
+2643|Ei! Isso dói! Para de me acertar!{t94}
+2729|Já terminou de atirar em mim ou o quê?!{t79}
+3590|Você tá bem? Aguenta!{t83}
+3674|Já tô chegando! Não desiste!{t67}
+4602|Fui atingida! Preciso de ajuda.{t87}
+4691|Alguém... me ajuda...{t56}
+4783|Estraguei tudo. Preciso de ajuda.{t89}
+5481|DAN!!!{t44}
+5562|Bo!!!{t41}
+5641|Faye!!!{t39}
+5716|Charlie!!!{t42}
+5801|Cain!!!{t41}
+6313|Atenção! Inimigos à frente!{t73}
+6396|Atenção! Inimigos à direita!{t68}
+6488|Atenção! Inimigos à esquerda!{t77}
+6585|Atenção! Inimigos atrás da gente!{t76}
+6672|Atenção! Inimigos em cima da gente!{t83}
+6864|Atenção! Inimigos embaixo da gente!{t88}
+6944|Inimigo às doze horas!{t54}
+7027|Inimigo às três horas!{t57}
+7108|Inimigo às nove horas!{t58}
+7269|Espera! Você tá muito na frente!{t71}
+7358|Não vai tão na frente sozinho!{t73}
+8170|Cuidado!{t40}
+8253|Corre, rápido!{t49}
+9050|Levei uma pancada feia.\nMe deixa descansar um pouco.{t107}
+9139|Meus ferimentos são bem fundos.\nVou precisar de um tempo.{t132}
+9982|Voltei pra chutar traseiros!{t81}
+10057|Tô pronta pra mais. Manda ver!{t89}
+10801|Só falta um pouco!{t53}
+10879|Isso é um pouco demais até pra mim.{t76}
+10971|Logo, logo a gente acaba com todos!{t80}
+11648|Ufa... Esses desgraçados não acabam nunca?{t107}
+11817|Se esforça mais!{t54}
+12645|Fácil demais!{t50}
+12742|Isso!{t40}
+12844|Hihi!{t42}
+12954|Brincadeira de criança!{t49}
+13058|Essa foi fácil!{t52}
+13611|Haha! Fácil demais!{t80}
+13704|Eles não conseguem fazer melhor que isso?!{t59}
+13799|Vão ter que fazer melhor que isso pra me parar!{t91}
+14560|Você tá bem? Melhor descansar aí por enquanto!{t97}
+14653|Não força demais!{t61}
+15487|Só olha!{t52}
+15666|Isso é brutal!{t49}
+15759|Puta merda!{t50}
+15853|Isso é difícil.{t53}
+16506|Não esperava uma batalha tão intensa!{t75}
+16599|Esses desgraçados sabem brigar!{t67}
+16706|Ah, não, agora a gente tá encrencado.{t79}
+17446|A gente tem que resistir aqui! Não podemos falhar!{t94}
+17544|Aguenta! Só mais um pouco!{t89}
+17633|O inimigo tá quase rachando! Fica concentrado!{t112}
+18373|Os inimigos estão amontoados!\nUma granada pode acabar com todos eles!{t106}
+19350|Dá pra fazer alguma coisa com\naquele inimigo escondido atrás da gente?!{t103}
+20238|Não tenho chance! Tenta o lança-foguetes!{t99}
+21192|Viu o que acontece quando não ouve os outros?!{t88}
+21287|A gente não estaria nessa enrascada\nse você tivesse me ouvido.{t103}
+22282|Hihi... Meu plano saiu ainda melhor do que eu esperava!{t133}
+22402|Espero que você reconheça como meu plano foi brilhante!{t94}
+971|Desculpa... Esse plano não foi muito bom, né?{t102}
+1058|Foi um mau planejamento da minha parte. Desculpa...{t94}
+14749|Rápido, antes que seja tarde!{t69}
+14847|Para de enrolar!{t61}
+16707|Cuidado! Ainda tá funcionando!{t80}
+16802|Dan! Ainda não acabou!{t77}
+17634|Dan! Não empurra!{t62}
+17737|Dan, porra, isso é perigoso, sabia?!{t91}
+17838|Não me empurra desse jeito!{t58}
+18557|Tsc, fomos vistos!{t56}
+18652|Ah, não, o inimigo achou a gente!{t76}
+19525|Ele não tá se mexendo! Fogo!{t72}
+19627|É a nossa chance! Destrói ele!{t80}
+20431|Agora! É a nossa melhor chance!{t85}
+20535|Vamos enquanto ainda tá funcionando!{t72}
+21397|De todas as possíveis--! Isso com certeza não vai funcionar.{t129}
+21499|Ah, não! Isso não vai fazer efeito nenhum!{t96}
+22403|Aí não, Dan! Você tem que mirar!{t93}
+22597|Olha onde você tá jogando, Dan.{t74}
+216|Eles estão encrencados, é agora!{t80}
+319|Brilhante! É a nossa chance enquanto o inimigo tá confuso!{t113}
+1151|Puta merda! Nenhuma reação!{t101}
+1244|Não deu, Dan! Não funcionou!{t85}
+2050|Isso desvia os tiros, Dan!{t77}
+2145|Esse escudo é bom contra balas, Dan!{t80}
+3112|Uma rajada neles!{t48}
+3220|Aniquila eles!{t56}
+4038|Shhhh! Eles vão ouvir a gente!{t66}
+4137|Dá pra ficar quieto, por favor!{t64}
+4225|Pra que tanto barulho?!{t52}
+4972|O que você pensa que tá fazendo?!{t56}
+5070|Não é hora pra isso!{t57}
+5162|Ficou louco?! Estamos no meio de uma missão!{t90}
+6768|Inimigo chegando! Prepara!{t72}
+6865|Inimigo à vista! Firme agora!{t81}
+6945|Cuidado, o inimigo!{t52}
+7655|Limpo.{t35}
+8607|Me segue.{t40}
+9492|Por aqui!{t42}
+9576|Vamos andando!{t52}
+10312|Por aí não! Por aqui!{t62}
+10406|Qual é o seu problema?! Por aqui{t70}
+11237|O que você tá fazendo? Vamos!{t71}
+11322|Vamos andando de uma vez!{t59}
+15957|Como você ousa me ignorar quando eu tava em apuros?\nAcho que fui burra de esperar sua ajuda.{t166}
+16058|Você não veio me ajudar nem quando\neu tava quase morrendo. Não vou esquecer disso.{t170}
+16911|Queria que você criasse colhão.{t55}Por que você tem que demorar tanto pra\ndecidir quando alguém te pergunta alguma coisa?{t162}
+17942|Sabe, você sempre tem uma resposta na ponta da língua.\nGosto do seu estilo.{t134}
+11323|Recarregando!{t48}
+12286|Munição esgotada.{t60}
+13251|Tome isto!{t41}
+13335|Fogo!{t43}
+19885|C'est magnifique!{t47}
+19968|Bon!{t31}
+20057|Fantastique!{t54}
+20145|Muito bem, monsieur.{t64}
+20239|Magnifique, monsieur.{t70}
+20806|Seu ataque foi magnifique, monsieur!{t81}
+21000|Sua mira é fantastique, monsieur!{t90}
+21093|Faltam palavras para expressar sua magnificência.{t113}
+21894|Pardon, monsieur.{t63}
+21982|Estou em dívida com você!{t60}
+22080|Merci beaucoup.{t59}
+22183|Peço desculpas pelo transtorno.{t70}
+22905|Perdoe-me por todo o transtorno, monsieur!{t88}
+23018|Merci beaucoup! Não esquecerei sua gentileza!{t104}
+23112|Pardon por ser um fardo tão grande, monsieur.{t97}
+609|Você não ajuda em nada.{t67}
+704|E você se diz soldado?{t78}
+801|Não consegue se esforçar mais?{t80}
+972|Precisamos fazer a nossa parte, monsieur.{t98}
+1609|Pardon, monsieur, mas você é absolutamente inútil.{t96}
+1702|Sua taxa de contribuição em combate é assustadoramente baixa.{t114}
+1785|Você precisa levar a sério agora, monsieur.{t93}
+2486|Sou o que você chama de amigo, não de inimigo.{t91}
+2572|Eu também sinto dor.{t80}
+2644|Por favor, chega de fogo amigo, monsieur.{t86}
+2730|Você não deve atirar nos aliados, monsieur.{t101}
+3413|Você me acertou mais uma vez. Eu imploro, tenha piedade.{t119}
+3505|Você está me acertando de novo.\nDeseja me desmontar para peças?{t120}
+4513|Está ferido, monsieur? Por favor, aguente!{t83}
+4603|Estou indo, monsieur!{t61}
+5406|Situação crítica... Funções primárias desligando.{t153}
+5482|Aidez-moi... Sofri danos graves.{t130}
+5642|Iniciando o reparo dos pontos danificados.{t97}
+5717|Iniciando autorreparo. Um momento, s'il vous plaît.{t112}
+6232|DAN!!!{t54}
+6314|Bo!!!{t51}
+6397|Faye!!!{t57}
+6489|Charlie!!!{t55}
+6586|Rachael!!!{t60}
+6673|Shindo!!!{t62}
+7187|Inimigo confirmado à frente! Fiquem atentos!{t90}
+7270|Inimigo confirmado à direita! Fiquem atentos!{t91}
+7359|Inimigo confirmado à esquerda! Fiquem atentos!{t96}
+7451|Inimigo confirmado atrás! Fiquem atentos!{t103}
+7553|Inimigo confirmado acima! Fiquem atentos!{t102}
+7656|Inimigo confirmado abaixo! Fiquem atentos!{t109}
+7752|Inimigo detectado às doze horas.{t84}
+7838|Inimigo detectado às três horas.{t82}
+7929|Inimigo detectado às nove horas.{t84}
+8088|Você está avançado demais, monsieur!{t75}
+8171|Não consigo dar apoio daqui!{t70}
+8967|Lá vem!{t53}
+9051|Salve-se, monsieur!{t57}
+9895|Dano crítico.\nEvacuando temporariamente.{t114}
+9983|O dano é crítico.\nVou recuar temporariamente.{t109}
+10712|Obrigado por esperar. Retornando ao serviço ativo.{t105}
+10802|O dano foi reparado. Retomando o fogo real.{t121}
+11565|Uma bela batalha! Très bien!{t89}
+11649|O inimigo está quase vencido!{t77}
+11729|É hora de acabar com o inimigo!{t82}
+12456|A batalha não parece estar a nosso favor.{t93}
+12646|Situation critique!{t73}
+12743|Não há fim?{t58}
+13517|Alvo eliminado!{t69}
+13612|Inimigo destruído!{t71}
+13705|Inimigo exterminado!{t67}
+13800|Extermínio do inimigo concluído.{t84}
+14462|Uma vitória facílima!{t74}
+14561|Eles não estavam à altura!{t73}
+14654|Pareço estar em plena forma.{t81}
+15393|Você está bem, monsieur?{t54}
+15488|Por favor, descanse, monsieur.{t77}
+16404|Uma batalha dificílima.{t70}
+16507|Um inimigo formidável!{t71}
+16600|Um inimigo terrível!{t76}
+16708|Um oponente à altura.{t65}
+17351|Um inimigo formidável! Avancem com cautela!{t109}
+17447|Código vermelho! Código vermelho!{t74}
+17545|C'est dangereux. Muito inesperado.{t120}
+18294|A batalha pode virar aqui. Precisamos aguentar.{t109}
+18374|Humanos e robôs também precisam mostrar coragem, Dan.{t106}
+18459|Os inimigos estão desmoronando. Falta pouco.{t92}
+19262|Os inimigos estão se agrupando! Use uma granada!{t106}
+20146|Aquele franco-atirador atrás de nós... C'est risqué!\nPrecisamos eliminá-lo agora!{t130}
+21094|Meu armamento faz pouco efeito! Use o lança-foguetes!{t123}
+22184|Meu plano tinha 95% de probabilidade de acabar com o inimigo.{t146}
+22283|Este é o resultado de rejeitar meu plano. Je suis fatigué.{t134}

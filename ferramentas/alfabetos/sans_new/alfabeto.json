@@ -1,0 +1,24 @@
+{
+ "nome": "sans_new",
+ "k": 0.0,
+ "traco": 35.55555555555556,
+ "gap": 22.22222222222222,
+ "H0": 160,
+ "TOPO": 70,
+ "BAIXO": 50,
+ "espaco": 51.2,
+ "letras": {
+  "N": "U004E.png",
+  "E": "U0045.png",
+  "W": "U0057.png",
+  "V": "U0056.png",
+  "O": "U004F.png"
+ },
+ "fontes": {
+  "N": "NEW",
+  "E": "NEW",
+  "W": "NEW",
+  "V": "metade do W espelhada",
+  "O": "anel na grossura da haste do N"
+ }
+}

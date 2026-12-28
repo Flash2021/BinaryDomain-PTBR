@@ -1,0 +1,245 @@
+17071|Detectei um inimigo bastante grande.{t96}
+17160|Dan, tem um grandalhão malvado vindo pra cá!{t105}
+2108|Cuidado com aquele atirador de elite, cara!{t74}
+2206|Dan, atirador de elite! Cuidado!{t66}
+2299|Temos um atirador de elite! Cuidado!{t65}
+2381|Dan, tem um atirador de elite inimigo!{t88}
+2451|Parece que temos um atirador de elite inimigo.{t90}
+2539|Atirador de elite! Protejam-se!{t68}
+10118|Transporte vindo pra cá, Dan.{t75}
+10211|Transporte inimigo chegando!{t65}
+10290|Sargento, transporte de tropas vindo em nossa direção!{t91}
+10378|Transporte inimigo chegando, Dan.{t81}
+10458|Transporte inimigo detectado.{t81}
+10532|Transporte inimigo! Cuidado!{t78}
+18613|Ih! Blindado vindo pra cá.{t97}
+18701|Blindado chegando. Fique atento.{t89}
+18790|Um veículo blindado inimigo vindo em nossa direção!{t80}
+18885|Dan! Blindado avistado!{t97}
+18965|O inimigo despachou um veículo blindado.{t101}
+19038|Dan, cuidado! Blindado!{t78}
+3814|Temos robôs de vigilância!{t61}
+3913|Dan, cuidado! Robôs de vigilância!{t72}
+4005|Eles mandaram robôs de vigilância!{t66}
+4102|Olha! Robôs de vigilância!{t71}
+4193|Robôs de vigilância inimigos indo para a nossa posição.{t111}
+4282|Cuidado, temos robôs de vigilância!{t84}
+11871|Condors vindo pra cá! Derruba eles!{t84}
+11977|Cuidado! Drones aéreos chegando!{t77}
+12068|Temos drones aéreos, sargento!{t69}
+12166|Eles mandaram drones aéreos!{t80}
+12255|Drones de combate aéreo inimigos vindo nesta direção.{t112}
+12337|Droga! Drones aéreos!{t78}
+20292|Cuidado com aquela metralhadora, mano!{t75}
+20389|Metralhadora! Fique atento!{t62}
+20494|Metralhadora! Cuidado!{t59}
+20596|Droga, eles têm uma metralhadora!{t97}
+20686|Metralhadora confirmada. Prossigam com cautela.{t121}
+20772|Droga! Metralhadora inimiga!{t73}
+5684|Merda! Torre automática!{t77}
+5769|Dan, cuidado com aquela torre automática!{t65}
+5865|Cuidado! Torre automática!{t57}
+5957|Torre automática inimiga. Fica atento!{t97}
+6041|Há uma torre automática inimiga. Tenham cuidado.{t111}
+6122|Uma torre automática? Merda!{t78}
+3815|Dan! Tá tudo bem?{t56}
+3914|Dan, você está bem?{t48}
+4006|Sargento! Está tudo bem?{t51}
+4103|Dan! Você tá bem?{t74}
+4194|Monsieur, está tudo bem?{t63}
+4283|Dan! Tá bem?{t63}
+4845|Bo! Você está bem?{t54}
+4938|Bo! Está tudo bem?{t60}
+5034|Bo, tá bem?{t61}
+5130|Bo, está tudo bem?{t62}
+5607|Faye! Tá bem?{t62}
+5770|Está tudo bem, Faye?{t48}
+5866|Faye! Tá tudo bem?{t71}
+5958|Está tudo bem, mademoiselle?{t62}
+6042|Faye! Você tá bem?{t73}
+6454|Charlie! Você tá bem?{t63}
+6639|Charlie! Está tudo bem?{t55}
+6834|Tá aguentando, Charlie?{t62}
+6917|Charlie, está ileso?{t76}
+7414|Rachael! Tá bem?{t59}
+7513|Rachael, você está bem?{t59}
+7619|Ei, Rachael! Está tudo bem?{t62}
+7809|Você está bem, Rachael?{t66}
+8313|Cain, tá tudo bem?{t55}
+8395|Cain! Cain, você está bem?{t72}
+8491|Ei, Cain! Está tudo bem?{t64}
+8579|Cain! Você tá bem?{t70}
+8778|Ei, Cain! Tá bem?{t70}
+9287|Shindo! Tudo bem?{t59}
+9639|Monsieur Shindo, está bem?{t72}
+11700|Aguenta firme, Dan!{t57}
+11786|Dan, aguente!{t54}
+11872|Sargento! Aguente!{t46}
+11978|Fica comigo, Dan!{t57}
+12069|Aguente, monsieur.{t56}
+12167|Ei, Dan! Aguenta aí!{t71}
+12703|Bo! Aguenta firme!{t54}
+12801|Aguente, Bo!{t43}
+12914|Bo, aguenta aí!{t63}
+13025|Bo, por favor, aguente.{t77}
+13665|Segura firme, Faye!{t61}
+13859|Faye! Controle-se!{t61}
+13960|Aguenta firme, Faye!{t56}
+14057|Aguente, mademoiselle.{t70}
+14153|Faye! Fica com a gente!{t68}
+14617|Charlie! Aguenta!{t56}
+14713|Aguente firme, Charlie!{t53}
+14900|Charlie! Segura as pontas!{t61}
+15003|Charlie, aguente firme.{t63}
+15537|Rachael! Aguenta firme!{t78}
+15628|Rachael! Rachael, aguente!{t74}
+15723|Rachael! Aguente!{t47}
+15922|Rachael, por favor, aguente.{t72}
+16563|Cain! Aguenta!{t63}
+16669|Aguente firme, Cain!{t50}
+16766|Ei! Cain! Aguente!{t57}
+16874|Cain! Aguenta firme!{t67}
+17072|Ei, Cain! Aguenta aí!{t79}
+17597|Shindo! Segura as pontas!{t64}
+17905|Aguente, monsieur Shindo.{t73}
+20293|Posso dar uma mão se você precisar. E aí?{t97}
+20390|Se precisar de ajuda, é só falar, Dan.{t77}
+20495|Se as coisas estiverem difíceis demais, é só pedir ajuda!{t80}
+20597|Precisa da minha ajuda? As coisas parecem meio complicadas.{t100}
+20687|Avise se eu puder ser útil.{t80}
+20773|Se eu puder ajudar, é só dar a ordem!{t81}
+5530|Beleza, cara. Deixa comigo!{t70}
+5608|Entendido. Lá vou eu!{t59}
+5685|Confirmado. Eu cuido disso!{t66}
+5771|Beleza, então vamos nessa!{t85}
+5867|Confirmado. Eu ajudarei.{t76}
+5959|Beleza! Pode contar comigo!{t65}
+13666|Beleza, mano. Só não exagera.{t78}
+13763|Tudo bem, então. Só se cuide!{t86}
+13860|Muito bem, mas não tente bancar o herói.{t81}
+13961|É bom você não morrer!{t77}
+14058|Então não interferirei.\nPor favor, tenha cuidado, monsieur.{t131}
+14154|Beleza, então. Só não exagera.{t78}
+22144|É, tô legal. Isso não é nada!{t93}
+22242|Estou bem. Eu dou conta disto!{t67}
+22359|É preciso mais do que isso para me derrubar.{t66}
+22459|Tô bem. Vai precisar de mais do que isso pra me matar.{t107}
+22560|A situação ainda está dentro dos meus parâmetros.\nNão se preocupe.{t134}
+22667|Nada, tô bem. Dou conta disso sem problema!{t103}
+7323|É, se você puder me dar uma mão aqui, cara.{t85}
+7415|Não vou mentir, está difícil.\nAcha que pode ajudar?{t108}
+7514|Sim, não sou orgulhoso demais para aceitar uma ajuda aqui!{t76}
+7620|Desculpa. Acha que consegue me tirar dessa?{t90}
+7717|Receio estar precisando de assistência.{t101}
+7810|Odeio pedir, mas uma mão ia bem, sim.{t90}
+15453|É. Falar é fácil!{t66}
+15538|Não se preocupe, estou bem!{t59}
+15629|Eu dou conta!{t42}
+15724|Tá, tá, já entendi!{t64}
+15814|Continuarei a desempenhar da melhor forma possível.{t126}
+15923|Eu sei! Não se preocupa comigo!{t70}
+2614|É um enxame inteiro! Protejam-se!{t84}
+2698|Eles estão vindo com tudo! Cuidado!{t77}
+2784|Vários hostis vindo em nossa direção! Cuidado!{t84}
+2865|Eles tão usando o número a favor! Fiquem espertos!{t99}
+2969|Eles estão nos atacando em massa. Por favor, tenham cautela.{t122}
+3073|Tão vindo todos de uma vez! Acaba com eles!{t97}
+10617|Argh, esse é duro! Cuidado!{t92}
+10690|Este é duro! Não pare!{t71}
+10773|Droga, este é forte. Fiquem atentos!{t92}
+10851|Não subestima esse aí! Cuidado!{t101}
+10942|Por favor, tenham cuidado. Este não é de brincadeira.{t125}
+11027|Cara, esse é duro! Derruba ele!{t77}
+19133|Cara, essas coisas não sabem a hora de desistir!{t86}
+19225|Esses podem nos dar trabalho! Cuidado!{t90}
+19314|Odeio essas coisas. Mandem-nas para o inferno!{t95}
+19400|Essas coisas são muito irritantes! Continua nelas!{t106}
+19490|Este oponente é particularmente persistente.\nTenham cautela.{t161}
+19584|Essas coisas são uma praga, né? Não para!{t101}
+4378|Cuidado com mísseis!{t66}
+4477|Atenção aos mísseis!{t52}
+4569|Mísseis! Cuidado!{t61}
+4655|Fiquem de olho nos mísseis!{t72}
+4749|Por favor, fiquem alertas a mísseis.{t88}
+4846|Mísseis! Cuidado!{t63}
+12424|Artilharia! Cuidado!{t74}
+12509|Cuidado com a artilharia!{t57}
+12608|Cuidado com os disparos de canhão!{t61}
+12704|Atenção! Fogo de canhão!{t73}
+12802|Estamos sob bombardeio.\nPor favor, tenham cuidado.{t119}
+12915|Fogo de canhão! Cuidado!{t66}
+20871|Fica de olho naquele grandão, mano!{t71}
+20968|Cuidado com o grandalhão ali!{t60}
+21057|É um grandão, com certeza. Cuidado!{t78}
+21152|Cuidado com essa jamanta!{t73}
+21245|Tenham cautela com aquele inimigo grande.{t111}
+21356|Uou, é um grandão! Fiquem espertos!{t99}
+6205|Lasers! Cuidado!{t63}
+6287|Eles têm lasers! Cuidado!{t63}
+6366|Cuidado com os lasers!{t56}
+6455|Cuidado com esses lasers!{t74}
+6546|O inimigo está usando lasers. Tenham cuidado.{t96}
+6640|Lasers! Cuidado!{t65}
+14243|Atirador de elite! Fiquem abaixados!{t65}
+14339|Cuidado com o atirador de elite!{t52}
+14426|Cuidado! O inimigo tem um atirador de elite!{t72}
+14522|Cuidado com aquele atirador de elite!{t63}
+14618|Por favor, tenham\na devida cautela defensiva com atiradores de elite.{t134}
+14714|Cuidado com o atirador de elite!{t56}
+22977|Merda, cuidado com as granadas!{t81}
+23076|Eles têm granadas! Cuidado!{t75}
+23179|O inimigo está usando granadas! Cuidado!{t71}
+23275|Cuidado com essas granadas!{t74}
+72|Por favor, tomem as medidas necessárias\npara evitar as granadas inimigas.{t129}
+176|Não deixa as granadas deles te acertarem!{t63}
+7986|Fica de olho naquela metralhadora!{t75}
+8064|Cuidado com a metralhadora!{t60}
+8141|Metralhadora inimiga. Cautela!{t80}
+8223|Não deixa a metralhadora deles te pegar na mira!{t92}
+8314|Aconselho cautela com a metralhadora inimiga.{t103}
+8396|Cuidado com aquela metralhadora!{t62}
+16195|Não deixa eles chegarem perto! Mantém distância!{t98}
+16280|Mantenha-os longe! Derrube-os à distância!{t87}
+16373|Contenham o avanço deles! Não convém deixá-los chegar perto!{t85}
+16468|Não deixa eles chegarem perto de você!\nCombate eles à distância!{t114}
+16564|Recomendo forçar o inimigo\na um tiroteio de longa distância.{t133}
+16670|Não deixa eles chegarem perto! Luta à distância!{t93}
+1570|Não chega perto! Derruba eles à distância!{t101}
+1665|Fique longe! Lute de longa distância!{t85}
+1751|Mantenha distância! Não convém chegar perto!{t97}
+1833|Lutar de perto é suicídio. Mantém distância!{t108}
+1923|Combate a curta distância é desaconselhável. Recomendo\nenfrentar o inimigo a longa distância.{t194}
+2014|Não chega perto! Fica atrás e luta!{t89}
+1485|Derruba o atirador de elite, mano!{t64}
+1571|Dan! Derrube o atirador de elite!{t69}
+1666|Sargento, elimine o atirador de elite!{t74}
+1752|Derruba o atirador de elite, Dan!{t65}
+1834|Monsieur, neutralize o atirador de elite, s'il vous plaît.{t111}
+1924|Dan! Derruba o atirador de elite!{t78}
+9549|Dan, derruba o Hercules!{t83}
+9640|Dan! Destrua o Hercules!{t69}
+9714|Sargento, destrua o Hercules!{t79}
+9790|Destrói o Hercules, Dan!{t72}
+9870|Por favor, destrua o Hercules, monsieur.{t90}
+9955|Dan! Destrói o Hercules!{t74}
+18005|Ô, Dan, derruba o robô de vigilância!{t97}
+18098|Dan! Derrube o robô de vigilância!{t73}
+18188|Neutralize o robô de vigilância, sargento!{t79}
+18269|Dan! Derruba o robô de vigilância!{t82}
+18344|Por favor, elimine o robô de vigilância.{t86}
+18426|Dan, destrói o robô de vigilância!{t89}
+3180|Acaba com aqueles reforços, cara!{t87}
+3276|Dan! Acabe com os reforços!{t74}
+3378|Sargento! Cuide daqueles reforços!{t81}
+3470|Detona aqueles reforços, Dan!{t78}
+3557|Elimine os reforços inimigos, monsieur.{t100}
+3643|Dan, acaba com aqueles reforços!{t92}
+11298|Ei, cara, derruba aquele ali!{t61}
+11380|Dan! Derrube-o!{t57}
+11461|Derrube aquele ali, sargento!{t61}
+11541|Dan! Pega aquele!{t72}
+11620|Monsieur, elimine aquele inimigo.{t82}
+11701|Dan! Detona aquele inimigo!{t70}
+19772|Mata todos eles, mano!{t57}
+19853|Acabe com todos eles, Dan!{t57}
+19936|Sargento, acabe com o bando inteiro!{t68}

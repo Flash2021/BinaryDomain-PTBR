@@ -1,0 +1,241 @@
+3071|Ô, Dan! Você vai por aquele lado, lembra?{t91}
+3178|Ei, Dan, o outro lado é seu, certo?{t85}
+3274|Sargento, você deveria ir por aquele lado.{t79}
+3376|Dan, você devia ir pelo outro lado.{t99}
+3468|Monsieur, o senhor não deveria vir por aqui.{t98}
+3555|Ei! Você tá indo pelo lado errado!{t74}
+11121|Foda-se, vamos só continuar.{t70}
+11208|Lá se foi esse plano. Vamos logo.{t87}
+11296|Bem, lá se foi. Vamos entrar juntos, então.{t79}
+11378|Tá bom, vem comigo, se precisa.{t79}
+11459|Muito bem. Mudemos o plano original\ne entremos juntos.{t147}
+11539|Pelo jeito a gente vai pegar eles juntos, então.{t68}
+19583|Leva esse rabo de volta pra lá!{t59}
+19682|Depressa, volte!{t53}
+19770|Recue, rápido!{t64}
+19851|Qual é, volta!{t57}
+19934|Por favor, volte depressa.{t75}
+20021|Volta pra lá, agora!{t59}
+8311|Deixa comigo, mano.{t56}
+8394|Eu cuido disto, Dan.{t56}
+8489|Deixe comigo, sargento!{t54}
+8577|É só deixar comigo, Dan!{t60}
+8681|Permita-me, monsieur.{t67}
+8776|Dan, eu cuido disso.{t61}
+16560|Eu cuido desses caras, Dan. Beleza?{t78}
+16665|Dan, eu cuido destas unidades. Pode ser?{t91}
+16763|Servirei de isca, sargento. Parece um bom plano?{t98}
+16872|Eu pego esses caras, Dan. Tudo bem pra você?{t94}
+16968|Eu cuidarei do inimigo, monsieur. D'accord?{t100}
+17070|Deixa esses caras comigo. Eu dou conta.{t84}
+17410|Eu mantenho esses latas-velhas ocupados.\nÉ só deixar comigo!{t99}
+17511|Eu os mantenho ocupados. Você vai ver.{t73}
+17596|Deixe que eu cuido deles, sargento. Vou mantê-los ocupados.{t76}
+17701|Eu mantenho o inimigo ocupado. Sem problema.{t85}
+17802|Servirei de isca, monsieur. Confie em mim.{t115}
+17903|Deixa que eu mantenho eles ocupados. Lá vai!{t89}
+1921|Ei, você! Lata-velha! Tô aqui!{t79}
+2013|Ei, aqui! Vamos dançar!{t90}
+2107|Ei, alguém pediu um monte de balas?{t82}
+2205|Manda o seu melhor!{t58}
+2298|Desafio vocês a tentarem um contra-ataque.{t91}
+2380|Vem, seus frouxos! Manda o melhor de vocês!{t98}
+2697|Ô, aqui! Manda o seu melhor!{t102}
+2783|Tá atirando onde? Eu tô aqui!{t102}
+2864|É só isso que vocês têm?!{t53}
+2968|Qual é, pelo menos façam disso um desafio!{t78}
+3072|Estou aqui. Vocês deveriam corrigir a mira.{t116}
+3179|Só isso? Patético!{t88}
+10027|Ei! Eu disse que dou conta, mano!{t81}
+10116|Dan, eu disse que conseguia cuidar disso!{t63}
+10210|Sargento, eu disse que cuidaria disto!{t79}
+10289|Ei, não me ouviu? Eu dou conta!{t93}
+10377|Esta deveria ser a minha função, monsieur.{t87}
+10457|Ei, esse é o meu trabalho!{t72}
+7159|Dan, pode cuidar daqueles caras?{t72}
+7240|Dan, preciso que você cuide deles!{t72}
+7321|Fique com aqueles, sargento!{t57}
+7413|Foi mal, Dan, dá conta daqueles caras?{t94}
+7512|Deixo isso com o senhor, monsieur.{t68}
+7618|Ei, Dan, acaba com aqueles caras!{t74}
+7716|Ei! Aqueles caras são todos seus!{t75}
+15354|Dan, mantém aqueles caras ocupados um pouco!{t87}
+15451|Dan, preciso que você os mantenha ocupados para mim!{t86}
+15536|Sargento, mantenha o inimigo ocupado!{t68}
+15627|Ei, Dan, dá pra manter aqueles caras ocupados um tempo?{t101}
+15722|Monsieur,\nse puder atrair a atenção do inimigo, s'il vous plaît.{t115}
+15813|Dan, preciso que você atraia a atenção deles!{t79}
+15921|Mantém eles ocupados, beleza?!{t59}
+16193|Ei! Prende esses filhos da puta!{t84}
+16278|Mantenha o inimigo preso, Dan!{t74}
+16371|Sargento, preciso de fogo de supressão!{t86}
+16466|Dan, segura eles com os seus tiros!{t116}
+16561|Segure o inimigo aqui, s'il vous plaît.{t82}
+16666|Foi mal, Dan. Dá pra prender o inimigo pra mim?{t97}
+16764|Um fogo de supressão ia bem!{t82}
+767|Você consegue, cara! Continua assim!{t74}
+860|Só mais um pouco! Você está bem?{t73}
+934|Preciso que aguente mais um pouco, sargento.\nSeja forte!{t118}
+1017|Tá aguentando bem, Dan? Continua!{t99}
+1111|Preciso de mais tempo, monsieur.\nPor favor, mantenha os seus esforços.{t115}
+1207|Tá bem?! Aguenta firme!{t66}
+1300|É isso aí! Continua assim!{t67}
+8943|Pois é, mano, você é um exército de um homem só!{t84}
+9025|Bom trabalho, aguentando sozinho por tanto tempo.{t89}
+9110|Você é um soldado duro como poucos, sargento.{t85}
+9205|Bom trabalho, Dan. Você aguentou firme mesmo.{t95}
+9286|Fico contente em ver que está bem, monsieur.{t80}
+9373|Eu sabia que podia contar com você.{t66}
+6040|Usa o lança-foguetes, cara!{t71}
+6121|Dan! Use o lança-foguetes!{t74}
+6204|Sargento, use o seu lança-foguetes!{t71}
+6286|Hora do lança-foguetes, Dan!{t72}
+6365|Posso sugerir o lança-foguetes, monsieur?{t92}
+6453|Ei, Dan! Tenta o lança-foguetes!{t71}
+6545|Usa o lança-foguetes!{t54}
+14152|Usa as bombas remotas! Agora!{t101}
+14242|Dan! Tente usar as bombas remotas!{t97}
+14338|Sargento, use as bombas remotas!{t87}
+14425|Usa as bombas remotas, Dan!{t85}
+14521|Bombas remotas parecem prudentes nesta situação.{t110}
+14616|Dan, usa as suas bombas remotas!{t87}
+14712|Usa bombas remotas!{t63}
+22757|Usa umas Granadas Kiss, Dan!{t70}
+22865|Dan, use Granadas Kiss!{t67}
+22976|Sargento! Tente usar Granadas Kiss!{t84}
+23075|Dan, usa Granadas Kiss!{t80}
+23178|Tente Granadas Kiss, monsieur.{t83}
+23274|Dan! Granadas Kiss!{t68}
+71|Granadas Kiss, agora!{t55}
+7808|Usa uma isca, mano!{t64}
+7899|Dan! Use uma isca!{t58}
+7985|Sargento, isto pede uma isca!{t81}
+8063|Usa uma isca, Dan!{t71}
+8140|Uma isca seria muito eficaz agora, monsieur.{t105}
+8222|Tenta usar uma isca!{t56}
+8312|Ei! Usa uma isca!{t61}
+16106|Dan, usa as Granadas PEM!{t89}
+16194|Use Granadas PEM, Dan!{t79}
+16279|Mude para Granadas PEM, sargento!{t80}
+16372|Tenta Granadas PEM, Dan!{t72}
+16467|Sugiro usar Granadas PEM, monsieur.{t106}
+16562|Hora das Granadas PEM!{t63}
+16667|Usa as suas Granadas PEM!{t67}
+1391|Usa granadas, Dan!{t66}
+1484|Dan, use granadas!{t56}
+1569|Prepare as granadas, sargento!{t64}
+1664|Usa as suas granadas, Dan!{t68}
+1750|Recomendo granadas.{t74}
+1832|Dan! Usa granadas!{t65}
+1922|Usa granadas!{t50}
+9638|Hora da velha metralhadora, mano!{t80}
+9713|Dan, use a sua metralhadora!{t67}
+9789|Use a sua metralhadora, sargento!{t74}
+9869|Dan! Usa a metralhadora!{t103}
+9954|Use a sua metralhadora, monsieur.{t87}
+10028|Isso pede metralhadora!{t70}
+10117|Ei, usa a sua metralhadora!{t65}
+17904|Usa o seu escudo, cara!{t61}
+18004|Dan, use o seu escudo!{t56}
+18097|Escudo erguido, sargento!{t54}
+18187|Usa o seu escudo, Dan!{t92}
+18268|Sugiro fazer uso do seu escudo.{t98}
+18343|Dan, ergue o escudo!{t54}
+18425|Usa o seu escudo!{t49}
+3275|Saca o fuzil de precisão!{t70}
+3377|Use o seu fuzil de precisão, Dan!{t68}
+3469|Use o seu fuzil de precisão, sargento!{t78}
+3556|Dan! Fuzil de precisão!{t67}
+3642|O seu fuzil de precisão seria eficaz.{t92}
+3722|Dan, usa o seu fuzil de precisão!{t68}
+3813|Pega o seu fuzil de precisão!{t59}
+11209|Usa granadas de fumaça, cara!{t73}
+11297|Dan, use granadas de fumaça!{t63}
+11379|Use granadas de fumaça, sargento!{t71}
+11460|Dan, solta uma granada de fumaça!{t76}
+11540|Talvez queira lançar granadas de fumaça.{t97}
+11619|Beleza, Dan, hora das granadas de fumaça!{t83}
+19771|Seja homem e usa a minigun!{t75}
+19852|Use a minigun, Dan!{t64}
+19935|Sargento, acho que a minigun cairia bem agora!{t102}
+20022|Sem tempo pra sutileza! Usa a minigun!{t112}
+20110|Posso sugerir a minigun, monsieur?{t103}
+20201|Dá pra trocar pra minigun? Valeu!{t98}
+5032|Tem uma aqui. Usa!{t69}
+5128|Tem uma bem aqui. Depressa!{t72}
+5218|Aqui! Venha pegar logo!{t70}
+5295|Usa a que tá aqui! Vamos!{t89}
+5376|Há uma aqui que pode ser útil.{t89}
+5452|Aqui, cara. Vem usar!{t73}
+13129|Vem pegar a minha, mano!{t58}
+13221|Pode usar a minha! Pegue!{t61}
+13306|Use a minha, sargento! Venha cá!{t82}
+13392|Toma, pode usar a minha! Vem pegar!{t92}
+13481|Permitirei que use a minha. Por favor, pegue.{t109}
+13574|Toma, usa a minha! Vem pegar!{t83}
+21562|Pelo jeito as minhas sugestões não importam, né?{t78}
+21663|Pelo jeito você é bom demais pros meus conselhos.{t74}
+21750|Não ouviu a minha suges... Ah, esqueça!{t99}
+21860|Você nem sempre sabe o que é melhor, Dan.{t71}
+21945|Sinto que a minha sugestão ainda era válida.{t100}
+22042|Ei, não ignora os seus companheiros!{t85}
+22142|Lá se foi a ideia de dar sugestão.{t73}
+6832|Tá bom! Só usa, Dan!{t67}
+6915|Ótimo, agora use!{t45}
+6999|É isso aí! Agora vejamos como isto vai.{t92}
+7080|Boa! Agora vamos chutar uns traseiros!{t82}
+7160|Excelente. Obtenhamos agora a vantagem tática.{t126}
+7241|É isso que eu gosto de ver! Agora usa!{t91}
+7322|Boa! Agora usa!{t54}
+5033|Lá vem!{t58}
+5129|Hostil avistado!{t53}
+5219|Sargento, inimigo chegando!{t72}
+5296|Temos um hostil!{t64}
+5377|Mais uma máquina chegando, monsieur.{t84}
+5453|Inimigo chegando.{t47}
+5529|Mais um, é?{t45}
+12913|Vários inimigos, Dan! Se prepara!{t78}
+13024|Dan, vários contatos!{t69}
+13130|Hostis chegando. Preparem-se.{t64}
+13222|Temos inimigos, Dan.{t63}
+13307|Formação inimiga padrão se aproximando.{t94}
+13393|Ei, Dan, tem hostil chegando.{t86}
+13482|Hostis...{t42}
+21563|Lá vem um pesado!{t67}
+21664|Cuidado, Dan, lá vem um pesado.{t68}
+21751|Temos um duro chegando.{t61}
+21861|Bom, isso vai ser uma merda.{t72}
+21946|Um oponente difícil está no nosso caminho.{t90}
+22043|Um desses desgraçados, é? Ótimo.{t90}
+22143|Odeio essas coisas...{t61}
+6638|Ih. Dan, temos problemas.{t91}
+6739|Fique alerta, Dan. Não vacile contra este.{t94}
+6833|Grande ameaça chegando, sargento. Atenção.{t92}
+6916|Essa vai ser uma luta difícil, Dan!{t87}
+7000|Esta batalha será difícil.{t91}
+7081|Tem um filho da puta duro chegando.{t82}
+7161|Isso não vai ser fácil.{t70}
+14899|Merda, eles têm reforços!{t95}
+15002|Dan, reforços inimigos!{t68}
+15100|O inimigo mandou reforços, sargento!{t81}
+15191|Reforços inimigos, Dan!{t77}
+15275|Reforços inimigos chegaram.{t90}
+15355|Ih! Reforços inimigos vindo pra cá!{t108}
+15452|Droga! Reforços!{t64}
+175|Reforços, mano!{t70}
+279|Cuidado! Reforços!{t64}
+387|Sargento, temos reforços inimigos!{t82}
+480|Temos reforços inimigos!{t80}
+573|O inimigo despachou reforços.{t99}
+669|Atenção! Reforços!{t77}
+768|Reforços inimigos!{t55}
+8490|Cara, quantos desses caras ainda tem?!{t92}
+8578|Mais reforços? Não pode ser!{t97}
+8682|Droga, isso é exagero!{t58}
+8777|Eles não param de vir!{t64}
+8859|Mais um grupo de reforços inimigos chegou.{t112}
+8944|Merda! Mais reforços!{t71}
+16668|Uou! Lá vem um grandão!{t87}
+16765|Ih, temos mais um grandão!{t83}
+16873|Temos um grandão chegando, sargento!{t70}
+16969|Dan, tem um filho da mãe enorme chegando!{t85}

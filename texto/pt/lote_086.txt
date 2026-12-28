@@ -1,0 +1,75 @@
+17815|Certo, o inimigo está confuso. Agora, Dan!{t100}
+18530|Agora, Dan, fogo!{t76}
+18625|Dan, o inimigo está confuso! É a nossa chance!{t100}
+2983|Que porra é essa, Dan?! Atira!{t94}
+3088|O que está fazendo, soldadinho?! Atire de uma vez!{t98}
+3389|Monsieur, o senhor deve atacar imediatamente.{t98}
+3733|Dan, é a chance perfeita! Atira!{t107}
+3827|É a sua chance, soldadinho. Fogo!{t88}
+4116|É a sua chance de atacar, monsieur.{t89}
+11037|Por que tinha que ser isso?! Inútil pra caralho!{t114}
+11133|Não teve efeito nenhum!{t53}
+11796|De todas as porcarias de imagens de isca!\nNão tem como isso funcionar!{t150}
+11885|Parece que não teve efeito nenhum.{t69}
+19502|Merda, errei. Foi mal.{t95}
+19598|Argh, errei. Desculpe.{t81}
+20303|Porra, fora do alvo! Isso não vai funcionar.{t120}
+20402|Droga! Fora do alvo.{t58}
+4858|Merda, agora eu mesmo vou ter que distrair ele!{t99}
+5618|Pelo jeito eu mesmo vou ter que criar uma distração!{t97}
+12814|Aqui, seu cuzão!{t74}
+13678|O quê? Quer briga comigo?!{t99}
+22574|Muito bem! A mina está plantada!{t70}
+189|A mina está plantada!{t56}
+7632|Dan! Saia daí antes que vire picadinho!{t87}
+8503|Dan, não posso detonar a mina com você parado aí!{t107}
+15016|Toma essa!{t49}
+15827|Morre!!{t47}
+494|Tente me derrotar, se puder.{t83}
+1317|O seu oponente está bem aqui.{t84}
+8696|Atraí a atenção do inimigo.\nAtaque agora, s'il vous plaît.{t149}
+9481|Agora, monsieur. Ataque, s'il vous plaît.{t103}
+16981|Vai ser preciso mais que isso para me ferir.{t89}
+17816|Consigo aguentar muito mais.{t95}
+18712|Terão de fazer melhor que isso.{t84}
+2313|Próximo de falha do sistema.{t84}
+3089|Não consigo aguentar muito mais disto.{t106}
+3926|Estou chegando ao meu limite de resistência.{t93}
+10038|Eu sou bom ou eu sou bom? Tá me devendo essa, irmão!{t125}
+10131|Isso! Funcionou que foi uma beleza!{t68}
+10785|Plano foda pra caralho, modéstia à parte!{t108}
+10861|Eu sabia que ia funcionar!{t53}
+18438|Bom o bastante, acho.{t61}
+18531|Bom o bastante, imagino.{t55}
+19236|Pelo jeito é isso.{t82}
+19327|Certo, vamos ter que fazer isso nós mesmos.{t87}
+3734|Que porra é essa?! Você acabou de foder o plano!{t131}
+3828|Dan, nós os tínhamos na mão, onde você estava?!{t75}
+4580|Qual é o seu problema?!\nVocê ao menos tava me ouvindo?!{t127}
+4666|Pode explicar? Você acabou de desperdiçar uma grande chance.{t110}
+11988|Inimigo destruído! Brilhante!{t72}
+12081|Isso! Alvo destruído!{t84}
+12267|Isso! Foi demais!{t76}
+12714|Eu sabia que ia funcionar!{t51}
+12815|Ha ha, nada mal, modéstia à parte!{t101}
+13036|Ha ha! Viu só?!{t64}
+20403|Ainda não acabou! Continuem o ataque!{t90}
+20506|Beleza, vamos acabar com ele!{t81}
+20699|Beleza, agora a gente acaba com o desgraçado!{t104}
+21260|Parece que temos mais trabalho a fazer!{t68}
+21367|Ainda tem trabalho! Ataca!{t81}
+21576|O desgraçado teimoso ainda tá de pé!{t82}
+5781|Por Deus! Eu errei?!{t57}
+5880|Droga, errou. Desculpa...{t103}
+6055|Merda, errei!{t50}
+6563|Inferno! Errou!{t73}
+6655|Desculpa... Errei.{t60}
+6851|Errei... Foi mal.{t88}
+13975|Cheguei ao meu limite. Devo recuar por ora.{t136}
+14826|Não consigo continuar. Devo recuar temporariamente.{t130}
+22680|Um sucesso tático. Magnifique, monsieur.{t125}
+294|Inimigo eliminado. A nossa coordenação foi fantastique.{t150}
+7633|Encerrando a tática atual.\nVamos continuar o ataque ao inimigo.{t171}
+8410|Tática concluída.\nContinue com as contramedidas ao inimigo, s'il vous plaît.{t153}
+10132|Dan.{t31}
+10467|Dan.{t40}

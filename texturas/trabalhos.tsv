@@ -1,0 +1,374 @@
+# chave	x0	y0	x1	y1	original	tradução	alfabeto	opções
+net_round_start_end_e/2d_round_start_end	40	0	432	32	ROUND START	RODADA INICIADA	larga	alinha=c	esp=2.4	maxw=290
+net_round_start_end_e/2d_round_start_end	40	33	236	64	ROUND	RODADA	larga	alinha=d	maxw=170
+net_round_start_end_e/2d_round_start_end	236	33	450	64	START	INICIADA	larga	alinha=e	maxw=170
+net_round_start_end_e/2d_round_start_end	40	64	432	95	MATCH START	PARTIDA INICIADA	larga	alinha=c	maxw=290
+net_round_start_end_e/2d_round_start_end	40	95	432	127	SUDDEN DEATH	MORTE SÚBITA	larga	alinha=c	maxw=290
+net_round_start_end_e/2d_round_start_end	40	127	432	158	ROUND CLEAR	RODADA CONCLUÍDA	larga	alinha=c	esp=2.4	maxw=290
+net_round_start_end_e/2d_round_start_end	40	158	236	190	ROUND	RODADA	larga	alinha=d	maxw=170
+net_round_start_end_e/2d_round_start_end	236	158	450	190	CLEAR	CONCLUÍDA	larga	alinha=e	maxw=170
+net_round_start_end_e/2d_round_start_end	40	190	432	222	AREA COMPLETE	ÁREA CONCLUÍDA	larga	alinha=c	esp=2.4	maxw=290
+net_round_start_end_e/2d_round_start_end	20	222	200	256	DEFENSE	DEFESA	larga	alinha=c
+net_round_start_end_e/2d_round_start_end	220	222	390	256	OFFENSE	ATAQUE	larga	alinha=c
+data_menu_e/2d_data_top_e	0	34	271	51	IRTA REPORTS	RELATÓRIOS DA IRTA	larga	modo=furo	maxw=262	cap=10	dy=0
+data_menu_e/2d_data_top_e	0	66	271	83	WEAPON DATA	DADOS DE ARMAS	larga	modo=furo	maxw=262
+data_menu_e/2d_data_top_e	0	98	271	115	ENEMY DATA	DADOS DE INIMIGOS	larga	modo=furo	maxw=262
+option_menu_e/2d_options_menu_e	0	34	256	51	CONTROLS	CONTROLES	larga	modo=furo	maxw=248
+option_menu_e/2d_options_menu_e	0	66	256	83	SCREEN	TELA	larga	modo=furo	maxw=248
+option_menu_e/2d_options_menu_e	0	98	256	115	GAME SETTINGS	CONFIGURAÇÕES DO JOGO	larga	modo=furo	maxw=250	cap=10
+option_menu_e/2d_options_menu_e	258	98	512	115	VOICE RECOGNITION SETTINGS	CONFIGURAÇÕES DE VOZ	larga	modo=furo	maxw=240	cap=10
+pause_top_e/2d_pause_top_e	15	34	290	51	STATUS	STATUS	larga	modo=furo	maxw=265
+pause_top_e/2d_pause_top_e	15	66	290	83	DATA FILES	ARQUIVOS DE DADOS	larga	modo=furo	maxw=265
+pause_top_e/2d_pause_top_e	15	98	290	115	LOAD CHECKPOINT	CARREGAR CHECKPOINT	larga	modo=furo	maxw=265
+pause_top_e/2d_pause_top_e	15	130	290	147	LOAD CHAPTER	CARREGAR CAPÍTULO	larga	modo=furo	maxw=265	cap=10
+pause_top_e/2d_pause_top_e	15	162	290	179	OPTIONS	OPÇÕES	larga	modo=furo	maxw=265	cap=10
+pause_top_e/2d_pause_top_e	15	194	290	211	QUIT GAME	SAIR DO JOGO	larga	modo=furo	maxw=265
+net_coop_misson_end_e/2d_net_coop_misson_end02_e	12	0	135	16	ROUND	RODADA	larga	alinha=c	maxw=100
+net_coop_misson_end_e/2d_net_coop_misson_end02_e	40	49	470	81	MISSION ACCOMPLISHED	MISSÃO CUMPRIDA	larga	alinha=c
+net_coop_misson_end_e/2d_net_coop_misson_end02_e	60	82	450	112	MISSION FAILED	MISSÃO FRACASSADA	larga	alinha=c	maxw=330
+game_over_e/game over_a_e	0	131	256	157	MISSION FAILED	MISSÃO FRACASSADA	larga	alinha=c	maxw=244
+game_over_e/game over_a_e	0	163	256	189	MISSION FAILED	MISSÃO FRACASSADA	larga	alinha=c	maxw=244
+game_over_e/game over_a_e	0	67	256	93	MISSION FAILED	MISSÃO FRACASSADA	larga	alinha=c	maxw=244	estilode=0,131,256,157	efeito=esticay=0.8;rastro=-5:0.4,5:0.4,-10:0.2;mborrao=2
+game_over_e/game over_a_e	0	99	256	125	MISSION FAILED	MISSÃO FRACASSADA	larga	alinha=c	maxw=244	estilode=0,131,256,157	efeito=onda=3,4,0.7;esticay=0.9
+game_over_e/game over_a_e	0	195	256	221	MISSION FAILED	MISSÃO FRACASSADA	larga	alinha=c	maxw=244	estilode=0,131,256,157	efeito=borrao=1.6
+game_over_e/game over_a_e	0	226	256	252	MISSION FAILED	MISSÃO FRACASSADA	larga	alinha=c	maxw=244	estilode=0,131,256,157	efeito=linhas=1,0.08
+e3_loading/2d_e3_loading	0	2	256	32	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2
+e3_loading/2d_e3_loading	0	34	256	64	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2	estilode=0,2,256,32	efeito=esticay=0.75;mborrao=9;rastro=-8:0.4,10:0.4
+e3_loading/2d_e3_loading	0	66	256	96	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2	estilode=0,2,256,32	efeito=quebra=3,7,8;rastro=7:0.35;mborrao=3
+e3_loading/2d_e3_loading	0	98	256	128	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2	estilode=0,2,256,32	efeito=borrao=1.5
+e3_loading/2d_e3_loading	0	130	256	158	PRESS START BUTTON	APERTE START	larga	alinha=c	maxw=248
+e3_loading/2d_e3_loading	0	162	256	190	PRESS START BUTTON	APERTE START	larga	alinha=c	maxw=248	estilode=0,130,256,158	efeito=borrao=1.3
+e3_loading/2d_e3_loading	0	194	256	222	PRESS START BUTTON	APERTE START	larga	alinha=c	maxw=248	estilode=0,130,256,158	ital=-0.35	efeito=mborrao=7;rastro=9:0.4,-6:0.3
+e3_loading_e/2d_e3_loading	0	2	256	32	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2
+e3_loading_e/2d_e3_loading	0	34	256	64	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2	estilode=0,2,256,32	efeito=esticay=0.75;mborrao=9;rastro=-8:0.4,10:0.4
+e3_loading_e/2d_e3_loading	0	66	256	96	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2	estilode=0,2,256,32	efeito=quebra=3,7,8;rastro=7:0.35;mborrao=3
+e3_loading_e/2d_e3_loading	0	98	256	128	NOW LOADING ...	CARREGANDO...	larga	alinha=c	maxw=205	sx=1.05	vao=1.3	peso=0.2	estilode=0,2,256,32	efeito=borrao=1.5
+e3_loading_e/2d_e3_loading	0	130	256	158	PRESS START BUTTON	APERTE START	larga	alinha=c	maxw=248
+e3_loading_e/2d_e3_loading	0	162	256	190	PRESS START BUTTON	APERTE START	larga	alinha=c	maxw=248	estilode=0,130,256,158	efeito=borrao=1.3
+e3_loading_e/2d_e3_loading	0	194	256	222	PRESS START BUTTON	APERTE START	larga	alinha=c	maxw=248	estilode=0,130,256,158	ital=-0.35	efeito=mborrao=7;rastro=9:0.4,-6:0.3
+net_result_e/2d_net_result	66	388	176	411	ROUND	RODADA	larga	alinha=c	maxw=105
+net_result_e/2d_net_result	6	411	364	438	RESULT	RESULTADO	larga	mede=6,124	maxw=170
+net_result_e/2d_net_result	0	0	1	1	>>	>>	-	limpa=nada	de=126,413,149,435	ex=ult7
+net_result_e/2d_net_result	150	411	364	438	SCOREBOARD	PLACAR	larga	mede=150,364	limpa=nada	ex=ult7	maxw=200
+net_result_e/2d_net_result	6	443	230	468	SCOREBOARD	PLACAR	larga
+net_result_e/2d_net_result	26	476	238	500	ROUND SCORE	PONTOS DA RODADA	larga	maxw=195
+net_result_e/2d_net_result	240	476	380	500	SCORE	PONTUAÇÃO	larga	alinha=c	maxw=135
+net_level_up_e/2d_net_level_up_e	10	2	252	38	LEVEL UP	NOVO NÍVEL	larga	alinha=c	maxw=225
+net_level_up_e/2d_net_level_up_e	10	40	252	76	LEVEL UP	NOVO NÍVEL	larga	alinha=c	maxw=225	estilode=10,2,252,38	efeito=esticay=0.85;onda=3,3,1;rastro=-4:0.4,4:0.4
+net_level_up_e/2d_net_level_up_e	13	80	62	100	Lv.	Nv.	larga
+net_level_up_e/2d_net_level_up_e	128	121	241	145	EXP EARNED	EXP OBTIDA	larga	alinha=d
+net_level_up_e/2d_net_level_up_e	46	250	174	274	MATCH BONUS	BÔNUS DA PARTIDA	larga	minsx=0.85
+net_level_up_e/2d_net_level_up_e	50	474	176	502	RESULT	RESULTADO	larga	minsx=0.6	maxw=100
+network_time_e/2d_network_time	140	0	215	18	TIME	TEMPO	larga	alinha=c
+net_image_window01_e/2d_net_image_window_e	0	440	150	463	IN BATTLE	EM COMBATE	larga
+net_image_window01_e/2d_net_image_window_e	48	465	256	480	FRIENDLY FIRE ON	FOGO AMIGO ATIVADO	larga	modo=furo	maxw=175	alinha=c
+net_player_option_e/2d_net_player_option_e	234	190	425	210	PLAYER OPTIONS	OPÇÕES DO JOGADOR	larga	maxw=185
+net_top_e/2d_net_top_02_e	146	57	260	77	INVASION	INVASÃO	larga
+net_top_e/2d_net_top_02_e	129	109	300	129	INVASION	INVASÃO	larga
+net_top_e/2d_net_top_02_e	339	109	512	129	VERSUS MODES	MODOS VERSUS	larga	maxw=170
+net_round_end_e/2d_round_end_e	345	0	440	17	SCORE	PONTOS	larga	alinha=c	maxw=90
+net_round_end_e/2d_round_end_e	345	143	440	161	ROUND	RODADA	larga	alinha=c	maxw=90
+net_round_end_e/2d_round_end_e	0	430	256	504	WIN	VITÓRIA	larga	alinha=c	maxw=236	minsx=0.8	minvao=0.85
+net_round_end_e/2d_round_end_e	256	430	512	504	WIN	VITÓRIA	larga	alinha=c	maxw=236	minsx=0.8	minvao=0.85	estilode=0,430,256,504	efeito=borrao=2.5
+net_result_02_e/2d_net_result_02_e	0	5	298	28	ROUND SCORE	PONTOS DA RODADA	larga	maxw=290
+net_result_02_e/2d_net_result_02_e	300	5	480	28	SCORE	PONTUAÇÃO	larga
+net_result_02_e/2d_net_result_02_e	0	156	345	226	WIN	VITÓRIA	larga	alinha=c	maxw=330
+net_result_02_e/2d_net_result_02_e	0	226	345	290	DRAW	EMPATE	larga	alinha=c	maxw=330	faixa=230,285
+net_result_02_e/2d_net_result_02_e	0	290	345	356	LOSS	DERROTA	larga	alinha=c	maxw=330	faixa=294,349
+net_result_02_e/2d_net_result_02_e	88	38	240	126	st.	º	larga	faixa=41,117	auto=0	sx=1	peso=0.3
+yes_no_e/yes_no	205	14	272	37	YES	SIM	larga	modo=furo	alinha=c	maxw=56	faixa=20,33
+yes_no_e/yes_no	345	14	412	37	NO	NÃO	larga	modo=furo	alinha=c	maxw=56	faixa=20,33	cap=10	vert=base	vao=1.4	sx=1.15	acsobe=1
+yes_no_e/yes_no	385	103	510	112	PLEASE ADJUST THE SCREEN	AJUSTE A TELA	larga	modo=furo	inv=1	alinha=d	maxw=120	pbarra=10	mede=386,508	dx=-2
+yes_no_e/yes_no	385	112	510	120	TO PROGRESS SMOOTHLY.	PARA JOGAR MELHOR.	larga	modo=furo	inv=1	alinha=d	maxw=106	pbarra=10	mede=396,508
+save_load_e/2d_save_load_e	2	0	98	16	CAKEWALK	MOLEZA	larga	alinha=c	maxw=90
+save_load_e/2d_save_load_e	98	0	194	16	RUST'EM UP	SUCATEAR	larga	alinha=c	maxw=90
+save_load_e/2d_save_load_e	286	0	386	16	NO MERCY	SEM PIEDADE	larga	alinha=c	maxw=90
+net_dao_e/2d_net_dao	84	3	152	25	MISSION	MISSÃO	larga	modo=furo	faixa=8,21	cap=11	sx=1.05	vao=1.2	vert=base	acsobe=1	maxw=62
+net_dao_e/2d_net_dao	84	36	152	58	MISSION	MISSÃO	larga	modo=furo	faixa=41,54	cap=11	sx=1.05	vao=1.2	vert=base	acsobe=1	maxw=62
+net_dao_e/2d_net_dao	10	62	165	96	glitch	glitch	-	de=10,-4,165,30	deatual=1	ex=10	ey=62	efeito=esticay=0.8;onda=3,3,1;rastro=-5:0.5,5:0.5;mborrao=3
+net_dao_e/2d_net_dao	10	96	165	124	glitch	glitch	-	de=10,29,165,57	deatual=1	ex=10	ey=96	efeito=esticay=0.8;onda=3,3,1;rastro=-5:0.5,5:0.5;mborrao=3
+net_quick_chat_select_e/2d_net_quick_chat_select	22	63	108	78	ALL	TODOS	larga	modo=furo	alinha=c	maxw=84	faixa=66,75	sx=1.1	vao=1.2	peso=0.35	afia=1	mede=29,101
+net_quick_chat_select_e/2d_net_quick_chat_select	22	78	108	94	TEAM	EQUIPE	larga	modo=furo	inv=1	alinha=c	maxw=84	faixa=82,91	sx=1.15	vao=1.3	mede=29,101	peso=0.35	afia=1
+net_quick_chat_select_e/2d_net_quick_chat_select	22	94	108	110	MISSION	MISSÃO	larga	modo=furo	alinha=c	maxw=84	faixa=97,107	cap=7	vert=base	afia=1	peso=0.45	sx=1.05	vao=1.2	mede=29,101
+action_dao_02_e/2d_DAO_02	56	68	132	81	VOICE	COMANDOS	larga	modo=furo	faixa=70,80	maxw=72	mede=56,130	peso=0.2	afia=0.35
+action_dao_02_e/2d_DAO_02	56	81	132	95	COMMANDS	DE VOZ	larga	modo=furo	faixa=83,93	maxw=72	mede=56,130	peso=0.2	afia=0.35	dy=-1
+action_dao_02_e/2d_DAO_02	56	100	132	113	VOICE	COMANDOS	larga	modo=furo	faixa=102,112	maxw=72	mede=56,130	peso=0.2	afia=0.35
+action_dao_02_e/2d_DAO_02	56	113	132	127	COMMANDS	DE VOZ	larga	modo=furo	faixa=115,125	maxw=72	mede=56,130	peso=0.2	afia=0.35	dy=-1
+action_mission_board_e/2d_action_mission_board_e	0	193	84	207	CLEARED	CONCLUÍDA	larga	modo=furo	cap=7	vert=base	acsobe=1	peso=0.2	afia=0.4	maxw=74	mede=4,80
+action_mission_board_e/2d_action_mission_board_e	0	207	66	223	FAILED	FALHOU	larga	maxw=60
+action_mission_board_e/2d_action_mission_board_e	0	223	50	241	NEW	NOVA	larga	maxw=44
+action_mission_board_e/2d_action_mission_board_e	126	193	240	205	MISSION BOARD	QUADRO DE MISSÕES	larga	maxw=100
+mission_list_e/2d_pause_mission02	20	80	108	97	CLEARED	CONCLUÍDA	larga	modo=furo	cap=8	vert=base	acsobe=1	peso=0.2	afia=0.4	maxw=78	mede=24,104
+mission_list_e/2d_pause_mission02	20	97	90	112	FAILED	FALHOU	larga	maxw=60
+mission_list_e/2d_pause_mission02	2	141	120	160	MISSION LOG	MISSÕES	larga	maxw=95	faixa=146,157	peso=0
+action_player_ammo_e/2d_action_player_ammo_03	15	26	290	48	STRATEGY PREPARATION	PREPARAÇÃO ESTRATÉGICA	larga	maxw=230
+action_player_ammo_e/2d_action_player_ammo_03	368	176	512	196	RELOAD	RECARREGAR	larga	modo=furo	inv=1	alinha=c	maxw=124	sx=1	mede=370,510	faixa=181,191
+action_player_ammo_e/2d_action_player_ammo_03	190	331	298	347	ASSAULT RIFLE	FUZIL DE ASSALTO	larga	modo=furo	alinha=c	maxw=94	peso=0.2	afia=0.4	mede=193,295
+chapter_select_e/2d_chapter_select_e	0	0	96	16	CAKEWALK	MOLEZA	larga	alinha=c	maxw=88
+chapter_select_e/2d_chapter_select_e	96	0	192	16	RUST'EM UP	SUCATEAR	larga	alinha=c	maxw=88
+chapter_select_e/2d_chapter_select_e	288	0	390	16	NO MERCY	SEM PIEDADE	larga	alinha=c	maxw=92
+chapter_select_e/2d_chapter_select_e	0	16	60	31	SCENE	CENA	larga	maxw=54
+chapter_select_e/2d_chapter_select_e	62	16	190	31	CHAPTER NAME	NOME DO CAPÍTULO	larga	maxw=114
+chapter_select_e/2d_chapter_select_e	190	15	330	32	COMPLETE	CONCLUÍDO	larga	maxw=130
+chapter_select_e/2d_chapter_select_e	114	309	222	328	CHAPTER 6	CAPÍTULO 6	larga	maxw=104
+chapter_select_e/2d_chapter_select_e	226	309	334	328	CHAPTER 5	CAPÍTULO 5	larga	maxw=104
+chapter_select_e/2d_chapter_select_e	338	309	446	328	CHAPTER 4	CAPÍTULO 4	larga	maxw=104
+chapter_select_e/2d_chapter_select_e	114	357	222	376	CHAPTER 3	CAPÍTULO 3	larga	maxw=104
+chapter_select_e/2d_chapter_select_e	226	357	334	376	CHAPTER 2	CAPÍTULO 2	larga	maxw=104
+chapter_select_e/2d_chapter_select_e	338	357	446	376	CHAPTER 1	CAPÍTULO 1	larga	maxw=104
+chapter_select_e/2d_chapter_select_e	0	462	150	476	INFORMATION	INFORMAÇÕES	larga	maxw=120	modo=furo	inv=1	pbarra=30	mede=0,160	faixa=466,473
+chapter_select_e/2d_chapter_select_e	0	477	180	492	CLEAR TIME	TEMPO DE CONCLUSÃO	larga	maxw=150	modo=furo	inv=1	pbarra=30	mede=0,180	faixa=480,489	peso=0.2
+chapter_select_e/2d_chapter_select_e	0	780	300	804	HIT AND RUN	ATAQUE E FUGA	larga	cap=15	vert=base	maxw=285
+chapter_select_e/2d_chapter_select_e	0	804	300	828	YEARN FOR REFUGE	EM BUSCA DE REFÚGIO	larga	cap=15	vert=base	maxw=285
+chapter_select_e/2d_chapter_select_e	0	828	300	852	BAD GROUND	TERRENO HOSTIL	larga	cap=15	vert=base	maxw=285
+chapter_select_e/2d_chapter_select_e	0	852	300	876	REFUSE AND RESIST	RECUSAR E RESISTIR	larga	cap=15	vert=base	maxw=285
+chapter_select_e/2d_chapter_select_e	0	876	300	900	INTELLIGENT ARTIFICE	ARTIFÍCIO INTELIGENTE	larga	cap=15	vert=base	maxw=285
+chapter_select_e/2d_chapter_select_e	0	900	300	924	DENYING DESTINY	NEGANDO O DESTINO	larga	cap=15	vert=base	maxw=285
+voice_chat_e/2d_voice_chat	30	3	128	15	VOICE LINK	VOZ	larga	faixa=6,14
+voice_chat_e/2d_voice_chat	30	15	128	28	OFF	DESLIGADA	larga	faixa=17,26	maxw=92
+voice_chat_e/2d_voice_chat	30	35	128	47	VOICE LINK	VOZ	larga	faixa=38,46
+voice_chat_e/2d_voice_chat	30	47	128	60	ON	LIGADA	larga	faixa=49,58	maxw=92
+voice_chat_e/2d_voice_chat	132	96	256	126	NO MIC	SEM MIC	larga	alinha=c	maxw=116
+voice_chat_e/2d_voice_chat	132	64	256	94	NO MIC	SEM MIC	larga	alinha=c	maxw=116	estilode=132,96,256,126	efeito=esticay=0.8;onda=4,3,0.6;rastro=-5:0.5,5:0.4;mborrao=2
+voice_edit_e/2d_voice_edit_e	2	14	200	31	TEST WORDS	PALAVRAS DE TESTE	larga	maxw=150	esp=1.6
+voice_edit_e/2d_voice_edit_e	2	31	200	47	RESULT	RESULTADO	larga	maxw=150
+voice_edit_e/2d_voice_edit_e	2	47	200	63	RECOGNITION SCORE	PONTUAÇÃO DE RECONHECIMENTO	larga	maxw=175	minsx=0.8	peso=0.25	afia=0.4	vert=base
+skill_select_board_02_e/2d_skill_select_e	205	46	420	65	EQUIPPED SKILLS	HABILIDADES EQUIPADAS	larga	maxw=205
+skill_select_board_02_e/2d_skill_select_e	384	191	512	208	SKILL	EFEITO DA	larga	maxw=120
+skill_select_board_02_e/2d_skill_select_e	384	208	512	226	EFFECT	HABILIDADE	larga	maxw=120
+skill_select_board_02_e/2d_skill_select_e	289	860	470	884	EQUIP SKILL	EQUIPAR HABILIDADE	larga	maxw=160
+skill_select_board_02_e/2d_skill_select_e	289	892	470	916	EQUIP SKILL	EQUIPAR HABILIDADE	larga	maxw=160
+skill_select_board_02_e/2d_skill_select_e	289	924	470	948	DELETE SKILL	APAGAR HABILIDADE	larga	maxw=160
+skill_select_board_02_e/2d_skill_select_e	289	956	470	980	DELETE SKILL	APAGAR HABILIDADE	larga	maxw=160
+team_edit_e/2d_team_edit_plus	0	0	150	12	NATIONALITY	NACIONALIDADE	larga	modo=furo	inv=1	pbarra=30	barra=refaz	maxw=135	peso=0.15
+team_edit_e/2d_team_edit_plus	0	13	150	28	NAME	NOME	larga	modo=furo	inv=1	pbarra=30	barra=refaz	maxw=135	peso=0.15
+team_edit_e/2d_team_edit_plus	0	29	150	44	CLASS	CLASSE	larga	modo=furo	inv=1	pbarra=30	barra=refaz	maxw=135	peso=0.15
+team_edit_e/2d_team_edit_plus	0	45	150	60	WEAPONS	ARMAS	larga	modo=furo	inv=1	pbarra=30	barra=refaz	maxw=135	peso=0.15
+team_edit_e/2d_team_edit_plus	0	61	150	76	CHARACTERISTICS	CARACTERÍSTICAS	larga	modo=furo	inv=1	pbarra=30	barra=refaz	maxw=135	peso=0.15
+team_edit_e/2d_team_edit_02_e	412	1	474	16	CHAPTER	CAPÍTULO	larga	alinha=d	maxw=58	mede=412,473
+team_edit_e/2d_team_edit_02_e	412	17	474	32	CHAPTER	CAPÍTULO	larga	alinha=d	maxw=58	mede=412,473
+team_edit_e/2d_team_edit_02_e	412	33	474	48	CHAPTER	CAPÍTULO	larga	alinha=d	maxw=58	mede=412,473
+team_edit_e/2d_team_edit_02_e	412	49	474	64	CHAPTER	CAPÍTULO	larga	alinha=d	maxw=58	mede=412,473
+team_edit_e/2d_team_edit_02_e	412	65	474	80	CHAPTER	CAPÍTULO	larga	alinha=d	maxw=58	mede=412,473
+team_edit_e/2d_team_edit_02_e	412	81	474	96	CHAPTER	CAPÍTULO	larga	alinha=d	maxw=58	mede=412,473
+team_edit_e/2d_team_edit_02_e	8	31	135	49	TEAM	EQUIPE	larga	modo=furo	mede=10,130	maxw=110	faixa=36,43	peso=0.3	afia=0.4
+team_edit_e/2d_team_edit_02_e	396	220	480	240	BACK	VOLTAR	larga	maxw=80
+status_party_member_e/2d_status_party_member_e	212	1	242	124	DETACHED	SEPARADO	larga	giro=90	limpa=inpaint	limpachave=claro=60	estilo=claro=60	alinha=c	maxw=115	chapado=F4F4F4
+inventory_e/2d_profile_e	0	63	95	80	VERY HIGH	MUITO ALTO	larga	maxw=90
+inventory_e/2d_profile_e	0	80	95	96	HIGH	ALTO	larga	maxw=90
+inventory_e/2d_profile_e	0	112	95	128	LOW	BAIXO	larga	maxw=90
+inventory_e/2d_profile_e	268	63	345	79	SKILL	HABILIDADE	larga	maxw=70
+inventory_e/2d_profile_e	93	109	262	123	PRIMARY WEAPON	ARMA PRIMÁRIA	larga	maxw=160
+inventory_e/2d_profile_e	93	125	262	139	SECONDARY WEAPON	ARMA SECUNDÁRIA	larga	maxw=160
+inventory_e/2d_profile_e	93	141	262	155	SIDE ARM	PISTOLA	larga	maxw=160
+inventory_e/2d_profile_e	93	157	262	171	EXPLOSIVES	EXPLOSIVOS	larga	maxw=160
+inventory_e/2d_profile_e	254	270	430	288	TRUST LEVEL	NÍVEL DE CONFIANÇA	larga	maxw=165
+inventory_e/2d_profile_e	26	482	212	508	SKILL SETTINGS	CONFIGURAR HABILIDADES	larga	maxw=182
+inventory_e/2d_profile_e	234	482	440	508	SKILL SETTINGS	CONFIGURAR HABILIDADES	larga	maxw=182
+inventory_e/2d_profile_e	240	127	354	145	MAGAZINE SIZE	TAMANHO DO PENTE	larga	alinha=d	maxw=110	sx=0.62	vao=0.6	mede=240,353	peso=0.15
+inventory_e/2d_profile_e	240	143	354	161	DAMAGE	DANO	larga	alinha=d	maxw=110	sx=0.62	vao=0.6	mede=240,353	peso=0.15
+inventory_e/2d_profile_e	240	159	354	177	RANGE	ALCANCE	larga	alinha=d	maxw=110	sx=0.62	vao=0.6	mede=240,353	peso=0.15
+inventory_e/2d_profile_e	268	175	354	193	ACCURACY	PRECISÃO	larga	alinha=d	maxw=84	sx=0.62	vao=0.6	mede=268,353	peso=0.15
+inventory_e/2d_profile_e	268	191	354	209	FIRE RATE	CADÊNCIA	larga	alinha=d	maxw=84	sx=0.62	vao=0.6	mede=268,353	peso=0.15
+inventory_e/2d_profile_e	240	207	354	225	SHOCK BURST	RAJADA DE CHOQUE	larga	alinha=d	maxw=110	sx=0.62	vao=0.6	mede=240,353	peso=0.15
+inventory_e/2d_profile_e	240	223	354	241	BOSONIC CHARGE	CARGA BOSÔNICA	larga	alinha=d	maxw=110	sx=0.62	vao=0.6	mede=240,353	peso=0.15
+inventory_e/2d_profile_e	240	239	354	257	AMMO	MUNIÇÃO	larga	alinha=d	maxw=110	sx=0.62	vao=0.6	mede=240,353	peso=0.15
+event_C1_0020_Chap1/2d_chapter01	8	12	256	64	CHAPTER 1	CAPÍTULO	cond_negrito	alinha=e	fechaom=3	sx=1	vao=1
+event_C1_0020_Chap1/2d_chapter01	0	0	1	1	1	1	-	limpa=nada	de=140,15,162,60	ex=ult9
+event_C1_0020_Chap1/2d_chapter01	0	0	1	1	glitch	glitch	-	limpa=nada	de=0,4,264,80	deatual=1	ex=257	ey=4	pad=16	efeito=quebrav=3,40,3;quebra=3,4,3
+event_C1_0020_Chap1/2d_chapter01	0	85	256	160	glitch	glitch	-	de=0,4,264,80	deatual=1	ex=0	ey=85	pad=16	efeito=quebrav=7,90,6;quebra=7,8,6;estilha=7,20,6,5;borrao=0.7
+event_C1_0020_Chap1/2d_chapter01	256	85	512	160	glitch	glitch	-	de=0,4,264,80	deatual=1	ex=257	ey=85	pad=16	efeito=quebrav=11,110,7;quebra=11,10,7;estilha=11,25,7,5;borrao=0.9
+event_C1_0020_Chap1/2d_chapter01	0	162	256	240	glitch	glitch	-	de=0,4,264,80	deatual=1	ex=0	ey=166	pad=16	efeito=esticay=1.15;quebrav=13,130,9;quebra=13,10,8;estilha=13,30,8,6;borrao=2
+event_C1_0020_Chap1/2d_chapter01	256	162	512	240	glitch	glitch	-	de=0,4,264,80	deatual=1	ex=257	ey=166	pad=16	efeito=esticay=1.3;quebrav=17,130,10;quebra=17,10,9;borrao=4.5;opac=1.3
+event_C1_0020_Chap1/2d_chapter01	10	252	340	320	HIT AND RUN	ATAQUE E FUGA	cond_negrito	alinha=e	maxw=300	minvao=1	fechaom=3
+event_C1_0020_Chap1/2d_chapter01	0	325	512	410	glitch	glitch	-	de=0,236,340,334	deatual=1	ex=0	ey=318	pad=16	efeito=esticay=1.1;quebrav=3,90,5;quebra=3,8,5
+event_C1_0020_Chap1/2d_chapter01	0	410	512	505	glitch	glitch	-	de=0,236,340,334	deatual=1	ex=0	ey=407	pad=16	efeito=esticay=1.2;quebrav=5,200,9;quebra=5,12,8;estilha=5,40,9,6;borrao=0.8
+event_C1_0020_Chap1/2d_chapter01	0	505	512	605	glitch	glitch	-	de=0,236,340,334	deatual=1	ex=0	ey=504	pad=16	efeito=esticay=1.35;quebrav=9,230,11;quebra=9,14,9;estilha=9,50,10,7;borrao=1.5
+event_C1_0020_Chap1/2d_chapter01	0	605	512	718	glitch	glitch	-	de=0,236,340,334	deatual=1	ex=0	ey=611	pad=16	efeito=esticay=1.5;quebrav=21,250,12;quebra=21,14,10;estilha=21,50,10,7;borrao=2.8
+event_C1_0020_Chap1/2d_chapter01	0	722	512	852	glitch	glitch	-	de=0,236,340,334	deatual=1	ex=0	ey=738	pad=16	efeito=esticay=1.7;quebrav=25,250,13;quebra=25,14,10;mborrao=8;borrao=8;opac=1.6
+event_C1_0020_Chap1/2d_chapter01	10	872	340	932	HIT AND RUN	ATAQUE E FUGA	cond_negrito	alinha=e	maxw=300	minvao=1	fechaom=3
+event_C2_0280_REFUGE/2d_chapter02	20	24	256	72	CHAPTER 2	CAPÍTULO	cond_negrito	alinha=e	fechaom=3	sx=1	vao=1
+event_C2_0280_REFUGE/2d_chapter02	0	0	1	1	2	2	-	limpa=nada	de=156,28,180,70	ex=ult8
+event_C2_0280_REFUGE/2d_chapter02	256	24	512	72	glitch	glitch	-	de=0,20,262,78	deatual=1	ex=237	ey=20	pad=16	efeito=zigue=2,9;borrao=0.6
+event_C2_0280_REFUGE/2d_chapter02	0	80	256	145	glitch	glitch	-	de=0,20,262,78	deatual=1	ex=-1	ey=83	pad=16	efeito=mborrao=4;borrao=2.2
+event_C2_0280_REFUGE/2d_chapter02	256	80	512	145	glitch	glitch	-	de=0,20,262,78	deatual=1	ex=235	ey=84	pad=16	efeito=zigue=5,9;quebra=5,3,4;borrao=0.8
+event_C2_0280_REFUGE/2d_chapter02	20	148	470	214	YEARN FOR REFUGE	EM BUSCA DE REFÚGIO	cond_negrito	alinha=e	maxw=440	minvao=1	fechaom=3
+event_C2_0280_REFUGE/2d_chapter02	0	222	512	300	glitch	glitch	-	de=0,140,480,222	deatual=1	ex=0	ey=220	pad=16	efeito=borrao=3;mborrao=3
+event_C2_0280_REFUGE/2d_chapter02	0	300	512	375	glitch	glitch	-	de=0,140,480,222	deatual=1	ex=0	ey=300	pad=16	efeito=zigue=4,11;quebra=7,4,5;borrao=0.6
+event_C2_0280_REFUGE/2d_chapter02	0	375	512	450	glitch	glitch	-	de=0,140,480,222	deatual=1	ex=0	ey=364	pad=16	efeito=zigue=8,10;mborrao=3;borrao=1.2
+event_C3_0670_GROUND/2d_chapter03	205	418	400	451	CHAPTER 3	CAPÍTULO	cond_negrito	alinha=e	fechaom=3	sx=1	vao=1	peso=-0.15	efeito=padrao=2:1.3/0.89/0.89/1.3/0.6
+event_C3_0670_GROUND/2d_chapter03	0	0	1	1	3	3	-	limpa=nada	de=340,418,364,452	ex=ult6
+event_C3_0670_GROUND/2d_chapter03	205	451	512	506	BAD GROUND	TERRENO HOSTIL	cond_negrito	alinha=e	maxw=300	minvao=1	fechaom=3	peso=-0.3	efeito=padrao=0:1.3/0.89/0.89/1.3/0.6
+event_C5_1270_IROBOT/2d_chapter05	0	492	286	540	I	A	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	540	286	588	IN	AR	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	588	286	636	INT	ART	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	636	286	684	INTE	ARTI	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	684	286	732	INTEL	ARTIF	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	732	286	780	INTELL	ARTIFÍ	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	780	286	828	INTELLI	ARTIFÍC	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	828	286	876	INTELLIG	ARTIFÍCI	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	876	286	924	INTELLIGE	ARTIFÍCIO	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	924	286	972	INTELLIGEN	ARTIFÍCIO	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	0	972	286	1020	INTELLIGENT	ARTIFÍCIO	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	636	512	684	A	I	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	684	512	732	AR	IN	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	732	512	780	ART	INTE	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	780	512	828	ARTI	INTEL	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	828	512	876	ARTIF	INTELIG	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	876	512	924	ARTIFI	INTELIGE	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	924	512	972	ARTIFIC	INTELIGENT	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	288	972	512	1020	ARTIFICE	INTELIGENTE	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=35	vert=base	fechaom=2	maxw=219	efeito=padrao=0:1.12/0.88
+event_C5_1270_IROBOT/2d_chapter05	360	61	512	93	C	C	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=19	vert=base	fechaom=3	efeito=padrao=4:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	360	93	512	125	CH	CA	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=19	vert=base	fechaom=3	efeito=padrao=1:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	360	125	512	157	CHA	CAP	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=19	vert=base	fechaom=3	efeito=padrao=3:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	360	157	512	189	CHAP	CAPÍ	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=19	vert=base	fechaom=3	efeito=padrao=0:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	360	189	512	221	CHAPT	CAPÍT	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=19	vert=base	fechaom=3	efeito=padrao=2:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	360	221	512	253	CHAPTE	CAPÍTU	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=19	vert=base	fechaom=3	efeito=padrao=4:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	360	253	512	285	CHAPTER	CAPÍTUL	cond_negrito	alinha=e	sx=1	vao=1	peso=0	cap=19	vert=base	fechaom=3	efeito=padrao=1:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	150	253	330	289	CHAPTER 5	CAPÍTULO	cond_negrito	alinha=e	sx=1	vao=1	peso=0	fechaom=3	efeito=padrao=4:1.36/0.55/1.36/0.85/0.85
+event_C5_1270_IROBOT/2d_chapter05	0	0	1	1	5	5	-	limpa=nada	de=301,253,323,289	ex=ult10
+event_C6_1670_DESTINY/2d_chapter06	168	66	340	110	CHAPTER 6	CAPÍTULO 6	cond_negrito	alinha=e	fechaom=2	sx=1	vao=1	maxw=170
+event_C6_1670_DESTINY/2d_chapter06	160	18	340	58	glitch	glitch	-	de=160,60,340,115	deatual=1	ex=160	ey=7	pad=16	efeito=esticay=0.62
+event_C6_1670_DESTINY/2d_chapter06	165	128	215	196	D	N	cond_negrito	alinha=c	fechaom=2	sx=1	peso=0
+event_C6_1670_DESTINY/2d_chapter06	40	575	240	640	ENYING	EGANDO O	cond_negrito	alinha=e	fechaom=3	maxw=161	minvao=1
+event_C6_1670_DESTINY/2d_chapter06	244	575	440	640	ESTINY	ESTINO	cond_negrito	alinha=e	fechaom=3	maxw=160	minvao=1
+event_C6_1670_DESTINY/2d_chapter06	30	515	440	566	glitch	glitch	-	de=30,570,440,642	deatual=1	ex=30	ey=502	pad=16	efeito=esticay=0.63
+event_C6_1670_DESTINY/2d_chapter06	0	298	512	420	DENYING DESTINY	NEGANDO O DESTINO	cond_negrito	alinha=e	limpa=faixa	faixax=60,420	envy=400,418	faixa=341,392	maxw=400	minvao=1	fechaom=3	peso=0	efeito=padrao=4:1.6/0.72/0.72/1.6/0.05	brilhomax=2	faixaf=0.4
+event_C6_1670_DESTINY/2d_chapter06	45	314	250	342	CHAPTER 6	CAPÍTULO 6	cond_negrito	alinha=e	limpa=nada	deorig=1	faixa=321,340	fechaom=3	sx=1	vao=1	peso=0	efeito=padrao=0:1.6/0.72/0.72/1.6/0.05	brilhomax=2
+event_C6_1670_DESTINY/2d_chapter06	10	762	440	796	CHAPTER 6	CAPÍTULO 6	cond_negrito	alinha=e	fechaom=2	sx=1	vao=1	brilhomax=4
+event_C6_1670_DESTINY/2d_chapter06	10	790	440	846	DENYING DESTINY	NEGANDO O DESTINO	cond_negrito	alinha=e	maxw=400	minvao=1	fechaom=2	faixa=796,840	cortay=795	brilhomax=4
+event_C6_1670_DESTINY/2d_chapter06	0	640	512	750	glitch	glitch	-	de=0,750,440,850	deatual=1	ex=-1	ey=641	pad=16	efeito=borrao=3
+chapter04/2d_chapter04	285	2	470	39	CHAPTER 4	CAPÍTULO	cond_negrito	alinha=e	fechaom=3	sx=1	vao=1	peso=0.25	brilhomax=4	efeito=padrao=0:1.09/0.82/1.09/1/1
+chapter04/2d_chapter04	0	0	1	1	4	4	-	limpa=nada	de=418,6,444,40	ex=ult7
+chapter04/2d_chapter04	285	39	780	94	REFUSE AND RESIST	RECUSAR E RESISTIR	cond_negrito	alinha=e	fechaom=3	maxw=460	minvao=1	peso=0.3	brilhomax=4	cortay=39	efeito=padrao=2:1.09/0.82/1.09/1/1
+chapter04/2d_chapter04	490	106	1024	218	glitch	glitch	-	de=285,0,785,96	deatual=1	ex=492	ey=110	pad=20	efeito=borrao=2;opac=8;borrao=2.5
+shop_e/2d_shop_e	362	58	570	94	SHOPPING	COMPRAS	cond_negrito	alinha=e	limpa=inpaint	limpachave=expr=(np.abs(r-225)<70)*(np.abs(g-225)<70)*(np.abs(b-206)<70)*(r>150)*(np.arange(r.shape[1])[None,:]>=7)*(np.arange(r.shape[1])[None,:]<141)	peso=0.2	mede=366,502	dil=2	estilo=cor=E1E1CE/60	chapado=E1E1CE	sx=1	vao=1
+shop_e/2d_shop_e	362	232	570	268	UPGRADE	MELHORIAS	cond_negrito	alinha=e	limpa=inpaint	limpachave=expr=(np.abs(r-225)<70)*(np.abs(g-225)<70)*(np.abs(b-206)<70)*(r>150)*(np.arange(r.shape[1])[None,:]>=7)*(np.arange(r.shape[1])[None,:]<133)	peso=0.2	mede=366,494	dil=2	estilo=cor=E1E1CE/60	chapado=E1E1CE	sx=1	vao=1
+shop_e/2d_shop_e	0	386	70	401	DETAILS	DETALHES	cond_negrito	alinha=e	maxw=68	faixa=388,398	peso=0.2	sx=1.3	vao=1.2
+shop_e/2d_shop_e	346	450	432	474	PRICE	PREÇO	larga	modo=furo	inv=1	pbarra=30	faixa=460,469	mede=353,400	alinha=e	ymax=20
+shop_e/2d_shop_e	690	398	800	418	BACK	VOLTAR	larga	alinha=c	maxw=100
+shop_e/2d_shop_e	816	351	925	372	BUY	COMPRAR	larga	modo=furo	barra=estica	peso=0.1	faixa=358,370	maxw=78	cap=11	alinha=e	mede=821,879	folga=4
+shop_e/2d_shop_e	120	418	186	446	NEW	NOVO	sans_new	alinha=c	limpa=inpaint	limpachave=expr=np.clip((200-g)/100,0,1)*(a>128)	dil=1	estilo=expr=np.clip((180-g)/120,0,1)*(a>128)	chapado=211C18	maxw=56	cap=16	vao=1
+shop_e/2d_shop_e	205	380	281	476	SOLD OUT	ESGOTADO	larga	girolivre=48	limpa=inpaint	limpachave=expr=np.clip((g-110)/80,0,1)*(a>200)	dil=1	limpaperiodo=6	estilo=expr=np.clip((g-120)/80,0,1)*(a>100)	chapado=FFFFFF	cap=7	alinha=c	peso=0.35	dy=5	dx=1	sx=1	vao=1	maxw=90
+data_arms_e/2d_data_arms03_e	200	94	256	114	NEW	NOVO	larga	alinha=d	maxw=44	peso=0.3
+data_arms_e/2d_data_arms03_e	120	114	230	127	NO DATA	SEM DADOS	larga	alinha=c	maxw=62	minsx=0.6
+data_arms_e/2d_data_arms03_e	60	128	240	146	WEAPON DATA	DADOS DE ARMAS	larga	alinha=c	maxw=126	minsx=0.6
+data_enemy_e/2d_data_enemy	340	409	460	421	NO DATA	SEM DADOS	larga	alinha=c	maxw=62	minsx=0.6
+data_enemy_e/2d_data_enemy	30	492	110	512	NEW	NOVO	larga	alinha=c	maxw=44	peso=0.3
+data_irta_e/2d_data_word_j	410	101	480	121	NEW	NOVO	larga	alinha=d	maxw=44	peso=0.3
+data_irta_e/2d_data_word_j	300	134	470	152	IRTA REPORTS	RELATÓRIOS DA IRTA	larga	alinha=d	maxw=128	minsx=0.55
+common_arms_e/2d_common_arms_e	193	0	299	9	FRAG	FRAGMENTAÇÃO	larga	modo=furo	alinha=c	mede=196,296	maxw=98	minsx=0.55	faixa=1,8	cap=6	vert=base	vao=1	sx=1	peso=0.35
+common_arms_e/2d_common_arms_e	193	30	299	39	SMOKE	FUMAÇA	larga	modo=furo	alinha=c	mede=196,296	maxw=98	minsx=0.55	faixa=31,38	cap=6	vert=base	vao=1	sx=1	peso=0.35
+common_arms_e/2d_common_arms_e	193	40	299	49	STUN	ATORDOAMENTO	larga	modo=furo	alinha=c	mede=196,296	maxw=98	minsx=0.55	faixa=41,48	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	193	50	299	59	EMP GRENADE	GRANADA PEM	larga	modo=furo	alinha=c	mede=196,296	maxw=98	minsx=0.55	faixa=51,58	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	301	0	405	9	GRENADE	GRANADA	larga	modo=furo	alinha=c	mede=304,402	maxw=96	minsx=0.55	faixa=1,8	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	301	10	405	19	SMG	SUBMETRALHADORA	larga	modo=furo	alinha=c	mede=304,402	maxw=96	minsx=0.55	faixa=11,18	vao=1	peso=0.35
+common_arms_e/2d_common_arms_e	301	20	405	29	LMG	METRALHADORA LEVE	larga	modo=furo	alinha=c	mede=304,402	maxw=96	minsx=0.55	faixa=21,28	vao=1	peso=0.35
+common_arms_e/2d_common_arms_e	301	30	405	39	ASSAULT RIFLE	FUZIL DE ASSALTO	larga	modo=furo	alinha=c	mede=304,402	maxw=96	minsx=0.55	faixa=31,38	vao=1	peso=0.35
+common_arms_e/2d_common_arms_e	301	40	405	49	SIDE ARM	PISTOLA	larga	modo=furo	alinha=c	mede=304,402	maxw=96	minsx=0.55	faixa=41,48	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	301	50	405	59	LAUNCHER	LANÇADOR	larga	modo=furo	alinha=c	mede=304,402	maxw=96	minsx=0.55	faixa=51,58	cap=6	vert=base	vao=1	sx=1	peso=0.35
+common_arms_e/2d_common_arms_e	409	0	512	9	GUN TURRET	TORRETA	larga	modo=furo	alinha=c	mede=412,509	maxw=95	minsx=0.55	faixa=1,8	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	409	10	512	19	SNIPER RIFLE	FUZIL DE PRECISÃO	larga	modo=furo	alinha=c	mede=412,509	maxw=95	minsx=0.55	faixa=11,18	cap=6	vert=base	vao=1	peso=0.35
+common_arms_e/2d_common_arms_e	409	20	512	29	TACTICAL DECOY	ISCA TÁTICA	larga	modo=furo	alinha=c	mede=412,509	maxw=95	minsx=0.55	faixa=21,28	cap=6	vert=base	vao=1	sx=1	peso=0.35
+common_arms_e/2d_common_arms_e	409	30	512	39	MINE	MINA	larga	modo=furo	alinha=c	mede=412,509	maxw=95	minsx=0.55	faixa=31,38	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	409	40	512	49	SHIELD	ESCUDO	larga	modo=furo	alinha=c	mede=412,509	maxw=95	minsx=0.55	faixa=41,48	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	409	60	512	69	SHOTGUN	ESPINGARDA	larga	modo=furo	alinha=c	mede=412,509	maxw=95	minsx=0.55	faixa=61,68	vao=1	peso=0.35	sx=1
+common_arms_e/2d_common_arms_e	409	70	512	79	FIRST AID KIT	PRIMEIROS SOCORROS	larga	modo=furo	alinha=c	mede=412,509	maxw=95	minsx=0.55	faixa=71,78	vao=1	peso=0.35
+credit_number_roll_e/2d_credit_number	394	21	452	32	FUNDS	SALDO	larga	alinha=c	maxw=54
+credit_action_e/2d_credit_action_e	0	0	190	16	AWESOME!!	INCRÍVEL!!	larga	alinha=e	maxw=184	minsx=0.7	vao=1	cap=9	vert=base
+credit_action_e/2d_credit_action_e	0	16	190	32	GREAT!	ÓTIMO!	larga	alinha=e	maxw=184	minsx=0.7	vao=1	cap=9	vert=base
+credit_action_e/2d_credit_action_e	0	32	190	48	GOOD!	BOM!	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	64	190	80	HEAD SHOT	TIRO NA CABEÇA	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	80	190	96	TRAP	ARMADILHA	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	96	190	112	DOUBLE KILL	ABATE DUPLO	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	112	190	128	TRIPLE KILL	ABATE TRIPLO	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	128	190	144	MULTI KILL	MULTIABATE	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	144	190	160	CO-OP KILL	ABATE CONJUNTO	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	160	190	176	ONE SHOT	TIRO ÚNICO	larga	alinha=e	maxw=184	minsx=0.7	vao=1	cap=9	vert=base
+credit_action_e/2d_credit_action_e	0	176	190	192	NAKED	DESPIDO	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	192	190	208	SHOCK BURST	RAJADA DE CHOQUE	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	208	190	224	RESCUE	RESGATE	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+credit_action_e/2d_credit_action_e	0	224	190	240	AIR SHOT	TIRO AÉREO	larga	alinha=e	maxw=184	minsx=0.7	vao=1	cap=9	vert=base
+credit_action_e/2d_credit_action_e	0	240	190	256	SMASH!	PANCADA!	larga	alinha=e	maxw=184	minsx=0.7	vao=1
+net_loading_e/2d_net_loading_e	7	50	85	64	RULES 1	REGRAS 1	larga	alinha=e
+net_loading_e/2d_net_loading_e	7	65	85	79	RULES 2	REGRAS 2	larga	alinha=e
+net_loading_e/2d_net_loading_e	7	80	85	94	MAP	MAPA	larga	alinha=e
+button_360_e/2d_button_hold_e	13	8	115	25	PRESS AND HOLD	APERTE E SEGURE	cond_negrito	alinha=c	maxw=98	mede=14,113	limpa=inpaint	limpachave=claro=165	dil=1	estilo=claro=170	peso=-0.4
+tutorial_pic01_e/tutorial_pic01	196	50	316	78	NO MIC	SEM MIC	larga	alinha=c	maxw=110	faixa=57,71	estilo=expr=(r-140)/60*(g<110)	limpa=inpaint	limpachave=expr=(r-70)/40	dil=2
+tutorial_pic02_e/tutorial_pic02_e	234	30	340	41	VOICE LINK	VOZ	larga	alinha=e	faixa=32,40	estilo=claro=90	limpa=inpaint	limpachave=claro=60	dil=1	peso=0.1
+tutorial_pic02_e/tutorial_pic02_e	234	41	340	53	OFF	DESLIGADA	larga	alinha=e	maxw=100	faixa=41,51	estilo=claro=90	limpa=inpaint	limpachave=claro=60	dil=1
+tutorial_pic02_e/tutorial_pic02_e	234	75	340	86	VOICE LINK	VOZ	larga	alinha=e	faixa=77,85	estilo=claro=90	limpa=inpaint	limpachave=claro=60	dil=1	peso=0.1
+tutorial_pic02_e/tutorial_pic02_e	234	86	340	98	ON	LIGADA	larga	alinha=e	maxw=100	faixa=86,96	estilo=claro=90	limpa=inpaint	limpachave=claro=60	dil=1
+tutorial_pic04_e/tutorial_pic04	149	81	253	91	ASSAULT RIFLE	FUZIL DE ASSALTO	larga	alinha=c	maxw=100	faixa=82,89	vao=1	estilo=expr=(105-np.minimum(np.minimum(r,g),b))/35	limpa=inpaint	limpachave=expr=(120-np.minimum(np.minimum(r,g),b))/30	dil=1	brilhomax=0	peso=0.35
+tutorial_pic06_e/tutorial_pic06	149	81	253	91	ASSAULT RIFLE	FUZIL DE ASSALTO	larga	alinha=c	maxw=100	faixa=82,89	vao=1	estilo=expr=(105-np.minimum(np.minimum(r,g),b))/35	limpa=inpaint	limpachave=expr=(120-np.minimum(np.minimum(r,g),b))/30	dil=1	brilhomax=0	peso=0.35
+tutorial_pic05_e/tutorial_pic05_e	88	14	250	37	BOSONIC CELLS	CÉLULAS BOSÔNICAS	larga	alinha=c	maxw=158	faixa=23,34	estilo=claro=190	limpa=inpaint	limpachave=claro=140	dil=2	brilhomax=1	peso=0.15
+tutorial_pic05_e/tutorial_pic05_e	258	14	430	37	BOSONIC CHARGER	CARREGADOR BOSÔNICO	larga	alinha=c	maxw=162	faixa=23,34	estilo=claro=190	limpa=inpaint	limpachave=claro=140	dil=2	brilhomax=1	peso=0.15	vao=1	maxw=168	esp=1.6
+title_test_e/2d_title_menu02_e	22	256	135	315	CAMPAIGN	CAMPANHA	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=c	maxw=120	cap=11	sx=1.15	vao=0.7	protege=108,248,152,278
+title_test_e/2d_title_menu02_e	311	255	408	307	OPTIONS	OPÇÕES	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=c	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	6	313	67	350	NEW	NOVO	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	0	329	70	371	GAME	JOGO	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	103	313	170	354	LOAD	CARREGAR	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	maxw=95	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	95	329	166	371	GAME	JOGO	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	200	314	300	368	CHAPTER	ESCOLHER	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	maxw=105	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	191	329	277	375	SELECT	CAPÍTULO	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	maxw=105	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	408	316	514	371	CONTINUE	CONTINUAR	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=c	maxw=112	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	4	386	106	440	CONTROLS	CONTROLES	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=c	maxw=100	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	102	386	190	434	SCREEN	TELA	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=c	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	200	378	271	420	GAME	AJUSTES	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	191	393	295	448	SETTINGS	DO JOGO	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu02_e	335	392	434	462	VOICE	AJUSTES DE	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	faixan=0	maxw=110	cap=11	sx=1.15	vao=0.7	limpatodas=1	padsub=0	margiro=80
+title_test_e/2d_title_menu02_e	335	392	434	462	RECOGNITION	RECONHECIMENTO	larga	girolivre=22	limpagiro=nada	subbox=auto	brilhomax=3	alinha=e	faixan=1	maxw=110	cap=11	sx=1.15	vao=0.7	padsub=0
+title_test_e/2d_title_menu02_e	335	392	434	462	SETTINGS	DE VOZ	larga	girolivre=22	limpagiro=nada	subbox=auto	brilhomax=3	alinha=e	faixan=2	cap=11	sx=1.15	vao=0.7	padsub=0
+title_test_e/2d_title_menu02_e	308	317	364	347	CAMPAIGN	CAMPANHA	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	maxw=60
+title_test_e/2d_title_menu02_e	308	342	363	372	NETWORK	REDE	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e
+title_test_e/2d_title_menu02_e	308	366	352	391	OPTION	OPÇÕES	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e
+title_test_e/2d_title_menu04_e	871	1	961	53	CAKEWALK	MOLEZA	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	auto=0	sx=0.88	vao=1	peso=0.05	cap=11
+title_test_e/2d_title_menu04_e	871	64	962	115	RUST'EM UP	SUCATA NELES	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	maxw=120	auto=0	sx=0.88	vao=1	peso=0.05	cap=11
+title_test_e/2d_title_menu04_e	871	193	963	244	NO MERCY	SEM PIEDADE	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	maxw=120	auto=0	sx=0.88	vao=1	peso=0.05	cap=11
+title_test_e/2d_title_menu05_e	0	14	67	55	MOVIE	VÍDEO	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	cap=11	sx=1.15	vao=0.7
+title_test_e/2d_title_menu05_e	731	137	789	173	EXIT	SAIR	larga	girolivre=22	limpagiro=ret	subbox=auto	brilhomax=3	alinha=e	cap=11	sx=1.15	vao=0.7
+
+event_C1_0010_2080_e/2d_rt_c1_0010_e	90	84	422	121	A.D. 2080	2080 D.C.	larga	alinha=c
+event_C1_0010_2080_e/2d_rt_c1_0010_e	90	211	422	250	A.D. 2080	2080 D.C.	larga	alinha=c
+event_C1_0010_2080_e/2d_rt_c1_0010_e	90	147	422	186	A.D. 2080	2080 D.C.	-	de=90,211,422,250	deatual=1	ex=90	ey=147	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0010_TOKYO_e/2d_rt_c1_0010_tokyo	4	13	252	35	TOKYO,JAPAN	TÓQUIO, JAPÃO	larga	alinha=c
+event_C1_0010_TOKYO_e/2d_rt_c1_0010_tokyo	4	77	252	99	TOKYO,JAPAN	TÓQUIO, JAPÃO	larga	alinha=c
+event_C1_0010_TOKYO_e/2d_rt_c1_0010_tokyo	4	46	252	67	TOKYO,JAPAN	TÓQUIO, JAPÃO	-	de=4,77,252,99	deatual=1	ex=4	ey=46	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_e	20	15	236	33	DETROIT. USA	DETROIT, EUA	larga	alinha=c
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_e	20	79	236	97	DETROIT. USA	DETROIT, EUA	larga	alinha=c
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_e	20	47	236	65	DETROIT. USA	DETROIT, EUA	-	de=20,79,236,97	deatual=1	ex=20	ey=47	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_e	10	110	246	130	10 DAYS AGO	10 DIAS ANTES	larga	alinha=c
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_e	10	174	246	194	10 DAYS AGO	10 DIAS ANTES	larga	alinha=c
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_e	10	142	246	162	10 DAYS AGO	10 DIAS ANTES	-	de=10,174,246,194	deatual=1	ex=10	ey=142	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_2_e	40	16	472	35	Robotics Development Company	Companhia de Desenvolvimento Robótico	larga_min	alinha=c	faixa=19,29	maxw=420	vao=1	sx=1
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_2_e	40	79	472	99	Robotics Development Company	Companhia de Desenvolvimento Robótico	larga_min	alinha=c	faixa=82,92	maxw=420	vao=1	sx=1
+event_C1_0160_DETROIT_e/2d_rt_c1_0160_2_e	40	47	472	67	Robotics Development Company	Companhia de Desenvolvimento Robótico	-	de=40,79,472,99	deatual=1	ex=40	ey=47	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0170_WASHINGTON_e/2d_rt_c1_0170_e	60	15	452	34	NEW WASHINGTON, USA	NOVA WASHINGTON, EUA	larga	alinha=c
+event_C1_0170_WASHINGTON_e/2d_rt_c1_0170_e	60	78	452	98	NEW WASHINGTON, USA	NOVA WASHINGTON, EUA	larga	alinha=c
+event_C1_0170_WASHINGTON_e/2d_rt_c1_0170_e	60	46	452	65	NEW WASHINGTON, USA	NOVA WASHINGTON, EUA	-	de=60,78,452,98	deatual=1	ex=60	ey=46	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0170_WASHINGTON_e/2d_rt_c1_0170_e	100	110	412	130	9 DAYS AGO	9 DIAS ANTES	larga	alinha=c
+event_C1_0170_WASHINGTON_e/2d_rt_c1_0170_e	100	174	412	194	9 DAYS AGO	9 DIAS ANTES	larga	alinha=c
+event_C1_0170_WASHINGTON_e/2d_rt_c1_0170_e	100	142	412	162	9 DAYS AGO	9 DIAS ANTES	-	de=100,174,412,194	deatual=1	ex=100	ey=142	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0250_NATIONAL_e/2d_rt_c1_0250_e	200	15	824	33	NATIONAL SECURITY COMMAND CENTER	CENTRO NACIONAL DE COMANDO DE SEGURANÇA	larga	alinha=c	maxw=600
+event_C1_0250_NATIONAL_e/2d_rt_c1_0250_e	200	78	824	97	NATIONAL SECURITY COMMAND CENTER	CENTRO NACIONAL DE COMANDO DE SEGURANÇA	larga	alinha=c	maxw=600
+event_C1_0250_NATIONAL_e/2d_rt_c1_0250_e	200	46	824	64	NATIONAL SECURITY COMMAND CENTER	CENTRO NACIONAL DE COMANDO DE SEGURANÇA	-	de=200,78,824,97	deatual=1	ex=200	ey=46	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+event_C1_0250_NATIONAL_e/2d_rt_c1_0250_e	200	110	824	130	NATIONAL ORDER RESTORATION HQ	QG DA RESTAURAÇÃO DA ORDEM NACIONAL	larga	alinha=c	maxw=600
+event_C1_0250_NATIONAL_e/2d_rt_c1_0250_e	200	174	824	194	NATIONAL ORDER RESTORATION HQ	QG DA RESTAURAÇÃO DA ORDEM NACIONAL	larga	alinha=c	maxw=600
+event_C1_0250_NATIONAL_e/2d_rt_c1_0250_e	200	142	824	162	NATIONAL ORDER RESTORATION HQ	QG DA RESTAURAÇÃO DA ORDEM NACIONAL	-	de=200,174,824,194	deatual=1	ex=200	ey=142	efeito=cis=0.25;quebra=3,4,3;rastro=-5:0.35,5:0.35
+jimaku_name_e/2d_jimaku_name_e	0	176	80	193	UKE	RECEPÇÃO	larga	alinha=c	maxw=76	faixa=180,189	auto=0	sx=1	vao=1	peso=0.35
+jimaku_name_e/2d_jimaku_name_e	0	209	80	224	HQ	QG	larga	alinha=c	maxw=76	faixa=212,221	peso=0.35
+jimaku_name_e/2d_jimaku_name_e	0	257	80	272	MAN	HOMEM	larga	alinha=c	maxw=76	faixa=260,269	peso=0.35
+jimaku_name_e/2d_jimaku_name_e	0	273	80	288	WOMAN	MULHER	larga	alinha=c	maxw=76	faixa=276,285	peso=0.35
+jimaku_name_e/2d_jimaku_name_e	80	289	160	304	RESISTANCE	RESISTÊNCIA	larga	alinha=c	maxw=76	faixa=292,301	peso=0.35
+jimaku_name_e/2d_jimaku_name_e	160	289	240	304	SERV BOT	ROBÔ SERV.	larga	alinha=c	maxw=76	faixa=292,301	peso=0.35
+jimaku_name_e/2d_jimaku_name_e	0	305	80	320	HOMELESS	SEM-TETO	larga	alinha=c	maxw=76	faixa=308,317	peso=0.35
+jimaku_name_e/2d_jimaku_name_e	80	305	160	320	SECURIBOT	ROBÔ SEG.	larga	alinha=c	maxw=76	faixa=308,317	peso=0.35
+time_limit_e/2d_time_limit	370	31	460	48	TIME LIMIT	TEMPO LIMITE	cond_negrito	alinha=c	maxw=86	faixa=34,45	brilhomax=2	auto=0	sx=1	vao=1
+time_limit_e/2d_time_limit	368	2	452	31	TIME LIMIT	TEMPO LIMITE	-	de=370,31,460,48	deatual=1	ex=370	ey=8	efeito=esticay=1.4;quebra=3,5,4;rastro=-3:0.4,6:0.4
+title_test_e/2d_title_menu04_e	626	322	720	351	PRESS	APERTE	larga	alinha=c	maxw=77	cap=13	vert=base	brilhomax=2	peso=0.15	sx=1.12	vao=1	clipx=634,715
+title_test_e/2d_title_menu04_e	809	322	928	351	BUTTON	PARA JOGAR	larga	alinha=c	maxw=99	cap=13	vert=base	brilhomax=2	peso=0.15	vao=0.75	esp=1.1	clipx=812,916
+title_test_e/2d_title_menu04_e	623	370	717	399	PRESS START BUTTON	glitch	-	de=626,322,720,351	deatual=1	ex=623	ey=370	efeito=opac=1
+title_test_e/2d_title_menu04_e	806	370	925	399	PRESS START BUTTON	glitch	-	de=809,322,928,351	deatual=1	ex=806	ey=370	efeito=opac=1
+title_test_e/2d_title_menu04_e	621	418	715	447	PRESS START BUTTON	glitch	-	de=626,322,720,351	deatual=1	ex=621	ey=418	efeito=opac=1
+title_test_e/2d_title_menu04_e	803	418	922	447	PRESS START BUTTON	glitch	-	de=809,322,928,351	deatual=1	ex=803	ey=418	efeito=opac=1
+title_test_e/2d_title_menu02_e	0	959	60	977	BACK	VOLTAR	larga	alinha=e	maxw=44	clipx=2,48	peso=0.3

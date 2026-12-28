@@ -1,0 +1,150 @@
+2112|Você ficou quieto de repente.{t62}
+2303|Não que eu me importe muito.{t87}
+8147|Pelo jeito as aparências enganam.\nQual é o problema, soldado? Está com medo?{t140}Aaah, quer ir para casa, é isso?{t90}
+8228|Minha nossa. E chamam você de Survivor?{t111}
+8319|Mostre serviço. Ou melhor ainda,\ncale a boca e faça o seu trabalho, Survivor.{t180}
+8402|Desculpas aceitas. Apenas tente não choramingar tanto\nno futuro. Não fica bem.{t186}
+9027|Não sou a sua mamãe, Dan, então pare de chorar.\nO quê, acha que me mandaram para segurar a sua mão?{t168}
+9113|Não estou com humor para as suas piadas, Dan. Pare com isso.{t97}
+9210|A mamãe não está aqui para salvar você.{t72}
+9292|Olha, só estou dizendo que não estou aqui para ser\na sua babá. Por que não tenta o Grande Bo?{t161}
+9379|Ou o quê, vai contar para o papai?\nMeu Deus, você é tão chorão.{t128}
+9470|Ah, agora acha que, se começar a se comportar,\na mamãe vai aparecer e resolver tudo?{t180}
+9793|O quê? Isso foi para mim?{t79}
+9872|Bom, espero mesmo que você não esperasse\nque EU fosse mimar você, Dan. Ande com as próprias pernas.{t172}
+9958|Então pegue mais leve. Se quer alguém para segurar a sua mão,\nprocure outra pessoa.{t155}
+10030|Pare de agir feito criança. Não sou a sua coleguinha.{t120}
+10121|Pronto. Paz e silêncio, finalmente.{t96}
+10215|Vamos. Em frente.{t70}
+16378|O-O quê? Qual é, Dan, espero que perceba\no quanto isso é inapropriado nessas circunstâncias.{t206}
+16474|Bom, você tem um jeito bem estranho de demonstrar.\nArgh, inacreditável...{t131}
+16676|Pare com isso, sargento. E tome um banho frio.{t113}
+16772|Estou ficando cheia de você.{t67}
+16879|Não era uma pergunta capciosa, sabia?{t76}
+16974|Não aguento mais isso. Estou indo.{t98}
+17077|Olha, apenas pare de falar. Temos trabalho a fazer.{t107}
+17243|Esta não é a hora nem o lugar, Dan.\nVocê sabe disso, não é?{t139}
+17323|Certo, então guarde para depois. Temos trabalho a fazer.{t95}
+17414|Odeio quando vocês, homens, agem assim.\nOlha, somos dois profissionais. Aja como um.{t169}
+17514|Esfrie a cabeça, soldado. Você é melhor que isso.{t109}
+17602|Somos dois profissionais. Vamos agir como tal.{t86}
+17706|Não se deixe levar. Eu sei como você se sente.{t99}
+17807|Só que, por enquanto,\nprecisamos nos concentrar na missão. Certo?{t128}
+18102|Dan, sério, você algum dia PARA de pensar\nno conteúdo minguado da sua braguilha?{t166}
+18191|Bom, pelo menos é uma resposta vagamente responsável.\nMuito bem.{t135}
+18271|Bom, tente pensar em outra coisa.{t88}
+18346|E eu agradeceria\nse essa "outra coisa" não fosse "eu", entendido?{t143}
+18429|Dan, só porque você tem uma arma grande não quer dizer...{t106}
+18522|Meu Deus, esta missão não vai acabar nunca.{t117}
+18616|Pronto. Bem quietinho.{t83}
+1757|Você planejou tudo isso desde o começo?{t85}
+1838|Sim, claro que planejou. Bom, seja como for.{t134}
+1928|Estou contando com você para continuar com o bom trabalho.{t83}
+2018|Bom, acho que sorte\ne habilidade são dois lados da mesma moeda.{t133}
+2210|Opa, por que isso, Dan?\nO que deu em você?{t106}
+2304|O quê, nenhuma resposta? Qual é o seu problema?{t106}
+2455|O que você disse? O que isso quer dizer?{t97}
+2616|Bom trabalho, Dan, raciocínio rápido lá atrás.\nConsegue continuar assim?{t124}
+2702|Sem pressão nem nada.\nMas esta missão precisa de você, Dan.{t126}
+2788|Espero que você dê conta.{t50}
+2870|Não consegue? O quê, aquilo lá atrás foi só sorte?{t106}
+2974|Bom, certo então, acho...{t78}
+3078|Opa, de onde saiu isso? Não entendo você, Dan.{t107}
+3185|O que foi, Dan? Ficou todo quieto.{t84}
+3280|Vamos, vamos continuar andando.{t59}
+3380|Do que você está falando? Não estou entendendo bem.{t99}
+3474|Bom trabalho, Dan!\nVocê tomou mesmo a decisão certa lá atrás.{t102}
+3559|Essa é uma boa atitude, soldado.\nContinue com o bom trabalho, Survivor.{t104}
+3645|Ei, eu achei que foi muito bem.\nNão seja tão duro consigo mesmo.{t117}
+3724|Aquilo foi impressionante.\nContinue com o bom trabalho, Survivor.{t112}
+3817|Dan? Você me ouviu?{t56}
+9873|Dan, que ordens foram aquelas lá atrás?\nEstá tentando nos matar?{t122}
+9959|Você ficou louco, Dan?!{t52}
+10031|O que deu em você?{t52}
+10122|Então tome mais cuidado com as suas ordens no futuro.{t89}
+10216|Meu Deus,\nnão acredito que chamam VOCÊ de "Survivor".{t102}
+10294|Contanto que entenda o quanto isso é sério.\nNão vou dizer mais nada.{t156}
+10382|Mas você é um profissional. Não faça besteira de novo!{t99}
+10461|O quê, não tem nada a dizer?\nQual é, isso é inaceitável!{t122}
+10535|Qual é, Dan, você precisa levar isso a sério!{t93}
+10621|Dan! Que ordens foram aquelas?!\nEstava sonhando acordado ou algo assim?{t134}
+10692|Bom, é bom que seja um sonho bom,\nporque aqui está virando um pesadelo.{t126}
+10777|Não estrague isso de novo, Dan, está me ouvindo?{t89}
+10855|Você decepcionou mesmo a equipe lá atrás.\nNão se esqueça disso.{t118}
+10948|Apenas nunca mais dê ordens desleixadas assim.\nTome jeito, soldado.{t133}
+11032|Senão, pode acabar do lado errado\nde um incidente de "fogo amigo".{t129}
+11126|O quê, não está a fim de responder?\nPelo menos não está dando desculpas.{t131}
+11302|Não entendi. Está brincando comigo?{t92}
+11385|Qual é a sua, Dan?\nVocê está levando isso a sério?{t112}
+11464|Então que ordens foram aquelas lá atrás?\nVocê ficou louco?{t114}
+11622|Não vou pôr a minha vida nas suas mãos se não confio\nnas suas ordens!{t110}
+11704|Sério, qual é a sua, Dan?{t88}
+18272|Bom trabalho, Dan. Parece que julguei você mal.\nAcha que consegue continuar assim?{t150}
+18347|É isso que quero ouvir. Vamos ver se você\nconsegue corresponder às minhas expectativas, sargento.{t155}
+18430|Ah, ótimo, olhinhos de cachorro sem dono.{t88}
+18523|Palavras grandes precisam de grandes... ações para sustentá-las.{t118}
+19135|Foi um ótimo trabalho, Dan. Continue assim!{t79}
+19405|Não, você acha que não?{t61}
+19495|Pelo jeito vou ter que achar outro cara para contar.\nTalvez o Bo tenha uma vaga.{t140}
+19940|Mandou bem, Dan, é assim que se faz.\nQue bom que você está aqui, acho.{t136}
+20025|Pelo jeito não chamam você de Survivor à toa.{t84}
+20114|Certo. Continue com o bom trabalho e vamos.{t89}
+3560|Sinto muito mesmo, Dan. Você não deveria ter que\nficar vindo me salvar desse jeito.{t146}
+3646|Eu sei. Não vou cometer o mesmo erro de novo.\nNão se preocupe.{t109}
+3725|Não se preocupe,\neu também não curto muito esse papel de donzela em perigo.{t123}
+3818|Sou grata por você ter me salvado.\nMas é só isso que vou dizer, certo?{t152}
+4382|Ei, Dan. Obrigada por me salvar lá atrás.\nMas lembre-se, a missão vem primeiro.{t170}Deixe-me para trás se um dia precisar.{t78}
+4479|Certo. Eu nunca conseguiria encarar a minha equipe no além\nse esta missão fracassasse por minha causa.{t177}
+4572|Mas estou bem agora. Vamos continuar andando.{t85}
+4659|Somos os dois soldados. A missão tem prioridade.\nVocê sabe disso.{t145}
+4754|Nossa, puxa, não precisa se empolgar tanto.{t88}
+4851|Bom, obrigada por me salvar. Estou bem agora. Vamos.{t126}
+5224|Achei mesmo que já era lá atrás, Dan.\nVocê está bem?{t123}
+5300|Heh. Você é mesmo o Survivor.\nPelo jeito fico devendo uma.{t134}
+5381|Estou bem agora. Vamos andando.{t70}
+5457|Não corra riscos desnecessários para me salvar.\nNão precisa morrer por minha causa.{t171}
+5533|A missão tem prioridade. Não se esqueça disso.{t98}
+5611|Você não precisa me dizer isso.\nMas agradeço a intenção.{t125}
+5690|Estou bem agora. Vamos, vamos andando.{t83}
+5872|Está tudo bem, Dan?{t61}
+11545|Entre em forma, Dan.\nIsso é o melhor que consegue fazer?{t105}
+11623|Nossa. Lá se vai aquela sua reputação.{t101}
+11705|"Survivor" o caralho. Bom,\nlá se vai a MINHA confiança nesta missão.{t151}
+11789|Não me dê palavras. Me dê ação.{t87}
+11876|Acha que ainda posso contar com você, Survivor?{t72}
+11981|Lá se vai aquela sua reputação.{t84}
+12259|O quê, não tem nada a dizer sobre isso, Dan?{t85}
+12427|Dan! Lute como um soldado!\nOu prefere correr para casa, para a mamãe?{t124}
+12513|Tome jeito, Dan.\nNão gosto de ver você de brincadeira numa hora dessas.{t139}
+12613|É matar ou morrer, sabia?{t69}
+12709|É? É bom você estar falando sério, Survivor.{t98}
+12807|Aaah, vai contar para o papai? Pare com isso, Dan.{t108}
+13311|Vou ser direta, Dan: você é um desastre.\nApenas fique fora do meu caminho.{t154}
+13396|Desculpe. Só acho que vou estar mais segura sem você por perto.{t120}
+13670|Nossa, que tipo de homem é você?{t85}
+13768|Bom, cada um com as suas manias.\nSó acho que vou estar mais segura sem você por perto.{t156}
+20026|Dan! Olhe para onde está mirando!\nEstá tentando me matar?{t111}
+20115|Muito bem, então, pode vir.\nVou adorar poder atirar de volta da próxima vez.{t149}
+20204|Não me faça ter que repetir isto. Entendido?{t87}
+20296|Não, isso sou eu que deveria dizer a você.{t85}
+20500|Não tem nada a dizer, Dan? É isso?{t92}
+20691|Do que você está falando?\nIsso não faz sentido nenhum.{t97}
+20777|Não adianta tentar conversar com você.{t75}
+20875|Dan! Que diabos está alvejando, eu?!\nPare com isso!{t130}
+21060|Não vou ser tão boazinha da próxima vez. Lembre-se disso.{t116}
+21157|Ah, agora a coisa ficou séria!{t94}
+21362|Responda, droga!{t86}
+21568|Volte aqui, seu covarde! Não acredito em você.{t107}
+21669|Cale a boca!{t75}
+21758|Dan, que diabos? Está atirando em quê?\nEstá tentando me matar?{t130}
+5382|Dan, você está todo quieto. Algum problema?{t98}
+5458|Entendo. Bom, vamos voltar a pensar na missão.\nVou ajudar você no que puder.{t183}
+5534|Então deveria responder quando eu pergunto algo.\nTrabalho em equipe depende de confiança, sabia?{t159}
+5612|Ótimo.{t34}
+5691|O quê, não está a fim de falar comigo?{t74}
+5873|Não preciso de um amigo,\nmas preciso de uma companhia que dê para entender.{t122}
+6210|O que foi, Dan? Ficou todo quieto.\nVamos, diga alguma coisa.{t130}
+6292|Ah. Ótimo. Chega de silêncio. Vamos continuar assim.{t111}
+6373|Não seja assim. Não estou querendo arrumar briga.{t108}
+6463|É SÓ isso que tem a dizer?\nNossa, o que deu em você?{t135}
+6555|Qual é a sua?{t54}

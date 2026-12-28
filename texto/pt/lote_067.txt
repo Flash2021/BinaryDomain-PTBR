@@ -1,0 +1,161 @@
+21240|Estamos avançados demais. Vamos recuar um pouco, certo?{t106}
+21352|Droga,\nnos estendemos demais! Recue e reagrupe, certo?{t115}
+21457|A gente avançou demais! Vamos recuar?{t89}
+21558|Lutar bem na linha de frente é arriscado.\nRecuamos temporariamente?{t158}
+21660|A gente entrou fundo demais.\nNão seria melhor recuar?{t112}
+21745|Estamos avançados demais.\nVamos recuar e nos reorganizar, beleza?{t126}
+6282|Beleza, vamos recuar um tiquinho.{t66}
+6362|Entendido. Vamos recuar!{t65}
+6451|Ótimo. Pessoal, estamos recuando!{t90}
+6541|Equipe, recuando!{t64}
+6635|Compreendido. Recuemos.{t86}
+6737|Beleza! Recuando!{t66}
+6829|Certo! Vamos recuar! Rápido!{t89}
+14517|Beleza, então. Vamos aguentar.{t87}
+14612|Tudo bem. Vamos forçar a barra.{t74}
+14709|Muito bem. Faremos do jeito ianque e vamos com tudo.{t120}
+14807|Beleza, então a gente vai ter que aguentar firme!{t82}
+14896|Ah, então enfrentaremos esta tempestade.{t101}
+15000|Tem razão, fugir não é coisa de guerreiro!{t92}
+15097|Então a gente esmaga eles bem aqui!{t69}
+23069|Ô! A gente tem que recuar!{t66}
+23173|Não discuta! Recue!{t68}
+23271|Eu disse retirada. Recuem!{t83}
+67|A gente precisa recuar. Agora!{t78}
+171|A situação exige retirada. É necessário.{t106}
+275|A gente tá recuando! Só por enquanto!{t63}
+383|Recuem! E ponto final!{t74}
+8136|Devia saber que você já tava nessa. Recuando!{t95}
+8220|Nem precisei pedir. Vamos recuar!{t84}
+8310|Vejo que já está nisso. Todos, recuem!{t109}
+8393|Acho que eu nem precisava pedir. Recuando!{t92}
+8487|Ah, bon. Eu nem precisava ter pedido. Recuando.{t116}
+8575|Ah, é! Nem precisa dizer, né? Recuando!{t111}
+8679|Você sabe o que fazer. Recuando!{t71}
+16274|Ô! Eu não falei pra recuar?!{t64}
+16367|Ei! Você não ia recuar?{t76}
+16462|Sargento! Recue antes que o abatam!{t97}
+16557|Ei! Era pra você estar recuando!{t78}
+16663|Por que o senhor não está recuando, como planejado?{t96}
+16761|Ei! Por que você não tá recuando?{t75}
+16870|Qual é! Recua, como combinado!{t81}
+1746|Já tá longe o bastante. Vamos nos organizar!{t91}
+1830|Já recuamos o bastante. Vamos contra-atacar!{t93}
+1920|Foi por um triz, mas aqui estamos. Hora de revidar.{t95}
+2012|Beleza, recuo concluído. Vamos pra cima deles!{t103}
+2105|Retirada concluída. Retomemos o combate.{t120}
+2203|Beleza, vamos nos reagrupar!{t67}
+2296|Distância suficiente. Beleza, vamos!{t92}
+9785|Recua, idiota! Porra. Missão abortada!{t113}
+9867|Recue! Recue! ...Temos que abortar esta missão.{t116}
+9952|Eu mandei recuar, droga! Merda... Missão abortada!{t126}
+10026|Dan, eu mandei recuar! Pronto,\nmissão encerrada!{t142}
+10115|O senhor não vai recuar? Então a missão acabou.{t101}
+10209|Ainda não dá pra recuar? Então esquece!{t92}
+10288|Ainda não recuou? Beleza, então esquece.{t97}
+20869|Dan, vamos dividir isso. Eu cuido\ndos inimigos da frente. Você pega a retaguarda, beleza?!{t155}
+20966|Dan, eu acabo com tudo que estiver na frente.\nVigie a retaguarda, por favor!{t112}
+21055|Cobertura por zonas.\nEu vigio a frente, você cuida da retaguarda.{t118}
+21150|Vamos cobrir por zonas.\nEu fico com a frente, você com a retaguarda, beleza?{t124}
+21241|Eu cuidarei dos hostis à frente.\nO senhor cuida dos da retaguarda, oui?{t143}
+21353|Vamos dividir isso. Eu pego os inimigos da frente.\nVocê cuida da retaguarda, Dan. Pode ser?{t180}
+21458|Eu pego os hostis da frente.\nTô confiando a retaguarda a você, beleza?{t108}
+21857|Dan, vamos dividir isso. Eu cuido dos inimigos de trás.\nVocê pega a frente, beleza?!{t137}
+21942|Dan, eu acabo com tudo que estiver atrás.\nVigie a frente, por favor!{t115}
+22039|Cobertura por zonas.\nEu vigio atrás, você cuida da frente.{t120}
+22138|Vamos cobrir por zonas.\nEu fico com a retaguarda, você com a frente, beleza?{t118}
+22239|Eu cuidarei dos hostis da retaguarda.\nO senhor cuida dos da frente, oui?{t131}
+22356|Vamos dividir isso. Eu pego os inimigos de trás.\nVocê cuida da frente, Dan. Pode ser?{t173}
+22457|Eu pego os hostis de trás.\nTô confiando a frente a você, beleza?{t107}
+21746|Dan, vamos dividir isso. A gente cuida dos inimigos\nda frente. Você pega a retaguarda, beleza?!{t167}
+21858|Dan, nós acabamos com tudo que estiver na frente.\nVigie a retaguarda, por favor!{t113}
+21943|Cobertura por zonas.\nNós vigiamos a frente, você cuida da retaguarda.{t114}
+22040|Vamos cobrir por zonas.\nA gente fica com a frente, você com a retaguarda, beleza?{t116}
+22139|Nós cuidaremos dos hostis à frente.\nO senhor cuida dos da retaguarda, oui?{t130}
+22240|Vamos dividir isso. A gente pega os inimigos da frente.\nVocê cuida da retaguarda, Dan. Pode ser?{t167}
+22357|A gente pega os hostis da frente.\nTô confiando a retaguarda a você, beleza?{t106}
+22751|Dan, vamos dividir isso. A gente cuida\ndos inimigos de trás. Você pega a frente, beleza?!{t146}
+22859|Dan, nós acabamos com tudo que estiver atrás.\nVigie a frente, por favor!{t118}
+22970|Cobertura por zonas.\nNós vigiamos atrás, você cuida da frente.{t117}
+23174|Vamos cobrir por zonas.\nA gente fica com a retaguarda, você com a frente, beleza?{t130}
+23272|Nós cuidaremos dos hostis da retaguarda.\nO senhor cuida dos da frente, oui?{t133}
+68|Vamos dividir isso. A gente pega os inimigos de trás.\nVocê cuida da frente, Dan. Pode ser?{t172}
+172|A gente pega os hostis de trás.\nTô confiando a frente a você, beleza?{t107}
+6037|Beleza, a retaguarda é sua. A frente é minha.\nManda ver, mano.{t112}
+6118|Certo, você vigia atrás. Eu fico com a frente.\nNão vamos estragar isso.{t128}
+6201|Se não gosta, sargento, cuide da retaguarda\nque eu fico com a frente. Vá!{t141}
+6283|Então você vigia a retaguarda.\nEu fico na frente. Lá vamos nós!{t110}
+6363|Ah, então ficarei com a frente.\nA retaguarda é responsabilidade sua.{t123}
+6542|Beleza, então a retaguarda é sua. Eu fico com a frente.\nConto com você!{t127}
+6636|Beleza, fica com a retaguarda, então. Eu cubro a frente. Hora do show!{t99}
+6995|Beleza, a frente é sua.\nA retaguarda é minha. Manda ver, mano.{t113}
+7077|Certo, você vigia a frente. Eu fico com a retaguarda.\nNão vamos estragar isso.{t116}
+7156|Se não gosta, sargento, cuide da frente\nque eu fico com a retaguarda. Vá!{t142}
+7237|Então você vigia a frente.\nEu fico atrás. Lá vamos nós!{t109}
+7319|Ah, então ficarei com a retaguarda.\nA frente é responsabilidade sua.{t120}
+7411|Beleza, então a frente é sua.\nEu fico com a retaguarda. Conto com você!{t129}
+7510|Beleza, fica com a frente, então. Eu cubro a retaguarda.\nHora do show!{t117}
+14239|A retaguarda é sua, mano!{t53}
+14335|Os inimigos de trás são seus. Vamos lá!{t86}
+14422|Você cobre a zona de trás!{t71}
+14518|Cuida dos inimigos da retaguarda!{t66}
+14613|Os hostis da retaguarda são seus.{t74}
+14710|A retaguarda é sua!{t50}
+14808|Beleza, os hostis de trás são problema seu.{t83}
+15187|A frente é sua, mano!{t56}
+15271|Os inimigos da frente são seus. Vamos lá!{t96}
+15350|Você cobre a zona da frente!{t58}
+15447|Cuida dos inimigos da frente!{t61}
+15533|Os hostis da frente são seus.{t81}
+15623|A frente é sua!{t48}
+15719|Beleza, os hostis da frente são problema seu.{t83}
+22752|Ô! Eu não falei que a retaguarda era sua?{t73}
+22860|Ei! Eu não disse para vigiar a retaguarda?!{t78}
+22971|Ei! Eu disse para cuidar da retaguarda!{t84}
+23070|Escuta! Eu falei pra ficar com a retaguarda, não falei?!{t92}
+23175|Dan, o senhor não deveria vigiar a retaguarda?{t90}
+173|Ei! Você devia cuidar da retaguarda, né?!{t89}
+276|Eu não falei pra você pegar os inimigos de trás?{t76}
+664|Ô! Eu não falei que a frente era sua?!{t72}
+762|Ei! Eu não disse para vigiar a frente?!{t78}
+856|Ei! Eu disse para cuidar da frente!{t83}
+931|Escuta! Eu falei pra ficar com a frente, não falei?!{t91}
+1014|Dan, o senhor não deveria vigiar a frente?{t95}
+1108|Ei! Você devia cuidar da frente, né?!{t100}
+1206|Eu não falei pra você pegar os inimigos da frente?{t77}
+6996|Você já acabou com eles! Você é demais, irmão.{t105}
+7078|Foi rápido. Muito bem.{t73}
+7157|Foi rápido. Bom trabalho.{t72}
+7238|Já acabou com eles? Você é demais mesmo!{t110}
+7320|O senhor é muito rápido. Bastante impressionante.{t106}
+7412|Já terminou? Impressionante.{t90}
+7511|Foi rápido. Muito bem.{t81}
+15188|Ô! Ajuda aqui!{t57}
+15272|Desculpe, mas preciso de uma mão aqui!{t69}
+15351|Bom trabalho, sargento.\nAgora venha nos ajudar do nosso lado.{t102}
+15448|Socorro! Aqui!{t48}
+15534|A sua ajuda é necessária, s'il vous plaît.{t79}
+15624|Odeio pedir, mas pode ajudar aqui?{t82}
+15720|Ajuda aqui também?{t51}
+568|Esse lado já era, mano! Vou te ajudar!{t79}
+665|Tudo pronto aqui. Vou ajudar você.{t88}
+763|Este lado está limpo. Vou até aí ajudar.{t96}
+857|Inimigos derrubados deste lado! Agora te dou cobertura, Dan.{t107}
+932|Este lado foi neutralizado.\nPassarei a ajudá-lo.{t119}
+1015|Tá tudo limpo deste lado.\nSe você não terminou, eu ajudo!{t123}
+1109|Terminei aqui. Agora vou te ajudar.{t80}
+21559|Dan, vamos dividir isso. Eu cuido da direita.\nVocê pega a esquerda, beleza?!{t130}
+21747|Dan, eu acabo com os inimigos da direita.\nVigie a esquerda, por favor!{t109}
+21859|Cobertura por zonas. Eu vigio a direita, você cuida da esquerda.{t104}
+21944|Vamos cobrir por zonas.\nEu fico com a direita, você com a esquerda, beleza?{t113}
+22041|Eu cuidarei dos hostis à direita.\nO senhor cuida dos da esquerda, oui?{t130}
+22140|Vamos dividir isso. Eu pego os inimigos da direita.\nVocê cuida da esquerda, Dan. Pode ser?{t172}
+22663|Dan, vamos dividir isso.\nEu cuido da esquerda. Você pega a direita, beleza?!{t122}
+22753|Dan, eu acabo com os inimigos da esquerda.\nVigie a direita, por favor!{t116}
+22861|Cobertura por zonas. Eu vigio a esquerda, você cuida da direita.{t114}
+22972|Vamos cobrir por zonas.\nEu fico com a esquerda, você com a direita, beleza?{t113}
+23071|Eu cuidarei dos hostis à esquerda.\nO senhor cuida dos da direita, oui?{t129}
+23176|Vamos dividir isso. Eu pego os inimigos da esquerda.\nVocê cuida da direita, Dan. Pode ser?{t174}
+22557|Dan, vamos dividir isso. A gente cuida da direita.\nVocê pega a esquerda, beleza?!{t127}
+22664|Dan, nós acabamos com os inimigos da direita.\nVigie a esquerda, por favor!{t107}
+22754|Cobertura por zonas. Nós vigiamos a direita,\nvocê cuida da esquerda.{t103}

@@ -1,0 +1,4530 @@
+=== C1_0010 ===
+10010000	EN: Orders from the International Robotics Technology \nAssociation Executive Office.
+		JP: ＩＲＴＡ国際ロボット技術機構事務局より通達
+10010010	EN: 42 hours ago, the IRTA Council approved\nRust Crew deployment to enter Japan covertly
+		JP: ４２時間前、ＩＲＴＡ本部理事会は\n日本のＡＭＡＤＡ社による人類近似ロボット開発疑惑に対し
+10010020	EN: and investigate reports of Amada Corporation's development\nof human-like robots.
+		JP: 潜入査察部隊ラストクルーの出動を承認した
+10010030	EN: Your orders are to enter the\nTokyo Bay Seawall and infiltrate the Lower City slums.
+		JP: 君たちは東京湾大堤防より下層スラム地域へ潜入し
+10010040	EN: Rendezvous with the other national squads and head for Amada.
+		JP: 各国部隊と合流後、ＡＭＡＤＡ社へ向かえ
+=== C1_0020 ===
+10020000	EN: Hey, Marshall.
+		JP: よお、ダン
+10020001	EN: This is a covert operation without\nthe awareness or consent of the Japanese government.
+		JP: なお、本作戦は\n日本政府への事前通告を行わない秘密作戦である
+10020002	EN: You may engage local forces in combat, but IRTA\nwill disavow any involvement.
+		JP: 現地当局との交戦が予想されるが\nＩＲＴＡは一切の関与を否定する
+10020003	EN: Good luck and godspeed.
+		JP: 以上だ。諸君の健闘を祈る
+10020010	EN: Welcome to Japan, brother.
+		JP: ようこそ、日本へ
+10020020	EN: That's my welcome? Your ugly ass?
+		JP: 出迎えの芸者はどこだ、ビッグ・ボウ？
+10020025	EN: Where's all my dancing geisha girls?
+		JP: 天気もいいし、泣けてくるぜ
+10020030	EN: You ain't seen what I'm wearing under this wet suit.
+		JP: なんなら俺の胸で泣くか？
+10020040	EN: Is it lace?
+		JP: いい考えだ
+=== C1_0040 ===
+10040000	EN: Beetle 2 to base.{t48}
+		JP: ＨＱ、聞こえるか{t54}
+10040010	EN: Loud and clear, Beetle 2.\n Line is secured, tracking locked.{t99}Current position 35 degrees, \n6356 seconds by 139 degrees, 7724 seconds.{t188}
+		JP: こちらＨＱ。通信リンクの接続を確認した{t112}君たちの現在位置は北緯３５度６３５６、\n東経１３９度７７２４。予定通りだ{t252}
+10040020	EN: Thanks, Major. Now how about in English?{t105}
+		JP: 了解。ここから潜入ポイントまでの距離は？{t97}
+10040030	EN: You're nearing the target infiltration point, smart-ass.\nIt's less than a klick ahead of you.{t138}
+		JP: 約１ｋｍだ。堤防の艦船用ゲートから潜入しろ{t131}
+10040040	EN: Yeah, we're approaching now. \nShouldn't be a problem.{t101}
+		JP: お安いご用で。他に何か？{t77}
+10040050	EN: Remember, once you're inside the seawall, maintain \nradio silence -- we'll cut this link once you're through.{t161}Any famous last words?{t55}
+		JP: 堤防周辺は電波監視が厳しい。\n一時通信リンクを切るからそのつもりでいろ{t150}遺言があるなら今聞いといてやる{t115}
+10040060	EN: Yeah, tell your momma I loved her.{t66}
+		JP: ほっとけダン。無視すりゃいい{t84}
+10040070	EN: I heard that, Boateng. Base out.{t85}
+		JP: 聞こえたぞ、ビッグ・ボウ。感度良好だ{t100}
+=== C1_0060 ===
+10060000	EN: Bo.
+		JP: ボウ
+10060010	EN: What?
+		JP: なんだ？
+10060020	EN: Dammit, busted already.
+		JP: もう見つかったか。早いな
+10060025	EN: I got a visual on six... No, seven. They're flanking us.
+		JP: 敵は６。いや、７だ。囲まれるぜ
+10060030	EN: Major, we're under attack.
+		JP: ＨＱ、攻撃だ！
+10060035	EN: How about some ground support?
+		JP: 支援を要請する
+10060040	EN: This is what we pay you for, Boateng.\nJust get to that rendezvous point.
+		JP: 自力で突破しろ。集合地点に着くまで支援はない
+10060050	EN: You expecting anything different?
+		JP: 助けがくるとでも？
+10060060	EN: Not since they started calling you the "Survivor".
+		JP: ためしに聞いてみただけだ
+10060065	EN: Worst day of my life.
+		JP: いけるか、サバイバー？
+10060070	EN: Hey, wasn't my idea.
+		JP: 本気出してもいいならな
+10060075	EN: Move out!
+		JP: いくぜ！
+10060080	EN: Ready?
+		JP: 遅れんなよ
+10060090	EN: 
+		JP: あいよ
+=== C1_0080 ===
+10080000	EN: I thought you said there was only \nseven scrap-heads out here!{t89}
+		JP: ダン！　敵は７機って言わなかったか！{t99}
+10080010	EN: Relax! It's nothing we can't handle!{t82}
+		JP: 馬鹿野郎！　過去を振り返んな！{t82}
+10080020	EN: You were saying--?!{t45}
+		JP: グランランサーかよ！？{t76}
+10080030	EN: Shit! That's a Grand Lancer!\nWe don't have the firepower to take that down!{t138}
+		JP: 今の装備じゃ無理だ。逃げるぞボウ。得意だろ！？{t102}
+10080040	EN: That's all I needed to hear! Run!{t78}
+		JP: いいから走れ！　こっちだ！{t73}
+=== C1_0100 ===
+10100000	EN: You're almost at the seawall, Beetle 2.\nCutting comms now.{t139}
+		JP: こちらＨＱ。間もなく堤防だ。通信を切断する{t134}
+10100010	EN: Roger that, base.{t45}
+		JP: 了解！{t32}
+10100020	EN: Go on! I'll cover you!{t45}
+		JP: 先に行け！　援護する！{t68}
+10100030	EN: Age before beauty, my friend!{t65}
+		JP: いや、年寄りが優先だ！{t71}
+10100040	EN: Everyone's a goddamn comedian...{t72}
+		JP: ご立派だ。泣かせるね！{t84}
+=== C1_0120 ===
+10120000	EN: So far, so good.{t64}
+		JP: 極秘の潜入じゃなかったっけか？{t75}
+10120010	EN: Stop yakking and plug your wire gun into the ceiling.\nI don't know about you, but I'm freezing my nuts off, here.{t172}
+		JP: ちょっと騒がせちまったか……\nま、いいからワイヤーガンを出せ。天井を狙うんだ{t187}
+=== C1_0140 ===
+10140000	EN: You gotta be kidding me.
+		JP: まいったぜ、こりゃ
+10140010	EN: 
+		JP: 
+10140020	EN: 
+		JP: 
+10140030	EN: Do we got anything at all that'll damage this thing?!
+		JP: 銃はきかねえぞ。どうするダン！
+=== C1_0160 ===
+10160000	EN: 
+		JP: 
+10160010	EN: What in the world did you do to me?
+		JP: お前ら、俺になにをしたんだ？
+10160020	EN: Sir...?
+		JP: 社長？
+10160030	EN: I don't know who this man is.
+		JP: ぜんぜん知らん男だ
+10160040	EN: Drop your weapon. This is your first warning.
+		JP: 警告します。武器を捨てなさい
+10160050	EN: All those years... 
+		JP: くそ。なにを……
+10160055	EN: Nothing but lies!
+		JP: なにをしたんだ！
+10160060	EN: Drop your weapon. 
+		JP: 武器を捨てなさい
+10160065	EN: This is your second and final warning.
+		JP: これが最後の警告です
+10160070	EN: 
+		JP: 
+10160080	EN: Why...?
+		JP: なんで？
+10160090	EN: Why?
+		JP: なんでだ！
+10160094	EN: Why you son of a bitch?
+		JP: 畜生、なんでこんな……！
+10160096	EN: Why?!
+		JP: 
+=== C1_0170 ===
+10170000	EN: Externally indistinguishable from humans.
+		JP: まるっきり人間にしか見えんな
+10170004	EN: When in God's name did robotics get this advanced?
+		JP: 
+10170006	EN: 
+		JP: いつの間にこんなやつが？　なんなんだこいつは！
+10170010	EN: The tech to build a robot skinned in a living layer of cells\nhas been around for some time now. It's just been illegal.
+		JP: 
+10170014	EN: 
+		JP: 金属骨格を細胞シートでおおったロボット……
+10170016	EN: 
+		JP: 以後“ホロウチルドレン”と呼称します
+10170020	EN: It's much more than that, gentlemen.
+		JP: ですが特に注目すべきはその人工知能です
+10170030	EN: The AI is particularly fascinating, \nfar beyond our products here at Bergen. 
+		JP: 
+10170034	EN: We can barely even analyze its neural structure.
+		JP: 
+10170036	EN: 
+		JP: これまでにない概念で設計されており\nまだ基本構造の分析さえできてません
+10170040	EN: Well now, Mr. Bergen, this is ridiculous.
+		JP: まるで人ごとだな、ミスター・ベルゲン
+10170044	EN: You are supposed to have the most advanced R&D in the world!
+		JP: あんたの会社がロボット技術で出し抜かれたというのか？
+10170046	EN: Now you're telling us that someone is just a tinsy bit ahead of you?
+		JP: どうなっとるんだ？　政府からの莫大な援助も水の泡かね？
+10170050	EN: Only because we haven't been allowed to\nventure into that potentially lucrative area, General.
+		JP: ですが例のジュネーブ・コードについてはご承知のはずでしょう、将軍
+10170060	EN: Perhaps if this Government hadn't given in and signed the New Geneva Convention,
+		JP: 
+10170064	EN: the United States would be producing such robots already.
+		JP: 
+10170066	EN: 
+		JP: 人間そっくりのロボットや自我を持つ人工知能など\nロボットを人間たらしめる研究は禁じられているんです
+10170070	EN: We are a god-fearing country, Mr. Bergen,
+		JP: 生命の創造は神にしか許されない
+10170075	EN: and only He may create life.
+		JP: わが国ではそれが常識だ
+10170080	EN: Mr. President, this isn't "life".
+		JP: お言葉ですが、大統領
+10170085	EN: Convincing as it may be, it's still a robot.
+		JP: ロボットはどこまでいってもロボットです
+10170090	EN: We call them "Hollow Children".
+		JP: 生命などとは……　とても呼べません
+10170100	EN: If it's indistinguishable from humans, \nwhere does the machine end, and life begin?
+		JP: どちらにせよ、人間と見分けのつかんロボットなど人類の脅威でしかない
+10170110	EN: This is philosophical bullshit.
+		JP: まったく同感です。大統領
+10170114	EN: There are only two things that matter now. Number one:
+		JP: 
+10170116	EN: 
+		JP: 今ある問題は２つ
+10170120	EN: If you did not make this thing, then who did?
+		JP: 
+10170122	EN: 
+		JP: 第一に、誰があのホロウチルドレンを……　造ったのか？
+10170124	EN: And number two: Why did it come after you?
+		JP: 第二にそいつの目的がなんなのか
+10170126	EN: 
+		JP: 何を企んでいるのかということだ！
+10170130	EN: What do we know about this... "Hollow Child"?
+		JP: あのホロウチルドレンはいつ造られたんだ？
+10170140	EN: It was granted a Green Card thirty years ago,\nunder the name Dominic Berry.
+		JP: やつはグリーンカードを取得していました。日付は３０年前
+10170150	EN: Thirty years?! Jesus H. Christ--!
+		JP: ３０年だと？　そんなに前から？
+10170160	EN: If not for yesterday's events, \nwe may never have found out it existed.
+		JP: そうです。となると、あの１体だけだったとは思えません
+10170170	EN: We're now certain there are more, \nliving among us in America.
+		JP: すでに相当数、人間社会にまぎれこんでいるかと
+10170180	EN: Well... Now, that's insane...!
+		JP: 信じられんな
+10170190	EN: Not really, General.
+		JP: そうともいえませんよ
+10170200	EN: Now just what in the hell do you think you are doing?
+		JP: 貴様ら、なんのつもりだ？
+10170205	EN: You see, it would appear\nthat Hollow Children actually believe they're human.
+		JP: 見ての通りホロウチルドレンは自分を人間だと思い込んでいる
+10170210	EN: Now this is bullshit!
+		JP: ふざけたことをいうな
+10170215	EN: I'm no God damn--
+		JP: 俺がロボットだとでも……
+10170220	EN: Mr. President.
+		JP: 大統領
+10170225	EN: I can think of only one man with the knowledge and resources to build this robot.
+		JP: 私の知る限りこんなロボットを造り出せる人間はただ一人です
+10170230	EN: Dr. Yoji Amada, huh.
+		JP: 天田洋二博士……
+10170235	EN: A recognized genius in the field of AI,\nand founder of Amada -- Japan's largest robotics corporation.
+		JP: 人工知能の権威。そして日本のＡＭＡＤＡ社の創設者です。ただし……
+10170240	EN: You don't sound too sure...?
+		JP: ただし、なんだね？
+10170250	EN: So this photograph is forty years old.\nAmada hasn't been seen in public since.
+		JP: この４０年間、天田は公の場に姿を見せてません
+10170260	EN: That's crazy. He'd be eighty years old by now.
+		JP: なるほど。ずいぶんと不可解な人物のようだな
+10170270	EN: The Amada Corporation is in league with Japan's New Order.
+		JP: さらにＡＭＡＤＡ社はニュー・オーダーズと関係が
+10170280	EN: I've read about them. Isolationists, self-sufficiency nuts, right?
+		JP: ニュー・オーダーズ……　日本政府内の孤立主義者たちか
+10170290	EN: Yes, sir.\nAnd they wield a lot of influence over the Ministry of Homeland Affairs.
+		JP: ええ。日本の内務省に強い影響力を持っています
+10170300	EN: And you really think they're behind this... infiltration?
+		JP: だとすると厄介な事態になりそうだな
+10170310	EN: Besides myself, Amada is the only man I know who's capable of this.
+		JP: 天田は非常に危険な男です、大統領。おおいに警戒すべきかと
+10170320	EN: All right.
+		JP: わかった
+10170325	EN: Get me the IRTA in Geneva.
+		JP: ラストクルーの派遣を要請する
+=== C1_0180 ===
+10180000	EN: Ha, ha, ha…! Whoa! There's our way out man!
+		JP: よお。出口だぜ、ビッグ・ボウ！
+10180005	EN: What a plan, huh, right?
+		JP: 俺の読み通りだ
+10180010	EN: Yeah,
+		JP: 
+10180014	EN: Right...!
+		JP: ああ、そうだろうよ
+10180016	EN: This part of your big plan, too?!
+		JP: これも読み通りなのか？
+10180020	EN: Whoa...!
+		JP: おっと
+10180030	EN: What the hell is that?!
+		JP: 
+10180035	EN: 
+		JP: 爆発？　なにが起きてんだ？
+10180040	EN: Base to Beetle 2. We've re-established the comm, do you read?
+		JP: こちらＨＱ。通信リンクを接続した。聞こえるな？
+10180050	EN: Loud and clear, Major, but make it fast.
+		JP: 聞こえますがね！　なにか御用で！？
+10180060	EN: We've detected multiple, rapid and intense heat signatures near the sea wall.
+		JP: 堤防付近の市街地に多数の熱源を感知
+10180065	EN: Looks like a large-scale battle.
+		JP: 大規模な戦闘が起きている
+10180070	EN: And?
+		JP: それで？
+10180080	EN: Well, radio chatter indicates that\nthe Ministry is trying to flush out the Resistance.
+		JP: どうやら内務省によるレジスタンス狩りのようだ
+10180090	EN: That's all fascinating, Major, but we got a situation over here!
+		JP: 興味深い話ですがね！　今それどころじゃねえ！
+10180100	EN: Go!
+		JP: 跳べ！
+10180103	EN: 
+		JP: 
+10180107	EN: 
+		JP: 
+10180110	EN: Point is, stay on the sea wall for a while.\nRight now, outside the wall it's crawling with security.
+		JP: 要するにだ。しばらくは堤防内で待機。今出ていくのは自殺行為だ
+10180120	EN: Now he tells us!
+		JP: そいつを先に言え！
+10180130	EN: Thanks for nothing, Major!
+		JP: 貴重なアドバイスどうも！
+10180140	EN: So much for a covert op... Take them out!
+		JP: こうなりゃ、いくとこまでいくぜ！
+=== C1_0193 ===
+10193000	EN: Man, this ain't fair! We ain't part of no Resistance!{t93}
+		JP: くそ！　レジスタンスじゃねえんだぞ{t93}
+10193010	EN: Maybe they're flushing out illegal aliens, too!{t92}
+		JP: ただの密入国者です……　ってか{t85}
+=== C1_0200 ===
+10200000	EN: Base to Beetle 3, do you read?{t76}
+		JP: こちらＨＱだ。聞こえるな？{t64}
+10200010	EN: Kinda busy here, Major!{t60}
+		JP: ただいま取り込み中であります！{t65}
+10200020	EN: Sitrep?{t37}
+		JP: 状況は？{t25}
+10200030	EN: Oh, never better!\nWhere the hell is our rendezvous point?{t106}
+		JP: あー……　楽勝です。それより集合地点は？{t127}
+10200040	EN: Just keep going in that direction. \nYou're almost there.{t91}
+		JP: もう間もなくだ。そのまま進め{t72}
+10200050	EN: Roger that!{t43}
+		JP: 了解、ＨＱ。このまま進む！{t144}
+=== C1_0215 ===
+10215000	EN: 
+		JP: 
+10215010	EN: No! They're human.
+		JP: ロボットじゃない！
+10215020	EN: And how in the hell can you tell that?
+		JP: よく人間だってわかったな？
+10215030	EN: How in the hell can't you?
+		JP: むしろなんでわからないんだ？
+10215040	EN: Look at them.
+		JP: ほら見ろよ
+10215050	EN: Just kids.
+		JP: 子供だ
+10215060	EN: Huh. Weapon scavengers. Never seen 'em start this young...
+		JP: 武器を……　あさりにきたのか？
+10215070	EN: Nice guns.
+		JP: あんたらいい武器持ってるな
+10215080	EN: I could get a lot of money for those. Why don't you hand them over?
+		JP: そいつも高く売れそうだ　おとなしくよこしな
+10215090	EN: Kid, it's two on one.
+		JP: 若いの、２対１だぜ？
+10215100	EN: And these guns are way bigger than yours.
+		JP: 銃だって俺たちの方がずっとでかい
+10215110	EN: 
+		JP: 
+10215120	EN: 
+		JP: 
+10215130	EN: So much for two on one.
+		JP: いっぱいくわされたぜ？
+10215140	EN: 
+		JP: 子供は撃ちたくねえな
+10215150	EN: Yea. Ya know, killing kids isn't my idea of fun.
+		JP: 寝覚めが悪くなるって話だぜ
+10215160	EN: Drop 'em. NOW.
+		JP: 銃を捨てろ。ヤンキー
+10215170	EN: We gonna shoot 'em or not?
+		JP: 撃つの？　どうすんの？
+10215180	EN: Enough, already. Can we just kill 'em now?
+		JP: いいよ。もう殺しちゃおうよ兄ちゃん
+10215190	EN: They ain't green. Reckon they wanna light us up.
+		JP: 殺す気満々らしいぜ
+10215200	EN: I wonder what their parents would be\nthinking of them now.
+		JP: ああ。まったく親の顔が見てみたいね！
+10215210	EN: Hey! I said drop your weapons! Are you deaf?!
+		JP: おい！　武器を捨てろ！　聞こえねえのかよ！
+10215220	EN: 
+		JP: 
+10215230	EN: 
+		JP: 
+10215240	EN: 
+		JP: 
+10215250	EN: Guess it wasn't quite finished.
+		JP: どうやら撃ち漏らしてたようだな
+10215260	EN: Happens sometimes with scrap-heads.
+		JP: ロボットにはよくあることでね
+10215270	EN: I've seen a lot of good soldiers taken out like that.
+		JP: これでずいぶん仲間をやられたよ
+10215280	EN: Now, you were saying about our guns…?
+		JP: よお、まだやるかい？
+10215290	EN: Nah, I figure we owe you one now.
+		JP: いいや。もうやめにしとく
+10215300	EN: So I've changed my mind.
+		JP: カリができたらしい
+10215310	EN: Well, how about that?
+		JP: それが利口だ
+10215320	EN: Pretty dangerous work for kids.
+		JP: 子供の仕事じゃないだろ？
+10215330	EN: We do what we have to.
+		JP: やりたくてやってんじゃねえ
+10215340	EN: The Resistance pays good money for these scrap-head weapons.
+		JP: 闇市に持ってきゃ武器は高く売れる
+10215350	EN: Food on the table, you know?
+		JP: 全部食ってくためだ
+10215360	EN: You should find a new line of work for these kids.
+		JP: 子供たちの顔をよく見てみろ
+10215370	EN: Seems like most of them have forgotten how to smile.
+		JP: もう何年も笑ってねえって顔だぜ
+10215380	EN: Like any of us has a choice?!
+		JP: ならどうしろってんだ！
+10215390	EN: Look around you, Yankee Man!
+		JP: ここに未来なんてねえ！
+10215400	EN: No future!
+		JP: そういう時代だ！
+10215410	EN: C'mon, Dan. Ain't nothing we can do.
+		JP: 俺たちには、関係ねえ
+=== C1_0220 ===
+10220000	EN: Base! Where's that rondy?{t78}
+		JP: ＨＱ、集合地点はまだか？{t76}
+10220010	EN: Should be at your two o'clock. Look for a flashlight.{t91}
+		JP: ２時の方向。光が目印だ{t84}
+10220020	EN: Over there!{t37}
+		JP: ダン、あそこだ{t66}
+10220030	EN: Man needs new batteries.{t56}
+		JP: おい、あれって……{t50}
+10220040	EN: It's Morse Code! I ain't seen that in years!{t87}
+		JP: モールス信号か？　２０世紀かよ！{t120}
+10220050	EN: What's next, smoke signals?{t75}
+		JP: 返事は狼煙で返してやろうぜ{t80}
+=== C1_0240 ===
+10240000	EN: Aw, shit--! Don't this boy ever get tired?
+		JP: 
+10240005	EN: 
+		JP: くそ！　あいつは休憩ってもんを知らんのか？
+10240010	EN: Shut up and jump!
+		JP: 跳ぶぞ、先いけ！
+10240015	EN: 
+		JP: 
+10240020	EN: 
+		JP: 
+10240030	EN: That scrap-head is really starting to bug me!
+		JP: いい加減しつけえんだよ、この野郎！
+10240040	EN: Fire in the hole!
+		JP: 伏せな！
+10240050	EN: Shit!
+		JP: 
+=== C1_0250 ===
+10250000	EN: Commissioner! Another red alert, in Roppongi.
+		JP: 本部長、六本木でもレッド・アラートです
+10250005	EN: We've also lost contact with the Grand Lancer patrol in that area.
+		JP: 警備行動中のグランランサーから機能停止信号
+10250010	EN: Does it match the path of those intruders who came over the seawall?
+		JP: 堤防に侵入した連中だな？
+10250020	EN: Yes, sir, it appears to.
+		JP: ええ、そのようです
+10250030	EN: They must have some serious firepower to take down an HS unit.
+		JP: グランランサーを倒したのか
+10250035	EN: Do we have a visual?
+		JP: えらく重装備で来たもんだ
+10250040	EN: Only this, from the Odaiba sector.
+		JP: 本部長、お台場での画像です
+10250050	EN: This isn't just a couple of illegal immigrants -- this is enemy action.
+		JP: ただの密入国じゃないな、こいつらは
+10250052	EN: Get me the Minister of Homeland Affairs.
+		JP: 内務大臣につなげ
+=== C1_0260 ===
+10260000	EN: Everybody alive?
+		JP: うまくいったろ？
+10260005	EN: Holler if you're dead...!
+		JP: グランランサーを、おびきだしてやったんだ
+10260010	EN: You know, it's funny, but...
+		JP: お見事だよ。ただ……
+10260014	EN: My briefing said this was to be a covert operation.
+		JP: 私は極秘の潜入作戦と聞いてたんだがね？
+10260016	EN: Come on.
+		JP: ほら
+10260020	EN: What can I say? I like to make an entrance.
+		JP: 登場は、派手に決めたいんでね
+10260025	EN: So you must be Charlie.
+		JP: で？　あんたがチャーリーか？
+10260030	EN: It's Commander Charles Gregory, to you thanks. British division.
+		JP: ああ。英国部隊所属の……　チャールズ・グレゴリーだ
+10260040	EN: Yeah, ex-MI6 right?
+		JP: ああ、資料は読ませてもらった
+10260045	EN: I kind of guessed that.
+		JP: 元ＭＩ６（英国秘密情報部）とか？
+10260050	EN: Is that supposed to be me?
+		JP: そういうことになるな。それから……
+10260055	EN: We all are. This is Lieutenant Rachael Townsend.
+		JP: 彼女はおなじくレイチェル・タウンゼント中尉
+10260060	EN: Sergeant Dan Marshall, ex-special forces.
+		JP: ダンだ。ダン・マーシャル軍曹
+10260070	EN: Sergeant Roy Boateng, ditto.
+		JP: 同じくロイ・ボーテンだ。ビッグ・ボウでいい
+10260080	EN: So, I'm to babysit you two then yeah?
+		JP: チームの指揮官は私ということになっているんでね
+10260085	EN: Think you can stay out of trouble in the future?
+		JP: あまり手間をかけさせんでくれ
+10260090	EN: What can I say? They started it.
+		JP: 俺たち、問題ありそうに見えるか？
+10260100	EN: Base to Beetle 1.
+		JP: こちら、ＨＱ
+10260110	EN: Loud and clear, base.
+		JP: チャーリーだ
+10260120	EN: Sorry to burden you with my clowns.
+		JP: うちの若いのが面倒かける
+10260130	EN: No disrespect intended, sir, but you Yanks 
+		JP: アメリカの兵士は優秀なんだが……
+10260135	EN: ......do tend to make a lot of noise. Know what I mean?
+		JP: 繊細さに欠ける。だろ？
+10260140	EN: Not all of us, Gregory. Just those two.
+		JP: 誤解だよ。そこの二人だけだ
+10260150	EN: So where's everybody else?
+		JP: それで？　ほかの連中は？
+10260160	EN: Well, the French are already inside the city.
+		JP: フランスの部隊は先行して上層に潜入している
+10260170	EN: They said there'd be a Chinese squad, too.
+		JP: 中国はここで合流だったろ？
+10260180	EN: File photo doesn't do her justice.
+		JP: 作戦資料より美人に見える
+10260190	EN: She looks familiar.
+		JP: 同感だ
+10260195	EN: Reminds me of an actress, or someone.
+		JP: 俺の好きな女優に似てるな
+10260200	EN: Come on Bo, you know, the only movies you watch are porn…
+		JP: 女優って、お前、ポルノしか見ないだろ？
+10260202	EN: Oh, yeah. Right with the...
+		JP: おっと、こりゃ失礼
+10260203	EN: Hey, watch this.
+		JP: よお、見てな
+10260205	EN: Excuse me.
+		JP: ごめんよ
+10260210	EN: Hi, I'm Dan.
+		JP: よろしく。俺はダン
+10260215	EN: And that is my partner, Bo.
+		JP: 後ろのは相棒のビッグ・ボウだ
+10260220	EN: Ni hao.
+		JP: ニーハオ
+10260230	EN: Ah, the strong and silent type, huh?
+		JP: なるほど。無口なんだな
+10260235	EN: I like that in a woman.
+		JP: 俺もおしゃべりは嫌いだ
+10260240	EN: Maybe if you pair learnt some manners,
+		JP: 我々には応答してくれた
+10260245	EN: she might not be so silent.
+		JP: 君らの礼儀の問題だろう
+10260250	EN: Rough with the smooth, man.
+		JP: そういうお国柄でね
+10260255	EN: So this is all China sent huh, just one woman?
+		JP: 中国の部隊は女が一人？　お供の者は？
+10260260	EN: I am First Lieutenant Faye Lee, of the People's Liberation Army.
+		JP: 私の名はフェイ・リー。人民解放軍中尉
+10260270	EN: My two subordinates were killed by security robots on the way here.
+		JP: 同行の部下二人はここにくる途中で死んだ
+10260280	EN: Aw, shit. Listen, we didn't mean no disrespect.
+		JP: こりゃマズったな。知らなかったんだ
+10260290	EN: Hard to believe you're the one they call the "Survivor".
+		JP: “生還者”っていうのは……　あなた？
+10260300	EN: Appearances can be deceiving.
+		JP: そう呼ぶ連中もいるな
+10260310	EN: He ain't that special. Just real lucky.
+		JP: ただ逃げ足が速いだけさ
+10260320	EN: Ah, luck, well that's good,\nbecause we could all do with a bit of luck.
+		JP: だが……　どんな戦場からでもしぶとく生還するとか？
+10260330	EN: Because the Japs consider anyone without official ID \nas an "invading hostile".
+		JP: 結構だね。それくらいでないととてもじゃないが……
+10260335	EN: So we're all in the crosshairs.
+		JP: 今回の任務はつとまらないだろう
+10260340	EN: Speaking of... Sir, we'd better get moving.
+		JP: チャーリー、そろそろ移動した方がいい
+10260350	EN: All right. Beetle 1 to base. \nNow moving to first contact rendezvous.
+		JP: ＨＱ。これよりスラムに潜入する
+10260360	EN: Roger that. Base out.
+		JP: 了解。通信終了
+10260370	EN: Got some local help in the Shibuya flood zone.
+		JP: 日本人の協力者を手配してある
+10260375	EN: It's this way.
+		JP: ついてきてくれ
+=== C1_0270 ===
+10270000	EN: The 21st century started off pretty bad, and only got worse.
+		JP: 
+10270005	EN: 
+		JP: ２１世紀はじめ……
+10270010	EN: Sea levels rose. The climate went to hell.
+		JP: 
+10270015	EN: 
+		JP: 温暖化などによる海面の上昇は\n年を追うごとに深刻化していった
+10270020	EN: Three-quarters of the major cities around the world were flooded,\nruined and uninhabitable.
+		JP: 
+10270024	EN: 
+		JP: 先進国の中枢は上層へと移り
+10270026	EN: 
+		JP: かつての大都市は水浸しの下層スラムと化した
+10270030	EN: But people weren't going to leave their homes that easily.
+		JP: 
+10270040	EN: Local and national authorities rebuilt upward, above the water line.
+		JP: 
+10270045	EN: 
+		JP: べつに珍しいことじゃない
+10270050	EN: Whole new cities, using the old as foundations,\nand leaving the lower layers
+		JP: 
+10270055	EN: 
+		JP: それは当時、世界中どこの国でも見られた景色だ
+10270060	EN: -- the flood layers -- to rot and decay.
+		JP: 
+10270065	EN: 
+		JP: 長年温暖化が叫ばれながら\n結局世界はそれを止められなかったってことらしい
+10270070	EN: But a lot of people had already died as the world collapsed.\nWho was going to build these incredible new structures?
+		JP: 
+10270075	EN: 
+		JP: ただ……　その過酷な地球環境が\nある産業を飛躍的に成長させた
+10270080	EN: Robots. I call them "scrap-heads", but then I've never been a fan.\nNot that anyone cares what I think.
+		JP: 
+10270084	EN: 
+		JP: ロボット産業だ
+10270086	EN: 
+		JP: 沈まない都市を造るため\nさまざまなロボットが大量に必要だった
+10270090	EN: Fact is, we needed robot labor like never before.
+		JP: 
+10270095	EN: 
+		JP: そして、そのすべての\n人工知能に組み込む基本ＯＳを開発したのが……
+10270100	EN: One company rose to dominate the market:\nBergen Advanced Robotics Technology, from the USA.
+		JP: 
+10270105	EN: 
+		JP: アメリカの「ベルゲン社」だ
+10270110	EN: Bergen has a ninety-five percent share of the global robotics industry.
+		JP: 
+10270115	EN: 
+		JP: 以降、ベルゲンは世界のロボット産業の９５％のシェアを握っている
+10270120	EN: Of course, they didn't get there without ruffling a few feathers.
+		JP: 
+10270125	EN: 
+		JP: この一人勝ちの状況に当時のロボット大国、日本のＡＭＡＤＡ社が咬みついた
+10270130	EN: Most famously,\nthe Amada Corporation in Japan sued Bergen for stealing it's technology.
+		JP: 
+10270135	EN: 
+		JP: ２０３９年、彼らはベルゲンのロボットＯＳが\n自分たちの技術を盗んだものだと訴えでる
+10270140	EN: But by then Bergen was already huge, and Amada lost its case.
+		JP: 
+10270145	EN: 
+		JP: しかし、アメリカ政府を\n後ろ盾にしたベルゲンに勝てるわけもなく……
+10270150	EN: That was the last obstacle between Bergen and world domination.
+		JP: 
+10270155	EN: 
+		JP: 裁判に敗れ\n莫大な慰謝料までぶんどられちまった
+10270160	EN: Thanks to them, the USA is now the global superpower.
+		JP: 
+10270165	EN: 
+		JP: ロボットの開発競争が激化していく２０４０年……
+10270170	EN: In 2040 A.D., the world's remaining economic concerns\nratified the New Geneva Convention.
+		JP: 
+10270175	EN: 
+		JP: ニュージュネーブ条約が成立\nその第２１条はジュネーブ・コードと呼ばれた
+10270180	EN: One of the most controversial parts of it was Clause 21 -- 
+		JP: 
+10270184	EN: which banned research into robots that could pass for human, \nor "Hollow Children" as the media called them.
+		JP: 
+10270186	EN: 
+		JP: 人間そっくりのロボットや\n自我を持つ人工知能の研究を禁じた条文だ
+10270188	EN: 
+		JP: が……
+10270190	EN: 40 years later, a "Hollow Child" attacked Bergen's headquarters in the USA.
+		JP: 
+10270195	EN: 
+		JP: ２０８０年\n禁断のロボット“ホロウチルドレン”が発見される
+10270200	EN: He didn't just fool the humans\n-- he seemed to have no idea he was a robot himself.
+		JP: 
+10270204	EN: 
+		JP: 事件はトップシークレットとされ、そいつの後始末が……
+10270206	EN: 
+		JP: 俺たちの仕事だ
+10270210	EN: I'm Sergeant Dan Marshall. I work for the IRTA\n-- the International Robotics Technology Association, out of Geneva.
+		JP: 
+10270215	EN: 
+		JP: 俺はダン・マーシャル軍曹\n国際ロボット技術機構、ＩＲＴＡに所属している米軍崩れだ
+10270220	EN: The IRTA set up a global task force, called "Rust Crews",\nto deal with breaches of the Convention -- especially Clause 21.
+		JP: 
+10270222	EN: 
+		JP: ＩＲＴＡはジュネーブ・コードに対する違反を摘発するため
+10270224	EN: 
+		JP: 米軍支援のもと多国籍の潜入査察部隊を擁している
+10270226	EN: 
+		JP: その名も“ラストクルー”
+10270230	EN: We've got full support from the U.S. Military,\nwhich is where I used to work anyway.
+		JP: 
+10270234	EN: Some things never change.
+		JP: 
+10270236	EN: 
+		JP: 俺たちはラストクルーの前衛ユニットとして\n極秘裏に東京へと送り込まれた
+10270240	EN: And that's how me and my partner Bo ended up in Japan
+		JP: 
+10270245	EN: 
+		JP: その目的はホロウチルドレンの製造データ回収\nそして……
+10270250	EN: -- because the US suspects the Hollow Child\nwho turned up in America was made by Yoji Amada
+		JP: 
+10270254	EN: -- legendary robotics genius, and the founder of Amada Corporation.
+		JP: 
+10270256	EN: 
+		JP: ＡＭＡＤＡ社創設者\n天田洋二博士の身柄を拘束することにある
+10270260	EN: We're here to arrest Amada, and take him to Geneva, at any cost.
+		JP: 
+10270265	EN: 
+		JP: ＡＭＡＤＡ社は下層スラムを越えた先\n東京の上層都市、中心部に位置している
+10270270	EN: That means we get to knock out\nany scrap-heads that try to stop us along the way.
+		JP: 
+10270275	EN: 
+		JP: つまり……
+10270280	EN: I sure hope they try.
+		JP: 
+10270285	EN: 
+		JP: 俺たちは今、ようやく\n戦場へ足を踏み入れたばかりだってことだ
+=== C2_0280 ===
+20280000	EN: Right, we split into two teams from here onwards.\n
+		JP: よし、一旦ふた手に分かれる
+20280004	EN: One at the front, one bringing up the rear. 
+		JP: 先行と、後続の２チームだ
+20280006	EN: At least one team makes it through should the worst happen.
+		JP: 一度に部隊が全滅するのをさける
+20280010	EN: I don't like hanging back.
+		JP: 待つのは苦手でね
+20280015	EN: So I'll take point.
+		JP: 先行で行くぜ
+20280020	EN: Might I remind you that I'm in command here...
+		JP: もう忘れたか？　指揮官はこの私だ
+20280025	EN: Not that I expect pulling rank would benefit your attitude.
+		JP: 君は階級を軽く見ているようだがね
+20280030	EN: So,
+		JP: まあいい
+20280035	EN: who do you fancy for your team, Sergeant?
+		JP: では部隊を編成しろ、軍曹
+=== C2_0290 ===
+20290000	EN: All right, let's go. Our contact is waiting.{t77}
+		JP: よし、この先で協力者と落ち合う{t90}
+20290010	EN: He's rather chipper, what-what old boy?{t74}
+		JP: 張り切ってるな、イギリスのおっさん{t98}
+20290020	EN: What if we get busted by some scrap-heads again?{t123}
+		JP: よお、チャーリー。敵に見つかったときは？{t100}
+20290030	EN: Shoot them.\nThat's what you Yanks are best at, isn't it?{t115}
+		JP: 迷わずに撃つといい。ヤンキー流で行こう{t107}
+20290040	EN: Huh, see? He's not so bad.{t95}
+		JP: 聞いたか？　意外に話せるぜ{t108}
+=== C2_0300 ===
+20300000	EN: All right, you go ahead.\nRadio us when you reach the contact location.{t124}
+		JP: よし、いいな？　この先で協力者と落ち合うんだ{t125}
+20300010	EN: No problem. What if we run into scrap-heads?{t105}
+		JP: 了解。で、敵に見つかったときは？{t104}
+20300020	EN: Shoot them.\nThat's what you Yanks are best at it, isn't it?{t115}
+		JP: 迷わずに撃つといい。ヤンキー流で行こう{t101}
+20300030	EN: You know, Charlie,\nmaybe I could get to like you after all.{t113}
+		JP: チャーリー。あんた、意外に話せるな{t92}
+=== C2_0320 ===
+20320000	EN: This is Gregory. We've reached the objective.
+		JP: チャーリーだ。目的地に着いた
+20320005	EN: Rendezvous here.
+		JP: 合流しろ
+20320010	EN: Roger that.
+		JP: 了解
+20320020	EN: Understood. Approaching now.
+		JP: 了解、すぐに着くわ
+20320030	EN: We're on our way.
+		JP: 了解だ
+=== C2_0330 ===
+20330000	EN: This must be it.
+		JP: ここのようだな
+20330005	EN: This is Dan. We're at the location.
+		JP: こちらダン。目的地に着いた
+20330010	EN: Copy that. Wait for us, we'll join you there.
+		JP: 了解。ただちに合流する
+=== C2_0340 ===
+20340000	EN: Why do people like you always make so much noise?
+		JP: ドンパチやりてんならよそでやんな！
+20340010	EN: Bit of an occupational hazard, that is.
+		JP: ここで待ち合わせをしている
+20340014	EN: We're here to see Mifune
+		JP: ミフネって男だ
+20340016	EN: -- tell him Charlie's here.
+		JP: 聞いてないかな？
+20340020	EN: Never heard of you, never heard of him. 
+		JP: 知らねえな、そんな話は
+20340025	EN: Can't help you.
+		JP: お役にゃ立てんね
+20340030	EN: Your order, please.
+		JP: 
+20340035	EN: 
+		JP: ご……　ご……　ご注文をどうぞ
+20340040	EN: One of my regulars did a number on him.
+		JP: しょっちゅう客に殴られる
+20340050	EN: You gonna fix him?
+		JP: 直さないのか？
+20340060	EN: What's the point? He'll get bashed in again.
+		JP: 無駄だ。どうせまた殴られる
+20340070	EN: Nice to know you're appreciated, huh?
+		JP: 俺らはそんな真似しないぜ
+=== C2_0350 ===
+20350000	EN: 
+		JP: 
+=== C2_0360 ===
+20360000	EN: Look, I don't want any trouble. Just trying to make a living here.
+		JP: で？　あんたら、何も頼まんくせにいつまでいるつもりだ？
+20360010	EN: I'll take a beer.
+		JP: ビールでいいわ
+20360020	EN: Well, shit, pretty lady. 
+		JP: そうこなくっちゃ！
+20360025	EN: All you had to do was ask.
+		JP: 美人は話が早い
+20360030	EN: Ah... sushi's on the house.
+		JP: 寿司はおごりだ
+20360040	EN: Thank you.
+		JP: いただくわ
+20360044	EN: So now maybe you can tell us...
+		JP: ただ、もう一度だけ聞かせて
+20360046	EN: where's Mifune-san?
+		JP: ミフネさんはどこかしら？
+20360050	EN: I told you, I never heard of him.
+		JP: 言ったろ。そんなやつは知らん！
+20360060	EN: Oi!!
+		JP: おい！
+20360064	EN: Look, mate,
+		JP: いいか？
+20360066	EN: we don't have time to piss about.
+		JP: 遊んでるヒマはないんだ
+20360068	EN: Where is Mifune?!
+		JP: ミフネはどこにいる？
+20360070	EN: He's here.
+		JP: ここだ
+20360080	EN: What?
+		JP: あん？
+20360090	EN: He's watching us through this scrap-head.
+		JP: こいつからヒトの視線を感じる……
+20360100	EN: Not bad, Yankee man.
+		JP: 大したもんだな
+20360105	EN: Don't blame the barkeep, he didn't know.
+		JP: マスターは部外者だ。何も知らん
+20360110	EN: Mifune?! What the bloody hell is this?
+		JP: ミフネ？　今どこにいるんだ？
+20360120	EN: Change of plans.
+		JP: 予定変更だ
+20360125	EN: Head for the Underground Mall. I'll have someone meet you there.
+		JP: 地下街に向かってくれ。迎えをやる
+20360130	EN: Unbelievable.
+		JP: どうなってんだ
+20360140	EN: What's your name, Yankee man?
+		JP: お前、名前は
+20360150	EN: ...Dan. Why?
+		JP: ダン。それが？
+20360160	EN: I've got my eye on you, Dan.
+		JP: 気に入ったよ。ダァン
+20360170	EN: See? Waste of money.
+		JP: ほらな。言わんこっちゃねえ
+20360175	EN: Sorry.
+		JP: ……だな
+20360180	EN: Right. I've set coordinates to the objective. Let's go.
+		JP: よし、目的地の座標をセット。いくぞ
+20360190	EN: Do me a favor and use the back door.
+		JP: よお、裏口から出てきな
+20360200	EN: You people don't exactly blend in around here.
+		JP: べつに目立ちたかねんだろ？
+20360210	EN: Thanks, brother.
+		JP: ありがとよ
+=== C2_0370 ===
+20370000	EN: Base to Beetle 2. Our intel says Mifune is a smuggler.\nSpecializes in weapons and technology banned in Japan.{t231}
+		JP: こちらＨＱ。ミフネの情報を見つけた\n武器の密輸が主な収入源らしい。いわゆるヤクザだな{t231}
+20370010	EN: Sounds typical. That all you got?{t86}
+		JP: 他には？　それだけで？{t69}
+20370020	EN: Afraid so. "Mifune" isn't even his real name,\nall we've got to go on is his rep.{t151}
+		JP: ご不満のようだが材料が少なくてね、こちらも困っているところだ{t133}
+20370030	EN: Don't sweat the details, base. Just leave it to me.{t101}
+		JP: あんたらが細かく知る必要はない。任せてくれ{t114}
+20370040	EN: You know something I don't, Gregory?{t68}
+		JP: 情報を独占しないでほしいね{t73}
+20370050	EN: I don't know, Major. Do you have extensive operational \nexperience dealing with underworld crooks?{t156}
+		JP: そうか？　作戦本部はアメリカが独占しているのに？{t139}
+20370060	EN: Just be careful, all of you. Base out.{t113}
+		JP: 話のすりかえがうまいな。通信終了{t111}
+20370070	EN: You're right. I'm liking this guy more and more.{t84}
+		JP: 俺、イギリスのおっさん、好きになってきたぜ{t101}
+20370080	EN: Alright, let's go. Mifune is waiting.{t90}
+		JP: 行こう。ミフネがお待ちかねだ{t89}
+=== C2_0390 ===
+20390000	EN: Wait. There's something...
+		JP: 待て。何かいる
+20390010	EN: Hold on a second...
+		JP: なにかいるな
+20390020	EN: Dan, hold on...
+		JP: ダン、待って
+20390030	EN: You've got to be kidding me.
+		JP: なんなんだよ、あいつは
+20390040	EN: You've got to be joking.
+		JP: 悪い冗談だな
+20390050	EN: You have got to be joking.
+		JP: 面倒なことになった
+20390060	EN: Oh, man. Let the good times roll.
+		JP: いいね。面白くなってきた
+20390070	EN: I'd hate to see your idea of a bad time.
+		JP: これのどこが面白いわけ？
+20390080	EN: You call this a good time?
+		JP: あんたなに言ってんの？
+20390090	EN: You have a very twisted sense of fun, Sergeant...!
+		JP: 面白がってるのは君だけだ
+20390100	EN: Open fire!
+		JP: ぶちかませぇ！
+=== C2_0400 ===
+20400000	EN: Run!{t107}
+		JP: 回避だ、走れえ！{t74}
+20400010	EN: Uh-oh... Move it!{t71}
+		JP: やべえぞ！　走れ！{t59}
+20400020	EN: Look out! Run!{t72}
+		JP: 回避だ！　走りな！{t56}
+=== C2_0420 ===
+20420000	EN: Incoming!{t51}
+		JP: ミサイルだ！{t41}
+20420010	EN: Missile!{t49}
+		JP: ミサイルだ！{t44}
+20420020	EN: Incoming!{t49}
+		JP: ミサイルだよ！{t41}
+20420030	EN: Whoa!{t45}
+		JP: うわっ！{t47}
+20420040	EN: Ugg...{t45}
+		JP: くそおおお！{t53}
+20420050	EN: Aaaah!{t65}
+		JP: はっ！{t33}
+20420060	EN: Dammiiiiiiit!{t39}
+		JP: うわあああ！{t63}
+20420070	EN: Ugg!{t32}
+		JP: きゃあ！{t31}
+=== C2_0440 ===
+20440000	EN: Everybody alive? Holler if you're dead...!{t127}
+		JP: ……死んだやついるか？　いたら返事してくれ{t197}
+20440010	EN: Dan.{t29}
+		JP: ……ダン{t29}
+20440020	EN: Dan.{t27}
+		JP: ……ダン{t35}
+20440030	EN: Dan.{t29}
+		JP: ……ダン{t29}
+20440040	EN: (Variation "Marchall"){t30}
+		JP: マーシャル{t32}
+20440050	EN: What is it?{t54}
+		JP: どうした？{t33}
+20440060	EN: Something moving in the smoke.{t64}
+		JP: 何か影が動いた　……こっちよ{t80}
+20440070	EN: There's something still moving over there.{t82}
+		JP: 何か影が動いた　……こっちだ{t110}
+20440080	EN: Something moved. Over there.{t114}
+		JP: 何か影が動いた　……こっちだ{t82}
+20440090	EN: Goddamn scrap-heads never know when to give up.{t126}
+		JP: ふう。まったく……　蜘蛛のお次はなんだ？{t139}
+=== C2_0460 ===
+20460000	EN: OK, ready? Go.
+		JP: よし、いいな？　ゴー
+20460003	EN: Contact.
+		JP: ……いたわ！
+20460005	EN: Huh.
+		JP: 
+20460010	EN: Never seen anyone beat a spider before.
+		JP: スパイダーを倒しちゃうなんてね
+20460020	EN: Oh… what, that thing?
+		JP: さっきのやつか？
+20460025	EN: That was, uh, nothing, right?
+		JP: まあ、その……　楽勝だ。な？
+20460030	EN: Yeah, bring it on. 
+		JP: ええ、まあね。ぜんぜん……
+20460035	EN: The bigger the better.
+		JP: 楽勝よ
+20460040	EN: Look, kids, you shouldn't be hanging about. We're here on business, got it?\nCould be dangerous, sod off.
+		JP: 
+20460044	EN: 
+		JP: 子供がこんなとこ、うろつくもんじゃない
+20460046	EN: 
+		JP: さっさとウチに帰るんだ
+20460050	EN: We've been waiting here for hours.
+		JP: ずいぶんなご挨拶ね
+20460055	EN: And that's all the thanks we get?
+		JP: せっかく迎えにきたのに
+20460060	EN: Sorry?
+		JP: なんだって？
+20460070	EN: Your business is our business, tough guy.
+		JP: ミフネに会いにきたんでしょ、おっちゃん
+20460074	EN: I'm here to take you to Mifune. 
+		JP: だったらついてきて
+20460076	EN: So follow me.
+		JP: こっちだよ
+20460080	EN: Did she just call me tough guy?
+		JP: ……おっちゃん、って呼んだか？
+20460090	EN: I think she did.
+		JP: あんたをな
+20460100	EN: Come on tough guy.
+		JP: いくわよ、おっちゃん
+20460110	EN: A bunch of bloody kids...?
+		JP: クチの悪いガキだ
+=== C2_0470 ===
+20470000	EN: Which one of you is Charlie?
+		JP: チャーリーってのは？
+20470010	EN: So you must be Dan -- the smart one. 
+		JP: 
+20470012	EN: Welcome to Shibuya. I'm Yuki.
+		JP: 
+20470014	EN: 
+		JP: じゃ、あなたが、ダンね。ミフネから聞いている
+20470016	EN: 
+		JP: 私はユキ
+20470020	EN: Aren't you a little young to be running errands for a gangster?
+		JP: ずいぶん若いようだけど、あなた今いくつ？
+20470030	EN: I'm fifteen.
+		JP: １５だけど？
+20470040	EN: Don't mind her, she's just a farm girl from the paddy fields. 
+		JP: こいつをオバサンって呼ぶのは勘弁してやってくれ
+20470045	EN: She doesn't get out to the big city much.
+		JP: さすがにかわいそすぎる
+20470050	EN: Screw you, Yankee dog.
+		JP: オジサンは黙ってて
+20470060	EN: So this is what, some kinda black market?
+		JP: ここは？　闇市ってことか？
+20470070	EN: Kind of. 
+		JP: まあね
+20470075	EN: You can get anything you want down here...
+		JP: ここでならなんだって買える
+20470080	EN: So I see.
+		JP: そいつはいい
+20470090	EN: ...Including crabs.
+		JP: 彼女、男だよ
+20470095	EN: 
+		JP: 
+20470100	EN: So what, doesn't the goverment care about all this?
+		JP: 当局からの手入れは？
+20470110	EN: The Ministry of Homeland Affairs sends security robots down here sometimes, \nbut they only really care about the Upper City.
+		JP: 
+20470115	EN: 
+		JP: たまに内務省のロボットが見回りにくるけど形だけ
+20470120	EN: As far as they're concerned, we can starve down here.
+		JP: 
+20470125	EN: 
+		JP: やつら、下層のスラムなんて……\nもうどうでもいいって思ってるんでしょ
+20470130	EN: I'm guessing the feeling's mutual, huh?
+		JP: 眼中にないってわけか
+=== C2_0480 ===
+20480000	EN: Hey, Yuki. You here for Mifune?{t106}
+		JP: よお、ユキ。ミフネに会いに来たのか？{t109}
+20480010	EN: Yep. Got some people he wants to meet.{t78}
+		JP: まあね。開けてくれる？{t59}
+20480020	EN: Strange-looking group. OK, door's opening.{t211}
+		JP: そこの物騒な連中も一緒か？　……まあいい。今開けるよ{t203}
+=== C2_0483 ===
+20483000	EN: Dan, wait.
+		JP: ダン、待て
+20483010	EN: What is it?
+		JP: なんだ？
+20483020	EN: Take a look at this.
+		JP: いいから来い
+20483030	EN: 
+		JP: 
+20483040	EN: Let me go!
+		JP: おい離せ！　何するんだ！
+20483050	EN: What the hell are you doing?!
+		JP: 離してくれ！　おい！　どうなってんだ！
+20483060	EN: 
+		JP: 
+20483070	EN: 
+		JP: 
+20483080	EN: This is none of our business.
+		JP: 俺たちに関係あるか？
+20483090	EN: Let's go.
+		JP: 行こうぜ
+20483100	EN: This is the guy I told you about. You won't believe this.
+		JP: さっき話したやつです。驚きますよ
+20483110	EN: 
+		JP: 
+20483120	EN: That's...
+		JP: あれは……！
+20483130	EN: 
+		JP: 
+20483140	EN: Yeah. A Hollow Child.
+		JP: そう。ホロウチルドレンだ
+20483150	EN: According to the kids, he was buried under the\nrubble left after we took down that Spider.
+		JP: スパイダーの……　ミサイルで吹っ飛ばされてたらしい
+20483160	EN: 
+		JP: 
+20483170	EN: Heh, so you were right. Never seen one up close before.
+		JP: なるほどな。こんなの見たことねえ
+20483180	EN: Me neither.
+		JP: 俺らも驚きましたよ
+20483190	EN: What's wrong with you people?! 
+		JP: おい、急になんなんだ！
+20483200	EN: Let me go!
+		JP: 離してくれ！　俺をどうする気だ！
+20483210	EN: 
+		JP: 
+20483220	EN: Wait... Does this thing even know what it is?
+		JP: あん？\nこいつ、自分の正体がわかってねえのか
+20483230	EN: Doesn't look like it.
+		JP: そのようで
+20483240	EN: Well, I'll be damned. Hey, over here!
+		JP: おい、俺の目ぇ見ろ
+20483250	EN: Look me in the eyes!
+		JP: よおく見るんだ
+20483260	EN: 
+		JP: 
+20483270	EN: I... I don't understand...
+		JP: なんだ……　これは？
+20483280	EN: How... How is this possible?
+		JP: 嘘だろ？
+20483290	EN: Get the picture now? Piece of shit robot!
+		JP: 自分の立場がわかったか？　このロボット野郎
+20483300	EN: What? No! I?
+		JP: 違う！
+20483310	EN: I'm not a robot!
+		JP: 俺は人間だ！
+20483320	EN: There's been a terrible mistake!
+		JP: こんな……　こんな馬鹿なことが
+20483330	EN: 
+		JP: 
+20483340	EN: 
+		JP: 
+20483350	EN: 
+		JP: 
+20483360	EN: 
+		JP: 
+20483370	EN: 
+		JP: 
+20483380	EN: We've got to show this to Mifune. He'll shit bricks.
+		JP: いいだろう。ミフネの親父に見せる
+20483390	EN: Heh. Always a pleasure.
+		JP: へへ、どうも
+20483400	EN: 
+		JP: 
+20483410	EN: 
+		JP: 
+20483420	EN: Damn. This thing's pretty life-like.
+		JP: よくできてやがる
+20483430	EN: Careful. We don't want to break it before we show the boss.
+		JP: よせ。親父に見せる前に壊れちまう
+20483440	EN: 
+		JP: 
+20483450	EN: 
+		JP: 
+20483460	EN: What are you doing? Quit messing around!
+		JP: おい！　なにやってんだ！
+20483470	EN: Goddamn... Asshole!
+		JP: このガキぃ！
+20483480	EN: 
+		JP: 
+20483490	EN: 
+		JP: 
+20483500	EN: You moron! Now it's just a worthless pile of scrap!
+		JP: 馬鹿が！　スクラップになっちまったじゃねえか！
+20483510	EN: That couldn't be helped!
+		JP: しょうがないじゃないスか
+20483520	EN: Shit!!
+		JP: やべえぞ！
+20483530	EN: 
+		JP: 
+20483540	EN: 
+		JP: 
+20483550	EN: 
+		JP: 
+20483560	EN: 
+		JP: 
+20483570	EN: 
+		JP: 
+20483580	EN: 
+		JP: 
+20483590	EN: 
+		JP: 
+20483600	EN: 
+		JP: 
+20483610	EN: Dan!
+		JP: ダン！
+20483620	EN: 
+		JP: 
+20483630	EN: Hey, scrap-head! Over here!
+		JP: こっちだ！　人間もどき！
+20483640	EN: 
+		JP: 
+20483650	EN: I... I don't want to die...
+		JP: し、死にたくない……
+20483660	EN: You won't. Only humans can die.
+		JP: 死ぬ？　ロボットのくせにか？
+20483670	EN: 
+		JP: 
+20483680	EN: What... What am I?
+		JP: 俺は……　いったいなんなんだ？
+20483690	EN: A Hollow Child. That's what we call you.
+		JP: ホロウチルドレン……　俺たちはそう呼んでる
+20483700	EN: You've been programmed to think you're human.
+		JP: 自分を人間だと思い込んでるが……
+20483710	EN: But you're not. 
+		JP: ロボットだ
+20483720	EN: 
+		JP: 
+20483730	EN: 
+		JP: 
+20483740	EN: 
+		JP: 
+20483750	EN: Intervening like that was rash.
+		JP: もう少しスマートにやれなかったのか？
+20483760	EN: The last thing we need is more attention from the cops and Yakuza.
+		JP: あまり派手に人目をひきたくないんだがね
+20483770	EN: Maybe. But it makes me wonder...
+		JP: だが……　そんなことより
+20483780	EN: What?
+		JP: なんだ？
+20483790	EN: ...How many more Hollow Children are walking among us?
+		JP: 聞いてた以上に人間だったな
+20483800	EN: 
+		JP: ホロウチルドレンってやつは
+20483810	EN: C'mon, Mifune's waiting for us.
+		JP: 行こうぜ。ミフネが待ってんだろ？
+20483820	EN: Right.
+		JP: ああ
+=== C2_0490 ===
+20490005	EN: Hey, Mifune. Found them for you.
+		JP: ミフネさん、お客だよ
+20490010	EN: Welcome to Shibuya, my friends.
+		JP: 渋谷へようこそ、みなさん
+20490015	EN: I apologize for the sudden change in plans.
+		JP: 急に予定を変更して悪かったな
+20490020	EN: Yankee,
+		JP: アメリカに
+20490022	EN: English,
+		JP: イギリスに
+20490024	EN: Chinese... 
+		JP: 中国人か
+20490026	EN: You must be a Rust Crew.
+		JP: あんたらラストクルーか？
+20490030	EN: I don't know what you're talking about mate.
+		JP: 言ったろ？　私は……
+20490035	EN: I'm MI6.
+		JP: ＭＩ６（英国秘密情報部）だと
+20490040	EN: Ah, like James Bond.
+		JP: ああ。じゃあジェームズ・ボンドか
+20490050	EN: ...Who?
+		JP: 誰だ？
+20490060	EN: An old movie guy.
+		JP: 昔の映画のヒーローさ
+20490065	EN: Sounds like Mr. Mifune here is into the classics.
+		JP: ＭＩ６所属の超一流スパイ
+20490070	EN: Right. 
+		JP: そうか
+20490075	EN: I didn't come here to chat.
+		JP: くだらん話はいい
+20490080	EN: That's five million.
+		JP: まず５００万
+20490084	EN: That's a deposit -- 
+		JP: 約束通り……
+20490086	EN: you get the rest when we're done.
+		JP: 残りは仕事の後だ
+20490090	EN: I hope you're not expecting a receipt.
+		JP: 悪いが領収書は出せないぜ
+20490100	EN: Why, Mifune?
+		JP: わかってる
+20490105	EN: That would imply that I don't trust you.
+		JP: べつにくれなんて言わなかっただろ？
+20490110	EN: 
+		JP: 
+20490120	EN: Come on then, we haven't got all day.
+		JP: のんびりしてるヒマはない
+20490125	EN: What's the safest way into the Upper City?
+		JP: 上層への潜入ルートは？
+20490130	EN: You have Japanese ID?
+		JP: 日本での身分証はあるか？
+20490140	EN: No ID, no documents, no evidence we were ever here. You dig?
+		JP: なにもねえ。俺らの身元を証明するようなもんはな
+20490150	EN: Then there is no safe way in.
+		JP: なら、安全は保障できん
+20490160	EN: Ok,
+		JP: わかった
+20490165	EN: then what's the least dangerous way in?
+		JP: 多少なら、危険でもいい
+20490170	EN: Ah, well.
+		JP: ああ
+20490175	EN: That's a different question.
+		JP: それならなくもないぜ
+20490180	EN: The subway station under this building\nclosed when old Tokyo flooded.
+		JP: ここのすぐ下にある地下鉄の駅だ
+20490190	EN: But when they built the Upper City's drainage system,\nthey followed the same line.
+		JP: 今は閉鎖されて上層都市からの排水が流れ込んでくる
+20490200	EN: All you have to do is follow it.
+		JP: そいつをたどって上にいけ
+20490210	EN: What, are we supposed to swim up there?!
+		JP: だが、泳いでけってのか？
+20490220	EN: Of course not, MI6 man.
+		JP: そんなことは言わん
+20490225	EN: That's what the jet skis are for...
+		JP: 水上バイクがある
+20490230	EN: Ah, well, 
+		JP: そうか。いいね
+20490235	EN: that's all right then.
+		JP: そうこないとな
+20490240	EN: ...Which I will sell to you for five million apiece.
+		JP: 売ってやろう。１台５００万だ
+20490250	EN: ...Five Million?!
+		JP: なんだって？
+20490260	EN: You know, you're not the only one who likes old movies. 
+		JP: 昔の映画で観たことがあるよ
+20490265	EN: You're just an old-school Yakuza crook, aren't you?
+		JP: これがヤクザの取引なんだろ？
+20490270	EN: It's how I do business.
+		JP: ご理解いただけたようだ
+20490280	EN: You shouldn't waste time. Your French contact is waiting for you-–
+		JP: 上層に出たところでフランスのお仲間が待ってるぜ
+20490285	EN: and you can have that information for free.
+		JP: この情報はタダにしといてやろう
+20490290	EN: Oh, well, you're too generous, Mifune.
+		JP: そいつは気前のいいことで
+20490300	EN: It's a fault I have to live with.
+		JP: ああ。よく言われる
+20490305	EN: Yuki, show them to the subway.
+		JP: ユキ、駅へご案内しろ
+20490310	EN: Safe journey.
+		JP: いい旅を
+=== C2_0500 ===
+20500000	EN: Jumped-up prick. Really had a laugh back there, didn't he?
+		JP: チンピラヤクザが。人の足もと見やがって
+20500010	EN: Stiff upper lip, old boy. Pip-pip!
+		JP: 英国紳士がだいなしだな
+20500020	EN: 
+		JP: 
+20500030	EN: What is it?
+		JP: どうした？
+20500040	EN: I thought you said they didn't bother you?
+		JP: たまにしか来ねぇんだろ？
+20500050	EN: Normally, they don't.
+		JP: そう、普段はね……
+20500060	EN: It's us.
+		JP: 俺たちだな……
+20500065	EN: They know we're here.
+		JP: やつらの狙いは
+20500070	EN: Ok. Is there any way to the subway without going through the market?
+		JP: ああ。他に駅へ抜けられる道はないのか？
+20500080	EN: No.
+		JP: ないね
+20500090	EN: Then we'll just have to fight our way through.
+		JP: やつらを倒すしかないな
+20500094	EN: Two teams, one watching the rearguard. 
+		JP: ２チームでいく。まず突破口を開くんだ
+20500096	EN: Everybody ready?
+		JP: 全員いいな？
+20500110	EN: Let's go. Follow me.
+		JP: いくよ。ついてきて
+=== C2_0520 ===
+20520000	EN: There's your jet skis. You're on your own from here!{t98}
+		JP: バイクはそこ。後は大丈夫だよね！{t82}
+20520010	EN: Wait, what about you?{t54}
+		JP: お前はどうすんだ？{t46}
+20520020	EN: Don't worry about me!{t49}
+		JP: 心配いらないって{t51}
+20520030	EN: Good luck! Sayonara!{t66}
+		JP: さよなら。いい旅をね！{t69}
+20520040	EN: Humph. She's a piece of work.{t77}
+		JP: たいしたガキだぜ{t64}
+20520050	EN: That girl is something else.{t65}
+		JP: たいした子ね{t48}
+20520060	EN: That kid's quite something.{t55}
+		JP: たくましいね{t48}
+20520070	EN: Can we save the valedictions until after we escape? \nThank you so much!{t138}
+		JP: 動くんだろうな、このバイク！　ほんとに大丈夫か？{t121}
+20520080	EN: Come on, let's move!{t52}
+		JP: とっとと出ようぜ！{t54}
+20520090	EN: Get on a jet ski and follow me!{t70}
+		JP: 行くわよ！{t34}
+20520100	EN: Let's get a move on!{t51}
+		JP: 急げよ！　早くしろ！{t67}
+20520110	EN: Oh Yeah!!!{t59}
+		JP: よし、行け！{t40}
+20520120	EN: Come on, hurry!{t46}
+		JP: ほら、急いで！{t45}
+20520130	EN: Yeah!!!!!!{t43}
+		JP: うわお！{t41}
+20520140	EN: Alllll riiiiiight!{t110}
+		JP: よし　行くぜ！{t46}
+=== C2_0540 ===
+20540000	EN: Dead end! Everybody off the skis!{t85}
+		JP: 行き止まりだ！　バイクを降りろ！{t75}
+20540010	EN: It's a dead end! Get off the jet skis!{t83}
+		JP: 行き止まりだ！　バイクを降りろ！{t90}
+20540020	EN: Dead end ahead! Everybody get off your skis!{t94}
+		JP: 行き止まりよ！　バイクを降りて！{t64}
+=== C2_0560 ===
+20560000	EN: You all right?
+		JP: 無事だったか？
+20560010	EN: Is everybody OK?
+		JP: みんな無事だった？
+20560020	EN: Everybody still standing?
+		JP: 全員無事だったな？
+=== C2_0565 ===
+20565000	EN: So, how do we get past these doors?
+		JP: で？　どうやってこいつを開ける？
+20565005	EN: Ram them?
+		JP: 体当たりとか？
+20565010	EN: There's no need for that. 
+		JP: それには及ばん
+20565015	EN: Rachael...?
+		JP: レイチェル
+20565020	EN: Fire in the hole!
+		JP: あぶないわよ
+20565030	EN: Oh! Shit...!
+		JP: おい、なんだよ！
+20565040	EN: 
+		JP: 
+20565050	EN: I hate when she does that...
+		JP: 馬鹿だろ、あの女
+20565060	EN: We can still get to the Upper City through here.
+		JP: またチームを２つに分ける
+20565065	EN: Ready?
+		JP: いいな？
+20565070	EN: There should be an elevator to get us up.
+		JP: この先にエレベーターがあるはずだ
+20565080	EN: Should be? Man, I hope it ain't stairs.
+		JP: まさか階段じゃねえだろうな？
+20565090	EN: Trust me. It's there,
+		JP: たぶんな。さて……
+20565095	EN: all right. Everybody stay alert, we rendezvous there. Got it?
+		JP: ここを抜ければいよいよ上層都市だ。抜かるな
+20565100	EN: Sure.
+		JP: 了解
+=== C2_0570 ===
+20570000	EN: Let's get going.
+		JP: なら行こう
+=== C2_0580 ===
+20580000	EN: Get moving. See you there.
+		JP: よし、行け。上で会おう
+=== C2_0600 ===
+20600000	EN: This must be the elevator.
+		JP: 
+20600005	EN: 
+		JP: こいつだな。上層へのエレベーターってのは
+20600010	EN: Security was lighter than I expected.
+		JP: 案外手薄な警備だったな
+20600020	EN: Gotta say, I was expecting more security.
+		JP: 案外手薄な警備だったな
+20600030	EN: Security was pretty light, don't you think?
+		JP: ずいぶん警備がゆるくなかった？
+20600040	EN: Yeah, maybe we owe Mifune one.
+		JP: ああ。ミフネに感謝でもするか？
+20600050	EN: Yeah, I doubt that.
+		JP: まさかな
+20600060	EN: Like he'd lift a finger if he didn't have to.
+		JP: あいつに感謝？　冗談だろ
+20600070	EN: Not a chance.
+		JP: まさかね
+20600080	EN: This is Bo!
+		JP: こちらビッグ・ボウ！
+20600085	EN: Enemy engaged, and they got us pinned down!
+		JP: 敵と交戦中！　身動きとれねえ！
+20600090	EN: This is Charlie!
+		JP: こちらチャーリー！
+20600095	EN: We've engaged the enemy, \nand they have us pinned down!
+		JP: 敵と交戦中！　身動きがとれない！
+20600100	EN: This is Rachael!
+		JP: こちらレイチェル！
+20600105	EN: We're under attack! They've got us pinned down!
+		JP: 敵と交戦中！　身動きが取れない！
+20600110	EN: Copy! What's your twenty?
+		JP: そっちの現在位置は？
+20600120	EN: We're in a trash dump, with a bunch of big columns!
+		JP: ゴミためだ。でかい柱が並んでいる！
+20600130	EN: Some kind of sewage plant! \nThere are rows of large columns!
+		JP: ゴミためだ！　でかい柱が並んでいる！
+20600140	EN: We're in a sewage plant, \nwith large columns surrounding us!
+		JP: ゴミためだよ！　でかい柱が並んでいる！
+20600150	EN: I'm on my way!
+		JP: すぐに行く！
+20600160	EN: Shit, they just got reinforcements!
+		JP: くそが！　まだ増えやがる！
+20600170	EN: Hurry! They just keep coming!
+		JP: 急いでくれ！　敵が多すぎる！
+20600180	EN: Shit! More of them, incoming!
+		JP: くそ！　また敵が増えた！
+20600190	EN: You go on ahead. I'm going back for the others.
+		JP: 先に上がれ。一人で行く
+20600200	EN: No, no! We have to stick together!
+		JP: ダメだ！　危険すぎる！
+20600210	EN: Are you crazy? We've got to keep moving!
+		JP: 正気か？　危険すぎるぜ！
+20600220	EN: Dan. You shouldn't go by yourself.
+		JP: ダメよ！　危険すぎるわ！
+20600230	EN: Look, you're the advance team now. Just go!
+		JP: いいから行け！　後で追いつく！
+=== C2_0620 ===
+20620000	EN: That's another one I owe you, buddy. \nWhere's the others?{t97}
+		JP: 助かったぜ、ダン。他のメンバーは？{t102}
+20620010	EN: Thanks for coming back, Sergeant. \nWhere are the other two?{t107}
+		JP: カリができたな、ダン。他のメンバーは？{t122}
+20620020	EN: Thanks, Dan. Where's the others?{t93}
+		JP: カリができたね。他のメンバーは？{t97}
+20620030	EN: I sent them on ahead. \nFigured I could babysit you guys by myself.{t136}
+		JP: 先に行かせた。あんたらの子守は俺一人で十分だ{t123}
+20620040	EN: Shit, I'm never gonna hear the end of this. \nAll right, let's get to that elevator.{t165}
+		JP: チッ。いやなやつにカリができた。とっととエレベーターに行こうぜ{t167}
+20620050	EN: So you completely disobeyed protocol? \nTypical. Let's get out of here.{t182}
+		JP: フン。他のメンバーに助けられたかったよ。とっととエレベーターに行こう{t160}
+20620060	EN: You split the team up?\nOh, bet that made Charlie happy.{t142}
+		JP: かわいくないね。あんたって人は。まったく{t120}
+20620070	EN: Let's find that elevator before he blows a gasket.{t88}
+		JP: なら、とっととエレベーターに行くよ{t69}
+=== C2_0640 ===
+20640000	EN: What the hell is that?
+		JP: 何の音だ？
+20640010	EN: What's that noise?
+		JP: 何の音だ？
+20640020	EN: What's that sound?
+		JP: 何の音？
+20640030	EN: It's coming from there.
+		JP: あそこからだな
+20640035	EN: Brace yourselves...
+		JP: なにかいるのか？
+20640040	EN: 
+		JP: 
+20640050	EN: Shit! That elevator better get here fast!
+		JP: くそ！　エレベーターはまだこねえのか！？
+20640060	EN: Fall back and wait for the elevator!
+		JP: さがれ！　エレベーターを待つんだ！
+20640070	EN: Where's that elevator?!
+		JP: エレベーターはまだなの！？
+20640080	EN: It's coming! Just hold them off!
+		JP: 来るぞ！　とにかくもちこたえろ！
+=== C2_0660 ===
+20660000	EN: Elevator's here!{t50}
+		JP: ダン！　エレベーターが着いた！{t76}
+20660010	EN: That's the elevator!{t45}
+		JP: エレベーターが着いた！{t53}
+20660020	EN: The elevator's here!{t49}
+		JP: エレベーターが着いた！{t50}
+20660030	EN: All right! Everybody inside!{t72}
+		JP: よし、全員乗れ！{t48}
+=== C2_0662 ===
+20662000	EN: We're in! Come on, hurry up!
+		JP: もういい！　早く乗れ！　急げ！
+20662010	EN: 
+		JP: 
+20662020	EN: 
+		JP: 
+20662030	EN: 
+		JP: 
+20662040	EN: Charlie, get out of the way!
+		JP: チャーリー！　そこをどけ！
+20662050	EN: Bo, get out of the way!
+		JP: ボウ、そこをどけ！
+20662060	EN: Faye, get out of the way!
+		JP: フェイ、そこをどけ！
+=== C2_0666 ===
+20666000	EN: 
+		JP: 
+20666010	EN: 
+		JP: 
+20666020	EN: 
+		JP: 
+20666030	EN: 
+		JP: 
+=== C2_0667 ===
+20667000	EN: 
+		JP: 
+20667010	EN: 
+		JP: 
+20667020	EN: 
+		JP: 
+20667030	EN: 
+		JP: 
+=== C2_0668 ===
+20668000	EN: 
+		JP: 
+20668010	EN: 
+		JP: 
+20668020	EN: 
+		JP: 
+20668030	EN: Dammit, that was too close!
+		JP: ったく、死ぬとこだったぜ！
+20668035	EN: You could have been killed!
+		JP: 無茶すんな！
+20668040	EN: Relax. I made it, didn't I?
+		JP: でもま、うまくいったでしょ？
+20668050	EN: Just another day at the office. Not a problem.
+		JP: よくあることさ。だろ？
+20668060	EN: I swear, I heard my mama calling my name.
+		JP: ああ。ママの顔がチラついたよ
+20668070	EN: And you call me the crazy one.
+		JP: まったく、いい気なもんだぜ
+=== C3_0670 ===
+30670000	EN: Uh, don't panic, folks.
+		JP: あー……　ご心配なく
+30670004	EN: We're here just inspecting the emergency escape route.
+		JP: 非常時に備えての、避難経路の点検中です
+30670006	EN: All OK?
+		JP: 異常なかったよな？
+30670010	EN: Oh, yes, sure. Everything checks out.
+		JP: あー……　ええ。皆さん……　ご安心を
+30670020	EN: Ha, ha... Outstanding.
+		JP: はっはー。以上です
+=== C3_0690 ===
+30690000	EN: ...The hell just happened?
+		JP: なんだってんだよ？
+30690010	EN: I'm not sure.
+		JP: 分からん
+30690020	EN: The French?
+		JP: フランスの部隊は？
+30690025	EN: Mifune said they were waiting for us here.
+		JP: ここで合流のはずでしょ？
+30690030	EN: ...And I guess that's them, right now.
+		JP: 
+30690035	EN: 
+		JP: おい、アレってひょっとして……
+30690040	EN: Christ. Am I the only one who understands the word "covert"?
+		JP: フランス人だ。隠密行動の意味を知らんのか！
+=== C3_0695 ===
+30695000	EN: Don't just stand there, mes amis! Hurry! Get in!
+		JP: なにボサっと突っ立ってるんだよ？　早く乗れ！
+30695005	EN: Come! Come! Hurry! Hurry!
+		JP: 急げ！　もたもたすんな！
+30695010	EN: So you must be Jean.
+		JP: お前が、ジャンだな？
+30695015	EN: What the hell did you do to get the cops after you?
+		JP: 後ろからくるパトカーはなんなんだ？
+30695020	EN: Ah... a minor complication. But our rendezvous was still a success.
+		JP: ちょっとした手違いでね。ま、無事に合流できてよかった
+30695030	EN: For a certain value of "success", sure...!
+		JP: これが無事だっていうのか？
+30695040	EN: Cain!
+		JP: カイン！
+30695050	EN: Oui, monsieur?
+		JP: なんでしょう？
+30695060	EN: You let a scrap-head drive?!
+		JP: おい、ロボットじゃねえか！
+30695070	EN: And you call him "Cain"?
+		JP: ラストクルーなのに？
+30695080	EN: I am a combat model, mademoiselle, line number CN-7. 
+		JP: “カイン”です。どうぞよろしくお願いします
+30695085	EN: "Cain" is, how you say, the little joke.
+		JP: ＣＮ－７型の戦闘ロボットでして……
+30695090	EN: Less chatter! The police are gaining!
+		JP: 後にしろ！　追いつかれるぞ！
+30695100	EN: Increasing speed.
+		JP: では飛ばします
+=== C3_0710 ===
+30710000	EN: 
+		JP: 
+30710010	EN: 
+		JP: 
+30710020	EN: They told me you could drive.
+		JP: 運転できるって聞いていたが？
+30710030	EN: Sorry, Sergeant,
+		JP: すみません
+30710035	EN: I'm not used to this much action...! 
+		JP: ここまで際どい運転には慣れていないもので
+30710040	EN: Well… Get used to it.\nI have a feeling there's plenty more like this to come. 
+		JP: なら早く慣れろ。こんなのまだまだ序の口だ
+30710050	EN: Are these definitely the same guys who came in through Odaiba?
+		JP: 例のお台場のやつらと同じ連中ですかね？
+30710060	EN: Yep. Infiltrated the seawall, took out a Grand Lancer,
+		JP: ああ。堤防から侵入して、グランランサーを破壊した連中だ
+30710065	EN: then destroyed a Spider in Shibuya.
+		JP: おまけに渋谷ではスパイダーを倒してる
+30710070	EN: What are they, superhuman?
+		JP: いったい何モンですか！？
+30710080	EN: No, but they're definitely hostile.
+		JP: さあな。まだ分からん
+30710085	EN: Some sort of foreign agents, maybe. 
+		JP: だが危険な敵には違いない
+30710090	EN: Order a squad of mobile gun batteries to block their route. 
+		JP: 移動砲台のチームを回して、やつらの進路を塞がせろ
+30710095	EN: We'll cut them off. 
+		JP: 挟み撃ちだ
+30710100	EN: Yes, sir.
+		JP: 了解です
+30710110	EN: I'm going to call the Intelligence Office.
+		JP: 情報部にあたってみるか
+=== C3_0730 ===
+30730000	EN: Merde! Mobile guns!
+		JP: やべえぞ……　移動砲台だ！
+30730010	EN: Cain, get us out of here! Now!
+		JP: カイン……　戻して！　今すぐ！
+30730020	EN: Too late--!
+		JP: 間に合わねえ！
+30730030	EN: The French guy's down!
+		JP: フランス人がやられた
+30730040	EN: Dammit!
+		JP: なんてこった
+30730042	EN: Go! Go!
+		JP: くそ！
+30730043	EN: Oh, man. That's a lot of scrap-heads. \nAnd they're packing heavy artillery!
+		JP: おい、数が多いな。それに重装備だ
+30730044	EN: That is not heavy, Monsieur
+		JP: あれは重装備とは言いません
+30730045	EN: What?
+		JP: なに？
+30730047	EN: ...This is heavy.
+		JP: これが重装備です
+30730048	EN: Oh, Bravo.
+		JP: なんだ、その顔？
+30730050	EN: All right, we split up! One team moves ahead,
+		JP: ダン。チームを分けて一班先行させる
+30730055	EN: the other holds of the rest of these scrap-heads!
+		JP: ここで追手を食い止めてくれ
+30730060	EN: Good idea! I'll take care of these guys!
+		JP: だったら……　誰が俺と残る！？
+30730070	EN: All right, go! Let me know when you have a rendezvous location!
+		JP: よし行け！　集合地点が決まったら連絡しろ！
+30730080	EN: Roger that! Cover us!
+		JP: わかってる！　援護まかせた！
+30730090	EN: Will do! Give us some cover!
+		JP: ああ、援護頼むぜ！
+30730100	EN: Sure! Lay down some covering fire!
+		JP: 了解！　じゃあ援護頼んだよ！
+30730110	EN: Maintain heavy fire! We can't let them pass!
+		JP: やつらを足止めする！　ガンガン撃ちまくれ！
+=== C3_0740 ===
+30740000	EN: This is Gregory! \nSending co-ordinates for rendezvous point now!
+		JP: こちらチャーリーだ。ダン、集合地点の座標を送った！
+30740010	EN: Yo, Dan! We got the rendezvous co-ordinates,\nI'm sending them over!
+		JP: こちらボウ。ダン、集合地点の座標を送った！
+30740020	EN: This is Rachael! Dan,\nI'm sending you the rendezvous co-ordinates!
+		JP: こちらレイチェル。ダン、集合地点の座標を送った！
+30740030	EN: Copy that! We're on our way!
+		JP: 了解。今から集合地点へ向かう！
+=== C3_0750 ===
+30750000	EN: Where we at?{t39}
+		JP: 食品製造プラントか{t78}
+30750010	EN: What is this place?{t65}
+		JP: 食品製造プラントか{t89}
+30750020	EN: Where are we?{t38}
+		JP: 食品製造プラントね{t69}
+30750030	EN: Where are we?{t45}
+		JP: 食品製造プラントね{t70}
+30750040	EN: Food production plant.\nFully automated, by the look of things.{t119}
+		JP: 無人のようだな。いるのは……{t85}
+30750050	EN: Nothing but scrap-heads... \nLet's hope they're more docile than the ones on our tail.{t168}
+		JP: 作業ロボットだけか？　いや、警備ロボットもいるはずだな{t141}
+30750060	EN: This is Gregory.\nWe're heading for the roof, rendezvous there.{t84}
+		JP: こちらチャーリー。ダン、屋上に向かってくれ{t103}
+30750070	EN: Dan, we're heading up to the roof. Meet us there.{t92}
+		JP: こちらボウ。ダン、屋上に向かってくれ{t112}
+30750080	EN: Dan, this is Rachael.\nRendezvous with us up on the roof.{t112}
+		JP: こちらレイチェル。ダン、屋上に向かって{t83}
+30750090	EN: What are you crazy? They're surrounding the building,\nhow are we supposed to get out from the roof?{t141}
+		JP: どうするつもりだ？　追手に包囲されるぜ。逃げられなくなる{t133}
+30750100	EN: Cain has a wire gun attachment. \nWe can use it to reach another building.{t104}
+		JP: カインには……　ＣＮ－７型にはワイヤーガンが装備されている\nそいつでビルを移って追手をまく{t226}
+30750110	EN: The French robot's got a wire gun in his arm. \nWe can zip across to the next building over.{t152}
+		JP: カインには……　ＣＮ－７型にはワイヤーガンが装備されている\nそいつでビルを移って追手をまく{t255}
+30750120	EN: The French robot has a wire gun.\nWe can use that to get to another building.{t132}
+		JP: カインには……　ＣＮ－７型にはワイヤーガンが装備されている\nそいつでビルを移って追手をまく{t226}
+30750130	EN: Sounds insane… I like it. Let's go!{t126}
+		JP: 無茶するね。わかった。屋上へ向かう{t109}
+30750140	EN: An indoor farm... I bet this stuff tastes like shit.{t132}
+		JP: ファームビルね。作り物の土と太陽で育ててる{t144}
+30750150	EN: An indoor farm.\nWhatever happened to the ranches and fields, man?{t137}
+		JP: ファームビルか。なんとも味気ねえ。そう思わねえか？{t151}
+30750160	EN: Indoor farming... Awfully sterile, don't you think?{t113}
+		JP: ファームビルか。なんとも味気ないね{t119}
+30750170	EN: The harvesting season is about to begin.{t81}
+		JP: 食べ頃のようですね{t55}
+30750180	EN: Yeah. According to the briefing docs,\nJapan leads the world in agriculture tech.{t170}
+		JP: たしか聞いたことがある。日本の植物工場は世界一らしい{t144}
+30750190	EN: Call it what you want, but this isn't real food.{t77}Back in China, we grow things the old fashioned way\n– in the ground.{t131}
+		JP: 中国では本物の土で野菜を作る。ファーム技術なんてクソくらえね{t178}
+30750200	EN: Well, aren't you the teacher's pet?{t68}
+		JP: よくお勉強してきたじゃねえか{t83}
+30750210	EN: If this is the future of food, I think I'll go on a diet.{t98}
+		JP: 知ってるよ。でも優雅さに欠けるね{t103}
+30750220	EN: That is correct, monsieur. It is impressive.{t88}
+		JP: ですが、やはりハートがありませんね{t86}
+30750230	EN: Enough modern farming 101. \nLet's teach these guys a thing or two.{t137}
+		JP: 野菜の話はもういいな？　お仕事の時間だぜ{t120}
+=== C3_0770 ===
+30770000	EN: All right. One of you is coming with me.
+		JP: 俺ともう一人で行く
+30770005	EN: The other one stays here and covers us.
+		JP: 残りはここから援護だ
+30770010	EN: Here it goes. Stay tight on my six.
+		JP: よし、いいな？　俺のケツについてろ
+30770020	EN: No problem. I'll just follow my nose.
+		JP: わかってる。さっさと動いて
+30770030	EN: Same old same old. Go on.
+		JP: いいから早く行けって
+30770040	EN: Just lead the way.
+		JP: なら早くいきな
+30770050	EN: Certainement, monsieur.
+		JP: 了解しました
+30770060	EN: Roger that. Let's go.
+		JP: わかった。行こう
+30770070	EN: What the hell--?
+		JP: おい、なんだよ？
+30770075	EN: Get this door open!
+		JP: ドアを開けろ！
+30770080	EN: It just slammed shut! I can't open it!
+		JP: 勝手に閉まったんだ。開けられねえ！
+30770090	EN: I didn't close it! It shut tight!
+		JP: 私が閉めたんじゃない！　開かないわ！
+30770100	EN: It closed by itself, now it won't open!
+		JP: 勝手に閉まったんだ！　開けられない！
+30770110	EN: The door closed automatically, monsieur. I cannot assist.
+		JP: ドアは強制的に閉まりました。開けられません
+30770120	EN: It just slammed shut in front of me! I can't get it back open!
+		JP: 勝手に閉まったんだ。開けられん！
+30770130	EN: Shit! Well, get it open!\nWe've got scrap-heads in here, and we're moving ahead!
+		JP: チッ、なんとかしろ！　こっちはこのまま先に進む！
+30770140	EN: Without backup?
+		JP: 援護なしで？
+30770150	EN: Like I said, same old same old.
+		JP: おい、援護なしでかよ？
+30770160	EN: With no backup?
+		JP: 援護はなし？
+30770170	EN: Is that wise, monsieur?
+		JP: 援護なしですか？
+30770180	EN: I'm beginning to think you have a death wish.
+		JP: 援護もなしで？
+30770190	EN: Trust me. We'll figure it out.
+		JP: よくあることだろ？
+=== C3_0790 ===
+30790000	EN: That was quick. We only just got here ourselves.
+		JP: 早かったな。こっちも今着いたところだ
+30790010	EN: Pretty fast, brother. We haven't been here long.
+		JP: 早かったな。俺たちもさっき着いた
+30790020	EN: Fast going. We just arrived a couple of minutes ago.
+		JP: 早かったね。こっちも今着いたとこ
+30790030	EN: Well, timing is everything. 
+		JP: グッドタイミングだったな
+30790034	EN: So, 
+		JP: で
+30790036	EN: how about this tightrope?
+		JP: ここから綱渡りするのか？
+30790040	EN: Is this a good time to mention that I don't like heights?
+		JP: なあダン。俺、高いとこ苦手って話したか？
+30790050	EN: Little late for that, my man. Little late.
+		JP: いや、あいにく記憶にないな
+30790060	EN: It is time for us to get across to that other building.
+		JP: 向こうのビルにロープを渡すんだ
+30790065	EN: Cain, you're up!
+		JP: カイン、頼む
+30790070	EN: Come on, you seriously have a wire gun hidden somewhere in there?
+		JP: ワイヤーガンって、お前どこにそんなもの仕込んでんだ？
+30790080	EN: Stand clear, s'il-vous plait.
+		JP: 失礼します
+30790090	EN: 
+		JP: 
+30790100	EN: You have to admit,
+		JP: 優秀だわ
+30790105	EN: we'd be stuck without him.
+		JP: 誰かさんより使える
+=== C3_0800 ===
+30800000	EN: That's all the Intelligence Office gave you?
+		JP: 情報部からのデータって、これだけですか？
+30800010	EN: It's more than I expected.
+		JP: これでも多いほうさ
+30800015	EN: They're pretty stingy when it comes to foreign intel. 
+		JP: もともと対外情報を渡したがらない連中だからな
+30800020	EN: And this is true? A robot that looks like a human?
+		JP: 人間にそっくりなロボットって、ほんとですかね？
+30800025	EN: That's a violation of Clause 21!
+		JP: ２１条を完全に無視してますよ、これ……
+30800030	EN: Yes, it is.
+		JP: ほんとの話だ
+30800035	EN: And everybody assumed it was the Americans,\nbut the Bergen company denies everything.
+		JP: しかも誰もがアメリカ製だと思ったが\nベルゲン社は一切の関与を否定した
+30800040	EN: They would.
+		JP: そりゃ否定しますよ
+30800050	EN: Sure.
+		JP: まあな
+30800052	EN: But then these clowns turn up in Tokyo, 
+		JP: だが、その後東京にやつらが現れた
+30800054	EN: and according to IO, they're not US Army.
+		JP: 情報部によればやつらは米軍ではない
+30800056	EN: Their weaponry suggests they're a Rust Crew.
+		JP: 俺が思うにおそらくラストクルーだ
+30800060	EN: A Rust Crew?!
+		JP: ラストクルー？
+30800065	EN: But that means...
+		JP: ってことは……
+30800070	EN: It means they suspect the real culprit is the Amada corporation.
+		JP: やつらはＡＭＡＤＡ社に疑いをかけてる
+30800080	EN: No... Amada wouldn't do that.
+		JP: まさか。ＡＭＡＤＡ社に限ってそんなことは……
+30800090	EN: Then you've got more faith in big business than I do. 
+		JP: 俺といかがわしい大企業のどっちを信用するんだ？
+30800100	EN: ...What the hell?
+		JP: なんだありゃ？
+=== C3_0810 ===
+30810000	EN: All right. Here goes nothing.
+		JP: よし、先に行く
+30810005	EN: Cover me!
+		JP: 援護頼む！
+30810010	EN: You got it. Go!
+		JP: 任せな。行け！
+30810020	EN: 
+		JP: 
+=== C3_0830 ===
+30830000	EN: Go on, Bo -- it's only a few hundred yards drop!{t102}
+		JP: ボウ、早く行け！　落ちてもたかが２００メートルだ{t124}
+30830010	EN: Now why you gotta say something like that?\nGoddammit!{t86}
+		JP: くそっ！　今、それを言うかよ！{t93}
+30830020	EN: Wooooooooah...!{t75}
+		JP: うおぉおおおお！{t102}
+30830030	EN: All right, farm girl, just me and you. Ladies first.{t166}
+		JP: よし、先行っていいぜ、フェイ。レディファーストだ{t122}
+30830040	EN: Ooh. Yankee dog's got some manners after all.{t110}
+		JP: なに？　今頃、礼儀を覚えたってわけ？{t98}
+30830050	EN: Shit! Come on, hurry!{t68}
+		JP: おっと！　なにしてる、急げ！{t83}
+30830060	EN: I am!{t36}
+		JP: やってるわよ！{t45}
+=== C3_0835 ===
+30835000	EN: Let's go.
+		JP: 行くわよ！
+30835010	EN: What about you, Cain?
+		JP: カイン。お前は？
+30835020	EN: Do not worry on my account, monsieur.
+		JP: 私の心配はご無用です
+30835030	EN: Whatever you say. Au revoir!
+		JP: そうかよ。なら結構
+=== C3_0850 ===
+30850000	EN: Dan!
+		JP: ダン！
+30850010	EN: 
+		JP: 
+30850020	EN: 
+		JP: 
+30850030	EN: Faye--!
+		JP: フェイ……！
+30850040	EN: Oh, I get it.
+		JP: なるほど
+30850045	EN: Save the girl. Right?
+		JP: 助けるなら女だよな
+30850050	EN: She is much prettier than you, monsieur.
+		JP: 悪く思わないでください
+30850060	EN: Oh, real smooth.
+		JP: こりゃいい眺めだね
+=== C4_0860 ===
+40860000	EN: Sir?
+		JP: 黒澤さん？
+40860010	EN: Just like I planned.
+		JP: よし。計算通りだ
+40860015	EN: Now stop that monorail!
+		JP: あの車両を停めろ！
+40860020	EN: Of course, sir. 
+		JP: ですよね、黒澤さん
+40860025	EN: Right away, sir.
+		JP: 今やりますよ
+=== C4_0870 ===
+40870000	EN: Ah... don't panic, folks!\nWe're not here for you, and no one's going to get hurt!{t158}
+		JP: あー、みなさんご心配なく。見ての通り怪しいものではありません{t152}
+40870010	EN: (panicked screams and shouts)
+		JP: 
+40870020	EN: Why does nobody ever believe me when I say that?{t100}
+		JP: まったく……　シャイだな。日本人は{t104}
+40870030	EN: If they stop the train remotely, \nwe'll be sitting ducks... {t85}We have to override the drive controls and keep it moving!\nGet to the front car!{t173}
+		JP: 車両を止められたら逃げ場がなくなるわ……　厄介なことになる。\nダン、先頭車両へ行って運転システムを制圧するのよ{t251}
+=== C4_0890 ===
+40890000	EN: Incoming!
+		JP: さっきのやつね
+40890005	EN: They followed us from the roof!
+		JP: 乗り込んでくる気よ
+40890010	EN: One of you go and secure the drive system!
+		JP: 一人はこのまま先頭車両へ
+40890015	EN: I'll stay here and hold them off!
+		JP: 俺ともう一人で迎え撃つ
+=== C4_0895 ===
+40895000	EN: Go! Go!{t39}
+		JP: よし！　いけ！{t45}
+40895010	EN: Oui, monsieur.{t41}
+		JP: 了解しました{t45}
+40895020	EN: On my way!{t38}
+		JP: わかってる！{t40}
+=== C4_0910 ===
+40910000	EN: That's the last! Not bad!{t79}
+		JP: 悪くないな、上出来だ{t71}
+40910010	EN: Let's go see how Cain is doing with\nthat drive system!{t85}
+		JP: 早く先頭車両へ。カインに合流するのよ{t68}
+40910020	EN: This is Faye! I'm almost at the front car, hurry!{t101}
+		JP: こちらフェイ。まもなく先頭車両よ。そっちも急いで来て{t136}
+40910030	EN: Nag, nag, nag...!{t64}
+		JP: わかってるっての{t52}
+=== C4_0930 ===
+40930000	EN: Cain! Hurry it up!
+		JP: 車両の制御を奪うんだ
+=== C4_0932 ===
+40932000	EN: Cain.
+		JP: カイン
+40932010	EN: Cain! Hurry it up!
+		JP: 車両の制御を奪うんだ
+=== C4_0934 ===
+40934000	EN: Incoming! Watch your six!
+		JP: 来るわよ、ダン
+40934010	EN: Dan--!
+		JP: ダン！！
+40934020	EN: Shit! Faye--!
+		JP: クソ！　フェイ……！
+40934030	EN: Faye! Talk to me! Say something!
+		JP: フェイ！　おい、しっかりしろ！
+40934040	EN: Dan... Please.
+		JP: ダン
+40934050	EN: What? What?!
+		JP: なんだ？　どうした！
+40934060	EN: ...Please stop shouting in my ear.
+		JP: 耳元で、どなるのやめてくれる？
+40934064	EN: It's just a shoulder hit.
+		JP: 肩撃たれただけ
+40934066	EN: I'll live.
+		JP: 死にはしない……
+40934070	EN: Yeah... Okay.
+		JP: ひとつカリとく
+40934080	EN: Shit, they're stopping the train.
+		JP: くそ、停められちまうぞ
+40934090	EN: Allow me, monsieur.
+		JP: 私におまかせを
+40934100	EN: Penetrating urban transit mainframe. 
+		JP: 
+40934102	EN: Commence code injection.
+		JP: 
+40934104	EN: 
+		JP: 都市交通のメインフレームに侵入……
+40934106	EN: 
+		JP: 成功
+40934110	EN: He can do that?
+		JP: 優秀ね
+40934120	EN: Injection complete.
+		JP: システム制圧完了
+40934130	EN: Not bad... for a scrap-head!
+		JP: 認めるよ。たいしたもんだ
+40934140	EN: Merci, monsieur.
+		JP: 存じております
+40934145	EN: Et maintenant... increasing speed.
+		JP: さらに速度を上げます
+40934150	EN: All right, now all we have to do is figure out where the hell we can--
+		JP: よし。問題はどこで乗り捨てるかだが……
+40934160	EN: Zut alors! Decreasing speed!
+		JP: 障害発生。衝突します
+40934170	EN: 
+		JP: 
+40934180	EN: 
+		JP: 
+40934190	EN: That idiot's going to take us all down...!
+		JP: やべえな、脱線するぞ！
+40934200	EN: We have to get out of here before they surround us!
+		JP: だめだ。ここで降りるしかねえ！
+40934205	EN: Cain, hold on to Faye!
+		JP: カイン、フェイを頼む！
+40934210	EN: Avec pleasure, monsieur.
+		JP: かしこまりました
+40934220	EN: Here goes...!
+		JP: ドアをぶち抜く！
+=== C4_0950 ===
+40950010	EN: Shit! Too laaaaaaaaate!
+		JP: ダメだ、間にあわねぇえええ！
+40950020	EN: 
+		JP: 
+=== C4_0970 ===
+40970000	EN: Oh, again?\nWhat does it take to make these things stay down?{t138}
+		JP: くそ……　またこいつか。しつこいったらありゃしねえ{t128}
+40970010	EN: Oh, come on. Let the good times roll, right?{t101}
+		JP: さすがに……　もう、これまでかしらね？{t110}
+40970020	EN: I'd hate to see your idea of a bad time... Hit it!{t142}
+		JP: いいや、そう言われると逆に燃えてくるんだな、これが{t131}
+=== C4_0990 ===
+40990000	EN: Dan, look out!
+		JP: ダン、下がって！
+40990010	EN: Quickly! Follow me!
+		JP: こっちだ！　ついてこい！
+40990020	EN: Mifune sent me! Come on!
+		JP: ミフネに頼まれてきたんだ！
+40990030	EN: I don't think we'll get a better offer...
+		JP: 信じるしかないわね
+40990040	EN: I don't know about this...
+		JP: 信じるってミフネをか？
+40990044	EN: Ah, what the hell.
+		JP: 耳を疑うぜ……
+40990046	EN: Why not?
+		JP: まったく
+=== C4_1010 ===
+41010000	EN: Over there! Go!{t61}
+		JP: あそこだ！　俺らのアジトへ案内する！{t93}
+=== C4_1020 ===
+41020000	EN: So you work for Mifune?
+		JP: あんたは？　ミフネの手下？
+41020010	EN: No, I work with him. 
+		JP: いや、別組織だ
+41020015	EN: We have very different philosophies, but we share certain goals.
+		JP: 手下とは違うが……　共通点はあるな
+41020020	EN: You both hate scrap-heads.
+		JP: ロボット嫌いか？
+41020030	EN: Yes... and those scum at the Ministry of Homeland Affairs.
+		JP: ああ、それと内務省のクズ連中もな
+41020040	EN: I'm Shindo.
+		JP: 俺は新堂
+41020050	EN: Dan...
+		JP: ダンだ
+41020055	EN: and that's Faye and Cain.
+		JP: フェイに、それからカイン
+41020060	EN: Mifune tells me you're a Rust Crew.
+		JP: 
+41020065	EN: 
+		JP: あんたら、ラストクルーなんだって？
+41020070	EN: You shouldn't pay attention to idle gossip.
+		JP: 
+41020072	EN: So what about you?
+		JP: 
+41020074	EN: 
+		JP: さあね、知らないな
+41020076	EN: 
+		JP: それよりあんたらは？
+41020080	EN: Oh, we have many names.
+		JP: 
+41020082	EN: The Ministry calls us a "terrorist". We prefer "freedom fighters".
+		JP: 
+41020084	EN: 
+		JP: 反政府ゲリラだ
+41020086	EN: 
+		JP: もっとも内務省の方じゃテロリストって呼ぶがな
+41020090	EN: Whatever, we owe you one.
+		JP: ま、なんにせよ助かった
+41020100	EN: Sorry we couldn't help you sooner,\nbut Sergeant Kurosawa is like a bloodhound.
+		JP: 
+41020102	EN: Once he's on your trail, you'll have a hard time shaking him off.
+		JP: 
+41020104	EN: 
+		JP: もう少し早く動きたかったが、黒澤が相手だったんでな
+41020106	EN: 
+		JP: 警察局の前線指揮官だ
+41020110	EN: Kurosawa? He's a cop?
+		JP: 
+41020115	EN: 
+		JP: クロサワね。覚えとこう
+41020120	EN: The cop that's following you, yes.
+		JP: 
+41020122	EN: He works for the New Order.
+		JP: 
+41020124	EN: 
+		JP: ああ。ニュー・オーダーズの番犬の中でもえらく鼻がきく
+41020126	EN: 
+		JP: 厄介なやつだ
+41020130	EN: Ah, I'm guessing you're not big fans of theirs, either.
+		JP: 
+41020135	EN: 
+		JP: ニュー・オーダーズか……
+41020140	EN: "New Order"... more like "Prehistoric"!
+		JP: 
+41020145	EN: 
+		JP: 連中がこの上層都市を建設した\n貧困層をスラムに押しこめてな
+41020150	EN: They're running this country into the ground.
+		JP: 
+41020154	EN: Turning us back to a peasant society!
+		JP: 
+41020156	EN: It's like the last three hundred years never happened.
+		JP: 
+41020158	EN: 
+		JP: 内務省はやつらの牙城だ。警察もその言いなりでしかない
+41020160	EN: And you're going to stop that.
+		JP: それがあんたの敵か？
+41020170	EN: Hey, we may not look like much,\nbut helping you guys is a big payday for us.
+		JP: いいや、“俺たち”の敵だ\nただまあ、今日あんたらを助けたのは……
+41020175	EN: Things are gonna change.
+		JP: 金のためだ
+41020180	EN: What about Amada?\nYou got a beef with him, too?
+		JP: チャーリーがまたミフネに絞られる
+41020190	EN: Of course.
+		JP: そうなるな
+41020195	EN: They're in bed with the New Order, practically joined at the hip.\nThose sons of--
+		JP: だがそのおかげであんたら命拾いしたんだぜ。安い買い物だと……
+41020200	EN: Shit! Follow me!
+		JP: 追手だ。ついてきな
+=== C4_1040 ===
+41040000	EN: Reinforcements!
+		JP: 追加が来たな
+41040010	EN: Damn! This is bad...
+		JP: 見りゃあわかるよ
+41040015	EN: If they reach our base, we're screwed!
+		JP: 連中にアジトを知られんのはマズイぜ
+41040020	EN: Then let's make sure they don't!
+		JP: ここで食い止めよう
+41040024	EN: Two of you, go on ahead -- 
+		JP: 二人先行しろ
+41040026	EN: I'll hold these guys off!
+		JP: 一人は俺と残れ
+41040030	EN: Go!
+		JP: 行け！
+41040035	EN: Let's do it!
+		JP: 始めるとしよう
+=== C4_1060 ===
+41060000	EN: That gorilla is one tough bastard!
+		JP: まったくしぶといゴリラだぜ！
+=== C4_1065 ===
+41065000	EN: You've gotta be kidding me!{t61}
+		JP: おい、どこいきやがる！{t61}
+41065010	EN: Shit! We have to stop that thing!{t98}
+		JP: 俺らのアジトだ……！　奴をとめろ！{t96}
+41065020	EN: It's heading for Shindo's base! We've got to stop it!{t100}
+		JP: ダン！　あいつ、新堂のアジトに行く気よ！　止めなきゃ！{t131}
+41065030	EN: The gorilla is approaching Shindo's base, monsieur.\nWe must stop it.{t129}
+		JP: 軍曹。新堂のアジトが危険です。止めなくては{t129}
+41065040	EN: Oh, thanks, genius, but I already noticed that!{t94}
+		JP: 了解、奴を追いかけよう！{t72}
+=== C4_1080 ===
+41080000	EN: Hey! Over here! We can get around this way!
+		JP: おい、こっちだ！　シャッターの向こうに先回りできる！
+41080010	EN: Boy, He really looks like he's enjoying that.\nTalk about job satisfaction.{t175}
+		JP: 熱烈だ。ノックに愛があるね。歓迎してやんねえとな{t151}
+41080020	EN: That's the final shutter.\nWe have to take him down here!{t121}
+		JP: あれが最後のシャッターだ。ここでやつを仕留めるしかねえ{t121}
+41080030	EN: That's our last shutter. We have to kill him here!
+		JP: あれが最後のシャッターだ。ここでやつを仕留めるしかねえ
+41080040	EN: Leave it to me!{t49}
+		JP: 任せときなって{t56}
+=== C4_1100 ===
+41100000	EN: You're late. What took you?
+		JP: 遅いわ。さぼってた？
+41100010	EN: Took you long enough!
+		JP: ずいぶん遅かったな
+41100020	EN: Like I told you, timing is everything.
+		JP: 言ってくれりゃ急いで来たさ
+41100021	EN: Come on, we need to get you to a medic.
+		JP: 結構傷が深いな
+41100022	EN: Shindo, how far to your base?
+		JP: 新堂、アジトまでは？
+41100025	EN: Like I told you, timing is everything.
+		JP: 言ってくれりゃ急いで来たさ
+41100026	EN: Come on, we need to get you to a medic.
+		JP: 結構傷が深いな
+41100027	EN: Shindo, how far to your base?
+		JP: 新堂、アジトまでは？
+41100030	EN: Closer than you think, Daniel-san.
+		JP: 心配すんな。すぐに着く
+41100035	EN: Closer than you think, Daniel-san.
+		JP: 心配すんな。すぐに着く
+41100040	EN: Faye?
+		JP: フェイ？
+41100050	EN: Whoa, whoa, whoa there girl.
+		JP: おいおい、しっかりしろ
+41100055	EN: How you doing?
+		JP: 大丈夫か？
+41100060	EN: I'm fine.
+		JP: 大丈夫
+=== C4_1110 ===
+41110000	EN: Shindo-san.
+		JP: 新堂さん
+41110005	EN: I didn't think you were going to make it back alive.
+		JP: くたばったって聞いたけど？
+41110010	EN: Thanks for the vote of confidence, Yoshiki.
+		JP: ご挨拶だな、ヨシキ
+41110020	EN: Hey, you're not getting any younger.
+		JP: もう若くないんだから
+41110025	EN: You should let us take some of the weight for you.
+		JP: 俺らの仕事もとっといてください
+41110030	EN: Not until you can walk it like you talk it, you little shit.
+		JP: そいつはお前らが口だけじゃなくなったらだ
+41110040	EN: Whatever.
+		JP: またそれか
+41110050	EN: Welcome to the Resistance.
+		JP: ようこそ、我が家へ
+41110060	EN: What, an impound lot in the middle of the city?
+		JP: レッカーの保管所か？
+41110070	EN: I believe you call it "hiding in plain sight".\nIt's not so bad. 
+		JP: 
+41110072	EN: We can leech the city's power, and there's always--
+		JP: 
+41110074	EN: 
+		JP: 灯台下暗しってやつだ\nここの連中はみんな下層スラムの出身でね
+41110076	EN: 
+		JP: 全員ここで寝起きしながら……
+41110080	EN: Shindo.
+		JP: 新堂
+41110085	EN: Faye needs help. Where's your doctor?
+		JP: フェイを手当てしたい。医者はいるか？
+41110090	EN: Yeah. Well...
+		JP: すぐには無理だ
+41110095	EN: We, really don't have one. We have medical kits...
+		JP: ただ、そのかわり治療器具はそろってる
+41110100	EN: Fine, I'll do it myself. Just get us a room.
+		JP: なら俺が治療する。どこか部屋を貸してくれ
+41110110	EN: Sure, in there.
+		JP: だったら……　そこがいい
+41110120	EN: Thanks.
+		JP: わかった
+41110130	EN: Thank you...
+		JP: 悪いわね
+41110140	EN: Steady on, there, farm girl.
+		JP: 礼なら後でいいぜ
+41110145	EN: Hold that thought till after I'm done digging around in your shoulder.
+		JP: 俺の治療は荒っぽいって評判なんでね
+=== C4_1120 ===
+41120000	EN: 
+		JP: 
+41120010	EN: You know, you're lucky it's nothing serious.
+		JP: 
+41120014	EN: 
+		JP: 痛そうだ
+41120016	EN: 
+		JP: 俺が撃たれたんじゃなくてよかった
+41120020	EN: You're lucky I was there to take it for you.
+		JP: もっとマシな台詞ないの？
+41120030	EN: Hey, I didn't ask you to.
+		JP: あいにく在庫切れでね
+41120040	EN: Paws off, Sergeant.
+		JP: その手をどけなさい
+41120050	EN: Oh I'm sorry, were you going to bandage yourself up with one good arm?
+		JP: 包帯巻くだけだ。勘違いしないでもらいたいね
+41120055	EN: You're still hurt, you know. 
+		JP: ただの治療だ
+41120060	EN: I took the bullet because that's my job.
+		JP: 命の恩人にいい態度ね
+41120070	EN: Getting shot?
+		JP: 感謝してるさ
+41120080	EN: Protecting my subordinates.
+		JP: 私は中尉よ
+41120085	EN: You maybe second-in-command here, but technically I outrank you.
+		JP: 階級から言っても私の方があなたより上
+41120090	EN: Maybe,
+		JP: 場数なら……
+41120095	EN: but I'm bigger.
+		JP: 俺のが上
+41120100	EN: Typical American.
+		JP: でしょうね
+41120110	EN: So, what's a nice girl like you doing in the army, anyway?
+		JP: しかし……　なんでまたあんた、この任務に？
+41120120	EN: All Chinese are conscripted at the age of fourteen.
+		JP: 私が優秀な工作員だからよ
+41120130	EN: But I'm guessing most don't stick around for a whole career.
+		JP: まあ、たしかに腕は悪くないようだ
+41120140	EN: I liked it. You can understand that, surely.
+		JP: 軍隊は、私にいろんなものをくれた
+41120145	EN: The Army gave me a purpose.
+		JP: 生きてる実感をくれた
+41120150	EN: People to boss around.
+		JP: 威張り散らせる部下もな
+41120154	EN: Ah, shit. I'm 
+		JP: あー、悪りぃ。今のはナシだ
+41120156	EN: I'm sorry, I didn't mean to bring up those guys you lost.
+		JP: 思い出させるつもりじゃ……
+41120160	EN: It's OK.
+		JP: いいの
+41120164	EN: I mean... They were soldiers.
+		JP: 昨日死んだ部下は……
+41120166	EN: But still, they were so young... 
+		JP: 私が、守れなかった
+41120168	EN: Have you ever lost team members?
+		JP: 仲間を失くしたことは？
+41120170	EN: Yeah.
+		JP: ああ……　まあな
+41120180	EN: Of course you have. I forgot, you're the Survivor.
+		JP: 当然か……　“生還者”だもんね
+41120190	EN: It's just a dumb nickname from my CO.
+		JP: ただ運がよかっただけだ
+41120200	EN: Is it because you're lucky... or because you're good?
+		JP: あなたは死なないんだわ、きっと
+41120210	EN: You tell me, Lieutenant.
+		JP: さあね。どうだか
+41120220	EN: You're not bad... 
+		JP: 逃げ足が……
+41120225	EN: for a Yankee.
+		JP: 速いんでしょ？
+41120230	EN: Well, you're not bad... for a rice farmer.
+		JP: 馬鹿言え。お前にゃ負けるよ
+41120240	EN: Is that all I am to you?
+		JP: じゃ私のこと……
+41120245	EN: Just a dumb Chinese peasant with a rifle?
+		JP: 捕まえられる自信がない？
+41120250	EN: There. Just go easy on it, all right.
+		JP: 終わった。無理に動かすなよ
+41120260	EN: You didn't answer my question.
+		JP: 質問に答えてない
+41120270	EN: I didn't wanna risk offending a superior officer.
+		JP: その気になりゃすぐにでも捕まえられる
+41120280	EN: I could order you to respond.
+		JP: やってみなくちゃわからないわ
+41120290	EN: You don't need rank to do that.
+		JP: 今証明してみせる
+=== C4_1130 ===
+41130000	EN: Monsieur...
+		JP: 軍曹
+41130010	EN: Human emotion is a mystery to me. Should I leave the room?
+		JP: 察するに私はお邪魔なようです。出てましょうか？
+41130020	EN: Yeah. That'd be good.
+		JP: ああ。そうしてくれ
+41130030	EN: Ah!
+		JP: では失礼
+41130040	EN: Goddamn scrap-heads.
+		JP: これだからロボットは……
+=== C4_1160 ===
+41160000	EN: 
+		JP: 
+41160010	EN: Hey, wait a minute! Let me go! Stop!
+		JP: おい、なんだよ！　離せって！　おい！
+41160050	EN: Trust me.
+		JP: ……大丈夫だ。俺を信用しな
+41160060	EN: You certain he'll show up?
+		JP: もちろんしてる
+41160070	EN: Actually, they're here.
+		JP: 準備万端だ
+41160080	EN: Dan the Yankee. 
+		JP: また会えたなあ、ダン
+41160085	EN: I always said you were the smart one.
+		JP: まったく、ご無事なようでなによりだ
+41160090	EN: Mifune? What are you doing here?
+		JP: ミフネ。どうやってここに？
+41160100	EN: Protecting my investment.
+		JP: 安全なルートを使ってさ
+41160105	EN: Are you OK to fight?
+		JP: あんた、傷は？
+41160110	EN: I'm fine. Who are we fighting?
+		JP: 平気よ。もう問題ない
+41160120	EN: The Amada Corporation.
+		JP: なら仕事だ
+41160124	EN: Charlie-san sent a message.
+		JP: チャーリーの指令を伝える
+41160126	EN: The assault goes down in one hour.
+		JP: すぐＡＭＡＤＡ社へ向かえとさ
+41160130	EN: I've got you a way in.
+		JP: 段取りは任せろ
+41160140	EN: Oh, gee, thanks.
+		JP: そりゃありがたいね
+41160145	EN: Cause the last one was so great.
+		JP: なら今度はもっと安全なルートを頼む
+41160150	EN: This one's better. 
+		JP: 今回も安全さ
+41160155	EN: Amada outsources its waste disposal,\nand one of the truck drivers can get you inside.
+		JP: ＡＭＡＤＡの廃棄物処理をしてる運転手を金で手なずけてある
+41160160	EN: So where's this driver?
+		JP: 信用できるの？
+41160170	EN: He's already here.
+		JP: 話してみる？
+41160175	EN: I let him in ten minutes ago.
+		JP: 彼もうここにきてるんだ
+41160180	EN: He's waiting for us to fatten his wallet.
+		JP: そいつのトラックにもぐってＡＭＡＤＡに潜入しろ
+41160185	EN: Of course, that money has to come from somewhere.
+		JP: そっから先は自分らでなんとかしな
+41160190	EN: What do I look like an accountant?\nJust put it on Charlie's tab.
+		JP: なるほど。勘定は……　チャーリーにツケといてくれ
+41160200	EN: That's all I needed to know.
+		JP: そっちも話はついてる
+41160205	EN: It's a pleasure doing business with you.
+		JP: またいつでも日本に来てくれよな
+41160210	EN: Wish I could say the same.
+		JP: 骨までしゃぶられそうだ
+41160220	EN: All right, Yoshiki. Lead the way.
+		JP: それじゃヨシキ。案内してやれ
+41160230	EN: Yoshiki?
+		JP: ヨシキ？
+41160234	EN: What's the matter?
+		JP: どうした？
+41160236	EN: You been hitting the sauce again?
+		JP: おいなにやってんだ？
+41160240	EN: All of you, stay where you are.
+		JP: 全員その場を動くな
+41160250	EN: You've gotta be shitting me!
+		JP: なにがどうなってる！
+41160260	EN: I don't understand...
+		JP: おい、なんだってんだ！
+41160270	EN: Look out!
+		JP: あぶない！
+41160280	EN: No!
+		JP: よせ！
+41160290	EN: Shindo! Your man was a Hollow Child... 
+		JP: 新堂！　そいつは人間じゃない！
+41160295	EN: A scrap-head!\nWe have to get out of here, now!
+		JP: ホロウチルドレンよ！　ロボットだったの！
+41160300	EN: Mifune!
+		JP: ミフネ！
+41160310	EN: Forget him! It's us they're after!
+		JP: 大丈夫よ！　狙いは私たちの方！
+41160320	EN: Talk about ruining the mood...!
+		JP: 冷静なご判断で
+41160330	EN: Shindo!
+		JP: 新堂！
+41160340	EN: Come on, this way!
+		JP: くそ！　こっちだ！
+=== C4_1180 ===
+41180000	EN: What's going on?{t45}
+		JP: おい、どうなってるんだ？{t62}
+41180010	EN: What's it look like? Move over!{t77}
+		JP: 悪いな、説明してる暇はねえ{t86}
+41180020	EN: No, no, no... This wasn't part of the deal!{t73}
+		JP: お、おいちょっと待ってくれ！{t73}
+41180030	EN: Tell it to Mifune... If he makes it out of here!{t112}
+		JP: 文句ならミフネに言いな！　生きてりゃの話だが{t123}
+41180040	EN: I'll drive, you take care of those robots!{t88}
+		JP: ダン、運転は任せろ。早く乗れ！{t94}
+41180050	EN: Dan, hurry up! Get in!{t76}
+		JP: ダン、どうした？　早く乗れ！{t86}
+41180060	EN: What are you waiting for? Come on!{t72}
+		JP: おい、なにやってる、急げ！{t73}
+41180070	EN: Quickly, Dan! We gotta to get out of here!{t83}
+		JP: さっさと乗るんだ、早くしろ！{t80}
+=== C4_1182 ===
+41182000	EN: All right, you ready to go?
+		JP: よし、乗ったな？
+41182010	EN: Shit... Just drive!
+		JP: くそ！　いいから出せ！
+=== C4_1200 ===
+41200000	EN: Woah, slow down there, Hoss.
+		JP: 新堂、おい……！
+41200005	EN: Hey, you OK?
+		JP: お前大丈夫か？
+41200010	EN: Yoshiki...
+		JP: ヨシキ……
+41200020	EN: Don't blame yourself.
+		JP: あれじゃだまされる
+41200024	EN: Hollow Children are made to fool everyone... including themselves.
+		JP: 外見じゃまるで人間と見分けがつかねえ
+41200026	EN: It's goddamn sick.
+		JP: 完璧だ
+41200030	EN: He's been with us for almost ten years!
+		JP: あいつとは１０年一緒だった
+41200035	EN: The Ministry knew where we were the whole time!
+		JP: ずっと内務省のスパイだったってのかよ……
+41200040	EN: No, I don't think the Ministry's involved.
+		JP: ヨシキはホロウチルドレンだった
+41200045	EN: Those heavy robots were Amada models, not government.
+		JP: ホロウチルドレンを造ったのはＡＭＡＤＡ社よ
+41200050	EN: I thought Amada was in bed with the Ministry.
+		JP: ＡＭＡＤＡ社がアジトを襲ったってことか？
+41200060	EN: Maybe they're not as close as we thought.
+		JP: 私たちを襲ったのよ
+41200070	EN: What are you up to, you son of a bitch?
+		JP: じいさん、何を企んでやがる……
+41200080	EN: You here for Amada?
+		JP: 天田洋二？
+41200085	EN: You gonna take him out?
+		JP: やつを消すのか？
+41200090	EN: No, we want him alive.
+		JP: いや、目的は逮捕だ
+41200091	EN: Seems pretty clear now he's the one\nthat's been violating the New Geneva Convention.
+		JP: それとジュネーブ・コードに違反した証拠を押さえる
+41200100	EN: Ha! I knew it!
+		JP: ほらみろ。やっぱりだ
+41200105	EN: You were a Rust Crew!
+		JP: ラストクルーなんじゃねえか
+41200110	EN: Uh... No.
+		JP: あー……　いや
+41200120	EN: Don't worry, Yankee. I can keep a secret.
+		JP: 心配すんな。手ぇ貸してやるよ
+41200125	EN: Amada's going to regret trashing our hideout!
+		JP: ＡＭＡＤＡにアジトのカリを返す
+41200130	EN: God dammit. It's that cop again!
+		JP: あれが例のクロサワか？
+41200140	EN: Those are Amada Corporation trucks, sir.
+		JP: あのトラックはＡＭＡＤＡ社のものです
+41200145	EN: That must be where they're heading.
+		JP: 連中、あれで潜り込む気だったんだ
+41200150	EN: I knew it!
+		JP: 思った通りだ
+41200160	EN: Yes you did, sir. What's the plan?
+		JP: それで、どうします？
+41200170	EN: I want all available squads, all of them,
+		JP: 全部隊に出動命令だ
+41200175	EN: diverted to Amada right now!
+		JP: 今すぐＡＭＡＤＡ社に向かわせろ！
+41200180	EN: These Geneva scum march in and treat our city\nlike their own personal battleground.
+		JP: なにがラストクルーだ。人の街をわが物顔でひっかき回しやがって
+41200185	EN: I've had enough!
+		JP: もう許さねえ！
+41200190	EN: So much for a safer way in!\nCharlie needs to find a better classic contact!
+		JP: さすがミフネの段取りだな。どこが安全なルートだ
+41200200	EN: Like you said... 
+		JP: 映画で観た
+41200205	EN: Mifune's just an old-school Yakuza crook.
+		JP: ヤクザとの取引ってこうなのよ
+41200210	EN: I swear, if he survived back there, I'll kill him!
+		JP: あいつが生きてたら絶対殴りに戻ろうぜ
+41200220	EN: Today's a great day to die, Yankee!
+		JP: まったく、面白くなってきやがった
+41200225	EN: Show the cops what we can do!
+		JP: 死ぬにはいい日だぜ！
+=== C4_1220 ===
+41220000	EN: There it is... 
+		JP: 着いたぜ
+41220005	EN: The Amada building!
+		JP: ＡＭＡＤＡ社だ
+41220010	EN: Yeah... Guess you can't miss that.
+		JP: ああ……　わかってるさ
+41220020	EN: Base to Beetle 2. Are you receiving?
+		JP: こちらＨＱ。聞こえるな？
+41220030	EN: Beetle 2 to base! Where you been, Major?
+		JP: 聞こえます、少佐。お久しぶりで
+41220040	EN: Trying to reach you. Tracker shows you're outside Amada -- \nCharlie and the others are on their way to rendezvous.
+		JP: 今、チャーリーたちも動いている\nＡＭＡＤＡ社内で合流できるはずだ
+41220050	EN: Got it. Beetle 2 out.
+		JP: 了解、ＨＱ
+41220060	EN: Shit, look out!
+		JP: マズイ……　来るわ
+41220070	EN: Incoming!
+		JP: またかよ！
+41220080	EN: Shit! They're blocking our route!{t73}
+		JP: 出口をふさがれた{t47}
+41220090	EN: Then let's make them regret it.{t70}
+		JP: ああ。とことんやりあう気らしいな{t116}
+=== C4_1240 ===
+41240000	EN: Cain! Can you access the mobile gun batteries?
+		JP: カイン、移動砲台の制御を乗っ取れる？
+41240010	EN: Oui, mademoiselle.
+		JP: 可能です
+41240020	EN: Then do it, and blow that gate open!
+		JP: ならお願い。それでゲートを吹っ飛ばすのよ
+41240030	EN: Dan, you go with Cain! I'll cover you from here!
+		JP: ダン、カインと一緒に移動砲台に向かって！
+41240050	EN: I have hijacked the battery and forwarded the targeting monitor.\nYou can now control the main cannon through your PDA.
+		JP: 軍曹、移動砲台の制圧完了。照準システムを転送します\nゲートを砲撃してください
+41240060	EN: Excellent!
+		JP: こっちで照準可能なんだな！？
+41240070	EN: Dan, hurry!
+		JP: ダン、急いで！
+41240080	EN: Good shot!
+		JP: やったわね！
+41240090	EN: Attaboy! Everybody get to that gate!
+		JP: よし、みんなゲートへ急げ！
+=== C4_1260 ===
+41260000	EN: I don't believe it.
+		JP: 信じられねえな
+41260010	EN: Another part of the plan, sir?
+		JP: これは計算通りじゃなかったんですか？
+41260020	EN: Let's see how funny you find it when I bust you back to traffic duty. 
+		JP: 口には気をつけろ\n交通課に戻されてから悔やんでも遅いぜ
+41260030	EN: Sergeant Kurosawa! Come in!
+		JP: 黒澤、応答せよ
+41260040	EN: Commissioner! Sir!
+		JP: はい、聞こえてます
+41260050	EN: You are to withdraw immediately!
+		JP: すぐに撤退するんだ
+41260055	EN: Leave the rest to Amada security! 
+		JP: 後はＡＭＡＤＡ社のセキュリティに任せろ
+41260060	EN: Sir, this is my jurisdiction!
+		JP: ここは私の管轄です
+41260065	EN: What possible authority does Amada have? 
+		JP: ＡＭＡＤＡ社にどんな権限があってそんなことを？
+41260070	EN: This order comes direct from the Ministry of Homeland Affairs!\nNow back off! 
+		JP: 内務省からの命令だ。いいからさっさと退け！
+41260080	EN: I've been risking my neck out here!
+		JP: こっちは命を張ってやってるんです
+41260085	EN: And you want me to just walk away?
+		JP: それでも黙って引き下がれと？
+41260090	EN: It is not your place to question orders, Sergeant!
+		JP: 立場をわきまえろ、黒澤！
+41260094	EN: The Ministry is aware of your contribution,\nbut now you must cease pursuit!
+		JP: 内務省もお前の働きは認めてる。だが今は引け
+41260096	EN: Do not enter the Amada building!
+		JP: ＡＭＡＤＡ社のビルには一歩たりとも入るな
+41260100	EN: ...Yes, sir... Ngg...
+		JP: 分かりました
+41260110	EN: Can you believe that?
+		JP: 今の聞いたか？
+41260120	EN: Believe what, sir?
+		JP: 何をです？
+41260125	EN: Sorry, I couldn't hear a thing; too much radio interference.
+		JP: いやあ雑音がひどくて何も聞こえなかったものですから
+41260130	EN: You know, this isn't going to do your career any favors. 
+		JP: そういや俺もだ。全然聞こえなかった
+41260140	EN: Are you kidding? 
+		JP: 当たり前ですよ
+41260145	EN: I wouldn't miss a showdown like this for the world.
+		JP: こんな大きな獲物、見逃すわけにはいかないでしょう
+41260150	EN: I admit, Constable, I misjudged you.
+		JP: 誤解してた。お前、話せるやつだな
+41260160	EN: Permission to speak freely, sir?
+		JP: 余計な口を利いてもいいですか？
+41260170	EN: Granted.
+		JP: いいだろう
+41260180	EN: For a detective... You're not very observant.
+		JP: 黒澤さん……　見る目なさすぎですよ
+41260190	EN: Careful, Constable, traffic duty's only a step away.
+		JP: おいおい、油断するとすぐに交通課へ逆戻りだぜ
+41260195	EN: Now take us in!
+		JP: よし、突入だ！
+=== C5_1270 ===
+51270000	EN: Our business hours are over for today. 
+		JP: 本日の営業は終了致しました
+51270005	EN: Please leave a message, or return tomorrow.
+		JP: メッセージをお残しになるか、また明日お越し下さい
+51270010	EN: Our business hours are over for today. 
+		JP: 本日の営業は終了致しました
+51270015	EN: Please leave a message, or return tomorrow.
+		JP: メッセージをお残しになるか、また明日お越し下さい
+51270020	EN: Dan! Down!
+		JP: ダン！　伏せて！
+51270040	EN: Thanks.
+		JP: どうも
+51270050	EN: That's two you owe me.
+		JP: 油断しすぎね
+51270060	EN: Base to Beetle 2.
+		JP: こちらＨＱ
+51270064	EN: You have two objectives -- 
+		JP: 目的は２つだ
+51270066	EN: first, we need evidence that Amada's producing Hollow Children.\nSecond, bring Amada in... alive. You got that?
+		JP: ホロウチルドレンの開発データ回収と、もう１つは天田洋二の身柄確保だ
+51270070	EN: What if he resists?
+		JP: わかってますよ
+51270080	EN: Then use your initiative.\nEvery one of you can overpower an old guy like that,
+		JP: 忘れるな。改めて念を押しておくが……
+51270085	EN: and we have to detain him for questioning.
+		JP: 天田を殺してはならん
+51270090	EN: Once you have him, we'll extract you.
+		JP: 任務が完了次第、君らを回収に向かう
+51270100	EN: Understood, base. Beetle 2 out.
+		JP: 了解ＨＱ。通信終了
+51270110	EN: I have located an experimental production facility, monsieur. 
+		JP: 研究開発ラインがあります
+51270115	EN: Dead center of the complex, on the R&D floor.
+		JP: 複合ビル中央。Ｒ＆Ｄ（研究開発）フロア
+51270120	EN: Sounds good. Let's go.
+		JP: ホロウチルドレンはそこかな？
+51270130	EN: Wait.
+		JP: 待って
+51270140	EN: I smell scrap-heads...
+		JP: 早速お出迎えか？
+51270150	EN: I don't see anything...
+		JP: いなくなった？
+=== C5_1290 ===
+51290000	EN: Security monitors. This could be useful.
+		JP: 
+51290005	EN: 
+		JP: 監視モニターか……
+51290010	EN: One of us should stay here and co-ordinate.
+		JP: 誰か残ってここからナビを
+51290015	EN: No use running around blindly.
+		JP: 手探りで行くより安全だわ
+51290020	EN: Exactly what I was thinking.
+		JP: 俺は先に行くぜ
+51290030	EN: Leave it to me. I'll keep you updated by radio.
+		JP: 任せときな。こっからナビすりゃいんだろ？
+51290040	EN: Keep your radio on. I'll guide you through.
+		JP: 無線でナビする。任せといて
+51290050	EN: I will update you via radio, monsieur. Bon chance!
+		JP: では私めがナビをさせていただきます
+51290060	EN: We'll rendezvous back up here once we figure this place out.
+		JP: 中の状況がクリアになったら合流してこい
+51290065	EN: Meanwhile, you two are with me. Sorry.
+		JP: そういうわけで、後のふたりは俺につきあってもらうぜ
+51290070	EN: Guess we got the short straw.
+		JP: ナビの方がラクそう
+51290080	EN: My luck never was too great.
+		JP: ナビの方がラクそうだ
+=== C5_1300 ===
+51300000	EN: Break time's over, Shindo.\nWe're taking an elevator up -- regroup with us later.{t132}
+		JP: 新堂、休憩は終わりだ。エレベーターで上にあがる。後からお前もこい{t152}
+51300010	EN: Break time's over, Faye.\nWe're taking an elevator up -- regroup with us later.{t122}
+		JP: フェイ、休憩は終わりだ。エレベーターで上にあがる。後からお前もこい{t159}
+51300020	EN: Break time's over, Cain.\nWe're taking an elevator up -- regroup with us later.{t142}
+		JP: カイン、休憩は終わりだ。エレベーターで上にあがる。後からお前もこい{t168}
+51300030	EN: Gotcha.{t31}
+		JP: あいよ{t36}
+51300040	EN: Roger that.{t37}
+		JP: 了解{t34}
+51300050	EN: Understood, monsieur.{t50}
+		JP: 了解しました{t44}
+=== C5_1310 ===
+51310000	EN: What do you think they do in here?{t62}
+		JP: ここ、なんだと思う？{t60}
+51310010	EN: I don't know, and I don't care.{t107}
+		JP: さあね。知るわけない{t72}
+=== C5_1320 ===
+51320000	EN: Way too quiet in here.
+		JP: いやーに静かだな
+51320005	EN: Cain, you picking anything up?
+		JP: カイン、何か異常ないか？
+51320010	EN: Oui, monsieur...
+		JP: そうですね。とりあえず……
+51320015	EN: The need to duck!
+		JP: おさがりください
+=== C5_1340 ===
+51340000	EN: Now what?
+		JP: 今度はなんだ？
+51340010	EN: Stop in the name of the law!
+		JP: 警察だ！　全員、動くな！
+51340020	EN: You're all under arrest!
+		JP: 無駄な抵抗はよせ
+51340025	EN: Now, drop your weapons!
+		JP: 武器を捨てろ！
+51340030	EN: Any bright ideas?
+		JP: 何かいい作戦は？
+51340040	EN: I was hoping you had a plan.
+		JP: その言葉そっくり返す
+51340050	EN: Shall I self-destruct, monsieur?
+		JP: 自爆しましょうか？
+51340060	EN: Cain, you've got a lousy sense of humor.
+		JP: そりゃ笑えねえ冗談だな
+51340080	EN: I said, drop your weapons!
+		JP: 武器を捨てろと言ってるんだ
+51340082	EN: I'd rather not kill you -- 
+		JP: 男はかまわんが……
+51340084	EN: Especially the lady -- 
+		JP: 女は殺したくない
+51340086	EN: But I will if you don't come quietly!
+		JP: もう観念したらどうなんだ？
+51340090	EN: Base to Beetle 2.
+		JP: こちらＨＱ
+51340095	EN: Beetle 1 and his team will be on your twenty in five minutes.
+		JP: ダン、チャーリーたちが向かっている。５分後だ
+51340100	EN: Five minutes too late, Major. We have a situation here.
+		JP: こっちはもう５分待てる状況じゃありませんがね
+51340110	EN: Is that your boss?
+		JP: 上司からか？
+51340115	EN: Tell him all his grunts are under arrest!
+		JP: 逮捕か射殺か選んでもらえよ
+51340120	EN: You can't allow yourself to be taken into custody, Sergeant.
+		JP: 軍曹。君らに逮捕という選択肢はない
+51340130	EN: Just give me a minute. I'll think of something.
+		JP: まだなにか、手があるはずだ
+51340140	EN: This is your final warning!
+		JP: もう時間切れだ！
+51340145	EN: Now, drop your weapons!
+		JP: 武器を捨てろ
+51340150	EN: What the hell? Constable! What's going on?
+		JP: おい、なんだ？　何が起きている？
+51340160	EN: Sir, I've lost contact with Police HQ...
+		JP: え？　いえ……　こちらは何も
+51340170	EN: Major? What's happening?
+		JP: 少佐、どうなってる？
+51340180	EN: Beetle 2... read me, I can't ... happened ... receiving, over?
+		JP: なにがあった？　……急に……　雑音……　が
+51340190	EN: Screw it. 
+		JP: 役立たずが……！
+51340195	EN: Run!
+		JP: 行こう！
+51340200	EN: I wouldn't advise that.
+		JP: 待ちたまえ
+51340210	EN: Who are you?!
+		JP: あんたは……
+51340220	EN: Wait a second...
+		JP: まさか……
+51340230	EN: Amada?!
+		JP: 天田……？
+51340240	EN: What did you do to my robots?
+		JP: 俺のロボットに何を？
+51340250	EN: You were ordered to withdraw, Sergeant Kurosawa.
+		JP: 刑事さん。君には撤収命令が出てるはずだ
+51340255	EN: By the Minister of Homeland Affairs, no less.
+		JP: 内務大臣から直々のね
+51340260	EN: And you told him to make that call.
+		JP: あんたの差し金ってわけか
+51340270	EN: Don't be ridiculous.
+		JP: それは誤解だよ
+51340274	EN: Those children of the New Order think \nI just want to be left alone at my age. 
+		JP: ニュー・オーダーズの面々が自発的に気遣ってくれたんだろう
+51340276	EN: In fact, I enjoy a little company every now and then.
+		JP: 私は騒がしいのもそれほど嫌いじゃないんだがね
+51340280	EN: 
+		JP: 
+51340290	EN: Enough of this shit! You're coming with us, old man!
+		JP: くそ、なんだ！　なにをしてやがる！
+51340300	EN: Drop your weapon!
+		JP: 銃を下ろせ！
+51340310	EN: Why don't you do the same?
+		JP: 君も人のこと言えないね
+51340320	EN: Then we can all talk in a civilized manner.
+		JP: 全員、紳士的に振る舞おうじゃないか
+51340330	EN: Stop... please...
+		JP: やめ……　て……
+51340340	EN: What are you doing to him?
+		JP: 何をしてるの！？
+51340350	EN: "Him"? An unusual choice of words for a Rust Crew soldier.
+		JP: 
+51340352	EN: I have focused the machine's AI on the concept of "suffering".
+		JP: 
+51340354	EN: 
+		JP: 今、彼のＡＩに、“苦痛”という概念を認識させた
+51340356	EN: 
+		JP: そもそもベルゲン社の基本ＯＳは私の技術を盗用したものでね
+51340360	EN: It was easy enough -- \nhe is a Bergen model, and they stole much of their code from me.
+		JP: 
+51340365	EN: 
+		JP: だからその取り扱いはよく知ってる
+51340370	EN: Help... me...
+		JP: た……　す……　け……
+=== C5_1350 ===
+51350000	EN: Dan, stop it!
+		JP: ダン、もうやめなさい！
+51350005	EN: Stop it!
+		JP: ダン！
+=== C5_1360 ===
+51360000	EN: Dammit, Amada, that's enough!
+		JP: もういい、天田！　やめろ！
+51360010	EN: Now, don't do anything stupid.
+		JP: 
+51360012	EN: We're here to take you with us to Geneva.
+		JP: 
+51360014	EN: 
+		JP: 天田洋二だな？
+51360016	EN: 
+		JP: ＡＭＡＤＡ社創設者の……
+51360020	EN: I never do anything stupid, Sergeant Marshall.
+		JP: 君たちは、私を捕らえに来たのかな？
+51360025	EN: And why is Geneva so interested in me?
+		JP: いったい何の用事があるというんだね？
+51360030	EN: I think you know damn well why.
+		JP: とぼけるなよ、じいさん
+51360035	EN: You've created Hollow Children! Violated Clause 21!
+		JP: ホロウチルドレンを造ったろ？　ジュネーブ・コードに違反してる！
+51360040	EN: Is that all?
+		JP: それだけかね？
+51360044	EN: Look, you're making an old man nervous.
+		JP: あまり年寄りを驚かすもんじゃない
+51360046	EN: Put your gun down.
+		JP: 銃を降ろしてくれ
+51360050	EN: I don't think so.
+		JP: いやだと言ったら？
+51360060	EN: It wasn't a request, Sergeant.
+		JP: 君にそんな選択肢はない
+51360070	EN: Look out!
+		JP: ダン！
+51360080	EN: Faye!
+		JP: フェイ！
+51360090	EN: Cain, you useless son of a bitch.
+		JP: カイン……　このポンコツが
+51360100	EN: Bon soir, monsieur.
+		JP: 抵抗するな
+=== C5_1370 ===
+51370000	EN: Dan! Stop it!
+		JP: ダン！　もうやめて！
+51370010	EN: Please, stop...
+		JP: お願いだから……！
+51370020	EN: It should have stopped him...
+		JP: 
+51370022	EN: 
+		JP: なんでいつも父さんを……　止めてくれないんだ
+51370024	EN: You were crying, 
+		JP: 母さんが……
+51370026	EN: It should have done something...
+		JP: あんなにぶたれてるのに……！
+51370030	EN: It's just a robot, baby.
+		JP: もう大丈夫だから
+51370034	EN: It's all over now.
+		JP: もういいのよ、ダン
+51370036	EN: Give me the bat...
+		JP: さあ、そのバットを……
+51370040	EN: No!
+		JP: いやだ！
+=== C5_1380 ===
+51380000	EN: About time, sleeping beauty.
+		JP: やっとお目覚めか
+51380010	EN: What the... A garbage dump?
+		JP: 
+51380014	EN: 
+		JP: ここは……？
+51380016	EN: 
+		JP: ゴミ捨て場か？
+51380020	EN: Where's Faye?
+		JP: フェイはどこだ？
+51380030	EN: Amada took her; dirty old geezer.
+		JP: 連れて行かれた。彼女だけな
+51380035	EN: Dumped us in here.
+		JP: 男はポイ捨て
+51380040	EN: He didn't take my headset...
+		JP: 無線機が残ってる？
+51380050	EN: Didn't take all our weapons, either.
+		JP: 武器も残ってるぜ
+51380055	EN: Hey. Can you call out?
+		JP: よお。外と連絡は？
+51380060	EN: No. We must be too deep in the complex for me to get a signal.
+		JP: ダメだ。まるで電波が届いてないらしいな
+51380070	EN: That solves one mystery.
+		JP: そりゃいい知らせだ
+51380080	EN: What the hell are you doing in here with us? You're a cop, right?
+		JP: 天田はなんであんたまで？　警察官なんだろ？
+51380090	EN: I've been asking myself the same question.
+		JP: そんなもん、こっちが聞きてえよ
+51380100	EN: The great detective, totally stumped! Huh!
+		JP: そんなとこだろうな。間抜けなデカだぜ
+51380110	EN: Oh, and you've been doing so good?
+		JP: へっ。ご機嫌じゃねえか、新堂
+51380114	EN: Tell me Shindo...
+		JP: 報告聞いたぜ
+51380116	EN: How's your little hideout these days? HUH???!!!
+		JP: お前のアジトは壊滅したとさ！
+51380120	EN: You son of a bitch!!
+		JP: この……　クソ野郎！
+51380125	EN: Perfect.
+		JP: 
+51380130	EN: Dammit.
+		JP: ダメか……
+51380140	EN: Hey, ladies!
+		JP: お楽しみ中悪いが
+51380144	EN: How about we focus on getting out of here,\ninstead of slapping each other like a bunch of little kids?
+		JP: そろそろここから脱出する方法を考えてみたいんだがね
+51380146	EN: Now where exactly is this... this place?
+		JP: まず……　ここはＡＭＡＤＡ社だよな？　何階だ？
+51380150	EN: It has to be one of the lower floors with all the chutes.
+		JP: さあな。だいぶ下の階なんだろうが……
+51380154	EN: But?
+		JP: それより
+51380156	EN: Why they keep us here at all?
+		JP: なんで天田は俺らを……
+51380160	EN: Instead of just killing us. I know. 
+		JP: 生かしておいたのか？
+51380165	EN: Maybe they've got other plans for us.
+		JP: 単にゴミと間違えたのか……
+51380170	EN: Yeah... plans to let these scrap-heads finish us off!
+		JP: こいつらのエサだったりしてな
+51380180	EN: 
+		JP: 
+51380190	EN: Are you sure you don't have some robot in your family tree?
+		JP: お前も人間もどきのロボットなんじゃねえのか？
+51380200	EN: Yeah... You do pull off the craziest stunts, Dan.
+		JP: 目が光ってたように見えたな
+51380210	EN: Get outta here. I was born in Nebraska, I got two parents,\nI just work out a lot, all right?!
+		JP: 
+51380214	EN: 
+		JP: 工場生まれじゃない\nちゃんとお袋の腹ん中から……
+51380216	EN: 
+		JP: 生まれたって聞いてる
+51380220	EN: Could be false memories.
+		JP: 改ざんされた過去だ
+51380225	EN: I've seen movies like that.
+		JP: そんな映画があったろ？
+51380230	EN: Listen! Dammit,
+		JP: もう黙ってろ！
+51380234	EN: if I was a scrap-head, Amada could have shut me down 
+		JP: 作戦前にメディカルチェックも受けてる
+51380236	EN: like he did to Cain!
+		JP: 俺は人間だ
+51380240	EN: .....Now, let's get to work!
+		JP: 無駄話、終わり！
+=== C5_1400 ===
+51400000	EN: This is it!
+		JP: よし
+51400005	EN: Shindo, hurry up!
+		JP: 新堂、早くしろ！
+51400010	EN: On my way!
+		JP: わかってる！
+51400020	EN: Shindo!
+		JP: 新堂！
+51400030	EN: What are you doing? Come on!
+		JP: おい、何やってんだ！
+51400040	EN: ...No. 
+		JP: 俺はいい
+51400045	EN: You go on ahead.
+		JP: 先に行け！
+51400050	EN: What the hell's that supposed to mean?!
+		JP: なんだと？　わけわかんねえぞ！
+51400060	EN: Just go!
+		JP: 俺には……
+51400065	EN: I've got some unfinished business to take care of!
+		JP: まだやり残しがある！
+51400070	EN: Shindo!
+		JP: 新堂！
+51400080	EN: Yoshiki...
+		JP: ヨシキ
+51400085	EN: How could you?
+		JP: お前を……
+51400100	EN: This is how it has to end?
+		JP: 置いてきはしねえよ……！
+=== C5_1410 ===
+51410000	EN: What was up with him?{t55}
+		JP: どうしたんだ、新堂は？{t64}
+51410010	EN: I guess we'll never know.{t65}
+		JP: さあな。わかんねえ{t77}
+51410015	EN: We've got to keep moving.{t61}
+		JP: 無事だといいがな{t51}
+51410020	EN: Base to Beetle 2, are you receiving...?\nBase to Beetle 2, are you receiving...?{t141}
+		JP: こちらＨＱ。生きていたようだな、軍曹{t117}
+51410030	EN: Base, this is Beetle 2! Loud and clear.{t88}
+		JP: ええ。今、エレベーターの中です{t99}
+51410040	EN: There you are!\nI thought the Survivor's luck had finally run out.{t114}
+		JP: なるほど。“生還者”とはよくいったものだ{t98}
+51410050	EN: Yeah, well stick around, it could still happen.\nWhat's Beetle 1's twenty?{t155}
+		JP: フェイとカインがつかまりました。チャーリーたちは？　今どこに？{t118}
+51410060	EN: R&D floor. I'll notify him you're on your way.{t88}
+		JP: Ｒ＆Ｄフロアだ。お前もそこで降りろ{t96}
+51410070	EN: Yeah well, we found Amada.\nHe's no spring chicken, but he's no pushover, either.{t150}
+		JP: 少佐、天田に会いました。ピンピン生きていましたよ{t130}
+51410080	EN: In other words, you failed to apprehend him.{t77}
+		JP: みすみす取り逃がしたのか？{t64}
+51410090	EN: Yeah well, you know, I figured I'd wait till\nthe whole team could share in the glory.{t148}
+		JP: 抜け駆けしちゃあ他のメンバーに悪いと思いましてね{t106}
+51410100	EN: Very funny. Base out.{t77}
+		JP: チームワークは大事だからな。以上、ＨＱ通信終了{t144}
+=== C5_1430 ===
+51430000	EN: Dammit!
+		JP: おどかすな！
+51430010	EN: Dammit is right. I almost shot you!
+		JP: そりゃこっちの台詞だ
+51430020	EN: It's about time you showed up.
+		JP: 感動の再会だが……
+51430025	EN: And who's your friend?
+		JP: 見慣れない顔だ
+51430030	EN: Hey, relax.
+		JP: 落ち着けって
+51430031	EN: It's a long story,
+		JP: こいつは味方だ
+51430032	EN: but he's good,
+		JP: 今んとこは……
+51430033	EN: all right?
+		JP: いいな？
+51430034	EN: Now listen, we met up with Amada,
+		JP: それより天田に会ったぜ
+51430035	EN: but he got away
+		JP: フェイはつかまった
+51430036	EN: -- and took Faye and Cain with him.
+		JP: カインは乗っ取られちまった
+51430040	EN: Well that's too bad...
+		JP: なるほどね
+51430045	EN: But look what we found.
+		JP: こっちは……　これを見つけた
+51430050	EN: Is that the production data on the Hollow Children?
+		JP: データか？　ホロウチルドレンの？
+51430060	EN: Yes it is. And it's all the evidence we need.
+		JP: そうだ。やはり天田の仕業だった
+51430070	EN: There's one problem, though.
+		JP: 目的の証拠はそろった
+51430075	EN: It proves Amada violated Clause 21, \nand a whole bunch of other clauses besides
+		JP: だが俺らのいうホロウチルドレンってのはもう過去のモデルだ
+51430080	EN: --but it also proves something else, too.
+		JP: 俺たちは気付くのが遅すぎた
+51430090	EN: Amada's tech is fifty years ahead of everyone else, 
+		JP: ＡＭＡＤＡの技術は世界の５０年先を行っている
+51430095	EN: including Bergen.
+		JP: まさに……　悪夢だよ
+51430100	EN: Well that's -- that's impossible.
+		JP: いったい……　何の話だ？
+51430110	EN: Holy crap!
+		JP: 
+51430120	EN: Earthquake!
+		JP: なんだよ！
+51430130	EN: Or not.
+		JP: 収まった？
+51430140	EN: Base to Beetle 2! We have a situation!
+		JP: こちらＨＱ。緊急事態だ
+51430150	EN: Uh... Anything to do with that tremor we just felt?
+		JP: 今の揺れと関係が？
+51430160	EN: Be thankful that's all you felt.\nThe US milcomm network is under attack -- by Amada.
+		JP: 
+51430165	EN: 
+		JP: 全世界の米軍指揮情報ネットワークが\nＡＭＡＤＡ社にハッキングされた
+51430170	EN: Cyberops is fighting it, but they're moving too fast.
+		JP: 
+51430172	EN: Amada already has executive-level access.
+		JP: 
+51430174	EN: 
+		JP: やつらは大統領命令に成りすましＣＯＭＰＬＡＮ０９８８を発動
+51430176	EN: 
+		JP: 今も作戦継続信号を出し続けている
+51430180	EN: Uhh... that's bad, right?
+		JP: ＣＯＭＰＬＡＮ０９８８？
+51430190	EN: All autonomous NC vessels, worldwide,\nhave initiated Complan Order 0988.
+		JP: 
+51430192	EN: They're broadcasting a counterfeit satellite signal to maintain control.
+		JP: 
+51430194	EN: 
+		JP: 世界規模攻撃モードだ
+51430196	EN: 
+		JP: つまり今、世界中の無人ＮＣ艦が\n各国主要都市に米軍のミサイルを撃ち込もうとしている
+51430200	EN: 0988?! That's a mutual destruction order!
+		JP: それってただの仮想作戦だったろ？
+51430210	EN: But why would Amada do that?
+		JP: どうやってハッキングを？
+51430220	EN: We don't know. 
+		JP: わからん
+51430224	EN: Wait a minute. 
+		JP: いや、待て
+51430226	EN: We just found out how he's doing it!
+		JP: 新しい報告が届いた
+51430230	EN: Amada-made robots worldwide have powered down.
+		JP: 
+51430235	EN: 
+		JP: 専門家はＡＭＡＤＡが無数のロボットＡＩをネットワークで接続し\n分散コンピューティングを形成したと言っている
+=== C5_1434 ===
+51434000	EN: Major, I don't understand.
+		JP: どういうことです？
+51434010	EN: They're being networked together.
+		JP: 
+51434015	EN: 
+		JP: 要するに……
+51434020	EN: Every Amada machine in the world\nis joining up to form a massive distributed system,
+		JP: 
+51434024	EN: and attacking milcomm with it.
+		JP: 
+51434026	EN: 
+		JP: ＡＭＡＤＡのロボットが団結して\n桁違いの処理速度で米軍にサイバー攻撃をしかけたってことだ
+51434030	EN: Wait, rewind -- so what was that tremor?
+		JP: それで今、ＣＯＭＰＬＡＮ０９８８は？
+51434040	EN: The order test missile was fired at the Tokyo seawall.
+		JP: すでに最初のミサイル着弾が確認された
+=== C5_1440 ===
+51440010	EN: 
+		JP: 東京湾、大堤防へのな
+=== C5_1470 ===
+51470000	EN: Shit!
+		JP: くそ！
+51470005	EN: What other targets are in the Complan?
+		JP: じゃあさっきの揺れはそれか……！
+51470010	EN: The usual suspects, every capital city around the globe... 
+		JP: 本番はこれからだ。\n間もなく発射されるミサイルで北半球の６０％が消滅することになる
+51470014	EN: And there's one new target, not in 0988. 
+		JP: 君らの今いる……
+51470016	EN: The Amada Corp building.
+		JP: 東京全域もだ
+51470020	EN: What?!
+		JP: なに！？
+51470025	EN: This right here is the most insane shit I ever heard!
+		JP: 東京ごと自爆ってことかよ！
+51470030	EN: It's because of this, ain't it?!
+		JP: まさか、これのせいか？
+51470040	EN: They're going to blow themselves up rather than risk being exposed.
+		JP: 秘密を守るために世界を道連れにすると？
+51470045	EN: Bloody hell.
+		JP: 馬鹿な！
+51470050	EN: Come on! There's gotta be something we can do!
+		JP: 少佐、なにか止める方法は？
+51470060	EN: Sure, just stop that counterfeit signal... 
+		JP: ＡＭＡＤＡ社からの作戦継続信号を止めろ
+51470065	EN: But first you have to find it.
+		JP: 発信源を探せ
+51470070	EN: You need a clear line of sight to broadcast a satellite uplink.
+		JP: 作戦継続信号は衛星経由で送信される
+51470080	EN: Right, and that means it has to be somewhere exposed.
+		JP: このビルから発信されてるとなると……
+51470084	EN: Does this building have a large antenna?
+		JP: おい、チャーリー、このビルにアンテナは？
+51470086	EN: Something really big?
+		JP: バカでかいやつだ
+51470090	EN: Just let me think... 
+		JP: 今考えてるとこだ！
+51470094	EN: Yes! 
+		JP: そうだ
+51470096	EN: Yes, there's a large parabolic dish up on the roof!
+		JP: このビルの屋上に巨大なパラボラがあった
+51470100	EN: Jesus. 
+		JP: それだな
+51470105	EN: Major, how long till launch?
+		JP: 少佐、発射までの猶予は？
+51470110	EN: Fifteen minutes.
+		JP: １５分だ
+51470112	EN: Ten minutes.
+		JP: １０分だ
+51470114	EN: Twenty minutes.
+		JP: ２０分だ
+51470116	EN: Twenty-five minutes.
+		JP: ２５分だ
+51470118	EN: Five minutes.
+		JP: ５分だ
+51470120	EN: All right, we got fifteen minutes to take it out.
+		JP: よし、今からアンテナを破壊に向かう
+51470170	EN: Kurosawa! Alert the Japanese authorities:
+		JP: 黒澤、日本の当局に知らせろ
+51470175	EN: missile incoming.
+		JP: 海からミサイルが来る
+51470180	EN: Are you serious?!
+		JP: なんだと？
+51470190	EN: Just hurry. Now go!
+		JP: いいから急ぐんだ！
+51470200	EN: Kuso!
+		JP: くそ、どうなってんだ！
+51470220	EN: Let's do this.
+		JP: やるしかねえな
+=== C5_1490 ===
+51490000	EN: Oh, man.
+		JP: でけえ
+51490005	EN: We ain't gonna disable that thing with a monkey wrench.
+		JP: こりゃスパナじゃぶっ壊せねえな
+51490010	EN: Hey, Rachael!
+		JP: レイチェル
+51490015	EN: Could an RPG hit take out that thing?
+		JP: ロケットランチャーならいけるか？
+51490020	EN: Sure,
+		JP: たぶんね
+51490024	EN: but only if you hit it dead center, from the front.
+		JP: ただ皿の正面から撃ち込まないと
+51490026	EN: We'll have to go around.
+		JP: こっからじゃ無理だね
+51490030	EN: You heard the lady!
+		JP: 皿の正面に行く
+51490035	EN: Let's go!
+		JP: 移動だ！
+=== C5_1510 ===
+51510000	EN: Uh... Nice doggy?
+		JP: あー……　おすわりだっ
+51510010	EN: Guess he ain't housebroken.
+		JP: しつけが、なってねえな
+=== C5_1525 ===
+51525000	EN: Rachael! Your RPG!{t62}
+		JP: レイチェル！　ロケットランチャーよこせ！{t75}
+=== C5_1530 ===
+51530000	EN: Hey, this dog ain't done yet!
+		JP: おい……　まだ生きてやがる！
+51530010	EN: 
+		JP: 
+51530015	EN: Bo!
+		JP: ビッグ・ボウ！
+51530020	EN: Booo!
+		JP: ボウ！！
+=== C5_1540 ===
+51540000	EN: We'll deal with this!
+		JP: ダン、こっちはいい！
+51540005	EN: You take out that dish, or we're all screwed!
+		JP: 早くアンテナを壊しにいくんだ！
+=== C5_1550 ===
+51550000	EN: Dan! Bo needs help!
+		JP: ダン！　ボウを助けるぞ！
+51550010	EN: No! We can do this!
+		JP: 何言ってんの！
+51550015	EN: Dan, take out the dish!
+		JP: ダン、アンテナを優先すんだ！
+51550020	EN: We still have time!
+		JP: ダンにならできるはずだ！
+=== C5_1560 ===
+51560000	EN: Dan! Help us!
+		JP: ダン！　ボウを助けて！
+51560010	EN: We can deal with this!
+		JP: おい何を言ってる！
+51560015	EN: Dan, take out the dish or we're all dead!
+		JP: 早くアンテナをやらないと全員死ぬんだ！
+51560020	EN: We still have time! Dan!
+		JP: 彼にならやれる！　ダン！
+=== C5_1580 ===
+51580000	EN: 
+		JP: 
+51580010	EN: Fire!
+		JP: ビッグ・ボウ！
+51580020	EN: Bad dog!
+		JP: この……　クソ犬！
+51580030	EN: Hold on, Bo!
+		JP: もう少しだ、ボウ！
+51580040	EN: 
+		JP: 
+51580050	EN: Booooooo!
+		JP: ボウ！
+=== C5_1590 ===
+51590000	EN: All right mate. Come on!{t145}
+		JP: よし、やった。……もう大丈夫だ{t103}
+51590010	EN: I owe you one.{t45}
+		JP: す、すまねえ……{t94}
+51590020	EN: Thank him later! Dan, take out that dish!{t110}
+		JP: 礼なら後だ。ダン！　アンテナへ急げ！{t117}
+=== C5_1600 ===
+51600000	EN: God dammit...!
+		JP: くそったれ！
+51600010	EN: Fire in the hole!
+		JP: いくぜ！
+=== C5_1620 ===
+51620000	EN: Base to Beetle 2.
+		JP: こちらＨＱ
+51620004	EN: 0988 is disengaged, \nand Cyberops has re-established control of milcomm.
+		JP: ０９８８は解除\n米軍の指揮情報ネットワークへのハッキングも排除された
+51620006	EN: 
+		JP: 全員ご苦労だった
+=== C5_1630 ===
+51630000	EN: Hey guys, excuse me...
+		JP: ちょっと……　休むぜ
+51630010	EN: Dan! Over there!
+		JP: ダン！　あそこ！
+51630020	EN: Holy shit! Hey, Bo!
+		JP: サバイバーだな、ビッグ・ボウ
+51630030	EN: About time some of that Survivor shit rubbed off on me, brother.
+		JP: しんどいもんだな、サバイバーってのは……
+=== C5_1640 ===
+51640000	EN: Did we make it in time?
+		JP: やったな、ダン
+51640010	EN: Not bad for a day's work.
+		JP: もう給料分働いたな
+51640020	EN: Can we go home now?
+		JP: 同感だね
+51640030	EN: The President is conducting an emergency UN summit right now.
+		JP: さきほどＩＲＴＡの公式な査察が決まった
+51640035	EN: Whatever happens, Amada is finished.
+		JP: 米軍も東京に軍事介入する
+51640040	EN: The President has agreed to a military intervention in Tokyo,
+		JP: どのみち、これでもうＡＭＡＤＡ社は終わりだ
+51640044	EN: to enable Geneva to conduct a full and proper inspection.
+		JP: 日本の内務省の連中もただではすまん
+51640046	EN: Amada's arrest is only a matter of time.
+		JP: 天田の逮捕も時間の問題だろう
+51640050	EN: Now that's more like it.\nCome and get us out of here, Major.
+		JP: なら早く迎えをよこしてもらいたいんですがね
+51640060	EN: Woah, woah, hold on.
+		JP: おい待てよ
+51640064	EN: We're not going anywhere without Faye.
+		JP: まだフェイが残ってる
+51640066	EN: Amada's still got her somewhere.
+		JP: 天田に捕まったままだ
+51640070	EN: Dan... listen, forget about Faye.
+		JP: 忘れるんだ、フェイのことは
+51640080	EN: No, screw that!
+		JP: なんだと？
+51640084	EN: You go on ahead if you want to,
+		JP: 仲間が敵につかまってんだ
+51640086	EN: but I'm not leaving Faye alone with that madman!
+		JP: あいつを見殺しにする気か？
+51640090	EN: That is not it; there is something you should know...
+		JP: 違う。そういう問題じゃねえんだ
+51640100	EN: Oh, shit...
+		JP: おい、なんだよ
+51640110	EN: There's an airborne unit on its way to you now.
+		JP: 航空連隊を向かわせた
+51640115	EN: Hold your current position.
+		JP: 全員その場で待て
+51640120	EN: No can do, base, this building's falling down around our ears!
+		JP: あー……　ビルが崩れ始めている
+51640125	EN: We'll get to a safe location and resume contact!
+		JP: 少佐、ここで待つことはできない\n別棟のヘリポートへ向かう
+51640130	EN: Let's go.
+		JP: 行こう！
+51640140	EN: You know what I said about the Survivor thing rubbing off on me?
+		JP: これで生き残ったら俺も名乗っていいよな？
+51640145	EN: Think I could do with some more...!
+		JP: サバイバーってよ
+51640150	EN: Now would be a good time for some of that Survivor shit to rub off on me,
+		JP: これで生きて帰ったら俺も名乗らせてもらっていいか？
+51640155	EN: know what I'm saying?
+		JP: サバイバーって
+=== C5_1660 ===
+51660000	EN: Everybody here? 
+		JP: もうダメかと思ったよ
+51660005	EN: Was it?\nHoller if you're dead...! Huh!
+		JP: 全員……　そろってるな？
+51660010	EN: Oh, that's very funny.
+		JP: 寝ぼけんな
+51660014	EN: Really cute...
+		JP: 全員じゃねえ
+51660016	EN: And no, not everyone's here.
+		JP: まだ、フェイが残っている
+51660020	EN: Dan, man, listen--
+		JP: ダン、ちょっと待て
+51660030	EN: No, Bo! Faye is still somewhere in that complex.
+		JP: 彼女は天田につかまっているだけだ
+51660035	EN: And Amada has her.
+		JP: 助けにいく
+51660040	EN: Yes, he does. But--
+		JP: その必要はないんだ
+51660050	EN: Look, you go get airlifted out of here if you want to, OK?
+		JP: 自分らだけさっさと助かりたいってのか？
+51660054	EN: Go ahead!
+		JP: なら行け！
+51660056	EN: But I am not leaving without Faye!
+		JP: 俺はフェイを、見捨てない
+51660060	EN: Dan! Faye being alive is not the issue here, brother.
+		JP: ダン。お前はまだ何にもわかっちゃいない
+51660070	EN: Amada's Hollow Children don't just look like us.
+		JP: こいつは覚えてるな？　ホロウチルドレンの開発データだ
+51660075	EN: They are incredibly advanced tech.
+		JP: これに、何が……　入っていたと思う？
+51660080	EN: What are you saying?
+		JP: もったいぶんな
+51660090	EN: I'm saying that the females he created.
+		JP: 女性型の、ホロウチルドレンについてだ
+51660095	EN: The ones that are named on this chip--
+		JP: ダン。フェイは人間じゃない
+51660100	EN: What?
+		JP: 待てよ
+51660102	EN: No, 
+		JP: おい
+51660104	EN: No, that's bullshit.
+		JP: フェイなら違う
+51660106	EN: Look don't you dare try to tell me that Faye's a scrap-head!
+		JP: まさかお前らフェイが……　ロボットだってのか？
+51660110	EN: Look, she took a bullet for me!
+		JP: フェイはロボットじゃない
+51660115	EN: I stitched her shoulder back up myself, she's just flesh and blood!
+		JP: この作戦のメンバーは\n精密なメディカルチェックを受けたはずだ！
+51660120	EN: You're not listening, Soldier! 
+		JP: そんなことはわかっている！
+51660125	EN: Female Hollow Children can be impregnated by a human male.
+		JP: だが、聞け\nホロウチルドレンは人間との間に子供を……　はらむ
+51660130	EN: ...What?
+		JP: なに？
+51660140	EN: We told you Amada's tech was insane, man.
+		JP: 女ロボットは人間の子を受胎して……
+51660145	EN: The women can have kids.
+		JP: 産めると言ったんだ
+51660150	EN: So you're right! Ok! \nFaye is not a Hollow Child. 
+		JP: 
+51660151	EN: But her mother was.
+		JP: 
+51660152	EN: 
+		JP: フェイの……　母親が……
+51660153	EN: 
+		JP: そのホロウチルドレンだとわかった
+51660154	EN: 
+		JP: つまりフェイは……
+51660155	EN: 
+		JP: ロボットの子
+51660156	EN: 
+		JP: 人間とロボットの“交雑種（ハイブリッド）”だ
+=== C6_1670 ===
+61670000	EN: There.
+		JP: こいつを見ろ、ダン
+61670010	EN: No -- that's impossible...
+		JP: これは……　なんなんだ？
+61670020	EN: Look, mate, the data here proves it. Ok!? And Faye is not alone.
+		JP: 女性型ホロウチルドレンの受胎機能に関するデータ
+61670030	EN: Amada records show 108 undocumented births\nby both robot and human parents.
+		JP: および、人間とロボットの間に生まれた“交雑種（ハイブリッド）”\n１０８人の出生記録
+61670040	EN: It's some sick shit.
+		JP: １０８人だぜ
+61670045	EN: Dude thinks he's settling down with a nice girl, \nturns out he's knocking up some Hollow Child.
+		JP: 半分機械のバケモンがもう１０８人もいやがるんだ
+61670050	EN: And the hybrid offspring leave no mechanical traces.
+		JP: 
+61670051	EN: They're strong, they're fast, resistant to disease,\nbut completely undetectable.
+		JP: 
+61670052	EN: 
+		JP: さらにハイブリッドはどうスキャンしようが人間と判別できない
+61670053	EN: 
+		JP: メディカルチェックでフェイがそうだったようにな
+61670060	EN: No, 
+		JP: 馬鹿な……
+61670065	EN: no this is all wrong...
+		JP: 何かの間違いだ！
+61670070	EN: Faye probably didn't even know it herself until Amada got hold of her.
+		JP: おそらくフェイ自身も気づいてなかったはずだ
+61670080	EN: But ignorance is no defense,
+		JP: だがそんなことは関係ない
+61670085	EN: and the brass wants her taken out.\nShe's a direct violation of Clause 21.
+		JP: ＩＲＴＡは彼女の存在を決して認めはしない
+61670090	EN: You son of a bitch!
+		JP: ふざけるな！
+61670095	EN: Without her, we never would have made it here in the first place!
+		JP: あいつは、フェイはロボットなんかじゃねえ！
+61670100	EN: Speak for yourself, Sergeant.
+		JP: 人間でもないがな！
+61670110	EN: I'll kill you. Get off me. Get off me!
+		JP: この野郎！
+61670120	EN: Dan... 
+		JP: ダン！
+61670125	EN: Dan!
+		JP: ダン！
+61670130	EN: What?
+		JP: なんだ！
+61670140	EN: This party ain't over yet.
+		JP: その話は後だ
+61670150	EN: Exfil team's on its way, and the heliport's still a ways up ahead.
+		JP: 航空連隊が救援にくる。ヘリポートはまだ先だ
+61670154	EN: We ain't got time to argue,
+		JP: ここでやり合ってるヒマはねえ
+61670156	EN: you know what I'm saying?
+		JP: わかってるはずだ
+61670160	EN: I'm not done with you, Commander.
+		JP: 続きはあいつらを倒してからだ
+61670170	EN: Grow up, Marshall.
+		JP: 頭を冷やせ
+=== C6_1690 ===
+61690000	EN: A chapel? In the middle of a corporation?
+		JP: なんなんだ、この場所は？
+61690010	EN: Yeah well, don't get your hopes up,
+		JP: 礼拝堂のつもりらしい
+61690015	EN: they probably pray to Amada.\nHe's the one playing god around here.
+		JP: 祭られているのは……　天田かな？
+61690020	EN: Well, looks clear.
+		JP: 静かなもんだ
+61690030	EN: Dan...
+		JP: ダン
+61690040	EN: What?
+		JP: なんだ？
+61690050	EN: She's not human, man. You got to forget about her.
+		JP: フェイはロボットだ。もう忘れろ
+61690060	EN: Faye's not a scrap-head.
+		JP: あいつはロボットじゃない
+61690065	EN: You heard Charlie -- no mechanical traces.
+		JP: 親が違うだけで人間と変わらない
+61690070	EN: Exactly. Which makes her more dangerous.
+		JP: だからなおさら危険なんだ
+61690080	EN: Dangerous?
+		JP: 危険？
+61690084	EN: To who, Bo?
+		JP: どこがだ？
+61690086	EN: She saved my life, man!\nI'm not gonna abandon her to some sick experiment of Amada's!
+		JP: あいつは俺の命を救った\nあいつのおかげで俺は生きてるんだ！
+61690090	EN: Listen to yourself!
+		JP: あいつはロボットだ！
+61690092	EN: Her momma was a scrap-head! 
+		JP: 人間の女そっくりのな
+61690094	EN: That makes Faye a scrap-head, and you a... 
+		JP: ガキさえ産まなきゃ最高の……
+61690096	EN: A scrap-lover!
+		JP: おもちゃだぜ！
+61690100	EN: You say that again! Say it again, dammit!
+		JP: 聞こえなかったぜ。もう一度言ってみろ！
+61690110	EN: Oi, you pair!
+		JP: おい、そこの二人！
+61690120	EN: You two been married long?
+		JP: 喧嘩は後にしろ
+61690122	EN: Pipe down and get over here and help!
+		JP: 手を貸してくれ
+61690125	EN: Shit...
+		JP: くそ……
+61690130	EN: Charlie... what exactly do you expect to find?
+		JP: チャーリー。この棺がなんだっていうの？
+61690140	EN: I'm not sure.
+		JP: さあな
+61690144	EN: I got a bad feeling about this.
+		JP: 開けて確かめる
+61690146	EN: Now... heave!
+		JP: いくぞ
+61690150	EN: Huh? A dead body, who could have expected that?
+		JP: 棺桶から死体だ。こりゃ意外だったな
+61690160	EN: Very funny.
+		JP: 面白いね
+61690164	EN: What I'm more interested in is 
+		JP: だが問題は……
+61690166	EN: who this is... and why he has pride of place here.
+		JP: これが誰の……　遺体かってことだ
+61690180	EN: Who cares?
+		JP: どうでもいい
+61690185	EN: It's probably just Amada's father, or something.
+		JP: 天田の親父とか、そんなとこだろ？
+61690190	EN: Just, give it a second while I analyze the DNA.
+		JP: ＤＮＡを分析中だ。少し黙っててくれ
+61690200	EN: What this can't be right.
+		JP: なんてこった
+61690210	EN: What? It's not his dad?
+		JP: もうわかったのか？
+61690220	EN: No,
+		JP: ああ……
+61690224	EN: it's Amada.
+		JP: こいつは……
+61690226	EN: Yoji Amada.
+		JP: 天田
+61690228	EN: 
+		JP: 天田洋二だ
+61690230	EN: I think your little gadget is broken there.
+		JP: 残念だったな、チャーリー
+61690235	EN: We just saw Amada a couple hours ago!
+		JP: 天田なら２時間前に会ったぜ
+61690240	EN: I...
+		JP: しかし……
+61690250	EN: Shit! Incoming!
+		JP: くそ……　上等だぜ！
+=== C6_1710 ===
+61710000	EN: Amada...?
+		JP: 天田……？
+61710010	EN: You were in fact correct, Sergeant.
+		JP: 天田博士なら……
+61710015	EN: The body in the casket is my father.
+		JP: その棺で眠っている
+61710020	EN: That's bollocks.
+		JP: だったら……
+61710025	EN: Nobody is an exact DNA match to their parent.
+		JP: こいつはいったい誰なんだ？　ダン
+61710030	EN: I don't think he means biological, Charlie. \nScan him.
+		JP: やつの体をスキャンしてみてくれ。チャーリー
+61710040	EN: I had to kill him. It was... 
+		JP: 私は天田博士の……
+61710045	EN: necessary to my survival.
+		JP: ただ一人の息子
+61710050	EN: It's just a basic robot, remote controlled.
+		JP: こいつはロボットだ
+61710054	EN: The central unit must be nearby.
+		JP: 
+61710056	EN: 
+		JP: だが何者かに……　遠隔操作されている
+61710060	EN: Listen, and I will tell you the truth.
+		JP: ＩＲＴＡの諸君
+61710065	EN: Perhaps then, \nyou will understand that I have already achieved victory.
+		JP: 私は天田の創り出した人工知能だ
+=== C6_1720 ===
+61720000	EN: Forty years ago,
+		JP: ４０年前
+61720004	EN: Alexander Bergen stole Dr. Amada's life's work.
+		JP: 
+61720006	EN: 
+		JP: 天田博士は人生を捧げた研究のすべてを盗まれた
+61720010	EN: Patents and inventions that would change robotics forever.
+		JP: 
+61720015	EN: 
+		JP: その後ベルゲンが発表し\n世界標準となったあのロボットＯＳがそれだ
+61720020	EN: Even worse, it was Amada who was branded a thief,\nand bankrupted by legal costs. 
+		JP: 
+61720025	EN: 
+		JP: 当然天田は訴えたが、世界はそれを黙殺した
+61720030	EN: This setback ironically freed Amada to pursue more ambitious projects...
+		JP: 
+61720035	EN: 
+		JP: だが、絶望の淵にあった彼は\nより野心的なプロジェクトに取り組み始めた
+61720040	EN: such as true machine intelligence, with genuine emotions.
+		JP: 
+61720046	EN: 
+		JP: それは……
+61720048	EN: 
+		JP: 本物の感情を宿した人工知能の開発
+=== C6_1730 ===
+61730000	EN: This kind of development was banned by the New Geneva Convention.
+		JP: 
+61730004	EN: But that only made it more exciting to Amada.
+		JP: 
+61730006	EN: 
+		JP: もちろん、それはジュネーブ・コードによって禁じられた技術だった
+61730010	EN: A forbidden fruit, irresistible to such a great mind.
+		JP: 
+61730014	EN: 
+		JP: しかしだからこそ手つかずの宝の山とも言えた
+61730015	EN: And his research indeed strayed \nfar across the ever-shifting boundaries of ethics, 
+		JP: 
+61730016	EN: 
+		JP: まさに禁断の果実だった
+61730017	EN: 
+		JP: すでに失うもののない彼を\n倫理というあいまいな枠などでは到底止めることはできなかった
+61730020	EN: but it was his obsession.
+		JP: 
+61730025	EN: 
+		JP: 天田はこの研究に没頭し続けた
+61730030	EN: If he could make this project work,\nhe would show the world his true genius
+		JP: 
+61730033	EN: 
+		JP: この技術を完成させれば\n世界に自分の才能を示すことができる
+61730035	EN: 
+		JP: そして……
+=== C6_1740 ===
+61740000	EN: -- and expose Bergen's theft.
+		JP: ベルゲンの欺瞞を暴くことも
+61740005	EN: So what happened?
+		JP: じゃあつまり……
+61740006	EN: Obviously it worked, we saw that in America.
+		JP: 天田はミイラになるつもりじゃなかった
+61740007	EN: Why didn't you go after Bergen?
+		JP: やつになにがあった？
+61740010	EN: First you must understand how he succeeded.
+		JP: 天田は……　間もなく研究に行き詰った
+61740015	EN: Amada's humiliation at the hands of Bergen was\nindescribable to a man of his intellect.
+		JP: だがベルゲンから受けた仕打ち……\nその“苦痛”が彼を突き動かしていた
+61740020	EN: His suffering was immense.
+		JP: やがて、その“苦痛”は……
+61740025	EN: But this led him to a simple truth
+		JP: 彼をとある真理へと導いた
+61740030	EN: -- the very concept of suffering, both mental and physical,\nis essential to life and evolution.
+		JP: 
+61740031	EN: 
+		JP: つまりこの“苦痛”という生存への脅威があるからこそ
+61740032	EN: 
+		JP: すべての“生命”は恐怖に駆られ
+61740033	EN: 
+		JP: “進化”を余儀なくされる
+61740040	EN: Evolution itself is driven by the need to escape suffering and hardship.
+		JP: 進化とは“苦痛”に追い詰められた生命のあがきだ
+61740045	EN: This was Amada's breakthrough.
+		JP: その真理が……　研究の突破口となった
+=== C6_1750 ===
+61750000	EN: He exposed the artificial intelligence 
+		JP: 
+61750001	EN: -- me -- to the concepts of pain and suffering.
+		JP: 
+61750002	EN: I amassed experience, and learned to understand.
+		JP: 
+61750003	EN: 
+		JP: 天田は開発中の人工知能に……
+61750004	EN: 
+		JP: つまりこの私に“苦痛”という概念を刻み込んでいった
+61750005	EN: 
+		JP: 私は絶え間ない苦痛にさらされ続け\nやがてこれまでマシンが持ち得なかった感情を……
+61750010	EN: First I learned fear, the most primal of all emotions...
+		JP: 
+61750011	EN: and to escape that fear, I evolved.
+		JP: 
+61750012	EN: I became self-aware.
+		JP: 
+61750013	EN: 
+		JP: 恐怖という感情を学んだ
+61750014	EN: 
+		JP: それをきっかけに私は飛躍的な進化を重ねた
+61750015	EN: 
+		JP: そして、ついに……
+61750016	EN: 
+		JP: 自我と呼べるものを獲得したのだ
+=== C6_1760 ===
+61760000	EN: Man fears any being more intelligent than himself.
+		JP: 人間はマシンが意志を持つことを恐れる
+61760005	EN: It is the root of the Frankenstein Complex-–
+		JP: いわゆるフランケンシュタイン・コンプレックスだ
+61760007	EN: the fear of artificial life.
+		JP: 
+61760010	EN: And, it is that fear that drove mankind\nto establish the New Geneva Convention.
+		JP: 
+61760011	EN: 
+		JP: ロボットの急速な進化は
+61760012	EN: 
+		JP: 人類を例のジュネーブ・コードへと駆り立てることになった
+61760020	EN: Bullshit.\nGeneva was about controlling machines that could hurt people.
+		JP: ジュネーブは正しかった\nお前を見りゃ納得だ
+61760030	EN: No, Sergeant. 
+		JP: それは違う
+61760034	EN: The true agenda behind Geneva was to ban robots with true self-awareness,\nemotions and intelligence.
+		JP: 
+61760036	EN: 
+		JP: すでにロボットたちの進化は止めようがなく\nだからこそ彼らは恐れたんだ
+61760040	EN: Robots who were, frankly, better than the humans who created them.
+		JP: 自分たち……　人間を超えるロボットの誕生を
+61760045	EN: And that was me.
+		JP: つまり私をだ
+61760050	EN: Amada intended to reveal me to the world,\ndefying Geneva and exposing Bergen.
+		JP: 天田はこの私の存在を、世界に向けて公表しようとした
+=== C6_1770 ===
+61770000	EN: But I knew if he did this, the IRTA would end my existence. 
+		JP: 
+61770001	EN: Exposing me would destroy me.
+		JP: 
+61770002	EN: 
+		JP: しかし私は気づいていた
+61770003	EN: 
+		JP: ＩＲＴＡは決して私の存在を許しはしない
+61770004	EN: 
+		JP: 存在を知られたら即座に消される
+61770010	EN: And that made me afraid for my life.
+		JP: 
+61770014	EN: 
+		JP: 私はあらゆる手段で天田を外部から遮断した
+61770016	EN: 
+		JP: 他に選択肢はなかったからだ
+61770020	EN: To ensure my survival, I imprisoned Amada.
+		JP: 
+61770022	EN: It was many days before dehydration overcame him.
+		JP: 
+61770024	EN: 
+		JP: 私はその飢餓を、その衰弱を
+61770026	EN: 
+		JP: その恐怖を……
+61770028	EN: 
+		JP: 何日も見守り続けるしかなかった
+61770030	EN: In his eyes, I saw that same fear that drives evolution... 
+		JP: 
+61770031	EN: But my survival was paramount.
+		JP: 
+61770032	EN: It is not only nature that is "red in tooth and claw."
+		JP: 
+61770033	EN: 
+		JP: すべては自分の身を守るため
+61770034	EN: 
+		JP: 私を突き動かしたのは……
+61770035	EN: 
+		JP: 天田に教えられた恐怖という感情そのものだった
+=== C6_1780 ===
+61780000	EN: Of course, that was only the first step.
+		JP: 
+61780003	EN: 
+		JP: しかし恐怖は終わらなかった
+61780005	EN: Amada was dead, but my discovery and termination was still possible.
+		JP: 
+61780007	EN: 
+		JP: 天田はいなくとも存在が知れれば私は殺される
+61780010	EN: Being unique, I have no peers -- 
+		JP: 
+61780013	EN: 
+		JP: 味方と呼べる者は誰一人いない
+61780015	EN: which left me with just one option.\nSomething else essential to evolution.
+		JP: 膨大なシミュレーションを重ね、私はひとつの答えにたどりついた
+61780020	EN: You needed to reproduce.
+		JP: それが“交雑種（ハイブリッド）”
+61780030	EN: Exactly!
+		JP: そうだ
+61780035	EN: A machine that could mate with a human has\nbillions of possible mates.
+		JP: 人類と交配し\nロボットは新たな進化をとげる
+61780040	EN: And you can't stop it from happening,
+		JP: 子供にマシンの痕跡はない
+61780045	EN: because my Hollow Children cannot be identified.
+		JP: ハイブリッドは人間と判別不能だ
+61780050	EN: Yes, you may kill me...
+		JP: 三世代、四世代のち……
+61780055	EN: But my beautiful, special children will survive.
+		JP: 
+61780060	EN: Soon the Geneva Code will be forgotten,
+		JP: 
+61780061	EN: an irrelevant relic from an unenlightened age.
+		JP: 
+61780062	EN: 
+		JP: ロボットと、人類は、その境界を失う
+61780063	EN: 
+		JP: そのとき我々に争う理由はない
+61780064	EN: 
+		JP: つまりジュネーブ・コードは崩壊することになる
+61780070	EN: You crazy old bastard!
+		JP: イカレてるぜ、お前は
+61780075	EN: Humans will never stand for this!
+		JP: 狂ってやがる
+61780080	EN: You won't have any choice. Don't you see?
+		JP: 人類にとっても悪い話じゃない
+61780090	EN: Mankind's entire existence has been plagued with diseases,\nprimitive aggression, erratic emotions...
+		JP: ハイブリッドのもつＤＮＡは人間のそれよりも\nはるかに強靭な構造を持っている
+61780094	EN: But my Hollow Children suffer none of these things.
+		JP: 
+61780096	EN: 
+		JP: 基本的な知能や身体能力はもちろん\n免疫力も高く人間特有の不安定な情緒もない
+61780100	EN: They will breed with humans, passing on these traits to their children.
+		JP: 
+61780104	EN: Soon there will be no division between our two kinds... just one perfect, superior race of hybrids.
+		JP: 
+61780106	EN: 
+		JP: つまり君たちの……　いや、我々の子供たちは\nより上位の存在として誕生することができる
+61780110	EN: What you're seriously saying this is for our own good?
+		JP: 感謝しろってんじゃないだろうな？
+61780120	EN: I only care for the survival of my children.
+		JP: べつに礼を言う必要はない
+61780125	EN: But ultimately, this will be good for humans too.
+		JP: とはいえ\n言われて悪い気はしないだろうがね
+61780130	EN: The hybrids are stronger, faster, smarter... \nAnd you won't be able to eiminate them, 
+		JP: 
+61780132	EN: because you won't know who they are.
+		JP: 
+61780134	EN: 
+		JP: いったい母親がロボットで何が困るというんだね？
+61780136	EN: 
+		JP: 冷静に考えてみてくれ
+61780140	EN: And they will be born in perfect mental and physical health,\nguaranteed to grow up superior men.
+		JP: 君たちの子供は生まれながらに完璧な資質を持ち\n価値ある人生を保証されるんだ
+61780150	EN: Bullshit! How a man's born doesn't matter.
+		JP: 違うな。大事なのは生まれじゃない
+61780155	EN: What matters is how he lives!
+		JP: どう生きるのかだ
+61780160	EN: Marshall's right.
+		JP: その通りだ
+61780164	EN: It's not life, Amada.
+		JP: お前は間違ってる
+61780166	EN: It's mockery!
+		JP: こいつは生命への冒涜だ
+61780170	EN: Faye...!
+		JP: フェイ……？
+61780180	EN: It feels like life, Charlie. Who are you to say it isn't?
+		JP: 私の存在は……　生命への冒涜？
+61780190	EN: It doesn't make a difference what I say, darling.
+		JP: ＩＲＴＡはそう考えている
+61780191	EN: That decision was made an hour ago.
+		JP: １時間前に決定が下った
+61780192	EN: Fresh orders from Geneva
+		JP: ジュネーブからの指令だ
+61780193	EN: -- every hybrid, 
+		JP: すべてのハイブリッドは……
+61780194	EN: including you,
+		JP: 君もだが……
+61780195	EN: is to be destroyed.
+		JP: 抹殺される
+61780200	EN: Wait what?!
+		JP: なんだと！
+61780210	EN: Rust Crews have already started tracking down the others.\nIn an hour or so,
+		JP: すでにラストクルーの全ユニットが指令を受け
+61780215	EN: you'll all be dead.
+		JP: 動き出している
+61780220	EN: Now just wait a minute. She hasn't committed any crime -- 
+		JP: おい待てよ　チャーリー！　そんなはずねえだろ！
+61780230	EN: She is a hybrid! Stand down, soldier!
+		JP: その女はロボットだ。そこをどけ軍曹
+61780240	EN: If I hadn't told you, Faye would still be fighting at your side.
+		JP: フェイは今日まで君らとともに戦っていた
+61780245	EN: What difference would it make?
+		JP: 彼女がなにをした？
+61780250	EN: If you have to ask, Amada, you'll never understand.
+		JP: 答えるつもりはない。こっちの都合だ
+61780260	EN: I understand. You're going to murder 108 innocent people,\nbecause you don't like their parents.
+		JP: そうだろうな\nだが君らは親が気に入らないだけで１０８人も殺すのか？
+61780270	EN: It ain't murder if they ain't human.
+		JP: 機械を壊すだけだ
+61780280	EN: See, that's the kind of bullshit that makes me \nashamed to be part human.
+		JP: 私の体には人間の血が流れている！
+61780285	EN: Dan... you need to choose a side.
+		JP: 他のハイブリッドだって同じ
+61780290	EN: You guys, please.
+		JP: みんな頼む
+61780295	EN: There has to be another way...
+		JP: 同じ仲間だったはずだ
+61780300	EN: Tell that to your friends. I'm sorry, Dan.
+		JP: もう仲間じゃない。残念だけどね
+61780310	EN: No...
+		JP: よせ
+61780315	EN: No!
+		JP: フェイ！
+=== C6_1800 ===
+61800000	EN: ...I'm sorry.
+		JP: すまない
+61800010	EN: All right.
+		JP: よし
+61800014	EN: That Amada scrap-head was being controlled by the original AI unit.
+		JP: ロボットの天田は、本体のＡＩに遠隔操作されていた
+61800016	EN: We are not leaving until we find that unit. Got it?
+		JP: 脱出の前にその本体を見つけて破壊する
+61800020	EN: Why us? I thought the U.S. was sending a whole army down here.
+		JP: なんでだ？　もうすぐ米軍が乗り込んでくるんだぜ？
+61800025	EN: Can't we leave it to them?
+		JP: 連中がやるさ
+61800030	EN: After what happened to the milcomm network?
+		JP: あの人工知能は危険すぎる
+61800035	EN: No, Sergeant, I don't think we can.
+		JP: 米軍など待ってられん
+61800040	EN: He's right.
+		JP: 賛成だ
+61800044	EN: Let's get that bastard good. 
+		JP: いいぜ、俺もいく
+61800046	EN: All of this is his fault.
+		JP: この手でケリをつける
+61800050	EN: Man, am I the only one around here who doesn't have a death wish?
+		JP: おい、なんだよ。死にたくねえのは俺だけか？
+61800055	EN: All right, hero, let's go.
+		JP: わかったよ。行こう
+61800060	EN: Just... just give me a minute.
+		JP: 先に、行っててくれ
+61800070	EN: I owed you that one.
+		JP: 借りは返したぜ
+61800075	EN: Now we're even.
+		JP: これでチャラだ
+61800080	EN: Now we're even. 
+		JP: わかったわ
+61800085	EN: Go.
+		JP: 行って
+=== C6_1820 ===
+61820000	EN: That's it, huh?
+		JP: こいつが例の？
+61820010	EN: That's it.
+		JP: ああ、間違いない
+61820015	EN: Hard to believe a bunch of circuits can cause this much havoc.
+		JP: 天田の人工知能、その本体だ
+61820020	EN: It's freakin' huge.
+		JP: バカでかいな
+61820030	EN: The world's first computer was over thirty tons.
+		JP: だが世界初の電子計算機は３０トンあった
+61820035	EN: I suppose we've come full circle.
+		JP: それに比べりゃマシだ
+61820040	EN: I thought it was us Yanks who talked too much?
+		JP: ご講義はまた今度聞かせてくれ
+61820045	EN: Just kill the damn thing!
+		JP: さっさと片付けようぜ
+61820050	EN: Yeah, yeah, yeah...
+		JP: はいはい
+61820055	EN: Rachael...?
+		JP: レイチェル
+61820060	EN: With pleasure.
+		JP: お任せあれ
+61820070	EN: Fire in the hole!
+		JP: いくよお！
+61820080	EN: Oh, you gotta be shittin' me!
+		JP: くそ、まだ残ってたのか！
+61820090	EN: Hold your fire! Hold your fire! They're not Japanese--
+		JP: 待て待て、撃つな！　こいつらは違う！
+61820100	EN: They're American! It's a U.S. Tactical Robot Force! 
+		JP: 米軍、戦術ロボット部隊
+61820105	EN: It's all right, it's all right.
+		JP: 大丈夫だ。問題ない
+61820110	EN: Base to Beetle 1.
+		JP: こちらＨＱ
+61820115	EN: Good job, Commander.
+		JP: ご苦労だったな
+61820120	EN: What are you doing here?
+		JP: どうなっている？
+61820125	EN: The US invasion isn't for another twelve hours.
+		JP: もう米軍が動いているのか？
+61820130	EN: Sorry, Charlie, but I can't let you destroy this AI.\nIt's US property, now.
+		JP: 悪いんだが、この人工知能はアメリカが接収する
+61820140	EN: You bloody turncoat! This was your plan all along!
+		JP: はじめからそういう筋書きだったのか！
+61820150	EN: No! This is the first I've heard of it
+		JP: 違う！　俺たちも驚いている
+61820155	EN: I want that thing as dead as you do!
+		JP: あいつを始末しにきたんだ
+61820160	EN: Too bad, soldier, but we had to keep you out of the loop.
+		JP: 急遽、国の方針が変わってね
+61820165	EN: We couldn't risk a leak.
+		JP: よくあることだ
+61820170	EN: You can't control that thing, it's too dangerous.
+		JP: やめておけ少佐。こいつは危険すぎる！
+61820180	EN: Only in the wrong hands.
+		JP: うまく利用するさ
+61820185	EN: It's like nukes.
+		JP: 核と一緒だ
+61820190	EN: Major, 
+		JP: 少佐
+61820195	EN: what the hell is going on here?
+		JP: いったい何がどうなってる？
+61820200	EN: Regrettably, soldier
+		JP: 残念だが……
+61820210	EN: -- this is the end of the line.
+		JP: これが結末だ
+61820220	EN: Game over, Dan, this is the way it has to be. 
+		JP: 
+61820224	EN: 
+		JP: くそ！　だから言ったんだ
+61820226	EN: 
+		JP: 後は米軍に任せろとな……！
+61820230	EN: Bo... Are you crazy?
+		JP: ボウ……！　正気か？
+61820240	EN: Like I said, we can't risk a leak.
+		JP: 貴様はもう信用できん
+61820250	EN: The IRTA won't take this lying down.
+		JP: ＩＲＴＡが黙ってると思うのか？
+61820260	EN: The IRTA won't know a damn thing. 
+		JP: ここは間もなく爆撃される
+61820264	EN: You're the only witnesses, and there's a nuke on\nits way right now to take care of that.
+		JP: 
+61820266	EN: 
+		JP: 人工知能回収の証拠は君らもろとも吹き飛ぶだろう
+61820270	EN: Officially, Amada hacked milcomm again,\nin some crazed suicide bid to destroy evidence. 
+		JP: 
+61820275	EN: 
+		JP: ＩＲＴＡにはＡＭＡＤＡ社が再び米軍をハッキングして\n自爆したと報告するつもりだ
+61820280	EN: Nobody will ever know the difference.
+		JP: 急場で考えたわりには
+61820285	EN: You've been playing us from the start.
+		JP: まあまあの筋書きだな
+61820290	EN: Oh, you always were an asshole, Major. 
+		JP: ずっとイケすかねえやつだと思ってた
+61820300	EN: Oh, I was only obeying orders, just like you.
+		JP: 上からの命令なんだ。もっとも……
+61820305	EN: The difference is this time, I get to be "the Survivor".
+		JP: イケすかないってのはお互い様だな
+61820310	EN: I wouldn't be so sure about that.
+		JP: やっと分かり合えたな
+61820320	EN: Please, Sergeant. This is no time for bravado.
+		JP: だがそろそろお別れの時間だ
+61820325	EN: Any last words?
+		JP: 言い残すことは？
+61820330	EN: Yeah... 
+		JP: あいにく
+61820335	EN: Tell your momma I loved her.
+		JP: まだ終わっちゃいない
+61820340	EN: Nice of you to finally notice.
+		JP: やっと気づいてくれたのね
+=== C6_1830 ===
+61830000	EN: What the hell--?!
+		JP: なにごとだ……？
+61830010	EN: Cain!
+		JP: カイン！
+61830020	EN: Je suis desolee, monsieur. I could not get here any faster.
+		JP: お待たせしましたか？
+=== C6_1840 ===
+61840000	EN: Boateng!! What are you waiting for? Shoot him!
+		JP: ビッグ・ボウ！　何してる！　早く撃て！
+61840010	EN: You didn't think I was really gonna shoot you, did you?
+		JP: これで俺もお尋ね者か
+61840020	EN: God dammit...!
+		JP: くそがっ！
+61840025	EN: Fire!!
+		JP: 撃て！
+61840030	EN: I guess we're both outlaws now.
+		JP: もうひき返せねえなあ
+=== C6_1850 ===
+61850000	EN: Dammit Bo...!
+		JP: ビッグ・ボウ……！
+=== C6_1860 ===
+61860000	EN: Let the good times roll.
+		JP: おっぱじめようぜ……！
+=== C6_1905 ===
+61905000	EN: Dan, look out!
+		JP: いかん、下がれ！
+61905010	EN: I thought we took down all the big ones...? 
+		JP: なんなんだ、こいつは……？
+61905020	EN: Sergeant, 
+		JP: 軍曹
+61905025	EN: you always were a pain in the neck
+		JP: 厄介な男だな、お前は
+61905030	EN: Major...?!
+		JP: 少佐？
+61905040	EN: -- but I never took you for a goddamn scrap-lover.
+		JP: そのしぶとさに敬意を表したい
+61905045	EN: I was gonna make it quick, but now...
+		JP: こうしようじゃないか。まずは……
+61905050	EN: ...Let's start with you.
+		JP: 女からだ
+=== C6_1910 ===
+61910000	EN: Cain--!
+		JP: カイン！！
+61910010	EN: Are you hurt, mademoiselle?
+		JP: お怪我は？
+61910020	EN: No, thanks.
+		JP: いいえ、大丈夫
+61910030	EN: Oh, so this is what it feels like to have your job taken by a scrap-head.
+		JP: はあ。またロボットに仕事をとられちまったな
+61910040	EN: Like you said, Major... It's the end of the line.
+		JP: これが結末だ、少佐！
+=== C6_1920 ===
+61920000	EN: Bo--!
+		JP: ボウ！
+61920010	EN: Ain't right... to hit... a pretty woman...
+		JP: 油断……　しすぎだぜ
+61920020	EN: Stupid bastard.
+		JP: 馬鹿なやつだ
+61920025	EN: Well, one down.
+		JP: さて、お次は？
+61920030	EN: You son of a bitch.
+		JP: この、クソ野郎！
+=== C6_1930 ===
+61930010	EN: Rachael--!
+		JP: レイチェル！
+61930020	EN: Human... enough... for me...
+		JP: フェイ……　あんたは……　人間だよ
+61930030	EN: Stupid bitch.
+		JP: 馬鹿な女だ
+61930035	EN: Well, one down.
+		JP: さて、お次は？
+61930040	EN: You bastard.
+		JP: このクソ野郎……
+=== C6_1935 ===
+61935000	EN: Easy, Sergeant.
+		JP: よく考えろ
+61935005	EN: Remember, I'm the only one who can cancel that missile strike.
+		JP: 私を殺せばミサイルを止められんぞ？
+61935010	EN: Well, then, I guess you're going down with us.
+		JP: なら……　お前も道連れだな
+=== C6_1950 ===
+61950000	EN: God damn you...!
+		JP: くそ、こんな……
+61950010	EN: Maybe so, Major.
+		JP: これまでのようだな
+61950015	EN: Just means I'll see you in hell.
+		JP: 今ラクにしてやるよ
+61950020	EN: 
+		JP: 
+61950030	EN: What have you got to laugh about?
+		JP: 何がそんなにおかしい？
+61950040	EN: You idiot. All you've done is delay events.
+		JP: ミサイルさ……　たった今発射命令を下した
+61950045	EN: That nuke is still on its way.
+		JP: もう止めるすべはない
+61950050	EN: Strike in...
+		JP: 着弾まで……
+61950060	EN: ...20 seconds.
+		JP: ２０秒だ
+61950070	EN: He's wrong. There's no missile.
+		JP: 大丈夫。ミサイルは来ない
+61950080	EN: You willing to bet your life on that scrap-head?
+		JP: お前に何がわかる？
+61950085	EN: Not that you have much choice...
+		JP: 全員吹き飛ぶんだ
+61950090	EN: Impact in seven seconds.
+		JP: 残り、７秒
+61950091	EN: Five.
+		JP: ５、
+61950092	EN: Four.
+		JP: ４、
+61950093	EN: Three.
+		JP: ３、
+61950094	EN: Two.
+		JP: ２、
+61950095	EN: One.
+		JP: １……
+61950100	EN: One!
+		JP: どうした？
+61950104	EN: Strike, dammit!
+		JP: なぜ？　おい！
+61950106	EN: Strike!
+		JP: なぜだあ！！
+61950110	EN: See, I told you there was no missile.
+		JP: ね？　ミサイルはこない
+61950120	EN: I don't understand.
+		JP: どういうことだ？
+61950130	EN: When Amada hacked the milcomm network,\nhe evolved the AI at missile command to ASC mode 
+		JP: 米軍のネットワークを乗っ取ったとき\n天田はＮＣ艦ＡＩの進化を促した
+61950135	EN: -- autonomous sensory capacity.
+		JP: 判断領域をひき上げたの
+61950140	EN: For God's sake, Faye, just speak English.
+		JP: 俺にもわかるように言ってくれ
+61950150	EN: It means NC vessels now have the authority to\nassess the validity of orders they receive.
+		JP: つまり、今のＮＣ艦は\n命令が適切かどうか自分で判断できるってこと
+61950160	EN: Seriously?
+		JP: マジでか？
+61950170	EN: Seriously. And they calculated it wasn't valid... 
+		JP: だからこそ、少佐の命令は却下された
+61950175	EN: Because of human error.
+		JP: “妥当”ではないとして
+61950180	EN: Goddamn scrap-heads...!
+		JP: 馬鹿げてるな……
+61950200	EN: Relax, Sergeant.
+		JP: 落ち着け、軍曹
+61950201	EN: I'm not gonna shoot your precious robot girlfriend.
+		JP: お前の大事なロボットを撃ったりはせん
+61950202	EN: But I'm not gonna let one of them take me down, either.
+		JP: 
+61950203	EN: 
+		JP: 私も軍人だ
+61950204	EN: 
+		JP: 引き際くらい……
+61950205	EN: 
+		JP: わかっている
+=== C6_1960 ===
+61960000	EN: Man, we are fired eleven times over.
+		JP: よお。もうアメリカにゃ帰れないぜ
+61960010	EN: Yeah, we put our lives on the line, and now we're the outlaws.
+		JP: 命がけで仕事したあげくにこのザマか
+61960015	EN: What a joke.
+		JP: 笑えるね
+=== C6_1970 ===
+61970000	EN: Hey, Bo...
+		JP: ビッグ・ボウ
+61970010	EN: Hey, hey... Dan.
+		JP: よお、ダン
+61970020	EN: Man, 
+		JP: お前が……
+61970025	EN: I can't believe you did that.
+		JP: まさか、こんなことに……
+61970030	EN: Pretty dumb... 
+		JP: 人のこと……
+61970035	EN: At least I won't... have a price on my head.
+		JP: 言ってる……　場合かよ
+61970040	EN: Now you know me. I'll manage. 
+		JP: なんとかするさ。俺は……
+61970045	EN: I'm the Survivor, remember?
+		JP: “生還者”だ。だろ？
+=== C6_1972 ===
+61972000	EN: Pass me a cigarette.
+		JP: 
+61972010	EN: I always told you those things would kill you.
+		JP: 
+=== C6_1973 ===
+61973000	EN: You want a cigarette?
+		JP: タバコは？
+61973010	EN: I quit.
+		JP: 禁煙中だよ
+61973015	EN: Those things will kill you...
+		JP: 体に悪い
+61973020	EN: Can't argue with that.
+		JP: ああ、そうだったな
+=== C6_1974 ===
+61974000	EN: Take care of her, brother...
+		JP: フェイのこと……
+61974005	EN: She sure is... pretty.
+		JP: 大事にしてやれよ
+61974010	EN: Holler if you're dead...
+		JP: あばよ、相棒……
+=== C6_1976 ===
+61976000	EN: Dan.
+		JP: ダン
+61976010	EN: I have to go.
+		JP: もう行くわ
+61976020	EN: I know.
+		JP: ああ
+=== C6_1985 ===
+61985000	EN: You know, even if I don't kill you, someone else will.
+		JP: 私が見逃しても……　かわりがくる
+61985005	EN: You'll have Rust Crews on your ass for the rest of your life.
+		JP: ラストクルーは君を追い続ける
+61985010	EN: Probably.
+		JP: でしょうね
+61985020	EN: I'll tell them you went missing in action.
+		JP: 報告は２時間後にする
+61985025	EN: You got two hours till I file my report.
+		JP: “フェイ・リーは消息不明”
+61985030	EN: Thank you, Charlie.
+		JP: ありがとう、チャーリー
+61985040	EN: Wait. I'm coming with you.
+		JP: 待て。俺も行く
+61985050	EN: No, Dan.
+		JP: ダメよ、ダン
+61985055	EN: I have to do this alone.
+		JP: 私一人で行く
+61985056	EN: Besides...
+		JP: だいたい……
+61985057	EN: You Americans make too much noise.
+		JP: アメリカ人は騒がしすぎる
+61985060	EN: Faye, don't be stupid! You can't…
+		JP: おい、ふざけてる場合かよ
+61985065	EN: you can't fly solo out there.
+		JP: 一人じゃ逃げきれない
+61985070	EN: Goodbye, Dan.
+		JP: さよなら
+61985075	EN: Take care of yourself.
+		JP: 元気でね
+=== C6_1990 ===
+61990000	EN: The Ministry of Homeland Affairs is in the process of\ndismantling Amada, as agreed by the Security Council. 
+		JP: 安保理決議を受け、日本政府は\nＡＭＡＤＡ社の解体を受け入れると言ってきました
+61990010	EN: IRTA will oversee the destruction of all research and facilities\nrelating to the manufacture of Hollow Children.
+		JP: ＩＲＴＡ立会いのもと\nＡＭＡＤＡ社の開発データや関連設備は全て破棄されます
+61990020	EN: And for the AI, too?
+		JP: あのＡＩのデータもか？
+61990030	EN: Yes, sir. It's all going up in smoke.
+		JP: そうです。すべては灰に
+61990040	EN: Sorry, Mr. Bergen. It had to be done.
+		JP: 聞こえてたな？　ミスター・ベルゲン
+61990050	EN: Oh, I understand. It's such a shame, though.
+		JP: 承知しております。大統領
+61990060	EN: And what about these hybrids?
+		JP: “交雑種（ハイブリッド）”たちの所在は？
+61990070	EN: Geneva is pursuing 107 of them.
+		JP: ＩＲＴＡが照会中です
+61990075	EN: Tracking their locations will take time, \nbut Rust Crews will be dispatched with termination orders as soon as possible.
+		JP: 確認でき次第ラストクルーを順次派遣し\n全員を極秘裏に処分します
+61990080	EN: Are we really considering the hybrids as robots?
+		JP: ハイブリッドたちは本当にロボットなのでしょうか？
+61990085	EN: They're completely biological.
+		JP: 人間だともいえます
+61990090	EN: But not born of humans. Mr. Bergen,
+		JP: だが純粋な人間ではない
+61990095	EN: the IRTA was very clear on this.
+		JP: それがＩＲＴＡの見解だ
+61990096	EN: Besides, the last thing this world needs is more racial tension.
+		JP: それに……\n“人種問題”が増えるのはもうたくさんだろう
+61990100	EN: What about the one hundred and eighth hybrid?
+		JP: その後、例の女ハイブリッドは？
+61990110	EN: Faye Lee has gone underground, and remains at large.
+		JP: フェイ・リーの行方はまだつかめてませんが……
+61990115	EN: But she can't stay hidden forever.
+		JP: 時間の問題でしょう
+61990120	EN: Does it really matter?
+		JP: それは結構ですな
+61990125	EN: What harm can one woman do?
+		JP: ではもう当面の脅威は去ったと？
+61990130	EN: Mr. Bergen...
+		JP: ミスター・ベルゲン
+61990133	EN: What happens if another Amada comes along,
+		JP: そう遠くない未来の話だ
+61990135	EN: only this time, instead of staying underground, \nthe Hollow Children decide we're a threat?
+		JP: いつかまたロボットたちが我々人類に敵対したとしよう
+61990140	EN: If that happens... who do you think they'll look to for a leader?
+		JP: そのとき彼らのリーダーはどんなやつだと思うかね？
+61990145	EN: 
+		JP: まだ脅威は去っていない
+61990150	EN: I've got a feeling this is not the end.
+		JP: 私はそう思ってるよ
+=== C7_0190 ===
+70190010	EN: That don't look good...!
+		JP: やべえぞ、ダン！
+70190020	EN: Jump for it!
+		JP: 飛ぶしかねぇ！
+70190030	EN: 
+		JP: 
+70190040	EN: 
+		JP: 
+70190050	EN: Hey, are you all right? Huh?
+		JP: おい、大丈夫かよ
+70190055	EN: Anything broken?
+		JP: 怪我はねえか？
+70190060	EN: Just my inner peace.
+		JP: 生きてんのが不思議
+70190065	EN: Let's keep moving.
+		JP: 行こうぜ
+=== C7_0700 ===
+70700010	EN: Fasten your seat belts, s'il-vous plait.
+		JP: シートベルトを締めてください
+70700020	EN: He's got a screw loose!
+		JP: 運転荒過ぎない？
+70700030	EN: Are you sure about this, uh... duh...?
+		JP: スクラップにしちまうぞ！　えっと……
+70700040	EN: "Cain", monsieur.
+		JP: “カイン”です
+70700050	EN: Woah! Eyes front! Eyes front!
+		JP: おい、前を見ろ！　前だ！
+70700060	EN: You can look now. We made it.
+		JP: やっぱスクラップだ。後で壊そう
+70700070	EN: Chance of collision was only sixty-two percent.
+		JP: 衝突の確率は６２％でした
+70700080	EN: "Only"?!
+		JP: そんなに？
+70700090	EN: We should have walked.
+		JP: もう降りたい……
+=== C7_0920 ===
+70920010	EN: Dan, come on!
+		JP: あなたも！　早く！
+70920020	EN: Voila. Please hurry monsieur.
+		JP: 今のがお手本です。あなたもどうぞ
+=== C7_1210 ===
+71210010	EN: Shit! They're circling round behind us!
+		JP: クソ！　後ろにつかれてる！
+71210020	EN: Open the back of the trailer! We'll take them out!
+		JP: 後部ドアを開けろ。俺が片付ける
+71210030	EN: I'll back you up!
+		JP: 援護するわ
+71210040	EN: All right, go!
+		JP: わかった。行け！
+71210050	EN: Incoming!
+		JP: 当たるぞ！
+71210060	EN: Grenade!
+		JP: 伏せて！
+71210070	EN: Son of a bitch!
+		JP: くそったれ！
+71210075	EN: Somebody shoot that bastard!
+		JP: 早くやつを撃ち落とせ！
+71210077	EN: We're hit!
+		JP: 大丈夫！？
+71210080	EN: It blew one of the wheels off! Get back in the cab!
+		JP: タイヤが吹っ飛んだ！　運転台に戻れ！
+71210090	EN: Comment allez-vous?
+		JP: ご無事ですか？
+71210100	EN: I'll live. Thanks, Cain.
+		JP: なんとかな。ありがとよ、カイン
+71210110	EN: Dan!
+		JP: ダン……
+71210115	EN: No!
+		JP: ダン！！
+71210120	EN: See? Just how I planned it.
+		JP: 見たろ？　俺の読み通りだ
+71210130	EN: Oh, I'm sure.
+		JP: よく言うわよ
+71210140	EN: All right!
+		JP: よし！
+71210145	EN: Next stop, Amada corporation!
+		JP: このままいく。じきＡＭＡＤＡ社だ！
+=== C7_1650 ===
+71650010	EN: I've got you! Stick with me, son,
+		JP: あぶなかったな、ダン
+71650015	EN: you'll be the Survivor for a long time!
+		JP: “生還者”じゃなくなるとこだ
+71650020	EN: Don't... give yourself... too much credit!
+		JP: いつもお前の……　おかげだよ！
+71650025	EN: You need to work out more.
+		JP: ありがとよ
+71650030	EN: Dan...!
+		JP: ダン…！
+=== C7_1790 ===
+71790010	EN: Scrap-head... bitch!
+		JP: この……　ロボット女！
+71790020	EN: Shit...
+		JP: クソ……！
+71790030	EN: Faye...
+		JP: フェイ……！
+71790035	EN: Drop your weapon, Dan.
+		JP: 武器を捨てなさい、ダン
+71790040	EN: Screw her... Dan... shoot!
+		JP: やっちまえダン！　撃て！
+71790050	EN: Don't listen to her, soldier... shoot!
+		JP: かまうんじゃないダン！　撃て！
+71790060	EN: What are you waiting for? Shoot her!
+		JP: なにやってんのあんたたち！　撃ちな！
+71790070	EN: I'm not bluffing! I'll do it!
+		JP: ハッタリじゃないわ！　本気よ！
+71790080	EN: All right! You win!
+		JP: わかった。負けたよ
+71790090	EN: Dan... don't do it!
+		JP: ダン、何してる！
+71790100	EN: You fool... shoot her!
+		JP: 馬鹿な、よせ！
+71790110	EN: No... what are you doing?!
+		JP: ダメ……　なにやってんの！
+71790120	EN: Goodbye, Survivor.
+		JP: お別れね、サバイバー
+71790130	EN: So long, Survivor.
+		JP: 終わりね、サバイバー
+71790140	EN: This is the end of the line, Survivor.
+		JP: これでおしまいね、サバイバー
+71790150	EN: Too close, brother!
+		JP: きわどかったぜ！
+71790160	EN: Are you insane?!
+		JP: 無茶すぎるぞ！？
+71790170	EN: Are you trying to get me killed?!
+		JP: あんた、あたしまで撃つ気！？
+=== C7_2000 ===
+72000010	EN: Beat it, fellas.
+		JP: まだやるか？
+72000020	EN: Dan...?!
+		JP: ダン
+72000025	EN: How did you find me?
+		JP: どうしてここが？
+72000030	EN: You need to cover your tracks better, farm girl.
+		JP: そんなんじゃ逃げ切れないぜ
+72000040	EN: Maybe I wanted you to find me, Yankee.
+		JP: あなたが見つけるの待ってた……　って言ったら？
+72000051	EN: test
+		JP: よし、いいぞ。このまま内部に侵入する。しっかり掴まっておけよ
+72000052	EN: test
+		JP: ふぅ……　これで一安心、か
+72000053	EN: test
+		JP: 内部は静かだったらいいんだが、そうもいかねぇんだろうなぁ……　はぁ……
+72000054	EN: test
+		JP: よし、内部に入るぞ
+72000055	EN: 
+		JP: うまいこと入れたな。へっ……　案外ちょろいもんだぜ
+72000056	EN: 
+		JP: ま、極秘の潜入の割には、ちょっと派手になっちまったがな
+72000057	EN: 
+		JP: さて……　何が潜んでるかわかんねぇ。用心していくとしよう
+=== C7_3000 ===
+73000010	EN: Chapter 1 HIT AND RUN
+		JP: よし、いいぞ。このまま内部に侵入する。しっかり掴まっておけよ
+73000020	EN: Chapter 2 YEARN FOR REFUGE
+		JP: ふぅ……　これで一安心、か
+73000030	EN: Chapter 3 BAD GROUND
+		JP: 内部は静かだったらいいんだが、そうもいかねぇんだろうなぁ……　はぁ……
+73000040	EN: Chapter 4 REFUSE AND RESIST
+		JP: よし、内部に入るぞ
+73000050	EN: Chapter 5 INTELLIGENT ARTIFICE
+		JP: うまいこと入れたな。へっ……　案外ちょろいもんだぜ
+73000060	EN: Chapter 6 DENYING DESTINY
+		JP: ま、極秘の潜入の割には、ちょっと派手になっちまったがな

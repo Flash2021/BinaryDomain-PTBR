@@ -1,0 +1,254 @@
+3803|O inimigo agora está avançando num ritmo furioso.\nDevemos mantê-los à distância.{t181}
+2952|Um dos braços dele foi destruído! Continua!{t95}
+3898|Beleza, menos um braço!{t80}
+4834|Destruímos o segundo braço!{t67}
+7498|Os dois braços dele já eram!{t63}
+11961|Acho que acabaram os dias de plantar bananeira dele.{t80}
+21549|Beleza! Isso vai limitar o alcance de ataque do desgraçado!{t104}
+10605|Nnngh! Tire as mãos de mim!{t88}
+10843|Emergência, emergência! Estou nas mãos do inimigo!{t136}
+10928|Uou! Me solta, seu filho da puta!{t104}
+15706|Merda! Ele pegou a Faye!{t72}
+2193|Dan, a gente tem que salvar ela, rápido! Cain, dá cobertura!{t126}
+6820|Merda! Ele pegou o Cain!{t62}
+16002|Dan, a gente tem que salvar ele, rápido! Faye, dá cobertura!{t137}
+20285|Ah, não, ele pegou o Shindo!{t69}
+6532|Dan, temos que salvá-lo! Cain, dê cobertura!{t102}
+11367|Beleza, vamos!{t63}
+20584|Lá vamos nós!{t42}
+2608|Então esquece! Mas pelo menos me dá cobertura!{t105}
+7145|Cain, vamos salvar a Faye!{t66}
+16352|Faye, vamos salvar o Cain!{t68}
+20759|Deixe para lá! Apenas me dê cobertura!{t64}
+2372|Cain, vamos salvar o Shindo!{t66}
+19119|(grito médio){t84}
+5676|(grito médio){t40}
+14884|(grito médio){t187}
+1283|Que porra é essa?! Tenta mirar primeiro!{t101}
+5942|Há algo errado, monsieur?\nTalvez devesse tentar mirar primeiro.{t129}
+14798|(grito forte){t78}
+19842|Merda! A Faye não vai aguentar muito mais! Rápido!{t106}
+1467|(grito forte){t61}
+6193|Merda! O Cain não vai aguentar muito mais! Rápido!{t117}
+10606|(grito forte){t127}
+14983|Merda! Rápido, antes que o Shindo seja esmagado até a morte!{t111}
+19668|(grito forte){t62}
+19924|(grito forte){t81}
+20011|(grito forte){t153}
+4363|Você salvou a minha vida. Eu achei mesmo que estava tudo acabado.{t114}
+4644|Merci beaucoup!\nEu estava a um passo do ferro-velho.{t138}
+4736|Ufa! Valeu! Achei que eu já era.{t108}
+9014|Ufa, você salvou a minha vida.\nPelo jeito você serve para alguma coisa!{t121}
+9273|Merci beaucoup!\nO senhor me salvou do ferro-velho, monsieur.{t128}
+9364|Você salvou mesmo a minha pele!\nTenho sorte de ter um cara como você do meu lado.{t131}
+8301|Isso! Conseguimos!{t67}
+12412|Não tão rápido! Tem mais!{t76}
+17585|Mais?! Merda! Por aqui, rápido!{t104}
+22027|Qual é o seu problema?! Rápido!{t71}
+22342|Situação crítica! O senhor deve se apressar, monsieur.{t117}
+22447|Para de arrastar a bunda! Anda!{t82}
+3544|Esqueça eles, Dan! Apenas corra!{t73}
+3804|Não podemos enfrentar tantos.\nRecomendo evacuação imediata.{t151}
+3899|Não se preocupa com eles! A gente tem que ir!{t93}
+7067|A gente tá entrando na rodovia!{t61}
+16263|Fogo! Manda tudo o que a gente tem!{t83}
+15260|Eles tão na esquerda!{t45}
+20012|Eles tão na direita!{t46}
+1652|Pra onde eles foram?{t43}
+6272|Que porra você tá fazendo?!{t64}
+10760|Este caminhão não vai aguentar muito mais!{t70}
+15438|Merda! Uma barreira!{t57}
+20195|Você tem que destruir ela!{t54}
+1822|Merda! A gente vai ter que atropelar!{t73}
+6442|Apertem os cintos!{t57}
+11108|Valeu!{t40}
+15707|Merda! Não dá pra despistar eles.{t75}
+20381|Pé na tábua!{t68}
+2091|Desgraçados do caralho!{t69}
+6727|Vocês tão bem?!{t52}
+11109|Qual é, não dá pra fazer alguma coisa?{t80}
+15908|Tô com as mãos ocupadas aqui! Façam alguma coisa vocês!{t106}
+20585|Merda, eles são persistentes!{t81}
+1913|Indo na sua direção, Dan!{t52}
+2194|Indo na sua direção, monsieur.{t66}
+6443|Preciso de uma ajuda aqui, Dan!{t55}
+6728|Dan, ajude-me aqui, s'il vous plaît!{t101}
+10929|Isso é ruim. Não vamos aguentar muito mais.{t89}
+11194|A situação é grave.\nNão conseguiremos resistir muito mais.{t132}
+4464|Cain! Tem companhia indo na sua direção!{t84}
+9192|Há pouco que eu possa fazer no momento.{t89}
+13848|É demais pro Cain sozinho!\nVocê não pode dar uma mão pra ele?!{t105}
+18333|Dan, eu assumo aqui. Vá dar uma mão a eles.{t98}
+5020|Merci beaucoup, monsieur. Estou em dívida com o senhor.{t90}
+9453|Barricada à frente!{t61}
+14139|Que porre do caralho! A gente atropela e pronto!{t103}
+559|Porra! Agora tem um blindado!{t100}
+2004|Armas leves não dão conta desse!{t82}
+2288|Não com essa blindagem pesada. As nossas armas não têm efeito.{t108}
+5207|Merda! Qual é o problema desse cara?!{t89}
+9702|Ele tem um problema sério de fúria no trânsito!{t85}
+750|Parece que conseguimos escapar, de algum modo.{t92}
+5117|Estou exausta. Já estamos fora de perigo?{t102}
+9941|Acho que não. Parece que a festa vai esquentar.{t101}
+14140|O que eu não daria por um café agora.\nPelo jeito vai ter que esperar!{t135}
+12413|Desgraçados persistentes. Talvez eles gostem disto!{t106}
+22028|Ei, funcionou. Vamos tentar de novo.{t80}
+3629|Dan, jogue um pouco daquela carga para fora do caminhão!{t92}
+12592|Qual é o seu problema?\nAnde logo e jogue a carga!{t104}
+22230|Ufa. Nada mal, acho.{t82}
+3900|Esse é um plano que realmente funcionou.{t78}
+20953|Merda! Não consigo segurá-los por muito mais tempo.{t98}
+21228|A Faye está em apuros, monsieur.\nVolte lá para ajudar, s'il vous plaît!{t164}
+23263|Dan, a Faye precisa de ajuda.\nVolte lá, agora, s'il vous plaît.{t151}
+21340|Chegou atrasado para a festa, ianque.\nEu já estava quase indo para casa.{t121}
+14601|A próxima onda chegou!{t72}
+19389|A gente é alvo fácil assim! Vou soltar o reboque.\nDan, vem pra cá, rápido!{t159}
+846|Entendido! Dan, saia do reboque, rápido!{t93}
+5759|Ei, anda logo!{t48}
+10278|Por que tá demorando tanto?!{t57}
+14984|O reboque não vem com a gente!{t73}
+19669|Tá querendo morrer?!{t52}
+1284|O senhor deve sair do reboque imediatamente.{t73}
+5850|Falta apenas um momento para a separação ser concluída.{t94}
+10366|O senhor está em perigo, monsieur. Deve se mover imediatamente.{t133}
+14985|Monsieur, s'il vous plaît! Depressa!{t92}
+19570|Dan, rápido!{t49}
+1285|Depressa!{t43}
+5943|Você já era se não subir aqui!{t77}
+10449|Depressa, a menos que queira morrer!{t62}
+15261|Dan!{t41}
+22956|Vamos! Segure a minha mão!{t68}
+4737|Segure a minha mão, monsieur.{t51}
+8762|(grunhe com esforço){t92}
+18510|Acho que finalmente podemos respirar.\nMas eles parecem tão desesperados quanto nós.{t160}
+560|Quer dizer que eles têm alguma coisa que querem muito\nesconder. E isso é um bom sinal!{t150}
+4645|E aí... Já tamos chegando na Amada Corporation?{t103}
+9777|Relaxa, não vai demorar agora. Só mais uns...{t121}
+13756|O que foi?{t40}
+19028|Estou captando uma leitura térmica não identificada\natrás do nosso veículo. É bastante maciça.{t198}
+464|Ótimo, e agora?{t77}
+4927|Não é nada de mais. Só mais um inimigo pra derrubar.{t104}
+9942|Talvez você devesse dar uma olhada antes de dizer isso.{t83}
+13950|Retiro o que eu disse.{t58}
+18955|Lá vem ele!{t42}
+561|Isso está ficando ridículo!{t63}
+5118|Direita!{t32}
+9622|Desvia pra direita!{t41}
+14228|Esquerda!{t33}
+19029|Desvia pra esquerda!{t45}
+650|Mais rápido!{t42}
+5367|Vai mais rápido!{t57}
+9778|Pisa fundo!{t47}
+14413|Pisa no freio!{t50}
+19120|Freia!{t37}
+847|Diminui!{t47}
+5443|Cuidado!{t38}
+10015|Shindo!{t45}
+14700|Desvia!{t38}
+19925|Merda!{t37}
+1653|Uou!{t47}
+10684|Entendido!{t40}
+20103|Beleza!{t38}
+1823|Argh!{t39}
+6354|Gwaah!{t56}
+10930|Uuh!{t47}
+15262|Ngh!{t38}
+20013|Aaah!{t37}
+1914|A carroceria do veículo sofreu danos.{t102}
+6533|Isto não pode durar muito.{t76}
+10761|Pelo jeito agora vale tudo.{t66}
+15708|Eles estão se aproximando.{t59}
+20586|Tamo contando com você, Dan!{t62}
+2195|Dan,\nnão fala qualquer merda que vier na sua cabeça!{t111}
+6729|Observe como o inimigo se move.\nDeve ser possível desviar.{t148}
+11195|Dan! Você tem que me dizer pra que lado desviar!{t100}
+20856|Esse caminhão vai desmontar a qualquer segundo!\nNão dá pra levar mais pancada!{t121}
+2442|Merda, esse caminhão tá todo detonado!{t85}
+7068|Esse caminhão não aguenta muito mais!{t68}
+11445|Esse caminhão não vai durar...!{t65}
+16264|Mais um pouco e a gente já era!{t64}
+20954|Acabou...!{t56}
+2092|Aaaaaah!{t78}
+6821|Ele se transformou!{t50}
+11524|Creio que o padrão de comportamento dele também mudará.\nProssigam com cautela.{t160}
+16175|Mísseis a caminho!{t54}
+21137|Temos poder de fogo para derrubá-los.{t99}
+2853|Dan, derruba eles antes que acertem a gente!{t89}
+7069|Mísseis a caminho!{t57}
+11862|Dan, derrube-o!{t67}
+16265|Ah, não.{t53}
+21341|Interceptação impossível. Desviem, desviem!{t134}
+3055|Nada feito! Não consigo despistar!{t96}
+7225|De novo, não!{t48}
+11962|Desviem, desviem!{t67}
+16855|Parece que o inimigo pretende arremessar aquele objeto.{t122}
+21734|Dan, pra que lado?!{t62}
+3168|Ele está se preparando para arremessar de novo.{t98}
+7881|Pra que lado dessa vez, Dan?!{t60}
+12153|Cuidado. Ataque iminente.{t88}
+17147|Todo mundo atirando junto! Para o desgraçado de vez!{t101}
+21550|Descarreguem no desgraçado!{t60}
+3056|Lá vem ele de novo!{t53}
+12054|Ele deu a volta!{t52}
+17055|Ele está na nossa frente agora!{t56}
+22029|Ele deu a volta e está na nossa frente.{t85}
+3713|Merda! Aquele monstrengo passou a gente na corrida!{t93}
+7882|Ele deu a volta por trás! Cuidado!{t74}
+12321|Atrás de nós!{t48}
+17499|Ele se moveu para trás de nós.{t71}
+22343|Merda! Aquele monstrengo tem uns movimentos sinistros!{t106}
+3545|Era só o que faltava. Reforços!{t88}
+8302|Reforços inimigos se aproximando.{t87}
+12900|Merda. Reforços! Manda bala neles!{t85}
+17309|Hã?! Pra onde ele tá mirando?{t70}
+22231|O que--?{t35}
+4183|Mas que--?!{t48}
+8303|Cuidado!{t35}
+12789|Tsc! Ele está atrás de nós agora!{t67}
+17888|Parece que ele se moveu para trás de nós.{t94}
+22843|Pra onde ele foi?! ...Lá atrás!{t104}
+3901|Ele está se aproximando!{t49}
+8763|O inimigo está bem ao nosso lado.{t85}
+13377|Droga! Ele tá bem do nosso lado!{t80}
+17785|Tsc! Ele deu a volta!{t52}
+23056|O inimigo está à nossa frente agora.{t78}
+4554|Merda, ele passou na nossa frente!{t88}
+9097|Merda!{t49}
+13206|Ngh!{t40}
+18079|Aaaah!{t67}
+22652|Faye!{t37}
+4184|Ngah!{t53}
+8662|Te peguei!{t53}
+13207|Nossa, como você é pesada!{t73}
+18254|Dan! Hrrrgh!{t82}
+23162|Hrrrgh!{t49}
+4646|Uuuh!{t48}
+9098|Uou!{t34}
+13653|Aaah!{t34}
+18416|Agora o jogo virou!{t85}
+23163|Ufa, acho que estamos quites.{t81}
+4835|Aaah!{t74}
+9099|Faye!!!{t71}
+13849|Lá vem ele de novo!{t49}
+18597|De novo?!{t47}
+751|Mas que--?!{t58}
+5021|Cuidado!{t34}
+9535|Parece que dessa vez acabamos com ele.{t78}
+14502|Vocês são incríveis!\nE eu tô MUITO feliz que vocês não estão do outro lado.{t138}
+11525|Malditos do Interior...\nOs desgraçados estavam esperando a gente.{t128}
+16266|Não tem escapatória, Dan! A gente vai ter que acabar com eles!{t101}
+7226|Cuidado! Esta cobertura não é das melhores.{t97}
+11606|Aqueles obuseiros devem ser destruídos imediatamente.{t100}
+11690|A gente tem que dar um jeito naqueles obuseiros!{t74}
+12154|Arrancamos a cobertura dele! Concentre o fogo ali!{t107}
+12901|O obuseiro foi imobilizado.\nDevemos destruí-lo agora!{t143}
+13007|O desgraçado tá bem machucado! É a hora.{t93}
+1379|Merda. Mais inimigos chegando!{t84}
+5602|A nossa munição está acabando!{t65}
+10450|Logo agora que a Amada Corporation tá bem diante dos nossos olhos!{t106}
+14986|Aquele obuseiro não explodiu.\nTalvez o sistema de tração dele ainda esteja intacto?{t170}
+19843|E daí? E se estiver?{t76}
+1468|Se ainda estiver intacto, talvez eu consiga invadi-lo.{t142}
+5760|Está dizendo que poderíamos usar\naquele obuseiro contra eles? Acha mesmo que vai funcionar?{t130}
+10521|Deixe comigo, mademoiselle.\nAgora, vocês devem se esconder até que a minha invasão esteja concluída.{t148}
+15263|A gente não tem muita opção, então... Manda ver!{t137}

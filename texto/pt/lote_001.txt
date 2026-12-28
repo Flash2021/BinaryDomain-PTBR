@@ -1,0 +1,314 @@
+948|Dan
+1033|Big Bo
+1125|Faye
+1220|Charles
+1318|Rachael
+1404|Cain
+1501|Shindo
+1586|Jean
+1680|Mifune
+1763|Kurosawa
+1845|Philips
+1937|Amada
+2026|Presidente
+2122|Bergen
+2218|Yuki
+2314|Policial
+2395|Yoshiki
+2464|General
+2549|Assessor
+2623|Homem
+2710|Mãe de Dan
+2796|Barman
+2984|Operador
+3090|Combatente da Resistência
+3198|Guarda-costas
+3290|Motorista
+3390|Recepção
+3481|Comissário
+3568|Robô de Serviço
+3653|Robô Guarda
+3735|Robô Recepcionista
+3927|Mulher
+4018|Yakuza
+4117|Sem-teto
+9034|Vá até o dique pela Rainbow Bridge.
+9965|Evite o Grand Lancer a caminho do dique.
+10786|Pegue o navio-tanque para passar do dique.
+11629|Rompa a segurança e infiltre-se nas favelas.
+12622|Use o guindaste para passar pelo Grand Lancer.
+13586|Fuja do dique escorregando por ele.
+14535|Chegue ao ponto de encontro pelas favelas.
+15551|Chegue ao contato japonês pela Spain-zaka.
+16479|Derrote o Grand Lancer.
+17422|Chegue ao contato japonês pelas favelas.
+18353|Vá para o Shopping Subterrâneo de Shibuya.
+19328|Fuja do Spider pelo prédio que está desabando.
+20211|Chegue ao Shopping Subterrâneo pelos telhados.
+21163|Derrote o Spider.
+22256|Persiga a sombra não identificada.
+0|Chegue a Mifune, o contato japonês.
+949|Vá até os jet skis no metrô.
+1938|Infiltre-se na Cidade Alta pelo esgoto.
+2797|Derrote o Iron Raptor.
+3736|Vá até a entrada da estação de tratamento de esgoto.
+4763|Encontre o elevador para a Cidade Alta.
+5619|Resgate os companheiros na estação de esgoto.
+6467|Vá até o elevador para a Cidade Alta.
+7527|Lute contra os perseguidores e aguarde o elevador.
+8411|Atire nos inimigos para proteger os companheiros.
+9302|Aguarde a chegada da Rust Crew francesa.
+10133|Reúna-se com a Rust Crew francesa.
+11038|Derrote os perseguidores.
+11886|Dê cobertura à equipe avançada e derrote os perseguidores.
+12816|Chegue ao ponto de encontro com a equipe avançada.
+13872|Vá até o terraço do prédio da NAASO.
+14827|Destrua as unidades de gás ozônio.
+16779|Ajude os companheiros a escapar do cerco inimigo.
+17714|Chegue ao vagão da frente do monotrilho.
+18626|Derrote os inimigos que invadem o monotrilho.
+20507|Destrua a porta e fuja do trem.
+21474|Derrote os perseguidores e escape do cerco inimigo.
+22575|Derrote o Gorilla.
+295|Escape do cerco inimigo com a Resistência.
+2123|Detenha os perseguidores e derrote o Gorilla.
+3091|Reúna-se com Shindo (Resistência).
+4019|Derrote os robôs descontrolados e fuja.
+5881|Passe do reboque para a cabine.
+6753|Derrote o Tsar Runner.
+7634|Abra caminho à força até a Amada Corp.
+8594|Use a artilharia móvel "Howitzer" contra o inimigo.
+9482|Destrua o portão com a artilharia móvel.
+10300|Derrote os Shinobis.
+11221|Derrote a Medusa.
+12082|Vá até o andar de P&D da Amada.
+13037|Derrote o Gaussius.
+14071|Fuja da área de sucata.
+15017|Reúna-se com Charlie e os outros.
+15936|Vá até o terraço do prédio da Amada.
+16887|Derrote o Cerberus.
+17921|Chegue à frente da antena e destrua-a.
+18803|Fuja e chegue ao Prédio Administrativo.
+19697|Derrote os perseguidores e vá até o heliporto.
+21677|Destrua a Unidade de Operações Especiais da Amada, "Shinobi".
+22681|Atire em Faye e resgate o refém.
+1405|Destrua a IA da Amada.
+2315|Derrote os robôs militares dos EUA.
+3291|Derrote o Cuirass-Assault de Philips.
+9878|Use os contêineres para abrir caminho.
+10698|Destranque a porta junto com Bo.
+11550|Encontre o painel de controle do guindaste.
+12520|Solte o contêiner em cima do Grand Lancer.
+13493|Abra a porta junto com Bo.
+14439|Encontre o painel de controle das vigas.
+15367|Elimine os atiradores de elite inimigos junto com Bo.
+16383|Use um escudo à prova de balas para bloquear os tiros da metralhadora.
+17329|Ajude seus companheiros a eliminar os Assault Shooters.
+18277|Destrua a blindagem.
+19237|Vá até o terraço.
+20120|Pule do terraço em cima do Grand Lancer.
+21067|Suba na cabeça dele e ataque.
+22156|Dê cobertura ao companheiro que está movendo o tanque de combustível.
+23191|Exploda o tanque de combustível para arrombar os portões.
+872|Siga pela rota da esquerda e acabe com o inimigo.
+1846|Destrua a blindagem das pernas.
+2711|Use o lança-foguetes na blindagem.
+3654|Destrua os sistemas de propulsão das pernas.
+4667|Segure os inimigos até Yuki conseguir abrir a porta.
+5541|Destrua o primeiro motor.
+6380|Destrua o segundo motor.
+7252|Destrua o terceiro motor.
+8234|Destrua o último motor.
+9122|Vá até a sala de controle para fechar a água.
+9966|Elimine os inimigos que vêm pela direita.
+10955|Avance enquanto seu companheiro serve de isca.
+11797|Vá na frente e garanta o caminho.
+12715|Destrua o dispositivo de desvio.
+13776|Elimine os inimigos que vêm pela esquerda.
+14727|Vá na frente e elimine o inimigo.
+15642|Sirva de isca para segurar o inimigo.
+17610|Mire no Deadeye.
+19503|Detone o explosivo para deter o avanço do Gorilla.
+20404|Detone o explosivo especial para parar o Gorilla.
+21368|Vire a torreta contra o Gorilla.
+22372|Destrua os 4 braços.
+190|Mire no sistema de propulsão do Tsar Runner.
+1126|Fuja para a sala de segurança com a sua equipe.
+2027|Concentre o fogo da equipe no Shinobi.
+2985|Mire no sistema de propulsão da Medusa.
+3928|Mire nos sistemas de propulsão dos tentáculos grossos.
+4859|Use os tentáculos para subir.
+5782|Procure o elevador.
+6656|Ative o elevador de carga.
+7528|Vá até a Sala de Desenvolvimento de Robôs.
+8504|Pegue o elevador até o enorme andar de P&D.
+9387|Destrua a cabeça.
+10222|Atire no alarme.
+11134|Segure o inimigo até as portas abrirem.
+11989|Segure o inimigo até as portas abrirem de novo.
+13873|Resgate Big Bo.
+13976|Resgate Faye.
+14165|Resgate Charlie.
+14257|Resgate Rachael.
+14356|Resgate Cain.
+14440|Resgate Shindo.
+14536|Resgate Kurosawa.
+9799|ATAQUE E FUGA
+9879|EM BUSCA DE REFÚGIO
+9967|TERRENO HOSTIL
+10039|RECUSAR E RESISTIR
+10134|ARTIFÍCIO INTELIGENTE
+10223|NEGANDO O DESTINO
+10301|BUSCAR E DESTRUIR
+10542|BINARY DOMAIN
+10628|Campanha Capítulo 1 \nModo MOLEZA
+10699|Campanha Capítulo 2 \nModo MOLEZA
+10787|Campanha Capítulo 3 \nModo MOLEZA
+10862|Campanha Capítulo 4 \nModo MOLEZA
+10956|Campanha Capítulo 5 \nModo MOLEZA
+11039|Campanha Capítulo 6 \nModo MOLEZA
+11135|Campanha Capítulo 1 \nModo SUCATEAR
+11222|Campanha Capítulo 2 \nModo SUCATEAR
+11308|Campanha Capítulo 3 \nModo SUCATEAR
+11390|Campanha Capítulo 4 \nModo SUCATEAR
+11473|Campanha Capítulo 5 \nModo SUCATEAR
+11551|Campanha Capítulo 6 \nModo SUCATEAR
+11630|Campanha Capítulo 1 \nModo SURVIVOR
+11713|Campanha Capítulo 2 \nModo SURVIVOR
+11798|Campanha Capítulo 3 \nModo SURVIVOR
+11887|Campanha Capítulo 4 \nModo SURVIVOR
+11990|Campanha Capítulo 5 \nModo SURVIVOR
+12083|Campanha Capítulo 6 \nModo SURVIVOR
+12178|Campanha Capítulo 1 \nModo SEM PIEDADE
+12268|Campanha Capítulo 2 \nModo SEM PIEDADE
+12352|Campanha Capítulo 3 \nModo SEM PIEDADE
+12436|Campanha Capítulo 4 \nModo SEM PIEDADE
+12521|Campanha Capítulo 5 \nModo SEM PIEDADE
+12716|Campanha Capítulo 6 \nModo SEM PIEDADE
+12817|Jogando Partida Pública\nTodos contra Todos -Jogando
+12929|Jogando Partida Pública\nMata-Mata em Equipe -Jogando
+13038|Jogando Partida Pública\nSobrevivência em Equipe -Jogando
+13145|Jogando Partida Pública\nOperação -Jogando
+13232|Jogando Partida Pública\nDemolição -Jogando
+13317|Jogando Partida Pública\nCaptura de Dados -Jogando
+13405|Jogando Partida Pública\nControle de Domínio -Jogando
+13494|Partida Pública\nSala de Todos contra Todos
+13587|Partida Pública\nSala de Mata-Mata em Equipe
+13679|Partida Pública\nSala de Sobrevivência em Equipe
+13777|Partida Pública\nSala de Operação
+13874|Partida Pública\nSala de Demolição
+13977|Partida Pública\nSala de Captura de Dados
+14072|Partida Pública\nSala de Controle de Domínio
+14166|Jogando Partida Privada\nTodos contra Todos -Jogando
+14258|Jogando Partida Privada\nMata-Mata em Equipe -Jogando
+14357|Jogando Partida Privada\nSobrevivência em Equipe -Jogando
+14441|Jogando Partida Privada\nOperação -Jogando
+14537|Jogando Partida Privada\nDemolição -Jogando
+14634|Jogando Partida Privada\nCaptura de Dados -Jogando
+14728|Jogando Partida Privada\nControle de Domínio -Jogando
+14828|Partida Privada\nSala de Todos contra Todos
+14914|Partida Privada\nSala de Mata-Mata em Equipe
+15018|Partida Privada\nSala de Sobrevivência em Equipe
+15114|Partida Privada\nSala de Operação
+15203|Partida Privada\nSala de Demolição
+15288|Partida Privada\nSala de Captura de Dados
+15368|Partida Privada\nSala de Controle de Domínio
+15462|Partida Pública\nINVASÃO 1 -Jogando
+15552|Partida Pública\nINVASÃO 2 -Jogando
+15643|Partida Pública\nINVASÃO 3 -Jogando
+15828|Partida Pública\nSala de INVASÃO 1
+15937|Partida Pública\nSala de INVASÃO 2
+16033|Partida Pública\nSala de INVASÃO 3
+16119|Partida Privada\nINVASÃO 1 -Jogando
+16207|Partida Privada\nINVASÃO 2 -Jogando
+16290|Partida Privada\nINVASÃO 3 -Jogando
+16384|Partida Privada\nSala de INVASÃO 1
+16480|Partida Privada\nSala de INVASÃO 2
+16577|Partida Privada\nSala de INVASÃO 3
+16684|Partida Pública\nCO-OP Xbox LIVE 1
+16780|Partida Pública\nCO-OP Xbox LIVE 2
+16888|Partida Pública\nCO-OP Xbox LIVE 3
+16982|Partida Pública\nSala de CO-OP Xbox LIVE 1
+17083|Partida Pública\nSala de CO-OP Xbox LIVE 2
+17171|Partida Pública\nSala de CO-OP Xbox LIVE 3
+17252|Partida Privada\nCO-OP Xbox LIVE 1
+17330|Partida Privada\nCO-OP Xbox LIVE 2
+17423|Partida Privada\nCO-OP Xbox LIVE 3
+17522|Partida Privada\nSala de CO-OP Xbox LIVE 1
+17611|Partida Privada\nSala de CO-OP Xbox LIVE 2
+17715|Partida Privada\nSala de CO-OP Xbox LIVE 3
+18110|Partida Pública
+18198|Partida Privada
+18533|Todos contra Todos
+18627|Mata-Mata em Equipe
+18713|Sobrevivência em Equipe
+18896|Operação
+18976|Demolição
+19050|Captura de Dados
+19143|Controle de Domínio
+19238|INVASÃO
+19504|Jogando
+19600|Sala
+19946|Título
+20033|Menu principal
+20121|Menu de Rede
+6216|DADOS DO SISTEMA
+11309|Odaiba - Rainbow Bridge 1
+11391|Odaiba - Rainbow Bridge 2
+11474|Baía de Tóquio - Dique
+11552|Baía de Tóquio - Interior do Dique 1
+11631|Baía de Tóquio - Interior do Dique 2
+11714|Baía de Tóquio - Interior do Dique 3
+11799|Favelas da Cidade Baixa - Antiga Rodovia 1
+11888|Favelas da Cidade Baixa - Antiga Rodovia 2
+11991|Favelas de Shibuya - Spain-zaka Alta
+12084|Favelas de Shibuya - Spain-zaka Baixa 1
+12179|Favelas de Shibuya - Spain-zaka Baixa 2
+12269|Bar "Rotary"
+12353|Favelas de Shibuya - Antiga Estação de Shibuya
+12437|Favelas de Shibuya - Antigo Cruzamento 1
+12522|Favelas de Shibuya - Antigo Cruzamento 2
+12623|Subterrâneo de Shibuya 1
+12818|Subterrâneo de Shibuya 2
+12930|Subterrâneo de Shibuya 3
+13039|Antiga Estação de Shibuya - Plataforma do Metrô
+13146|Tanque de Tratamento Oeste 1 - Exterior 1
+13233|Tanque de Tratamento Oeste 1 - Exterior 2
+13318|Tanque de Tratamento Oeste 1 - Interior 1
+13406|Tanque de Tratamento Oeste 1 - Interior 2
+13495|Tanque de Tratamento Oeste 1 - Interior 3
+13588|Tanque de Tratamento Oeste 1 - Interior 4
+13680|Cidade Alta - Café com Terraço
+13778|Cidade Alta - Rodovia 1
+13875|Cidade Alta - Rodovia 2
+13978|Cidade Alta - Rodovia 3
+14073|Agrocentro da NAASO - Interior 1
+14167|Agrocentro da NAASO - Interior 2
+14259|Agrocentro da NAASO - Laboratório
+14358|Agrocentro da NAASO - Terraço
+14442|Cidade Alta - Monotrilho 1
+14538|Cidade Alta - Monotrilho 2
+14635|Cidade Alta - Vagão da Frente do Monotrilho
+14729|Cidade Alta - Plataforma da Estação
+14829|Cidade Alta - Catracas 1
+14915|Cidade Alta - Catracas 2
+15019|Cidade Alta - Estacionamento 1
+15115|Cidade Alta - Estacionamento 2
+15204|Cidade Alta - Estacionamento 3
+15289|Cidade Alta - Estacionamento 4
+15369|Base da Resistência 1
+15463|Base da Resistência 2
+15553|Base da Resistência 3
+15644|Base da Resistência 4
+15738|Base da Resistência 5
+15938|Cidade Alta - Rodovia
+16034|Exterior da Amada Corp. 1
+16120|Exterior da Amada Corp. 2
+16208|Entrada da Amada Corp.
+16291|Amada Corp. - Saguão Principal 1
+16385|Amada Corp. - Saguão Principal 2
+16481|Amada Corp. - Sala de Vigilância
+16578|Amada Corp. - Área de Desenvolvimento 1
+16685|Amada Corp. - Área de Desenvolvimento 2
+16781|Amada Corp. - Área de Desenvolvimento 3
+16889|Amada Corp. - Área de Sucata 1

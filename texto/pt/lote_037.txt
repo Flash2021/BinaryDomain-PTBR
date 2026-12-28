@@ -1,0 +1,191 @@
+11005|Entendido! Aguenta aí!{t54}
+11086|Estou indo agora! Aguente!{t67}
+11177|Estou indo! Não me morra, sargento!{t86}
+11267|É pra já! Aguenta!{t68}
+11349|Afirmativo, senhor. A caminho.{t76}
+11430|Tô indo! Aguenta firme!{t68}
+19557|Tá... Não seja muito imprudente.{t83}
+19657|Certo, então... Mas não force demais.{t76}
+19745|Alto e claro, sargento.\nMas reduza os riscos ao mínimo.{t101}
+19828|Tá bom... Mas não seja imprudente.{t85}
+19909|Positivo, senhor. Tenha cuidado, por favor.{t82}
+19998|Tá... Mas não força demais.{t84}
+4814|Não seja imprudente, tá me entendendo?{t71}
+4909|Se você dá conta sozinho, tudo bem.\nMas não fique descuidado.{t110}
+5005|Só não seja imprudente, sargento,\nnão vou perder um homem aqui.{t125}
+5102|Tenta tomar cuidado, por favor.\nSe você morrer, a gente fica numa enrascada.{t141}
+5192|Se a minha ajuda não é necessária, tenha cuidado, por favor.{t112}
+5272|Bom, então só tenta não ser imprudente, tá?{t96}
+10087|Isso é música pros meus ouvidos, irmão!{t71}
+10180|Que alívio. Obrigada.{t61}
+10269|Obrigado, sargento!{t49}
+10351|Valeu, Dan. Desculpa dar trabalho.{t84}
+10431|Monsieur, tem a minha gratidão.{t80}
+10587|Tô contando contigo!{t53}
+10668|Obrigada.{t36}
+10743|Obrigado, sargento.{t43}
+10827|Valeu por isso.{t44}
+10908|Deposito a minha confiança no senhor.{t72}
+11006|Tô contando com você.{t48}
+11178|Vem correndo.{t48}
+11268|Rápido, por favor.{t57}
+11350|Seja rápido.{t42}
+11431|Bom, então corre.{t54}
+11511|Com urgência, s'il vous plaît.{t75}
+11592|Anda rápido.{t47}
+11677|Já chegou! Você salvou o meu rabo, cara!{t99}
+11754|Já veio? Obrigada!{t74}
+11843|Isso é que é atendimento rápido! Obrigado!{t81}
+11937|Você veio me buscar. Ótimo!{t83}
+12044|O senhor de fato atendeu ao meu chamado.{t82}
+12137|O quê, já? Você salvou a minha vida.{t97}
+12225|Essa foi rápida.\nNão achei que você fosse agir antes de falar.{t123}
+15334|Ô! Me cobre direito, cara!{t65}
+15422|Escute! Preciso de um apoio melhor!{t77}
+15512|Ei! O seu fogo de cobertura está fraco!{t80}
+15605|Ei! Eu não falei pra me dar apoio direito?!{t95}
+15688|Então é assim que o senhor define reforço?{t89}
+15786|Ei! Eu falei pra me cobrir! Sério!{t96}
+15987|Qual é, nem apoio você consegue dar direito?{t84}
+16081|Ô, eu não te chamei aqui pra ficar de brincadeira!{t94}
+16159|Qual é, isso é o melhor que você consegue?!{t77}
+16251|Continue assim e vamos os dois morrer.{t73}
+16329|Ei! Você tá falando sério?{t79}
+16433|Não pedi a sua interferência.{t86}
+16530|Ei, cria juízo ou a gente morre os dois.{t81}
+16629|Se vai ajudar, faça um trabalho melhor!{t80}
+16733|Se liga, cara!{t56}
+16833|Vamos, entre no ritmo!{t59}
+16938|Concentre-se no jogo, sargento!{t75}
+17032|Dan! Foco!{t64}
+17127|Monsieur, não baixe a guarda.{t90}
+17209|Ei! Não vacila agora!{t75}
+17296|Mandou bem, irmão! Você salvou o meu rabo!{t87}
+17376|É por isso que você é o Survivor. Obrigada pela ajuda.{t111}
+17476|O seu apoio foi perfeito. Estou impressionado.{t89}
+17571|Você fez dar certo. Você é demais.{t87}
+17664|Pelo seu apoio, só tenho gratidão.{t104}
+17764|Foi um apoio fantástico. Quero ver mais disso.{t107}
+17866|Bom apoio, Dan, o cara. Ajudou muito!{t98}
+17971|Muito bem, Dan.{t50}
+18059|Boa tática, sargento. Estou impressionado.{t76}
+18153|Foi bem. Valeu pelo apoio.{t86}
+18238|Sou grato pelo seu apoio. Muito eficaz.{t107}
+18317|Você me salvou. Você é bom nisso.{t100}
+18397|Bom trabalho na cobertura.{t62}
+18489|Nada mal, ô. Melhor do que eu pensava.{t72}
+18586|Muito bem. Talvez eu tenha subestimado você.{t94}
+18679|Bom trabalho no apoio. Muito bem, sargento.{t84}
+18767|Não esperava isso de você. Continua assim.{t95}
+18858|O senhor é mais útil do que o esperado. Estou otimista.{t120}
+19016|Você é melhor do que eu pensava.\nEspero ver mais disso.{t99}
+19098|Qual é, mano? Perdeu o jeito?{t98}
+19194|Você não estava como sempre.\nEspero mais da próxima vez.{t126}
+19288|Essa foi um pouco tosca pra você, sargento.\nNão se acomode.{t98}
+19375|O seu apoio foi meio fraco.\nNa próxima, acerta como sempre, tá?{t132}
+19463|O senhor está indisposto, monsieur?\nNormalmente é mais dinâmico.{t134}
+19558|Você chama isso de cobertura? Não é do seu feitio. Na próxima, tá?{t150}
+19658|Foi por um triz, porra. Me cobre direito, ô!{t108}
+19746|A sua cobertura foi ruim.\nVocê tem que melhorar da próxima vez.{t109}
+19829|Recomendo aprender a dar um apoio decente,\nsargento.{t113}
+19910|Leva a sério quando for me cobrir!\nEu tava em apuros, sabia?{t107}
+19999|Eu achei que o senhor seria mais útil.{t80}
+20085|Aquilo não foi apoio nenhum. Qual é, leva a sério.{t112}
+20174|O seu apoio está mole demais.\nSerá que espero demais de você?{t121}
+20265|Um apoio simples é demais pra você?!\nVocê é inútil mesmo, parceiro!{t132}
+20365|Por favor, aprenda ao menos a dar apoio.{t103}
+20467|Pelo menos aprenda a dar cobertura.\nSenão, por que está aqui?{t132}
+20569|Não tá na hora de aprender a dar apoio? Por favor?{t108}
+20659|Como sempre, cobertura fraca.\nA sua contribuição é mínima.{t140}
+20837|Não gostou do meu plano? Ei, que seja!{t92}
+20936|Então vamos jogar as minhas ideias pela janela.{t93}
+21032|Tudo bem, esqueçam isso. Precisamos de um novo plano...{t91}
+21116|Tá, esquece o que eu disse antes.{t78}
+21213|Muito bem. Retiro a minha proposta anterior.{t120}
+21315|Tá bom. Esquece o que eu falei antes.{t85}
+21431|Tá, missão abortada.{t60}
+21528|Certo. Abortando a missão anterior.{t83}
+21627|Entendido. Abortando a missão.{t65}
+21725|Saquei. Abortando a missão.{t68}
+21816|Reconhecido. Missão abortada.{t88}
+21921|Tá bom, missão abortada!{t70}
+21117|Ô, Dan. Vamos repassar o sistema de comunicação.{t98}
+2841|Usa o seu rádio\nse quiser me responder ou me dizer alguma coisa.{t109}
+17477|Você pode falar com os parceiros a qualquer momento do jogo\nfalando no microfone.
+8283|O seu microfone está desconectado.
+12767|Neste jogo, o microfone...
+16834|E aí? Entendeu como usar o rádio agora?{t95}
+22428|Você verá *** \nquando um membro da equipe estiver aguardando resposta.
+3875|Pressione o botão L2 para ver as respostas disponíveis.
+7867|Boa resposta. Continua assim.{t70}
+12226|Não é tão difícil. Se tiver alguma coisa pra dizer,\né só falar no rádio.{t125}
+17128|Mas acho que você pegou a ideia básica.{t76}
+21817|Que porra é essa? Não é hora de ficar de sacanagem.{t91}
+8037|Hã? O que você disse?{t60}
+22934|Se você estiver usando respostas válidas, mas o reconhecimento de voz\nnão parecer funcionar direito, ***.
+4342|Responda dizendo algo ao microfone.
+8997|Pressione o botão L2 se não souber o que dizer.\nVocê verá uma lista de respostas disponíveis.
+13453|Se a sua voz não estiver sendo aceita, ***.
+10828|Agora vamos repassar o nosso equipamento,\no manejo das armas e as técnicas de combate.{t139}
+20266|Dá pra pular isso se você não precisar.\nE aí, quer repassar o equipamento e tal ou não?{t147}
+1990|Beleza! Vamos nessa, mano.{t67}
+6518|Você já sabe dessas coisas. Beleza, vamos andando.{t100}
+15787|E aí? Não fica com vergonha. Que tal a gente repassar isso?{t128}
+11269|Quer repassar o equipamento ou não?{t72}
+3149|Responda no microfone, por favor.
+19376|Beleza, primeiro: tiro.\nDan, tá vendo aquela placa ali?{t127}
+5669|Beleza, então. Atira naquela placa!{t75}
+10088|Você tem mais chance de acertar o alvo\nse entrar primeiro em posição de tiro.{t139}
+14780|Algum problema? Atira logo!{t107}
+6017|Dan, anda logo e atira naquela placa!{t92}
+20175|Belo tiro, Dan. Alguém andou treinando, hein?{t96}
+1812|Opa, meio enferrujado, irmão. Mas nada de mais.\nVocê vai recuperar o jeito.{t170}
+10909|Não esquece de recarregar quando a munição tiver acabando.{t93}
+15606|Você não vai querer ficar na merda sem bala nenhuma!{t99}
+20366|Também dá pra partir pro corpo a corpo\nbatendo rápido nos inimigos com a arma.{t132}
+11755|Alavanca direita: controlar a câmera (mira)
+16531|Botão R1: atirar
+21432|Botão L1: mirar
+2929|Nesse estado, a mira aparece na tela.
+12138|Botão R2: recarregar
+17033|A munição restante é mostrada\nno medidor no canto superior direito.
+7294|Você é um filho da mãe maluco! Tem que se proteger!{t103}
+9168|Lutar a céu aberto é praticamente uma sentença de morte.{t117}
+14490|Beleza, agora vamos ver a sua pistola.{t80}
+19289|Saca a pistola e tenta acertar aquela placa!{t88}
+15249|Ô, qual é o seu problema?!{t57}
+19911|Mexe essa bunda!\nSaca a pistola e tenta acertar aquela placa!{t123}
+1635|Ei! Tá escutando ou não?{t77}
+6256|Eu falei pra atirar com a pistola!{t72}
+10669|Beleza, é isso aí.{t67}
+15423|Beleza, meu chapa, vamos seguir com a missão.{t92}
+20086|Não esquece de pegar aquela munição ali.{t69}
+11756|Botões direcionais: trocar de arma
+16836|Boa. Ainda bem que você tá do nosso lado.{t93}
+17765|É mais difícil do que parece, né?\nTomara que você se saia melhor na hora que importa.{t133}
+21316|Passe por cima de obstáculos baixos\npressionando o botão × enquanto estiver protegido.
+7481|Se houver um item que possa ser pego,\num ícone aparecerá no meio da tela.
+12669|Ô, eu tava pensando.\nQuais são os seus planos depois que tudo isso acabar?{t125}
+22313|Você é meio pegador... Férias, mulherada, praia?{t130}
+3781|Hahaha! É, eu sabia. O mesmo de sempre.{t129}
+8370|Bom, então é melhor terminar logo esse serviço.{t90}
+17665|Ah, que chato. Mas, ei, nunca se sabe,\nvocê pode se dar bem antes do serviço acabar.{t145}
+18587|Vai encher a sua agenda social.\nTem que pensar positivo, mano! Ahaha!{t152}
+19559|O que você disse?{t38}
+20468|Acertei e te deixei todo sem graça?\nHaha, nunca mude, cara!{t164}
+22528|Ei, que lance é esse de ficar calado?{t89}
+8643|Ô! Tá escutando?{t49}
+2757|Por que a gente tem que fazer a operação\nnesse tempo de merda?{t109}
+11757|Beleza, vamos. A gente também devia entrar em contato com o QG.{t169}
+21317|Dan, essas coisas são encrenca se chegarem perto demais.\nPara elas atirando nas pernas!{t163}
+16939|Na mosca! Pegou o jeito. Agora acaba com ele de vez!{t117}
+3246|Agora mira na cabeça!\nDepois de um bom tiro na cabeça, eles não distinguem amigo de inimigo.{t153}
+12228|Vai, estoura esses cérebros de metal!{t86}
+3613|Boa! Agora lembra disso. Pode ser útil.{t118}
+6420|Dan, um robô de vigilância às 12!{t86}
+10910|Cuidado agora! Ele vai chamar reforços se nos vir.{t116}
+6891|Conseguiu, Dan! Bom trabalho, cara!{t85}
+20749|Hã, o quê?! Ele descobriu a gente?!{t84}
+21818|Destrói aquele robô de vigilância antes\nque a gente fique atolado na merda de reforço inimigo!{t132}
+11432|Porra! Assim não tá dando! Vamos partir pra cima deles!{t102}
+449|Ei, Dan, essa merda tá no caminho. Dá um jeito nisso.{t103}

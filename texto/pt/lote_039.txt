@@ -1,0 +1,194 @@
+2933|Eu sou a isca. Você se concentra no guindaste!{t96}
+3876|Aqui, babaca! Quer encarar?!{t105}
+4815|Tá esperando o quê?! Vem!{t92}
+6614|Tá funcionando, Dan! Continua!{t81}
+7483|Isso! Toma na cara!{t81}
+8457|Merda, pelo jeito vai precisar de mais que isso pra derrubar.{t113}
+11088|É a nossa chance! Passa por aquela porta, rápido!{t109}
+15788|Isso não é bom. O desgraçado tá tentando levantar.{t108}
+20661|Dan, tenta o guindaste de novo!{t84}
+1725|A gente tem que abrir essa porta. Me dá uma mão!{t90}
+2668|Beleza, a gente tem que puxar as alavancas juntos.{t107}
+5504|Vem cá, rápido!{t62}
+9923|Tô indo!{t50}
+19290|Dan! Anda, cara!{t66}
+19291|Beco sem saída? Só pode ser brincadeira!{t150}
+20179|He he, bem do que a gente precisava.{t82}
+21214|Dan, vamos usar aquela vigona de aço\npra dar o golpe de misericórdia.{t152}
+22209|Eu sou a isca. Você mexe no painel de controle. Rápido!{t112}
+23241|Heh, parece que o desgraçado tá tentando levantar.\nO filho da puta acorda cedo.{t169}
+993|E aí está!{t58}
+4716|Lá vem ele! Manda bala!{t87}
+10911|Beleza, tá quase!\nMais um golpe deve acabar com ele!{t124}
+13735|Dan! Anda logo ou a gente tá fodido!{t83}
+22108|Uoooou! Até onde a gente vai escorregar?!{t133}
+914|Eu já te disse que odeio montanha-russa?!{t84}
+3696|Merda! Pelo jeito a gente vai passar por cima!{t103}
+8194|Uou, essa foi por um triz!{t85}
+17479|Dan, cuidado com esses canos!{t98}
+22314|Desvia!{t36}
+3877|Cuidado!{t39}
+12984|Iaaaaaaaaargh!{t71}
+17766|A gente vai parar algum dia?!{t57}
+22636|É a última vez que eu dou ouvido pro QG!{t114}
+4073|Isso ainda não acabou?!{t95}
+8644|Hoje tá uma merda!{t71}
+13095|Uoooou! Rápido demais, cara!{t93}
+21034|Ô, Dan! Se esconde.{t60}
+7215|Então essa é a Resistência de que o QG falou.{t101}
+11593|Porra, de todas as merdas pra gente topar.{t93}
+6708|Dan, olha só! Transporte inimigo!{t85}
+11089|Heh, eles não param de vir.{t86}
+15888|Esses babacas podiam pelo menos trazer umas cervejas.{t100}
+19660|Melhor tomar cuidado com emboscada inimiga.{t80}
+1367|Atirador! Se protege!{t60}
+5103|Olha, um fuzil de precisão! Usa ele! Revida!{t123}
+18861|Eu faço de isca enquanto você derruba aqueles atiradores!{t108}
+544|Qual é! Dá pra me escutar?{t63}
+9687|Derruba aqueles atiradores!!\nA minha vida tá nas suas mãos, irmão.{t110}
+19099|Tem alguma outra ideia? Tá bom, mano.\nVocê que se vire!{t126}
+5429|Ah, cala a boca, cara! Eu vou entrar! Você atira de longe! Sacou?!{t126}
+14492|Beleza, tô contando com você! Derruba aqueles atiradores!{t108}
+12985|Lá vai!{t51}
+14965|Beleza, o próximo! Lá vai!{t79}
+17869|Atirador à uma hora!{t57}
+22637|Atirador às duas horas!{t67}
+4254|Atirador às três horas!{t64}
+8740|Atirador às quatro horas!{t64}
+13277|Atirador às cinco horas!{t66}
+18063|Atirador às seis horas!{t63}
+22937|Atirador às sete horas!{t65}
+4441|Atirador às oito horas!{t59}
+8913|Atirador às nove horas!{t63}
+13455|Atirador às dez horas!{t61}
+18239|Atirador às onze horas!{t65}
+23144|Atirador às doze horas!{t65}
+545|Lá vai, mais uma vez! O atirador tá às...{t101}
+5273|Uma hora!{t43}
+9688|Duas horas!{t42}
+14310|Três horas!{t43}
+19100|Quatro horas!{t44}
+738|Cinco horas!{t45}
+5505|Seis horas!{t45}
+9924|Sete horas!{t50}
+14587|Oito horas!{t43}
+19292|Nove horas!{t44}
+994|Dez horas!{t46}
+5589|Onze horas!{t49}
+10091|Doze horas!{t45}
+6804|Pegou ele! Belo tiro, irmão.{t69}
+11271|Pegou ele! Viu, eu sabia que você conseguia.{t72}
+15988|Que porra você tá fazendo?! Derruba eles logo!{t97}
+20751|Vai deixar eles estourarem os meus miolos ou o quê?!{t85}
+21629|Dan! O que é isso, ficou maluco?! Porra, cara!{t90}
+7777|Ô! A gente não tá saindo do lugar! Recuo tático, cara!{t118}
+8039|Isso é ruim! É ataque frontal total ou nada! Vai!{t134}
+22011|Nada mal! Sempre feliz em manter o pescoço no lugar.{t112}
+14966|Ô, o ponto de encontro não tá longe agora.\nFinalmente a gente vai conhecer o nosso novo amigo britânico.{t148}
+19661|O Philips disse que o cara é ex-MI6. Agente de verdade,\nnão um burocrata qualquer. Então fica esperto, tá?{t205}
+1368|É, é isso que eu tô dizendo. "Unidade multinacional" soa\nbonito e tal, mas todo mundo tem os seus interesses.{t206}
+5934|E isso inclui a gente. Você e eu, irmão...{t84}
+10435|...A gente confia um no outro, e em mais ninguém. É o que é.{t133}
+15076|Te contei da filha da minha irmã? Acabou de fazer um ano.\nEu vi ela antes de embarcar pra essa.{t170}
+19832|Cara, ela é a coisa mais fofa.\nMas tem problemas de saúde, sabe?{t125}
+1637|É pra lá que tá indo a maior parte do meu salário ultimamente.{t88}
+6175|Uou, olha eu falando. A gente tá ficando velho, irmão.\nMe interrompe se eu tiver te enchendo o saco.{t145}
+10670|Bom, me desculpa, porra. Foi mal estragar o seu dia.{t108}
+15336|Beleza, chega de papo. Vamos trabalhar.{t108}
+20087|Você ficou bem marrento\ndesde a última vez que eu te vi, cara.{t118}
+1726|Que seja, chega de papo. Vamos trabalhar.{t98}
+6341|Já esqueci, cara.{t59}
+15514|Tá bom, cara, foi mal. Assunto delicado, sabe?{t119}
+1992|Agora você só tá zoando com a minha cara.\nQue senso de humor doentio.{t124}
+11007|Ô, não me dá esse gelo.{t77}
+20469|Cara, você devia vir com legenda.{t88}
+6805|Valeu, irmão,\nmas não precisa ficar todo mole comigo.{t104}
+11180|Só escapou, sabe. Tava na minha cabeça.{t94}
+15989|Me dá um tempo, cara. O que foi que eu fiz agora?{t75}
+20662|Que seja, chega de papo.{t59}
+2436|Vamos trabalhar.{t46}
+6975|Não é nada, irmão. Tá tudo certo.{t79}
+16161|O que é isso, sarcasmo? Você tem culhão, cara.{t120}
+20937|Eu devia saber que não era pra tocar no assunto.{t88}
+2594|Pesado demais. Você é uma figura.{t103}
+11594|Irmão, você tá pedindo pra levar fogo amigo,\nse é que você me entende.{t120}
+21120|Meio tarde pra isso, cara. Mas que seja.{t87}
+7385|Ô, eu não tava atrás de pena.{t83}
+16632|Tô te falando, irmão, para com isso.{t62}
+3150|Agora você só tá falando besteira.{t77}
+12231|É, é isso que eu tô dizendo.{t35}"Unidade multinacional" soa bonito e tal,\nmas todo mundo tem os seus interesses.{t174}
+22012|O quê? Qual é, cara, se concentra.{t84}
+3614|Olha, só tô dizendo que "unidade multinacional" soa\nbonito e tal, mas todo mundo tem os seus interesses.{t234}
+12880|Ei, se concentra. A gente tá só começando aqui.{t93}
+17667|Então escuta, cara. Lembra em quem você pode confiar.{t94}
+8831|Ei, você tá me escutando? Qual é, se concentra.{t109}
+4717|Não entendi, irmão. Você tem que parar de resmungar.{t99}
+9170|Então escuta, cara. Lembra em quem você pode confiar.{t103}
+149|Mais um comitê de boas-vindas.{t62}
+5104|Então vamos dar oi.{t54}
+9525|Hm? Você viu alguma coisa se mexer agora?{t87}
+14123|Uou! Que porra é essa?!{t79}
+18862|Que foi aquilo? Algum tipo de robô de vigilância?{t99}
+546|Bom, pelo menos são abates fáceis. Pode mandar!{t114}
+5198|Uou! Retiro o que disse! Cuida do seu rabo, Dan!{t118}
+9689|Cuidado agora,\nem bando eles são perigosos! Descarrega neles!{t130}
+14311|Ufa, acho que é isso.{t76}
+19018|O inimigo deve saber exatamente onde a gente tá agora.{t92}
+739|Melhor tomar cuidado redobrado.{t66}
+13456|Ô, Dan! Tá jogando isso em quê?! Aprende a mirar!{t99}
+23145|He he! Chupa essa, suas vadias!{t104}
+9079|Que porra é essa? Aprende a mirar!{t86}
+18491|É disso que eu tô falando!{t73}
+4816|Cara, eles não param de vir.{t86}
+9349|Pelo jeito os desgraçados nunca ouviram falar em exagero!{t101}
+16735|Tropas de choque! Cuidado!{t75}
+3151|Merda, eles prenderam a gente aqui.{t74}
+7778|Dan, eu cuido da metralhadora.\nUsa o seu escudo pra atrair o fogo deles.{t145}
+12141|Era bem isso que eu queria ouvir!{t73}
+17035|Tá bom, você cuida da metralhadora. É toda sua!{t110}
+3339|Cala a boca e faz!{t61}
+7955|Atrai o fogo da metralhadora!\nLevanta o escudo e vai lá pra cima!{t122}
+12308|Tá tranquilo com isso? Você é o cara!{t92}
+22013|Deixa de ser bundão!\nVai pra frente daquela metralhadora!{t113}
+8111|Que porra é essa, irmão?\nPelo jeito eu tô sozinho nessa!{t111}
+17481|Beleza! Perfeito!{t66}
+22210|Morre, desgraçado!{t82}
+3784|Ô, Dan! Você simplesmente ignorou o meu plano?!{t79}
+8286|Bom, pelo menos deu certo.\nMas a gente devia trabalhar em equipe.{t118}
+12769|Tenha um pouco mais de fé no Big Bo, irmão.{t82}
+2177|Porra, olha esse lugar. Se alguém atacar agora,\na gente vai virar hambúrguer.{t156}
+6709|Faz parte da emoção, né, irmão?{t80}
+11181|Tô te falando, cara, se a gente morasse aqui tempo suficiente,\nia acabar igual àquelas crianças lá atrás.{t173}
+15889|Sem esperança, sem futuro.{t74}
+20663|Mesmo assim, acho que favela é igual em qualquer lugar.{t109}
+2278|Tem muita gente assim em todo lugar,\naté lá em casa.{t101}
+6976|Como as coisas chegaram a esse ponto, cara?{t78}
+11435|Você tem culhão.{t60}
+16162|Mas é só olhar pra cima. Esse lugar inteiro\ntá prestes a desabar na nossa cabeça a qualquer momento.{t165}
+21035|Ô, relaxa. Só dá uma olhada pra cima. Esse lugar inteiro\ntá prestes a desabar na nossa cabeça a qualquer momento.{t197}
+2935|Não entendi, irmão. Você resmunga demais.{t104}
+7484|Mas é só olhar pra cima. Esse lugar inteiro\ntá prestes a desabar na nossa cabeça a qualquer momento.{t158}
+2671|Uou... Temos companhia!{t77}
+7216|He he, vamos dar uma recepção calorosa pra eles!{t124}
+11679|Eles também tão no ar?! Puta merda!{t100}
+3248|Gostaram?! A gente não é molenga, suas vadias!{t116}
+12309|Eu cuido das unidades aéreas! Vou explodir elas do céu!{t122}
+8040|Incrível pra caramba, irmão! Mas para de roubar toda a glória!{t119}
+17377|Beleza, isso resolve a ameaça aérea!{t96}
+3697|Já tá cansado, Danny Boy?\nParece que você perdeu o jeito.{t124}
+12770|Qual é o problema, cara? Você tá pelo menos mirando?{t107}
+8041|Ô, Dan. Ficou sabendo?{t55}
+12570|Tem gueixas nessa favela. Sabia disso?{t102}
+3698|Você sempre foi rápido com notícia desse tipo.{t90}
+8287|Ô, Charlie!\nNão esquece que você prometeu levar a gente naquele bar.{t107}
+17767|Sim... Eu levo vocês se a missão terminar bem.{t121}
+22430|He he, isso sim é motivação de verdade!{t117}
+3878|Não sabia, né?{t43}
+8458|Mas não se preocupa,\no Charlie aqui disse que vai levar a gente pra ver as gueixas.{t143}
+8741|Hã? Como é? Não entendi.{t103}
+18240|Qual é?{t33}
+23146|A doce ideia das gueixas\nte deixou sem palavras?{t91}
+9262|Ô! Tá escutando?!{t58}
+13931|Ô, Dan. Olha só.{t57}
+18680|Aquela gostosa ali... que corpo de parar o trânsito.\nVocê concorda, né?{t179}
+360|He he, pode crer.\nÉ de fazer um cara esquecer os bons modos.{t167}

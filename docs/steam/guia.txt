@@ -1,0 +1,46 @@
+﻿CRIAR EM: https://steamcommunity.com/sharedfiles/editguide/?appid=203750
+TÍTULO: Tradução PT-BR completa - Binary Domain
+DESCRIÇÃO: Tradução completa de Binary Domain para português do Brasil, com instalador. Download, instalação e créditos. Por Flash21.
+CATEGORIA: Modding or Configuration
+IDIOMA: Portuguese - Brazil
+
+======== Sobre a tradução ========
+Tradução completa para português do Brasil, feita do zero a partir do inglês, o idioma das vozes (nas cenas em que os japoneses conversam entre si, revisada com o japonês original), sem censura. Cada personagem mantém o seu jeito de falar, e o Cain continua formal e cheio de francês. Instalador próprio, sem nenhum arquivo de traduções antigas.
+
+[b]O que está em português[/b]
+[list]
+[*]Todas as legendas da história e das conversas em combate, com as respostas do Sistema de Consequências
+[*]Menus, opções, tutoriais, loja, habilidades, armas, fichas de personagens, robôs e locais, dicas e conquistas
+[*]Imagens com texto refeitas com as letras do próprio jogo: tela-título e menus, dificuldades, cartelas dos capítulos, nomes das armas, ações de combate, avisos de botão, tutoriais e telas do modo online
+[/list]
+Versão da tradução: 1.0, para a versão Steam do jogo. Gratuita.
+
+======== Download ========
+A tradução fica na página do projeto no GitHub:
+[url=https://github.com/Flash2021/BinaryDomain-PTBR]https://github.com/Flash2021/BinaryDomain-PTBR[/url]
+
+Lá, siga o link da seção "Baixar" e baixe o arquivo [b]BinaryDomain_Traducao_PTBR_v1.0.exe[/b].
+
+======== Como instalar ========
+[olist]
+[*]Baixe o instalador e feche o jogo.
+[*]Execute o instalador. Ele procura o jogo sozinho; se não achar, selecione o [b]BinaryDomain.exe[/b] na pasta do jogo.
+[*]Abra o jogo pela Steam com o idioma em [b]English[/b] (o padrão): o português ocupa o lugar do inglês. As vozes podem ser em inglês ou japonês, como antes.
+[/olist]
+Os comandos de voz pelo microfone continuam sendo falados em inglês (o reconhecimento de voz do jogo só entende inglês). Na tela-título, o ícone com "?" é a tecla do Start (por padrão, Backspace); isso também acontece no jogo original. Continuam no original: os logotipos, o vídeo promocional da tela-título, os nomes de modelos de armas e robôs e o que a Steam mostra fora do jogo.
+
+======== Atualizações e desinstalação ========
+[b]Se o jogo atualizar[/b]
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: execute o instalador de novo.
+
+[b]Para desinstalar[/b]
+Configurações do Windows > Aplicativos > "Tradução PT-BR" do jogo > Desinstalar. Os arquivos originais do jogo são restaurados. Feche o jogo antes de desinstalar.
+
+======== Créditos ========
+[b]Tradução PT-BR:[/b] Flash21
+
+A tradução é gratuita.
+
+Achou um erro? Comente aqui dizendo onde aparece e como está escrito.
+
+Tradução feita por fã, sem vínculo com SEGA.

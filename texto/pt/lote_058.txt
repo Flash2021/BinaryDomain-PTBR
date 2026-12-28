@@ -1,0 +1,186 @@
+23057|Dan, temos que encontrar um bom lugar para nos esconder!{t85}
+4836|Ei, aquele ali parece um bom lugar! Vamos!{t115}
+9015|Qual é o seu problema? Ande logo!{t73}
+13850|O que você tá fazendo?! Vamos!{t80}
+18334|Não, Dan! São mais do que podemos enfrentar!{t88}
+374|Esquece, Dan! A nossa melhor chance é se esconder!{t100}
+5022|Beleza, só espero que ele consiga invadir.{t88}
+9193|Devemos estar seguros aqui.\nAgora é só rezar para o Cain conseguir invadir.{t123}
+8209|Conexão concluída. Iniciando a infiltração no sistema.{t124}
+16547|……  ……  ……{t122}
+17500|……  ……{t110}
+18417|……{t113}
+19390|Invasão concluída.\nEste obuseiro agora está sob o meu controle.{t143}
+20955|Você é muito útil mesmo. Você é o melhor, Cain!{t109}
+1824|Monsieur, conectei a tela de controle do obuseiro\nao seu PDA.{t140}
+6444|O senhor pode controlar o obuseiro por ali.{t100}
+7398|Boa! Hora de esmagar esses desgraçados, Dan!{t114}
+8304|Toma essa!{t60}
+9365|Uou! Essa coisa bate forte!{t91}
+10195|Ha ha ha! Boa! Manda eles pro inferno!{t115}
+11018|Me deixa experimentar isso quando terminar!{t73}
+11607|É isso aí!{t32}
+12494|Heh heh, bem feito pra vocês!{t68}
+13472|Boa! Isso é demais!{t70}
+14503|Eu diria que está tendo o efeito desejado!{t80}
+20104|Isso é que é poder de fogo! Bom trabalho!{t96}
+20587|Isso é poder de fogo de respeito! Continua!{t99}
+1825|Reforços! Fique esperto!{t75}
+2196|Mais desses grandalhões desgraçados? Manda todos pro inferno!{t109}
+6445|Dan, se aquele obuseiro explodir, o Cain vai junto!{t109}
+6730|O sistema mecânico do obuseiro\nsofreu danos leves.{t125}
+6822|Acaba com eles antes que isso aconteça!\nVocê consegue, Dan!{t105}
+11110|O sistema mecânico do obuseiro está sofrendo danos.{t112}
+15617|Faça alguma coisa, Dan!\nSe aquele obuseiro explodir, o Cain já era também!{t124}
+20286|Dan! O Cain já era se você não fizer alguma coisa!{t100}
+20588|Dano crítico ao sistema mecânico do obuseiro.\nDestruição iminente.{t166}
+2289|Dano fatal ao sistema mecânico.{t106}
+6823|Não há mais nada que eu possa fazer, monsieur.\nPreciso lhe dizer... adieu...{t220}
+10931|Não, Cain!!!{t53}
+11526|Área limpa! Todas as unidades hostis eliminadas.{t114}
+16353|Então não é só com as garotas que você leva jeito, hein?{t111}
+2373|Homens. Vou fingir que não ouvi isso. Junto com a maioria\ndos barulhos que saem da sua boca.{t209}
+16548|Área limpa! Todas as unidades hostis eliminadas.{t114}
+16650|Você manja bem dessa coisa!{t63}
+7602|Então acho que você é melhor com as garotas do que\ncom as máquinas, hein?{t129}
+21138|Dan, o que está fazendo?\nVamos entrar na Amada agora!{t103}
+21646|Chega disso, Dan. Vamos entrar na Amada agora!{t111}
+7399|Muito bem, chegamos à Amada.{t71}
+12155|É, mas e agora? O portão tá bem trancado.{t119}
+16752|Bem simples, eu diria.\nMandamos ele para o inferno com o obuseiro!{t117}
+21839|Ela é uma mulher assustadora.{t71}
+3357|Muito bem, vamos destruí-lo com o obuseiro.\nSe me permite, monsieur.{t133}
+7603|O que está fazendo? Ande logo e destrua aquele portão.{t105}
+12414|Você não ia explodir aquele portão? Anda logo!{t110}
+17228|Monsieur, destrua o portão, s'il vous plaît.{t93}
+21647|Certo, vamos entrar na Amada.{t84}
+3630|Funcionou! Vamos entrar!{t88}
+8051|Objetivo cumprido.\nAgora adentremos a Amada.{t164}
+10016|Sargento, creio ter provado a minha utilidade de novo.\nCalculo 95% de certeza de que o senhor ficará grato.{t258}
+14602|De nada, monsieur. É uma honra servi-lo.{t115}
+19121|Vocês dois fizeram um ótimo trabalho. Estou impressionada.{t87}
+1099|Pois é. Agora a gente pode entrar na Amada Corp.\nO Kurosawa vai ficar maluco com isso!{t181}
+5444|Vamos nos apressar. Vamos entrar...{t63}
+10196|O senhor é um humano difícil de agradar, monsieur.{t103}
+5944|Esta não foi uma resposta que eu esperava, monsieur.{t95}O senhor acordou com o pé esquerdo?{t140}
+1469|O senhor ainda vê apenas um lata-velha, não é, monsieur?{t122}
+20014|Nem vai responder? O senhor me intriga, monsieur.{t118}
+15527|Não compreendo esta resposta, monsieur.{t96}
+19670|O portão tá aberto. Vamos.{t65}
+923|O capitalismo no seu pior.{t76}
+5945|Nunca tinha entrado aqui.{t58}
+10279|Este parece ser o saguão principal.{t86}
+15087|Daqui em diante encontraremos passarelas para outros prédios.\nProssigamos.{t157}
+1559|Argh, esse comercial tá passando em todo lugar!{t100}
+15709|Merda! Não consigo mirar nele. É rápido pra caralho!{t140}
+20105|Ele é tão rápido. Quase impossível de acertar.{t93}
+2093|Este robô demonstra excelente agilidade. O que faremos?{t132}
+6356|Não vamos chegar a lugar nenhum se não trabalharmos juntos.\nVamos concentrar o fogo.{t135}
+11196|Não, a gente devia atirar feito louco.\nUm de nós vai acabar acertando, né, Dan?{t176}
+15909|Ouviram o homem! Atirem feito loucos!{t89}
+20382|Tsc... Viciados em testosterona!{t78}
+2006|Homem esperto. Todos com o Dan, concentrem o fogo!{t115}
+6986|Beleza, se você diz!{t67}
+11446|Não ouviu? Ah, que seja.\nAtira feito louco e pronto!{t133}
+15804|Tsc... Viciados em testosterona!!{t78}
+20956|O quê? Ah, que seja. Atira feito louco e pronto!{t138}
+7146|Ha ha! Foi mais fácil do que eu esperava.\nNem precisou de plano.{t146}
+7701|Parece que ele parou de se mexer um pouco...\nTalvez seja fraco contra ondas de choque.{t135}
+11197|Está quieto demais aqui. Fique de olho.\nPode haver inimigos à espreita por perto.{t150}
+11280|Vi que ele parou por um segundo ali...\nDeve ser fraco contra ondas de choque.{t124}
+11368|Ele parou por um segundo ali.\nTalvez seja vulnerável a ondas de choque.{t139}
+11447|O inimigo parou por um segundo, senhor...\nEle pode ser vulnerável a ondas de choque.{t158}
+16004|Use granadas, Dan! Podemos deter os movimentos dele!{t110}
+16093|Sargento,\nuse as suas granadas aqui para deter os movimentos dele!{t101}
+16176|Granadas, Dan! Usa elas pra deter os movimentos dele!{t115}
+16267|Monsieur, é aconselhável usar granadas aqui\npara deter as manobras dele.{t166}
+16354|Esse lustre é uma piada.\nTem gente que gosta mesmo dessa porcaria?{t126}
+21042|Devemos prosseguir com cautela.{t78}
+2773|Hum?{t31}
+7400|Mas que--?!{t41}
+11448|A porta de aço!{t38}
+16651|O que tá acontecendo?!{t57}
+21229|É um sistema de contenção de intrusos.\nParece que pretendem nos eliminar.{t165}
+2953|Puta merda!{t51}
+7147|Pelo jeito não temos escolha a não ser lutar!{t67}
+11609|Dan, está vendo aquilo?{t51}
+16355|Aquilo tem que ser o sistema de tração dele. Atire!{t83}
+21230|Está funcionando!{t41}
+3259|Beleza, vamos concentrar o fogo ali.{t89}
+7794|Ei, ele está tentando escondê-lo!{t70}
+12156|Seria impossível acertá-lo daqui.{t96}
+16652|Ótimo, e agora?{t47}
+21448|Argh, esses tentáculos são foda!{t87}
+3358|Essas coisas me dão arrepios.{t76}
+7971|Nem tente, Dan! Não tem efeito!{t94}
+11963|Podemos acertar o corpo dele o quanto quisermos,\nmas não terá efeito.{t123}
+16856|Os nossos tiros parecem danificar aqueles tentáculos mais finos.\nEles param de se mexer!{t130}
+22126|É? Gosto de fatos claros assim!{t112}
+3631|Ei! Eles voltaram a se mexer!{t79}
+7883|Ele deve ter algum tipo de sistema de autorreparo.{t88}
+12593|Porra! Eles voltaram de novo!{t92}
+17148|Grr, isso pode durar para sempre.{t66}
+21840|Dan, aquele tentáculo grosso tem um sistema de tração.\nEstá vendo?{t111}
+3714|Na verdade,\ncada um dos tentáculos maiores tem um sistema de tração.{t120}
+8387|Então a gente sabe onde acertar pra doer!\nVamos nessa!{t109}
+12790|Isso! Derrubamos ele! Vamos continuar!{t94}
+17310|Ele parou de se mexer! Vamos fazer o mesmo com o resto!{t97}
+22344|O tentáculo deixou de funcionar.{t82}
+4091|Beleza, já são dois!{t70}
+8210|Falta mais um!{t50}
+13008|Confirmo que um segundo tentáculo\ndeixou de funcionar.{t125}
+17889|Confirmo que o terceiro tentáculo\ndeixou de funcionar.{t128}
+22742|Bom, esse otário ainda tá vivo! E agora?{t125}
+3902|Vamos ter que destruir o sistema de tração principal\nque ele está escondendo.{t100}
+8764|Ei, talvez dê pra chegar nele\nsubindo por aquele tentáculo?{t114}
+13208|Um ótimo plano. Agora, monsieur, esta é a chance perfeita.{t152}
+17688|Dan, suba por aquele tentáculo!{t83}
+22957|Anda logo, Dan! Sobe naquele tentáculo!{t87}
+4364|Não há outro jeito, monsieur.\nSuba pelo tentáculo, s'il vous plaît.{t143}
+8663|O que está fazendo?! Ele voltou a funcionar!{t95}
+13560|Que porra é essa? Agora a gente tem que começar tudo de novo.{t104}
+18255|C'est la vie. Teremos simplesmente que destruir\no sistema de tração do tentáculo mais uma vez.{t171}
+23264|Beleza, agora sobe até o topo!{t84}
+4271|Cuidado! Ele está tentando pegar você!{t72}
+9194|Ele vai te pegar! Cuidado!{t76}
+13561|Monsieur, aconselho evitar os tentáculos.{t117}
+18174|Fique longe daquelas descargas elétricas!{t91}
+22958|Não dá para passar. Espere!{t68}
+4837|A passagem não é possível. Aguarde um momento.{t112}
+9454|Não dá pra passar? Espera.{t81}
+13562|Certo, pode seguir de novo!{t62}
+18696|Agora o senhor pode passar.{t69}
+375|Beleza, agora dá pra passar!{t81}
+4738|Argh! O tentáculo voltou a se mexer!{t85}
+9623|Ah, bom. Voltamos à estaca zero.{t104}
+13563|Opa, opa!{t63}
+18335|Uooooaaa!{t75}
+165|Dan! Daí você deve conseguir acertar o ponto fraco dele!{t108}
+4838|Você não tá nem um pouco preocupada comigo?{t93}
+9274|Ngh!{t65}
+14045|Dan! Daí você deve conseguir acertar o ponto fraco dele!{t108}
+848|Aguenta firme, Dan, a gente tá chegando!{t89}
+5119|Tem que ter um elevador ou\nalguma coisa por aqui! Vamos procurar!{t119}
+9853|Dan, aquilo é um ascenseur de emergência.\nAtive-o, s'il vous plaît.{t144}
+14505|Dan, ative o ascenseur, s'il vous plaît.{t104}
+19305|Ei, Dan! Manda aquele elevador pra gente aqui embaixo!{t106}
+651|Dan! Ative o elevador!{t77}
+5603|Certo, vamos subir!{t69}
+9854|Dan, já vamos subir!{t61}
+14414|Desculpe a demora.{t63}
+19571|Foi mal a demora.\nMas tá tudo certo agora que eu cheguei.{t110}
+1198|Encontro concluído. Peço desculpas pela demora.{t128}
+5521|Dan, você não consegue acertar o sistema de tração daí!{t103}
+10017|Agora suba aqui, rápido!{t56}
+14988|Dan, você não vai acertar o sistema de tração dele daí!{t91}
+19758|Sobe aqui, agora!{t67}
+1286|Esse não é um ponto de vantagem eficaz para atacar,\nmonsieur.{t128}
+5946|O senhor deve pegar o ascenseur até aqui.{t84}
+10608|Heh heh, que lustre duro na queda!{t110}
+14885|Não queria ser eu a ter que limpar essa bagunça.{t90}
+19927|A porta de aço se abriu. Vamos, monsieur.{t105}
+1287|A porta de aço abriu. Dan, vamos.{t87}
+6273|Ei, Dan, a porta de aço abriu. Vamos.{t93}
+5023|Beleza, a porta tá aberta.{t66}
+9536|Esse lugar é enorme, e nem uma alma à vista.{t127}
+13654|Isso me dá arrepios. Vamos ficar atentos.{t100}

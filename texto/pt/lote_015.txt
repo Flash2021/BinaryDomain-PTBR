@@ -1,0 +1,154 @@
+4215|Continuar sem salvar os dados do sistema?\n(Se não salvar os dados do sistema, as configurações\nde jogo e as informações de conclusão não serão salvas.)
+4307|O save está corrompido e não pode ser carregado.\nOs dados corrompidos serão sobrescritos. 
+4405|Os dados do jogo serão instalados.\n(Durante a instalação, não remova o disco do jogo nem \ndesligue o aparelho com o indicador do HDD piscando.)
+4501|Os dados do jogo estão corrompidos.\nSaia do jogo e apague os dados do jogo.
+4592|Instalando os dados do jogo. Não remova o\ndisco do jogo nem desligue o aparelho até \no fim da instalação.
+4677|Instalação dos dados do jogo concluída.
+4870|A instalação dos dados do jogo falhou.\nReinicie o jogo e tente de novo.
+4959|Falha ao copiar os arquivos.
+5058|Verificando troféus.
+5151|Não há espaço suficiente no HDD. São necessários\npelo menos 50MB livres para jogar.\nSaia do jogo e libere o espaço\nnecessário.
+5238|Estes dados do sistema pertencem a outro usuário. \nVocê não poderá ganhar troféus, \nsalvar o progresso nem salvar os dados do sistema.
+5316|Não é possível salvar os dados do sistema porque você\ncarregou dados do sistema ou save de outro usuário.
+5396|Este save pertence a outro usuário. \nVocê não pode usar este save.\nO save será sobrescrito.
+5551|Nenhuma atualização nova encontrada.
+5630|Atualização cancelada.
+5704|Ocorreu um erro com os troféus.\nReinicie o jogo.
+5790|Ocorreu um erro com os troféus.\n(%08x)
+5889|Falha ao obter o troféu.\n(%08x)
+5979|Conectar-se à PlayStation[[KIGOU:MARK_R]]Network?
+6065|Ocorreu um erro.
+6145|Você não está conectado à PlayStation[[KIGOU:MARK_R]]Network.
+6225|O uso deste serviço online está desativado \npelas configurações de Controle dos Pais \nda sua conta PlayStation[[KIGOU:MARK_R]]Network.
+6388|Ocorreu um erro de conexão.\nSaindo do modo online.
+6474|Você foi desconectado da\nPlayStation[[KIGOU:MARK_R]]Network.
+6572|Instalando troféus.
+6662|Reinstalando troféus.
+6760|Carregando troféus.
+6858|Atualizando troféus.
+6935|Um novo save será criado.
+7020|Dados do sistema
+7101|Dados do sistema de Binary Domain.
+7182|Os dados do sistema serão criados.
+7260|Não há save.
+7344|Não há dados do sistema.
+8010|Você precisa entrar num perfil de jogador \npara continuar.
+8161|Você precisa selecionar um dispositivo de armazenamento \npara continuar.
+8241|Não é possível criar o save por falta \nde espaço. Selecione um dispositivo de armazenamento com pelo menos 6MB.
+8331|O dispositivo de armazenamento selecionado não \ntem espaço suficiente para o save. \nSelecione um dispositivo \nde armazenamento com pelo menos 6MB.
+8418|O dispositivo de armazenamento selecionado foi removido.\nVocê precisa de um dispositivo de armazenamento com \num save para continuar.\nVoltando à tela de título.
+8602|Houve um erro de comunicação.\nSaindo da sala.
+8703|Houve um erro de comunicação.\nSala fechada.
+8876|Seu perfil de jogador não tem as permissões necessárias \npara acessar as funções do Xbox LIVE.
+8958|O servidor de Binary Domain não está disponível no momento. \nTente de novo mais tarde.
+9729|Você precisa estar conectado à PlayStation[[KIGOU:MARK_R]]Network para \nacessar as funções online deste jogo.
+9805|A conexão com o Xbox LIVE caiu.\nVoltando ao menu principal.
+9973|Você precisa estar conectado à internet\npara usar as funções online deste jogo. 
+10047|Você foi desconectado da internet.\nReconecte-se para jogar online.
+10139|Não foi possível entrar na sala, pois a próxima partida\nestá sendo preparada.
+10228|Você foi expulso da sessão.
+10474|Não foi possível entrar. A partida já está em andamento.
+10549|Os dados não serão salvos.
+10635|Você saiu do seu Perfil de Jogador. Todo o progresso \nnão salvo será perdido. Voltando à tela \nde título.
+10706|A conexão com a PlayStation[[KIGOU:MARK_R]]Network caiu.\nNão é possível acessar o Multijogador Online nem ver \nos Placares.
+10870|Não é possível criar o save por falta \nde espaço. Sobrescreva \num save existente ou\nsaia do jogo e libere pelo\nmenos 260KB.
+10962|O save está corrompido \ne não pode ser carregado.
+11044|O save está corrompido.\nApague os dados corrompidos \nno Painel do Xbox.
+11139|O save está corrompido.\nSaia do jogo e apague os dados corrompidos.
+11481|Os dados do Conteúdo para Download estão corrompidos.\nApague os dados corrompidos do conteúdo e\nbaixe o conteúdo de novo.
+12447|Procurando...
+12533|A conexão expirou...
+12636|Nenhuma sessão disponível encontrada...
+12830|A busca foi cancelada.
+12942|Sua conta PlayStation[[KIGOU:MARK_R_O]]Network tem restrições de comunicação ativadas. O chat não estará disponível.
+13050|Sua conta PlayStation[[KIGOU:MARK_R]]Network tem \nrestrições de comunicação ativadas. \nNão é possível ver os nomes das salas.
+13159|A sala está com o número máximo de jogadores.\nNão é possível entrar na sala.
+13245|Falha ao atualizar o placar.
+13328|Atualizando o placar...
+13416|Partida cancelada por falta de jogadores.\nA partida precisa de pelo menos 6 jogadores.
+13507|O chat está desativado na sua conta por causa de \nrestrições de chat.
+13600|A sala já foi fechada.
+13690|Você desistiu de entrar na sala.
+13787|Não foi possível começar o jogo por falta\nde jogadores.
+13887|Criando partida...
+13989|Falha ao criar a partida.
+14179|Falha na conexão com o anfitrião.
+14271|O anfitrião se desconectou.
+14367|Você desistiu de atualizar o placar.
+14452|Verificando informações...
+14548|A edição de texto foi cancelada.
+14644|As informações da sala foram alteradas\npor conterem termos impróprios.
+14738|Você desistiu de criar a sala.
+15031|Você desistiu de editar o chat rápido.
+15380|Sua conta PlayStation[[KIGOU:MARK_R]]Network tem restrições de \ncomunicação ativadas. Não é possível definir o nome da sala.
+15474|O uso deste serviço online está desativado pelas\nconfigurações de Controle dos Pais da sua \nconta PlayStation[[KIGOU:MARK_R]]Network.
+15561|Sua conta PlayStation[[KIGOU:MARK_R]]Network tem restrições de \ncomunicação ativadas. Não é possível definir a Tag do Clã.
+15654|Não é possível entrar nesta partida, pois um\nusuário que bloqueou sua conta\nPlayStation[[KIGOU:MARK_R]]Network\njá está nela.
+15748|Sua conta PlayStation[[KIGOU:MARK_R]]Network foi\nbloqueada por outro jogador.\nNão é possível entrar nesta partida.
+15838|Falha ao transferir as funções de anfitrião.
+16044|São necessários 6 ou mais jogadores.
+16131|São necessários 4 ou mais jogadores.
+16217|São necessários 2 ou mais jogadores.
+16298|Você não tem o DLC necessário \npara entrar nesta sessão de jogo.
+16588|Não é possível entrar nesta partida, pois um\nusuário que bloqueou sua conta\nPlayStation[[KIGOU:MARK_R_W]]Network\njá está nela.
+16694|Sua conta PlayStation[[KIGOU:MARK_R_W]]Network foi\nbloqueada por outro jogador.\nNão é possível entrar nesta partida.
+16789|Não é possível entrar, pois você\njá foi expulso\ndesta sala.
+16992|Não é possível entrar na sala,\npois você foi expulso ou sua\nconta foi bloqueada.
+17180|Sair de Binary Domain
+17339|Partida cancelada por falta de jogadores.\nA partida precisa de pelo menos 4 jogadores.
+17433|Partida cancelada por falta de jogadores.\nA partida precisa de pelo menos 2 jogadores.
+22065|Aguardando a sala ter 6 ou mais jogadores.
+22168|Jogadores suficientes. Selecione COMEÇAR PARTIDA no menu de pausa.
+22268|Selecione COMEÇAR PARTIDA no menu de pausa para iniciar a partida.
+22387|Aguardando o anfitrião começar a partida.
+22587|Aguardando a sala ter 4 ou mais jogadores.
+22695|Aguardando a sala ter 2 ou mais jogadores.
+18028|Convite BD
+18120|Quer entrar numa partida online de Binary Domain?
+4308|Você obteve Células Bosônicas.
+4502|Uma fonte de energia obtida de inimigos destruídos.\nColete-as para carregar seu fuzil de assalto. Quando a arma\nestá carregada o bastante, permite uma poderosa Rajada de Choque.
+4678|Agora você pode disparar Rajadas de Choque.
+4871|Com o fuzil de Dan equipado, \nsegure [[KIGOU:BTN_SHOCKBURST]] \npara disparar a Rajada de Choque.
+5059|Terminal da loja acessado\n \nKits de primeiros socorros e munição podem \nser comprados no terminal da loja com \nos créditos ganhos derrotando inimigos.
+5152|Kits de primeiros socorros e munição podem \nser comprados no terminal da loja com \nos créditos ganhos derrotando inimigos.
+5239|Favela de Shibuya
+5631|Precauções
+6066|Jogue uma parte do Modo Campanha.
+6146|Modo Online. Indisponível na demo.
+6226|Modo Xbox LIVE. Indisponível na demo.
+6305|Ajuste várias opções.
+6475|DESNECESSÁRIO
+6573|Sair da demo.
+7439|Jogue a área de Shibuya, na Cidade Baixa.
+7540|Jogue a área do Terminal 3 da Estação Shinjuku, na Cidade Alta.
+7922|O desafio supremo.\nIndisponível na demo.
+19957|Mover/Correr
+20317|Olhar/Ataque Corpo a Corpo
+20795|Esquivar/Esconder\nPular Obstáculo
+23005|[O Sistema de Consequências] 1/3\n\nDurante o jogo, você pode se comunicar com os \ncompanheiros, dar ordens táticas e \nconversar.  \nCom um headset conectado, você pode interagir\ncom os companheiros usando a própria voz.
+23098|[O Sistema de Consequências] 2/3\n\nAperte [[KIGOU:BTN_PS3_L2]] para mostrar a lista de palavras-chave.\nSão palavras-chave que indicam que tipos de\nresposta estão disponíveis.
+23202|[O Sistema de Consequências] 3/3\n\nSem headset conectado, aperte um dos \nbotões mostrados segurando [[KIGOU:BTN_PS3_L2]] \npara dar essa resposta.
+204|[Cobertura] 1/2\n\nAperte [[KIGOU:BTN_PS3_BATSU]] diante de um obstáculo para se esconder atrás dele.  \nIsso é essencial para evitar os ataques inimigos.\nAperte [[KIGOU:BTN_PS3_LSTICK]][[KIGOU:ARROW_LEGACY_DOWN]] para sair da cobertura.
+310|[Cobertura] 2/2\n\nQuando possível,\naperte [[KIGOU:BTN_PS3_LSTICK]][[KIGOU:ARROW_LEGACY_UP]] + [[KIGOU:BTN_PS3_BATSU]] para pular o obstáculo.
+19798|Tela de menu
+19875|Placar
+20224|Mostrar lista do chat rápido
+20713|Pegar\nPlantar/Desarmar Bomba
+22789|Mestre do SOWSAR-17 I
+22897|Mestre do SOWSAR-17 II
+23007|Mestre do SOWSAR-17 III
+23100|Mestre do SOWSAR-17 IV
+23204|Mestre do SOWSAR-17 V
+13|Mestre do Akagi-74 I
+100|Mestre do Akagi-74 II
+205|Mestre do Akagi-74 III
+311|Mestre do Akagi-74 IV
+414|Mestre do Akagi-74 V
+512|Usuário do RAOW-R8
+601|Mestre do RAOW-R8 I
+694|Mestre do RAOW-R8 II
+790|Mestre do RAOW-R8 III
+961|Usuário do Raiden-80
+1046|Mestre do Raiden-80 I
+1140|Mestre do Raiden-80 II
+1235|Mestre do Raiden-80 III

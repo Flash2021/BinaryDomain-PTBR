@@ -1,0 +1,228 @@
+6138|Granada PEM\nQtd.: 1\n\nExplode um tempo depois de\nlançada, soltando um pulso\neletromagnético que desativa\nrobôs inimigos de porte\npequeno e médio.\n*Ao comprar, substitui \nqualquer outro explosivo\nequipado no momento.
+6565|Munição de Submetralhadora\nQuantidade: 50\n\nAbastece a submetralhadora\nequipada com 50\nbalas.
+17255|Partida Rápida
+18020|Original(DUMMY)
+19054|Procure uma partida para entrar\nsem definir nenhum requisito.
+19147|Cada um por si! Mate os \nadversários o máximo de vezes \npossível no tempo definido.\nOs jogadores podem renascer \nquantas vezes quiserem.
+19242|Os jogadores são divididos em duas equipes.\nMate os jogadores da equipe adversária\no máximo de vezes possível\nno tempo definido. \nOs jogadores podem renascer\nquantas vezes quiserem.\nA primeira equipe a vencer 2 rodadas\nvence a partida.
+19331|Os jogadores são divididos em duas equipes.\nMate todos os membros da equipe\nadversária no tempo definido\npara vencer a rodada. \nQuem morre não renasce\naté a próxima rodada.\nA primeira equipe a vencer 3 rodadas\nvence a partida.
+19415|Os jogadores são divididos em uma equipe\nde ataque e uma de defesa.\nA equipe de ataque precisa pegar\numa bomba e usá-la para explodir\nos suprimentos da equipe de defesa\ndentro do tempo limite.\nA equipe de defesa precisa manter\no ponto de suprimentos intacto até\no tempo acabar.\nQuem morre não renasce\naté a próxima rodada.\nA primeira equipe a vencer 3 rodadas\nvence a partida.
+19603|Os jogadores são divididos em duas equipes.\nEncontre bombas e destrua os\nsuprimentos da equipe adversária\npara vencer a rodada.\nQuem morre não renasce\naté a próxima rodada.\nA primeira equipe a vencer 3 rodadas\nvence a partida.
+19701|Os jogadores são divididos em duas equipes. \nCada equipe precisa achar os dados \nda equipe adversária e levá-los ao \nseu ponto de recuperação para pontuar. \nA equipe com mais pontos \nno fim do tempo definido \nvence a rodada. É preciso recuperar \nos próprios dados antes de poder\ncapturar os dados da equipe adversária.\nOs jogadores podem renascer \nquantas vezes quiserem.
+19789|Os jogadores são divididos em uma equipe\nde ataque e uma de defesa.\nA equipe de ataque precisa\nocupar todos os pontos de controle\nno tempo definido para vencer a rodada.\nA equipe de defesa precisa manter\npelo menos um ponto de controle para\nvencer a rodada.\nOs jogadores podem renascer\nquantas vezes quiserem.\nA primeira equipe a vencer 3 rodadas\nvence a partida.
+20124|Reanimação: Sim\nChat: Todos
+20215|Reanimação: Sim\nChat: Equipe
+20309|Renascer: Não\nChat: Equipe
+20614|Renascer: Sim\nChat: Equipe
+953|Os jogadores são divididos em duas equipes.\nMate os jogadores da equipe adversária\no máximo de vezes possível\nno tempo definido. \nOs jogadores podem renascer\nquantas vezes quiserem.
+1037|Os jogadores são divididos em duas equipes.\nMate todos os membros da equipe\nadversária no tempo definido\npara vencer a rodada. \nQuem morre não renasce\naté a próxima rodada.
+1131|Os jogadores são divididos em uma equipe\nde ataque e uma de defesa.\nA equipe de ataque precisa pegar\numa bomba e usá-la para explodir\nos suprimentos da equipe de defesa\ndentro do tempo limite.\nA equipe de defesa precisa manter\no ponto de suprimentos intacto até\no tempo acabar.\nQuem morre não renasce\naté a próxima rodada.
+1227|Os jogadores são divididos em duas equipes.\nEncontre bombas e destrua os\nsuprimentos da equipe adversária\npara vencer a rodada.\nQuem morre não renasce\naté a próxima rodada.
+1411|Os jogadores são divididos em uma equipe\nde ataque e uma de defesa.\nA equipe de ataque precisa\nocupar todos os pontos de controle\nno tempo definido para vencer a rodada.\nA equipe de defesa precisa manter\npelo menos um ponto de controle para\nvencer a rodada.\nOs jogadores podem renascer\nquantas vezes quiserem.
+1767|Criar uma partida nesta fase vai\nlimitar os jogadores aos que têm\no mapa para download.
+1851|Criar uma sala nesta fase não\nvai deixar você jogar com o\nmapa para download.
+2223|Só jogadores que têm o\nmapa para download\n"Exterior do Arranha-céu, Cidade Alta"\npodem entrar.
+3656|test stage(DUMMY)
+3739|test map(DUMMY)
+3832|Via Expressa de Roppongi
+3932|weapon test(DUMMY)
+4022|Praça da Estação de Shibuya
+4121|Tanque de Tratamento, Setor Oeste 1
+4207|Exterior do Agrocentro, Cidade Alta
+4298|Plataforma da Estação, Cidade Alta
+4395|Estacionamento Subterrâneo, Cidade Alta
+4491|Depósito Subterrâneo, Cidade Alta
+4584|Exterior do Arranha-céu, Cidade Alta
+5697|Uma via expressa em ruínas por causa da\nsubida do mar e da construção da Cidade\nAlta. Fase linear, dividida em trechos\nde rodovia e de túnel.\nEsta fase é só para Controle de Domínio.
+5883|Esta área inclui o famoso cruzamento\nda antes movimentada Shibuya.\nA fase é uma favela cheia de contêineres\ne carcaças de carros velhos em ruínas.
+5974|Uma enorme estação automática de\ntratamento de esgoto operada pela Secretaria\nde Tratamento de Esgoto da Cidade Alta.\nA fase é cheia de passagens estreitas\ne escadarias.
+6058|Uma usina agrícola da Organização Nacional\nde Sistemas Agrícolas Avançados.\nA fase tem vários desníveis.
+6139|O terminal do Nível 3 de Shinjuku da rede de\ntransporte da Cidade Alta.\nA fase tem dois corredores que entrelaçam as\nplataformas do trem, formando vários\ndesníveis.
+6219|Um depósito subterrâneo de veículos sob as\nprincipais vias da Cidade Alta.\nO combate aqui costuma ser intenso, tanto\nnos tiroteios quanto no corpo a corpo.
+6299|Uma área de depósitos construída ao lado\ndo estacionamento subterrâneo. Fase\ncomplexa, que recompensa a estratégia.
+6383|A área em frente a um arranha-céu no meio\nde um distrito político. Os espaços apertados\ncriam gargalos para tiroteios intensos com\nfuzis de assalto e submetralhadoras.
+6566|PARTIDA PÚBLICA
+12626|Partida pública
+12719|Partida privada
+13589|Selecionar regras
+13681|Selecionar fase
+13878|Definir nome da sala
+13980|Criar partida
+14076|Ir para as regras
+14261|Liga/desliga o fogo amigo
+14637|Atualizar
+14731|Convidar amigo
+14831|Convidar party da Xbox LIVE
+14917|Convidar amigos
+15022|Sessões de party da Xbox LIVE
+15118|Ver convites de jogo
+15555|Reanimação: Sim
+15741|Renascer: Não
+16036|Renascer: Sim
+17527|Sobreviva até o fim!
+17615|NEED TRANSLATION
+17926|Vença a partida!\n\n(Sem troca de ataque/defesa da partida anterior)
+18021|Pegue a bomba perto do centro da fase antes\nda outra equipe!
+18113|Capture os dados do inimigo antes que ele pegue os seus!
+18441|Ver equipes
+18809|Ver membros
+19148|Selecionar classe
+19506|Pronto
+19866|Adicionar equipamento
+20310|Pontuação
+20704|Resultados
+22376|Batedor
+22474|Atirador de Elite
+22686|Atacante
+22777|Ninja
+22885|Lutador
+22995|Esmagador
+23090|Artilheiro
+23195|Defensor
+4|Fantasma
+90|Hollow Children
+1038|[[KIGOU:BTN_PS3_R2]] Ir para "A Resistência"
+1132|[[KIGOU:BTN_PS3_L2]] Ir para "O Ministério"
+1324|[[KIGOU:BTN_PS3_START]] [START] Avançar
+1506|Adicionar Equipamento
+3833|Isso vai descartar a arma equipada no momento.\nTem certeza de que quer continuar?
+3933|Você chegou ao número máximo de\narmas que pode comprar.
+12821|Câmera do jogador
+12933|Câmera fixa
+13780|Trocar câmera
+14732|Câmera fixa 1
+14832|Câmera fixa 2
+15023|Câmera fixa 3
+15119|Câmera fixa 4
+15207|Câmera fixa 5
+15292|Câmera fixa 6
+15373|Câmera fixa 7
+15467|Câmera fixa 8
+15556|Câmera fixa 9
+15647|Câmera fixa 10
+15742|Câmera fixa 11
+15832|Câmera fixa 12
+15941|Câmera fixa 13
+16037|Câmera fixa 14
+16124|Câmera fixa 15
+16210|Câmera fixa 16
+16292|Câmera fixa 17
+16387|Câmera fixa 18
+16485|Câmera fixa 19
+16582|Câmera fixa 20
+17616|Digite uma mensagem.
+17721|Digite o nome do clã.
+18715|%s foi expulso.
+18810|Votação para expulsar %s.
+18900|%s não foi expulso.
+19604|%s entrou na sala.
+19790|%s saiu da sala.
+4208|Operar
+4492|Abrir porta
+4585|Chutar
+4670|Virar
+4767|Investida
+4953|Soltar
+5051|Mergulhar
+5146|Acelerar
+5310|Livrar-se
+5389|Puxar Faye
+5546|Pular
+5623|Fechar
+5698|Esconder-se
+5785|Detonar
+5884|Plantar bomba
+5975|Desativar
+6059|Pegar
+6140|Rajada de Choque
+6220|Manter apertado
+6300|Fugir
+6470|Pegar o controle remoto
+6567|Atravessar nadando
+6756|Escalar
+6854|Esquivar
+13150|Tempo de operação
+13235|Limite de pontos
+13320|Rodadas
+13407|Efeitos de habilidade
+13497|Compra de armas
+13590|Missões
+13981|3 min.
+14077|5 min.
+14170|10 min.
+14262|20 min.
+15024|5
+15120|30
+15208|99
+16038|1
+16125|2
+16211|3
+16293|4
+16486|6
+16583|7
+16689|8
+16785|9
+16987|Desativado
+17087|Ativado
+17927|Não
+18022|Sim
+20705|Resultado da Partida
+20788|Resultado Pessoal
+20885|Prêmios
+20982|Habilidade
+21071|Variedade
+21681|Fuzis de assalto
+21767|Submetralhadoras
+21962|Fuzis de precisão
+22057|Metralhadoras leves
+22159|Espingardas
+22260|Pistolas
+22377|Granadas
+22475|Armas especiais
+22778|Classificação
+22886|Desafio
+22996|Histórico de Partidas
+502|Pontuação VS
+592|Proporção A/M VS
+685|Pontuação Co-op
+1412|Posição
+1507|Nível
+1592|ID Online
+1683|Pontuação
+1852|Abates
+1941|Mortes
+2032|A/M
+2128|Rodada
+2224|Gamertag
+2399|Arma
+2468|Pontuação da Partida
+3295|Informações Básicas
+3394|VS
+3570|CO-OP Xbox LIVE
+3740|EXP
+3934|Conclusão
+18114|Pular cena
+18203|Continuar
+4493|Teste de Reconhecimento de Voz
+4586|Lista de Palavras Reconhecidas
+4671|Calibrar Limites de Pontuação
+4768|Ajuste de Ruído
+5390|Reconhecimento OK
+5469|Reconhecimento Insuficiente
+5624|Erro de Reconhecimento
+5699|Não Reconhecido
+6301|Resultado do Reconhecimento
+6384|Limite de Reconhecimento
+6471|Restaurar Padrões
+7175|Fale as palavras abaixo com clareza no microfone.
+7638|Reconhecimento bem-sucedido.\nPressione [[KIGOU:BTN_DECIDE]] para ir para a próxima palavra.
+7737|Sua voz não saiu clara e não foi reconhecida direito.\nPressione [[KIGOU:BTN_DECIDE]] para ir para a próxima palavra.
+7826|Outra palavra foi reconhecida.\nPressione [[KIGOU:BTN_DECIDE]] para ir para a próxima palavra.
+7914|A palavra não foi reconhecida direito.\nPressione [[KIGOU:BTN_DECIDE]] para ir para a próxima palavra.
+8004|O microfone não está conectado direito.\nConecte o microfone de novo.\nPressione qualquer botão para cancelar o teste de reconhecimento de voz.
+8076|Todas as palavras foram reconhecidas direito.\nAgora você pode jogar usando o reconhecimento de voz.
+8154|Nem todas as palavras foram reconhecidas direito. Pode ser\ndifícil jogar com reconhecimento de voz. Pode haver\num problema no microfone ou nas configurações.
+8236|A maioria das palavras foi reconhecida direito.\nDeve dar para jogar com reconhecimento de voz falando\nde forma simples e clara.
+8327|As palavras não foram reconhecidas direito. Jogar com\nreconhecimento de voz pode ser difícil com estas configurações.\nPode haver um problema no microfone ou nas configurações.
+8507|Há algum problema com o volume do microfone? Confira\nse não há problema com o microfone ou com o volume\ndo sistema. Confirme também se o mudo do\nseu microfone não está ligado.
+8597|Se o reconhecimento de voz não\nfuncionar para você, ainda dá para\nusar os botões. Vá em OPÇÕES e,\nem CONFIGURAÇÕES DO JOGO, desligue\no Reconhecimento de Voz ou\nsimplesmente não conecte um microfone.

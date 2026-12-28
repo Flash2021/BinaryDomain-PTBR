@@ -1,0 +1,144 @@
+8497|Isso. Bem quietinho.{t77}
+8585|Articule, sargento! Articule!{t98}
+15199|Opa, o quê? Sargento,\nvocê disse mesmo o que acho que disse?{t167}
+15282|Entendo. Bom, se serve de algo, sargento,\nnão tenho problema nenhum com você se joga nesse time.{t177}
+15362|Ainda assim, acho melhor para nós dois\nfingirmos que isso nunca aconteceu.{t163}
+15458|Ei, não me ofendo se você disse.\nMas vamos manter isto profissional, sargento.{t146}
+15545|Vamos, em frente.{t76}
+15638|Olhe, sargento, não tenho problema nenhum com você\nse joga nesse time.{t101}
+15731|Mas temos uma missão pela frente,\nentão vou fingir que não ouvi isso. Em frente.{t169}
+15821|Por que está tão quieto? Não, deixe para lá.\nNão diga nada.{t154}
+15930|Devemos nos apressar. Em frente.{t65}
+16023|O quê? Não estou entendendo bem-- não,\ndeixe para lá. Não diga nada.{t198}
+16024|Talvez seja melhor parar de sonhar acordado em voz alta,\nsargento. Volte para a realidade, filho.{t151}
+16113|Me avise quando tiver voltado.\nNão tenha pressa, se precisar.{t109}
+16199|Sargento, essa sua palhaçada constante está me dando\ndor de cabeça, sabia?{t149}
+16475|Já voltou?\nSe precisar de tempo para se recompor, me avise.{t106}
+580|Decisões cirúrgicas, sargento.\nContinue assim, afirmativo?{t122}
+674|Heh, pelo menos você confia nas suas habilidades.{t106}
+774|Não se atreva a me decepcionar, Survivor.{t72}
+865|Essa atitude fraca não é do seu feitio, sargento.\nVocê pode se sentir confiante. Sério, eu prometo.{t185}
+1025|Hum. Suponho que ter o apoio do seu oficial superior\nnão faz mal. Entendo.{t175}
+1119|Muito bem, devemos ir. Em frente!{t77}
+1309|O que aconteceu com aquela sua confiança, soldado?\nAh, bom, acho que não posso forçar.{t158}
+1398|Muito bem, vamos. Em frente!
+1491|O que está dizendo? Acho que não entendi.{t76}
+1576|Ah, bom. Devemos ir. Em frente.{t78}
+1492|Sempre feliz em seguir ordens assim, sargento.{t88}
+1577|Você teve um ótimo domínio da situação\ne agiu de acordo. Continue assim.{t134}
+1671|Eu não teria feito melhor.{t56}
+1758|Não precisa bancar o modesto, sargento.{t80}
+1839|Vamos, devemos seguir caminho.{t59}
+1929|O quê, não gosta de ser elogiado?\nNão entendo você, sargento.{t128}
+2019|Estou quase farto de você.{t60}
+2114|Qual é o problema?\nPoderia ao menos ter a cortesia de responder.{t132}
+8783|Sargento, que decisão foi aquela lá atrás?\nEstá tentando me matar?{t141}
+8864|Vá à merda! No que você estava pensando?!{t70}
+8947|Esqueça. Não consigo lidar com você.{t79}
+9028|Então pense antes de dar instruções da próxima vez.\nTome a decisão certa ou não tome decisão nenhuma.{t178}
+9114|Não fale assim com o seu oficial superior,\nsargento!{t105}
+9211|Eu deveria denunciá-lo ao QG. Garanto que se arrependeria.{t130}
+9293|Vamos, diga alguma coisa!{t57}
+9471|O que está dizendo? Vamos, fale coisa com coisa!{t80}
+9555|Falaremos disso depois. Não vou deixar isto passar.{t111}
+9556|Ei, Dan! O que foi aquilo?\nVocê quase matou todos nós!{t108}
+9645|NÃO dê ordens no campo de batalha se não tem controle\nda situação! Fui claro, sargento?{t190}
+9717|Não tome decisões de improviso de novo.\nErros aqui podem matar um companheiro de armas.{t169}
+9794|Chega de responder! Estou por aqui\ncom essa sua atitude de merda!{t139}
+9874|Tome jeito, sargento!{t72}
+9960|Chega de insolência! Você tem ideia\ndo que está em jogo aqui?{t150}
+10217|O que está dizendo? Tente não fugir do assunto.{t96}
+17078|Bom trabalho, sargento.\nEntendo por que o chamam de Survivor.{t116}
+17165|Pelo jeito ninguém pode dizer que aquilo foi só\nquestão de sorte, não é?{t92}
+17244|Hah, olhe só isso.{t71}
+17324|Tenho grandes expectativas a seu respeito, sargento.{t81}
+17415|Você é mesmo um sujeito confiante, não é?\nIsso é bom.{t111}
+17515|Estou ansioso para você me mostrar como se faz.{t83}
+17911|É preciso ter colhões de aço para se manifestar\nse quiser liderar uma equipe, sargento.{t127}
+18010|É assim que se faz, sargento. Muito bem conduzido.\nQuero continuar vendo isso de você. Consegue?{t175}
+2386|Eu o decepcionei lá atrás, sargento. Desculpe.{t94}
+2456|Você tem razão. E não tenho desculpa.{t84}
+2542|Cá estou eu, levando sermão motivacional de um subordinado.\nEstou ficando velho.{t141}
+2617|Vou contar com você daqui em diante, sargento.\nNão me decepcione.{t120}
+2703|Hã? O quê? Não fique esquisito comigo, soldado.{t104}
+2789|Droga, hoje estou um imbecil, hein?\nApenas me deixe em paz um pouco, certo?{t161}
+2871|O quê, não tem nada a dizer?\nNão fique esquisito comigo, soldado.{t122}
+3079|O que está dizendo? Não fique esquisito comigo, soldado.{t99}
+3187|Obrigado por me salvar, sargento.{t50}Se algo acontecer comigo,\nquero que você assuma o comando no meu lugar. Entendido?{t147}
+3281|Eu sabia que podia contar com você. Mas é um grande\n"se". Não pretendo morrer tão fácil.{t171}
+3476|Essa atitude fraca não é do seu feitio, sargento.\nVocê pode se sentir confiante. Sério, eu prometo.{t186}
+3648|Não me entenda mal. Ainda é um grande "se".\nNão pretendo morrer tão fácil.{t136}
+3727|Mas, enfim, devemos ir andando.\nConto com você.{t89}
+4012|O que está dizendo? O que aconteceu com\naquela confiança, soldado? Ah, bom, acho que não posso forçar.{t179}
+10462|Aquilo foi uma porcaria, sargento!\nVocê está ao menos tentando?{t100}
+10536|Bom, então é bem decepcionante.\nParece que eu o superestimei.{t130}
+10622|Então tome jeito, diabos, soldado!\nE não me faça repetir!{t128}
+10693|Chega de gracinhas, sargento.\nEsta não é a hora nem o lugar.{t143}
+10856|Vamos, responda! Argh! Isto é inútil.{t107}
+10949|Do que está falando? Acorde!{t87}
+11127|Não me faça ter que repetir isto!{t80}
+11303|Você fez uma cagada e tanto, sargento. Francamente,\nvocê é um fardo para esta equipe. Está me ouvindo?{t181}
+11386|Tem alguma noção da situação em que está?\nEntão demonstre.{t136}
+11466|Concentre-se na missão. Se sobreviver,\nvamos decidir o que fazer com você depois.{t142}
+11547|Você não faz ideia do que está acontecendo ao seu redor,\nnão é? Por Deus.{t142}
+11625|Isto é uma inutilidade dos infernos!{t59}
+11707|Não zombe de mim, sargento! Não estou com humor para isso.{t100}
+18970|Ei, Dan! Para onde está mirando?\nEstá tentando me matar?{t119}
+19043|Seu bostinha. Isto não é motivo de riso!{t112}
+19136|Não precisamos levar tiro dos dois lados.{t108}
+19230|Este é o seu único aviso, sargento. Lembre-se disso.{t122}
+19320|Essa fala é minha, seu babaca!{t66}
+19689|Já basta, sargento! Está tentando me matar?\nSe tem uma desculpa, quero ouvi-la!{t178}
+19856|Da próxima vez não vou ser tão tolerante.\nLembre-se disso, sargento!{t132}
+19942|Vá à merda!{t65}
+20117|Grraah!{t48}
+20298|Tem colhões para encarar o inimigo,\nmas não o seu oficial no comando. Patético.{t161}
+20397|Enfie isso!{t67}
+4198|Você está quieto demais, sargento.\nEsqueceu como se fala?{t109}
+4287|Não, parece que não esqueceu mesmo.\nPelo jeito eu não devia ter me preocupado.{t149}
+4385|Certo, tudo bem. Desculpe ter perguntado.{t82}
+4481|Não precisa se desculpar. Foi só uma pergunta.{t86}
+4574|Sabe, poderia ao menos responder isso.{t64}
+4661|O que isso quer dizer?{t56}
+4756|Mas tudo bem. Pelo menos sabemos que você ainda funciona.{t95}
+5137|Por que está tão quieto, sargento?\nPode ao menos me responder?{t111}
+5226|Na maior parte do tempo você não cala a boca.\nSó conferindo se ainda está vivo.{t123}
+5302|Não aja feito um moleque mimado.{t61}
+5460|É só isso que tem a dizer? Minha nossa.{t101}
+5536|Qual é o problema, sargento? O que há com você?{t68}
+5614|O que está dizendo? Quer saber,\ntalvez seja melhor você ficar quieto.{t121}
+12261|Sargento, estou farto da sua tagarelice.\nPor favor, cale a boca.{t151}
+12344|Isto não é um passeio agradável.\nMantenha a cabeça na missão, sargento.{t122}
+12429|Você não consegue controlar essa sua atitude sarcástica,\nnão é?{t109}
+12809|Pronto. Vamos andando?{t74}
+12922|Apenas cale a boca. Não me faça repetir.{t108}
+13138|Dan, você nunca cansa de falar?\nCale a boca de uma vez.{t133}
+20693|Sargento, você precisa ser mais claro.\nConsegue fazer isso?{t113}
+20779|Viu, você consegue.\nDevia ter feito isso antes, meu caro.{t110}
+20973|Entendo as palavras em si,\nsó não o que você está tentando fazer com elas.{t140}
+21062|Não podemos ficar de palhaçada, sargento.\nConcentre-se na missão.{t96}
+21159|Bom, melhor nada do que as besteiras que você\nestava dizendo antes.{t104}
+21253|Tudo bem. Apenas fique quieto.{t61}
+21468|É, deve ser o sotaque ianque.\nNão entendi uma única palavra.{t126}
+21671|Não sei o que dizer, sargento.\nTente pegar mais leve no sotaque.{t126}
+2306|Valeu. Bom, não que seja nada fora do comum\npra mim. Acha que consegue me impressionar como eu te impressiono?{t219}
+2387|Que bom ver que você se acha.\nTô ansiosa pra ver o que você consegue fazer!{t131}
+2457|Ei, que atitude é essa?{t78}
+2543|Qual é, você não é o tal do "Survivor"?{t88}
+2618|Opa, não fica bravo comigo! Calma.{t105}
+2790|Qual é, pelo menos me responde.{t74}
+2976|Grr, tanto faz. Vamos.{t78}
+3080|Como é?{t40}
+3189|Ah, isso não é nada. Peraí--você tá impressionado\nporque achava que eu era inútil, né?{t173}
+3282|Valeu pelo espantoso voto de confiança, Survivor.\nAchei que você me julgava melhor que isso.{t179}
+3382|Pelo jeito eu esperei demais de você.{t61}
+3477|Posso não ter o seu histórico,\nmas isso não quer dizer que você deva me subestimar.{t130}
+3563|Cuida das suas costas, Survivor.{t65}
+3649|Ei, foi algo que eu disse?\nNão esquenta com isso.{t125}
+3728|Guarda isso pro inimigo, beleza?{t58}
+3821|Qual é o problema?\nTímido demais pra falar com uma garota bonita, soldado?{t128}
+3921|Relaxa,\nnós britânicas já nascemos com cinto de castidade.{t120}
+4013|Hã... O quê?{t42}
+4108|Deixa pra lá. Vamos andando.{t69}
+10383|Desculpa. Eu sabia que tinha feito besteira lá atrás.\nEu estraguei as coisas pra você, né?{t155}
+10463|Valeu por dizer isso. Mas eu prometo\nque não vou vacilar assim de novo, não se preocupa.{t155}

@@ -1,0 +1,170 @@
+3888|Não esperava aquelas coisas de novo. Nunca falta emoção.{t132}
+4823|Uooooaaah!{t28}
+9354|Bo, segure em mim! Mexa esse traseiro.{t66}
+13840|Valeu!{t35}
+459|Sargento! Segure a minha mão! Mexa-se! Vamos!{t108}
+4918|Peguei! Valeu!{t35}
+14314|Bo! Segura em mim! Vamos!{t54}
+18868|Te peguei! Valeu!{t35}
+743|Uooooaaah!{t32}
+5281|Comandante, segure em mim! Vamos!{t79}
+9932|Uooooaaah!{t39}
+14315|Rachael, segure em mim! Temos que ir!{t85}
+999|Chefe, anda logo!{t63}
+5593|A gente vai se afogar aqui se você não fizer alguma coisa!{t89}
+5750|Vamos nos afogar se você não fizer alguma coisa.{t74}
+5843|A gente vai se afogar aqui sem ajuda!{t81}
+10009|Vê se consegue desligar a água.\nTem que ter uma sala de controle por aqui!{t129}
+10191|Deve haver um sistema de controle em algum lugar.\nEncontre-o e pare a água!{t140}
+10359|Deve ter uma sala de controle aqui perto.\nVê se consegue desligar a água!{t146}
+14691|Merda! Não tem nenhum jeito de sair daqui?!{t95}
+14789|Está me dizendo que não há saída?!{t68}
+14878|Por Deus. Não há nenhum jeito de sair daqui?{t95}
+14975|Não tem saída?!{t51}
+19469|(tosse) (engasga){t111}
+19565|(tosse) (engasga){t107}
+19664|(tosse) (engasga){t104}
+19751|(tosse) (engasga){t103}
+1092|Faz alguma coisa, irmão!{t63}
+1192|Dan, não pode fazer alguma coisa?!{t66}
+1278|Não dá para fazermos nada a respeito? Merda!{t103}
+1374|Tem que ter alguma coisa que a gente possa fazer!{t79}
+5751|Isso é ruim, muito ruim.{t94}
+5844|Isso não está com uma cara boa!{t58}
+5938|Eu não tinha planejado nada parecido com isto!{t75}
+6020|A gente não vai aguentar muito mais.{t70}
+6622|A gente tem que subir mais!{t77}
+6717|Não adianta ficar aqui. Subam mais!{t91}
+6813|Não podemos ficar aqui. Subam mais!{t86}
+6898|Grr! Vamos subir mais ainda.{t81}
+7489|Porra, isso é o mais alto que dá pra ir!{t114}
+7591|Isso é o máximo que podemos ir!{t75}
+7695|Estamos no topo! Inferno!{t95}
+7789|Ah, não, não dá pra ir mais longe.{t77}
+8463|Dan! Desliga essa porra de água, rápido!{t121}
+8558|Dan! Pare essa água! Eu imploro!{t96}
+8654|Dan, ande logo e desligue essa água!{t101}
+8749|Não dá pra desligar essa água, Dan?!{t71}
+10096|Hrgh!{t147}
+11770|O sistema de drenagem de emergência foi ativado.{t111}
+12681|Mudando do modo de enchimento para o modo de drenagem.{t87}
+13643|Drenagem concluída. Liberando a trava do tanque.{t130}
+14879|A água parou.{t54}
+14976|Ele desligou?{t48}
+15168|Parou?{t79}
+16743|Cara, achei que eu já era. Valeu, Danny Boy.{t135}
+16845|Não vamos mais nos afogar,\nmas eu ainda posso ter um ataque do coração.{t178}
+17139|Ufa... Você salvou a minha vida, Dan.{t106}
+19470|Aqui é o Dan. Missão cumprida.\nVoltando até vocês.{t111}
+1464|Bom trabalho, soldadinho. E dessa vez é sério.{t111}
+1551|Entendido. Você é um soldado e tanto, Dan.{t111}
+1645|Você é incrível, Dan.\nNão é à toa que te chamam de Survivor.{t134}
+3346|Chegamos à Cidade Alta sem nenhum arranhão.\nVamos esperar você aqui.{t110}
+3446|Chegamos à Cidade Alta sem incidentes.\nAguardarei aqui até vocês nos alcançarem.{t144}
+3536|A gente chegou à Cidade Alta em segurança.\nVamos esperar vocês aqui.{t112}
+5939|Dan, vem cá. A gente tem que ir.{t84}
+6181|Sargento, desça aqui. Temos que ir andando.{t92}
+6262|Dan, vem pra cá.\nNão quero ficar aqui nem mais um segundo.{t124}
+1817|Merda! Eles encurralaram a gente!{t95}
+1903|Isso não é bom! Eles nos encurralaram!{t86}
+2000|Eles nos empurraram para um beco sem saída! Por Deus!{t103}
+2081|Pra onde a gente vai agora?! Estamos presos!{t85}
+6348|Espera um minuto, porra! Trancaram a gente! E agora?!{t129}
+6428|Espere! Fomos trancados?! Não há nenhuma saída?!{t110}
+6523|Esperem, acabaram de nos trancar?!\nNão conseguimos abrir?!{t125}
+6623|Ah, não! Estamos trancados! Não tem saída!{t113}
+10835|Q-que porra é essa?! Água?!{t85}
+10920|Isso é água?!{t47}
+11014|Ah, inferno! Água!{t60}
+11098|Ótimo, agora tá enchendo de água!{t79}
+15520|O sistema de bombeamento ligou!\nA gente vai se afogar aqui!{t109}
+15611|O sistema de bombeamento deve ter sido ativado.\nVamos nos afogar!{t117}
+15698|Aqueles desgraçados imundos ligaram o sistema de bombeamento!{t95}
+15799|O sistema de bombeamento ligou!\nEu prefiro NÃO me afogar, obrigada!{t157}
+20274|A gente tem que subir mais! Vamos!{t80}
+20373|Não adianta esperar aqui. Vamos subir o máximo que pudermos!{t102}
+20476|Para o alto, pessoal! Andando!{t72}
+20576|Vamos subir o máximo que der. Vamos!{t80}
+1904|Sabia que você ia voltar pela gente, irmão!\nA gente ficou preso aqui dentro.{t137}
+2082|Como estou feliz em vê-lo, Dan!\nParece que ficamos presos!{t134}
+2186|Dan, você voltou pela gente!\nA gente tá preso aqui. Devia ter tomado mais cuidado.{t167}
+6524|Uou! Isso é ruim. Essa água do caralho não para de subir.{t117}
+6718|A água está chegando a um nível crítico,\nmas ainda não para.{t116}
+6814|Isso não é bom. O nível da água tá ficando alto demais.{t122}
+12682|Merda! Fim da linha...{t77}
+12782|Não... Merda! É o fim...{t413}
+12892|Droga! É o fim... Fim da linha...{t83}
+12997|Merda! Parece que é o fim...{t93}
+21330|(gorgolejos, afogando){t156}
+21439|(gorgolejos, afogando){t215}
+21540|(gorgolejos, afogando){t171}
+21638|(gorgolejos, afogando){t195}
+6429|(morrendo afogado){t233}
+6525|(morrendo afogada){t308}
+6624|(morrendo afogado){t230}
+6719|(morrendo afogada){t111}
+2601|Obrigado, sargento. Agradeço o resgate.{t77}
+7137|Morrer no meio desta imundície não é como eu quero partir,\nse é que me entende.{t112}
+11597|Quero dizer, uma morte tranquila na cama nunca\nesteve nos planos. Mas não era bem isso que eu tinha em mente.{t172}
+16342|E aquele elevador para os níveis de cima?\nVocê o encontrou?{t98}
+21127|Ótimo. Eu temia que você me dissesse\nque só havia escadas.{t113}
+2519|Se fosse assim,\neu dava meia-volta e matava o Mifune eu mesmo.{t125}
+7490|Se fosse esse o caso,\neu já teria voltado e atirado no Mifune eu mesma.{t130}
+11771|Se não houvesse elevador,\neu talvez voltasse e matasse o Mifune eu mesma.{t133}
+16641|Francamente, acho que eu me juntaria a vocês. Que maldita bagunça.{t97}
+21440|Certo, vamos sair deste fedor.\nParece que perdi toda a sensibilidade do nariz.{t157}
+2945|Estou dizendo, para mim, chega da yakuza. Nunca mais.{t103}
+11951|O quê, você está do lado do Mifune?\nSei que ele simpatizou com você, mas mesmo assim.{t154}
+21639|E o que motivou esse desabafo?\nVocê é mesmo um homem estranho.{t121}
+7874|Sim, bem, tenho certeza de que todos pensamos o mesmo.\nNão precisa me agradecer.{t130}
+17140|Começo a me perguntar se o senhor está perdendo o juízo, sargento.\nHomem esquisito.{t141}
+3447|Sargento, por mais grato que eu esteja,\nnão vou perder tempo decifrando a sua lenga-lenga.{t150}
+12406|Não há elevador?! Quer dizer que temos que subir tudo\npela maldita escada?!{t136}
+17141|Opa, relaxa, cara. O meu irmão só tá zoando com você.{t106}
+17216|Charlie, acalme-se. O Dan só está brincando.{t96}
+17390|Calma, Charlie. Ele só tá brincando.{t81}
+21831|Pelo menos, espero que sim.\nSenão eu dou meia-volta e mato o Mifune eu mesmo.{t157}
+21926|Espero que esteja, de qualquer forma. Se realmente não houvesse elevador,\neu voltaria e mataria o Mifune eu mesma.{t191}
+22118|Pelo menos, é bom que esteja.\nSenão eu volto e atiro no Mifune eu mesma.{t134}
+8203|Você tem mesmo a linha de raciocínio mais estranha.\nO que diabos se passa nessa sua mente minúscula?{t170}
+12683|Agora apenas responda à pergunta.\nVocê encontrou o elevador ou não?{t104}
+17305|Opa, relaxa, cara. É claro que tem elevador.{t98}
+17391|Charlie, acalme-se. Por que não estaria lá?{t92}
+17579|Calma, Charlie. O elevador vai estar lá.{t92}
+22119|Pelo menos, é bom que tenha.\nSenão eu dou meia-volta e mato o Mifune eu mesmo.{t142}
+22219|E, se não estiver, bem,\neu talvez volte e mate o Mifune eu mesma.{t150}
+22439|Pelo menos, é bom que esteja.\nSenão eu volto e atiro no Mifune eu mesma.{t135}
+8377|Alguém me responda,\npelo amor de Deus! Vocês encontraram o elevador ou não?{t134}
+3987|O quê? Fale coisa com coisa, pelo amor de Deus, e responda\nà pergunta! Encontrou o elevador ou não?{t171}
+22836|Então o que exatamente você está tentando dizer?! Ah, esqueça.{t103}
+8836|Calma, eu só estava agradecendo.\nNão vou mais me dar ao trabalho.{t125}
+18163|Não peça desculpas, você acabou de salvar o meu traseiro. Sou grato.{t109}
+4452|Pelo contrário, obrigado A VOCÊ. Você salvou o meu traseiro,\ne sou grato.{t130}
+13554|Tudo bem, não precisa dizer nada.\nApenas saiba que sou grato.{t142}
+23252|Desculpe, o quê? Ah, deixe para lá.{t74}
+9090|Dan... Obrigada. Sem você,\neu poderia ter morrido nesta imundície.{t163}
+13644|Por outro lado, vamos deixar claro que\neu não pedi a sua ajuda.{t149}
+18410|E então, encontrou o elevador para os níveis de cima?{t101}
+54|Ótimo. Por um momento achei que teríamos que\nsubir pela escada.{t124}
+4726|Cara, nem brinca com isso.{t56}
+5011|Isso não tem a menor graça.{t53}
+9268|Vou te dizer uma coisa: se o elevador estiver quebrado,\npodemos todos voltar e matar o Mifune. Combinado?{t177}
+13941|Certo, devemos ir.\nNão vejo a hora de sair deste lugar.{t117}
+18687|Calma, só estou brincando.\nSe não houver elevador... eu mesma o mato.{t180}
+5012|Não fique bravo, só estou brincando. Bem, meio brincando.{t149}
+14130|Espere até conferirmos o elevador antes de me agradecer.{t91}
+552|Cuidado. O Survivor tem uma reputação a zelar,\nlembra?{t138}
+9693|Não é hora de sussurrar coisinhas doces, Dan.\nVocês, americanos, me confundem mesmo.{t192}
+19109|Desculpe, não entendi o que você quer dizer.\nDeixe para lá.{t129}
+5436|O quê?! Está dizendo que não há elevador?!{t92}
+9933|Vamos mesmo ter que\nsubir de escada até a Cidade Alta?!{t115}
+14408|Relaxa, Faye.\nO meu parceiro aqui solta piada que nem a gente respira.{t135}
+14692|Ah,\nnão leva ele a sério. Dan, para de brincadeira.{t137}
+19301|Vou te dizer uma coisa: se o elevador estiver quebrado,\npodemos todos voltar e matar o Mifune. Combinado?{t202}
+920|Tem alguma coisa errada na sua cabeça.{t71}
+5594|E então, encontrou o elevador para os níveis de cima?{t106}
+9934|Qual é, Faye. O Mifune sabe que, se não tiver,\neu dou meia-volta e meto bala no rabo dele.{t159}
+10192|Vai estar lá, Faye.\nNem o Mifune mandaria a gente atrás de miragem.{t144}
+19566|Bem, está claro que você não sabe. Mais alguém?{t104}
+1193|Vocês encontraram o elevador para os níveis de cima\nou não?{t101}
+14977|Como? Não entendi... Olhe, deixe para lá.{t161}

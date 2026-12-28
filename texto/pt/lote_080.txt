@@ -1,0 +1,142 @@
+2307|Deve ser uma vida bem despreocupada a sua.{t82}
+2388|Ah, é? Envergonhado, nervoso ou quer agir sozinho?\nPorque eu sei que você tá a fim dela.{t221}
+2458|Deixa pra lá, vamos só continuar.{t87}
+2619|Certo. Vamos, bora logo.{t89}
+9381|Qual é o problema, Dan? Você não prestou pra nada\nlá atrás. Aquilo foi o melhor que você consegue?{t155}
+9472|Ah, não seja tão chorão.{t79}
+9557|Toma jeito. Você é o Survivor, não é?{t92}
+9646|É? Então se esforça um pouco mais da próxima vez. Vamos,\neu sei que você é capaz.{t171}
+9718|Você tá pior do que eu imaginava.{t67}
+9795|Não tem nem energia pra falar?\nDeve ter saído dessa vivo por um triz.{t157}
+10033|Desculpa, não consigo entender o que você tá dizendo.{t79}
+10124|Enfim, só toma jeito, tá? Sei que você consegue.{t102}
+10218|Dan! Para de fazer corpo mole no meio da luta!{t90}Nem sempre eu vou conseguir salvar o seu rabo\nquando a coisa esquentar, entendeu?{t111}
+10296|Então se liga. Nenhum de nós tem o luxo\nde baixar a guarda.{t131}
+10384|Tô contando com você, Survivor.{t64}
+10464|Inferno, não tem como conversar com você. Tá bom.\nVai à merda.{t138}
+10538|Você nem tá ouvindo uma palavra do que eu digo, né?\nTá bom, vai lá e morre. Tô nem aí.{t178}
+10624|Qual é, pelo menos fala alguma coisa! Inferno.{t111}
+17809|Dan, uma coisa é ficar secando a minha bunda, outra é\npôr ela na sua mira. Tá tentando me matar?!{t180}
+17912|Ah, seu filho da puta convencido. Agora a coisa ficou séria.{t108}
+18105|Que Deus te ajude se a gente tiver que ter\nessa conversa de novo. Babaca.{t144}
+18194|Maldito! Isso não é motivo de riso!{t95}
+18349|Qual é, por que você não fala nada? Porra!{t119}
+18432|Do que você tá falando? Não entendo.{t104}
+18525|Droga, não me deixa puta agora!{t78}
+18619|Tá tentando me matar, Dan?!\nOlha pra onde tá atirando!{t129}
+18706|Hunf!{t33}
+18797|Da próxima vez, é no saco.{t82}
+18890|Vai se foder!{t85}
+19232|Seu covardezinho de merda. Fugindo de mim?{t101}
+19322|Grrah!{t39}
+2978|Ei, Dan, por que você não fala comigo?\nCansado ou algo assim?{t118}
+3081|Sério? Para de choramingar e age feito homem.{t112}
+3190|É só responder quando eu te pergunto algo--\nisso se chama comunicação.{t118}
+3383|Ah, ótimo. Pelo jeito você não tá tão cansado assim.{t118}
+3922|Você tá tão quieto, Dan. Algum problema?{t91}
+4014|Hum. Bom, só tira a cabeça das nuvens, tá?{t109}
+4110|Bom, não vem ajuda nenhuma, então aguenta firme.{t80}
+4200|A gente tem que passar por isso sozinho.{t75}
+4289|Então aguenta firme e começa a se comunicar, tá?{t107}
+4387|Ainda nada? Inferno, qual é a sua?{t106}
+4483|Lá vai você, falando besteira de novo.\nSó tira a cabeça das nuvens, tá?{t156}
+11129|Dan, você acha que conseguiria achar um\nou dois momentos pra calar essa porra de boca?{t163}
+11216|Olha a situação em que a gente tá.\nJogar conversa fora não vai ajudar em nada.{t158}
+11305|A gente precisa ir. Em frente.{t89}
+11388|Só cala a boca. Tô ficando de saco cheio da sua tagarelice.{t117}
+11549|Ei, segura um pouco a onda, boca grande.{t90}
+11709|Beleza, vamos andando. Anda.{t83}
+11881|Credo, Dan, por favor, dá pra calar a boca de uma vez?{t111}
+11984|Desculpa. É que a gente não tem tempo pra ficar de papo.{t94}
+12173|Então fala sozinho. Porque eu tô de saco cheio de você.{t83}
+12263|Não tô conseguindo te fazer entender, né?{t72}
+12346|Quer saber? Fala sozinho.\nPorque eu tô de saco cheio de você.{t108}
+12431|Viu, é só isso. Vamos, bora.{t122}
+12517|Não? Não curtiu a ideia?\nBom, que maravilha...{t150}
+19498|Do que você tá falando, Dan?\nTenta falar de um jeito que eu entenda.{t161}
+19592|Beleza, ótimo. Assim mesmo.{t83}
+19692|Ah, bom, pelo menos agora dá pra entender você.{t98}
+19944|Ainda não te entendo. Isso não é um bom sinal.{t120}
+20399|Dan, o que você tá dizendo? Desculpa,\nmas não consigo entender. Você me entende direito?{t179}
+20503|Beleza, essa foi alta e clara. Ótimo.{t96}
+20605|Bom, isso eu ouvi bem. E vai se foder.{t125}
+20695|Bom, consigo entender o que você tá dizendo,\nmas não o que você quer dizer com isso.{t139}
+20781|Ah, bom. Vamos continuar. Vamos, bora.{t99}
+20880|Ei, eu te fiz uma pergunta.\nQual é, cara, sério.{t134}
+20975|Inferno. Ainda não tô entendendo.{t84}
+1120|Obrigado, monsieur.\nConfio que foi do seu agrado?{t113}
+1215|Fico muito satisfeito que o senhor aprove.{t91}
+1311|Ah. Compreendo.{t58}
+1400|Vou me empenhar para elevar o meu desempenho em combate\nàs especificações do senhor.{t148}
+1494|O senhor parece descontente comigo. Minhas desculpas.{t116}
+1579|Isso é tudo, monsieur? C'est bon.{t100}
+1673|Sinto muito.\nNão consegui discernir o sentido do que o senhor disse.{t146}
+2021|Obrigado, monsieur. O senhor também se sai muito bem,\npara um humano. Estamos de acordo, c'est vrai?{t214}
+2117|Muito grato. É uma honra atuar lado a lado\ncom o lendário Survivor.{t168}
+2213|Claro. Vou ajustar a minha opinião de acordo.{t109}
+2308|Parece que falei demais. Minhas desculpas.{t117}
+2389|Não há de quê.{t59}
+2545|Perdão, s'il vous plaît,\nmas não compreendi totalmente a sua resposta.{t167}
+9294|Eu apenas agi conforme as instruções.\nHá algum problema, monsieur?{t152}
+9382|Se o senhor me der as orientações adequadas,\nfarei o possível para cumpri-las.{t202}
+9473|Ah, é bom ouvir isso. Fico aliviado.{t104}
+9558|Sinto-me honrado, monsieur.{t59}
+10034|O meu modelo não comete erros, monsieur.{t70}Qualquer desempenho insatisfatório só pode\nser resultado de erro humano, non?{t157}
+10125|De fato. Sugiro, portanto, que forneça instruções\nmais adequadas no futuro.{t156}
+10219|Então talvez o senhor possa me fornecer\num programa superior?{t129}
+10297|Non? Talvez programação não seja a especialidade do senhor.{t139}
+10385|Não há de quê.\nAgora, se não houver mais nada?{t112}
+17605|Já estou cumprindo esta tarefa até o limite\ndas minhas capacidades, monsieur. Por favor, compreenda.{t192}
+17810|Compreendo. Mas, lamentavelmente,\nsou incapaz de atender aos seus desejos.{t158}
+17913|O senhor não precisa se desculpar comigo, monsieur.\nCompreendo a sua frustração.{t150}
+18012|Tempo de conversa esgotando em 3... 2... 1...{t161}
+18526|Certainement, monsieur. Eu aconselharia que o senhor\ntambém se esforçasse para se concentrar na operação.{t173}
+18620|Excelente, monsieur. Vamos nos apressar, então?{t113}
+18707|Compreendo.\nEntão fique à vontade para render abaixo do esperado, monsieur.{t155}
+18798|Agirei de acordo.{t62}
+18891|Merci beaucoup.\nVou me empenhar para operar nas especificações máximas.{t175}
+18973|Há algum problema, monsieur?\nPor favor, me avise se houver.{t147}
+19046|Minhas desculpas.\nNão tenho certeza do que o senhor tentou dizer.{t138}
+19139|Sinto muito.{t46}
+2873|Não foi nada. Afinal, o meu modelo é apenas um\ninstrumento projetado para dar assistência aos humanos.{t214}
+2979|Esplêndido. Vamos seguir caminho, então?{t95}
+3082|Peço desculpas se falei fora de hora, monsieur.{t112}
+3191|Agradeço a sua consideração.\nVamos seguir caminho, então?{t135}
+3284|Entendido. Desculpas aceitas.{t94}
+3384|Não há necessidade de explicar, monsieur.{t81}
+3730|Não há necessidade de se desculpar comigo, monsieur.\nRobôs não têm sentimentos a serem feridos.{t174}
+3923|Ah. O senhor deseja me tratar como um humano, compreendo.{t93}
+4015|Muito bem. Farei o possível para atender.\nSeu... Cara de bunda.{t191}
+10951|Fiz apenas o que era prudente, monsieur.\nPor favor, não foi nada.{t142}
+11306|Contanto que o senhor compreenda, monsieur.\nSigamos caminho.{t141}
+11794|Não há de quê, monsieur.\nFico satisfeito em ser útil ao senhor.{t116}
+11882|Ainda assim, não é constrangedor\npara o senhor agradecer a uma máquina?{t130}
+11985|Então não precisa se esforçar.\nNão tenho sentimentos a serem feridos.{t121}
+12078|Se o senhor tem certeza. Agradeço a sua preocupação.{t120}
+12174|Eu o aborreci, monsieur? Peço desculpas.{t103}
+12264|Há algum problema, monsieur?\nSe não, devemos seguir caminho.{t129}
+12347|O que o senhor quer dizer, monsieur?\nSinto muito, mas não compreendo.{t141}
+19499|Muito bem, monsieur.\nAinda assim, não sobrecarregue os seus pequenos pulmões de carne.{t160}Airbags internos, de fato. Que projeto curioso.{t125}
+19593|Ah, é bom ouvir isso. Fico aliviado.{t105}
+19693|Parece que falei de modo inapropriado.\nMinhas desculpas, monsieur.{t142}
+19783|O senhor não precisa se desculpar. Fui eu que falei\nde modo inapropriado, monsieur.{t151}
+19859|Há algo errado? Parece que falei de modo\ninapropriado. Minhas desculpas, monsieur.{t177}
+20208|As coisas não parecem ser tão fáceis quanto o senhor afirma,\nmonsieur. Está apenas se gabando à toa?{t192}
+20300|Compreendo. Gabar-se: uma forma humana de mentir.{t144}
+20400|Por que o senhor mentiria para um companheiro de armas, monsieur?\nNão compreendo esse comportamento.{t156}
+20504|Então eu estava enganado.\nPeço desculpas por qualquer ofensa, monsieur.{t127}
+20606|É uma tentativa de se manter otimista sem motivo\nnuma situação que mal justifica otimismo.{t181}
+20696|De que serve uma ação tão fútil?\nNão compreendo bem a lógica.{t163}
+20782|Monsieur? O senhor não me ouviu?{t83}
+4758|O seu pulso e a sua frequência cardíaca estão dentro do normal,\nmonsieur. O senhor parece bem, oui?{t178}
+4946|Não há motivo para alarme, monsieur.\nMantenha a calma, s'il vous plaît.{t136}
+5042|Apenas mantenha a calma, monsieur. Prossigamos.{t123}
+5615|O senhor está bem, monsieur?\nPor favor, tente manter a compostura.{t138}
+5693|Muito bom. Recomendo vivamente que tome medidas\npara evitar se estressar sem necessidade.{t165}
+5778|"A guerra é um inferno", creio que diz o ditado.\nReceio que o senhor simplesmente terá de suportar, monsieur.{t182}
+5876|Não sei bem como interpretar essa resposta.\nSeja como for, o senhor parece ter recuperado a compostura.{t170}
+5967|Muito bem. Apressemo-nos, monsieur.{t97}
+6051|O senhor me ouviu, monsieur?\nPor favor, tente se manter alerta.{t122}
+12811|Perdão, monsieur,\nmas o senhor estava se dirigindo a mim agora há pouco?{t130}
+12924|Compreendo. Merci beaucoup, monsieur.{t67}
+13033|Por ora, contudo, devemos nos concentrar\nna missão. Tenhamos esta conversa mais tarde.{t189}

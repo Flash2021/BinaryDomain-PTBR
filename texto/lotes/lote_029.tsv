@@ -1,0 +1,232 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+20554	10260260	I am First Lieutenant Faye Lee, of the People's Liberation Army.		私の名はフェイ・リー。人民解放軍中尉
+21518	10260270	My two subordinates were killed by security robots on the way here.		同行の部下二人はここにくる途中で死んだ
+22514	10260280	Aw, shit. Listen, we didn't mean no disrespect.		こりゃマズったな。知らなかったんだ
+342	10260290	Hard to believe you're the one they call the "Survivor".		“生還者”っていうのは……　あなた？
+1264	10260300	Appearances can be deceiving.		そう呼ぶ連中もいるな
+2165	10260310	He ain't that special. Just real lucky.		ただ逃げ足が速いだけさ
+3131	10260320	Ah, luck, well that's good,\nbecause we could all do with a bit of luck.		だが……　どんな戦場からでもしぶとく生還するとか？
+4057	10260330	Because the Japs consider anyone without official ID \nas an "invading hostile".		結構だね。それくらいでないととてもじゃないが……
+4529	10260335	So we're all in the crosshairs.		今回の任務はつとまらないだろう
+4992	10260340	Speaking of... Sir, we'd better get moving.		チャーリー、そろそろ移動した方がいい
+5820	10260350	All right. Beetle 1 to base. \nNow moving to first contact rendezvous.		ＨＱ。これよりスラムに潜入する
+6785	10260360	Roger that. Base out.		了解。通信終了
+7674	10260370	Got some local help in the Shibuya flood zone.		日本人の協力者を手配してある
+8104	10260375	It's this way.		ついてきてくれ
+4707	10270000	The 21st century started off pretty bad, and only got worse.		
+5578	10270010	Sea levels rose. The climate went to hell.		
+6508	10270020	Three-quarters of the major cities around the world were flooded,\nruined and uninhabitable.		
+7377	10270030	But people weren't going to leave their homes that easily.		
+8273	10270040	Local and national authorities rebuilt upward, above the water line.		
+9254	10270050	Whole new cities, using the old as foundations,\nand leaving the lower layers		
+10076	10270060	-- the flood layers -- to rot and decay.		
+10897	10270070	But a lot of people had already died as the world collapsed.\nWho was going to build these incredible new structures?		
+11834	10270080	Robots. I call them "scrap-heads", but then I've never been a fan.\nNot that anyone cares what I think.		
+12759	10270090	Fact is, we needed robot labor like never before.		
+13721	10270100	One company rose to dominate the market:\nBergen Advanced Robotics Technology, from the USA.		
+14671	10270110	Bergen has a ninety-five percent share of the global robotics industry.		
+15684	10270120	Of course, they didn't get there without ruffling a few feathers.		
+16619	10270130	Most famously,\nthe Amada Corporation in Japan sued Bergen for stealing it's technology.		
+17564	10270140	But by then Bergen was already huge, and Amada lost its case.		
+18577	10270150	That was the last obstacle between Bergen and world domination.		
+19454	10270160	Thanks to them, the USA is now the global superpower.		
+20355	10270170	In 2040 A.D., the world's remaining economic concerns\nratified the New Geneva Convention.		
+21415	10270180	One of the most controversial parts of it was Clause 21 -- 		
+21806	10270184	which banned research into robots that could pass for human, \nor "Hollow Children" as the media called them.		
+22422	10270190	40 years later, a "Hollow Child" attacked Bergen's headquarters in the USA.		
+133	10270200	He didn't just fool the humans\n-- he seemed to have no idea he was a robot himself.		
+1265	10270210	I'm Sergeant Dan Marshall. I work for the IRTA\n-- the International Robotics Technology Association, out of Geneva.		
+2166	10270220	The IRTA set up a global task force, called "Rust Crews",\nto deal with breaches of the Convention -- especially Clause 21.		
+3028	10270230	We've got full support from the U.S. Military,\nwhich is where I used to work anyway.		
+3429	10270234	Some things never change.		
+4058	10270240	And that's how me and my partner Bo ended up in Japan		
+4993	10270250	-- because the US suspects the Hollow Child\nwho turned up in America was made by Yoji Amada		
+5341	10270254	-- legendary robotics genius, and the founder of Amada Corporation.		
+5821	10270260	We're here to arrest Amada, and take him to Geneva, at any cost.		
+6689	10270270	That means we get to knock out\nany scrap-heads that try to stop us along the way.		
+7675	10270280	I sure hope they try.		
+1442	20280000	Right, we split into two teams from here onwards.\n		よし、一旦ふた手に分かれる
+1803	20280004	One at the front, one bringing up the rear. 		先行と、後続の２チームだ
+1980	20280006	At least one team makes it through should the worst happen.		一度に部隊が全滅するのをさける
+2351	20280010	I don't like hanging back.		待つのは苦手でね
+2746	20280015	So I'll take point.		先行で行くぜ
+3237	20280020	Might I remind you that I'm in command here...		もう忘れたか？　指揮官はこの私だ
+3689	20280025	Not that I expect pulling rank would benefit your attitude.		君は階級を軽く見ているようだがね
+4156	20280030	So,		まあいい
+4708	20280035	who do you fancy for your team, Sergeant?		では部隊を編成しろ、軍曹
+9508	20290000	All right, let's go. Our contact is waiting.{t77}		よし、この先で協力者と落ち合う{t90}
+10333	20290010	He's rather chipper, what-what old boy?{t74}		張り切ってるな、イギリスのおっさん{t98}
+11255	20290020	What if we get busted by some scrap-heads again?{t123}		よお、チャーリー。敵に見つかったときは？{t100}
+12122	20290030	Shoot them.\nThat's what you Yanks are best at, isn't it?{t115}		迷わずに撃つといい。ヤンキー流で行こう{t107}
+13079	20290040	Huh, see? He's not so bad.{t95}		聞いたか？　意外に話せるぜ{t108}
+17959	20300000	All right, you go ahead.\nRadio us when you reach the contact location.{t124}		よし、いいな？　この先で協力者と落ち合うんだ{t125}
+18845	20300010	No problem. What if we run into scrap-heads?{t105}		了解。で、敵に見つかったときは？{t104}
+19733	20300020	Shoot them.\nThat's what you Yanks are best at it, isn't it?{t115}		迷わずに撃つといい。ヤンキー流で行こう{t101}
+20646	20300030	You know, Charlie,\nmaybe I could get to like you after all.{t113}		チャーリー。あんた、意外に話せるな{t92}
+11256	20320000	This is Gregory. We've reached the objective.		チャーリーだ。目的地に着いた
+11667	20320005	Rendezvous here.		合流しろ
+12123	20320010	Roger that.		了解
+13080	20320020	Understood. Approaching now.		了解、すぐに着くわ
+14020	20320030	We're on our way.		了解だ
+19734	20330000	This must be it.		ここのようだな
+20162	20330005	This is Dan. We're at the location.		こちらダン。目的地に着いた
+20647	20330010	Copy that. Wait for us, we'll join you there.		了解。ただちに合流する
+5089	20340000	Why do people like you always make so much noise?		ドンパチやりてんならよそでやんな！
+5918	20340010	Bit of an occupational hazard, that is.		ここで待ち合わせをしている
+6248	20340014	We're here to see Mifune		ミフネって男だ
+6414	20340016	-- tell him Charlie's here.		聞いてないかな？
+6786	20340020	Never heard of you, never heard of him. 		知らねえな、そんな話は
+7205	20340025	Can't help you.		お役にゃ立てんね
+7676	20340030	Your order, please.		
+8625	20340040	One of my regulars did a number on him.		しょっちゅう客に殴られる
+9509	20340050	You gonna fix him?		直さないのか？
+10334	20340060	What's the point? He'll get bashed in again.		無駄だ。どうせまた殴られる
+11257	20340070	Nice to know you're appreciated, huh?		俺らはそんな真似しないぜ
+21616	20360000	Look, I don't want any trouble. Just trying to make a living here.		で？　あんたら、何も頼まんくせにいつまでいるつもりだ？
+22616	20360010	I'll take a beer.		ビールでいいわ
+343	20360020	Well, shit, pretty lady. 		そうこなくっちゃ！
+819	20360025	All you had to do was ask.		美人は話が早い
+1266	20360030	Ah... sushi's on the house.		寿司はおごりだ
+2260	20360040	Thank you.		いただくわ
+2589	20360044	So now maybe you can tell us...		ただ、もう一度だけ聞かせて
+2747	20360046	where's Mifune-san?		ミフネさんはどこかしら？
+3132	20360050	I told you, I never heard of him.		言ったろ。そんなやつは知らん！
+4059	20360060	Oi!!		おい！
+4531	20360064	Look, mate,		いいか？
+4709	20360066	we don't have time to piss about.		遊んでるヒマはないんだ
+4900	20360068	Where is Mifune?!		ミフネはどこにいる？
+5090	20360070	He's here.		ここだ
+6787	20360090	He's watching us through this scrap-head.		こいつからヒトの視線を感じる……
+7769	20360100	Not bad, Yankee man.		大したもんだな
+8188	20360105	Don't blame the barkeep, he didn't know.		マスターは部外者だ。何も知らん
+8626	20360110	Mifune?! What the bloody hell is this?		ミフネ？　今どこにいるんだ？
+9510	20360120	Change of plans.		予定変更だ
+9913	20360125	Head for the Underground Mall. I'll have someone meet you there.		地下街に向かってくれ。迎えをやる
+10423	20360130	Unbelievable.		どうなってんだ
+11258	20360140	What's your name, Yankee man?		お前、名前は
+12124	20360150	...Dan. Why?		ダン。それが？
+13184	20360160	I've got my eye on you, Dan.		気に入ったよ。ダァン
+14110	20360170	See? Waste of money.		ほらな。言わんこっちゃねえ
+15060	20360180	Right. I've set coordinates to the objective. Let's go.		よし、目的地の座標をセット。いくぞ
+15974	20360190	Do me a favor and use the back door.		よお、裏口から出てきな
+17120	20360200	You people don't exactly blend in around here.		べつに目立ちたかねんだろ？
+18054	20360210	Thanks, brother.		ありがとよ
+6788	20370000	Base to Beetle 2. Our intel says Mifune is a smuggler.\nSpecializes in weapons and technology banned in Japan.{t231}		こちらＨＱ。ミフネの情報を見つけた\n武器の密輸が主な収入源らしい。いわゆるヤクザだな{t231}
+7677	20370010	Sounds typical. That all you got?{t86}		他には？　それだけで？{t69}
+8627	20370020	Afraid so. "Mifune" isn't even his real name,\nall we've got to go on is his rep.{t151}		ご不満のようだが材料が少なくてね、こちらも困っているところだ{t133}
+9511	20370030	Don't sweat the details, base. Just leave it to me.{t101}		あんたらが細かく知る必要はない。任せてくれ{t114}
+10335	20370040	You know something I don't, Gregory?{t68}		情報を独占しないでほしいね{t73}
+11259	20370050	I don't know, Major. Do you have extensive operational \nexperience dealing with underworld crooks?{t156}		そうか？　作戦本部はアメリカが独占しているのに？{t139}
+12125	20370060	Just be careful, all of you. Base out.{t113}		話のすりかえがうまいな。通信終了{t111}
+13082	20370070	You're right. I'm liking this guy more and more.{t84}		俺、イギリスのおっさん、好きになってきたぜ{t101}
+14111	20370080	Alright, let's go. Mifune is waiting.{t90}		行こう。ミフネがお待ちかねだ{t89}
+344	20390000	Wait. There's something...		待て。何かいる
+1267	20390010	Hold on a second...		なにかいるな
+2261	20390020	Dan, hold on...		ダン、待って
+3133	20390030	You've got to be kidding me.		なんなんだよ、あいつは
+4060	20390040	You've got to be joking.		悪い冗談だな
+5091	20390050	You have got to be joking.		面倒なことになった
+5920	20390060	Oh, man. Let the good times roll.		いいね。面白くなってきた
+6789	20390070	I'd hate to see your idea of a bad time.		これのどこが面白いわけ？
+7770	20390080	You call this a good time?		あんたなに言ってんの？
+8628	20390090	You have a very twisted sense of fun, Sergeant...!		面白がってるのは君だけだ
+9512	20390100	Open fire!		ぶちかませぇ！
+8542	20400000	Run!{t107}		回避だ、走れえ！{t74}
+9419	20400010	Uh-oh... Move it!{t71}		やべえぞ！　走れ！{t59}
+10258	20400020	Look out! Run!{t72}		回避だ！　走りな！{t56}
+2167	20420000	Incoming!{t51}		ミサイルだ！{t41}
+3029	20420010	Missile!{t49}		ミサイルだ！{t44}
+3967	20420020	Incoming!{t49}		ミサイルだよ！{t41}
+4901	20420030	Whoa!{t45}		うわっ！{t47}
+5822	20420040	Ugg...{t45}		くそおおお！{t53}
+6690	20420050	Aaaah!{t65}		はっ！{t33}
+7571	20420060	Dammiiiiiiit!{t39}		うわあああ！{t63}
+8543	20420070	Ugg!{t32}		きゃあ！{t31}
+18672	20440000	Everybody alive? Holler if you're dead...!{t127}		……死んだやついるか？　いたら返事してくれ{t197}
+19548	20440010	Dan.{t29}		……ダン{t29}
+20453	20440020	Dan.{t27}		……ダン{t35}
+22515	20440040	(Variation "Marchall"){t30}		マーシャル{t32}
+239	20440050	What is it?{t54}		どうした？{t33}
+1172	20440060	Something moving in the smoke.{t64}		何か影が動いた　……こっちよ{t80}
+2262	20440070	There's something still moving over there.{t82}		何か影が動いた　……こっちだ{t110}
+3134	20440080	Something moved. Over there.{t114}		何か影が動いた　……こっちだ{t82}
+4061	20440090	Goddamn scrap-heads never know when to give up.{t126}		ふう。まったく……　蜘蛛のお次はなんだ？{t139}
+11931	20460000	OK, ready? Go.		よし、いいな？　ゴー
+12213	20460003	Contact.		……いたわ！
+12389	20460005	Huh.		
+12866	20460010	Never seen anyone beat a spider before.		スパイダーを倒しちゃうなんてね
+13824	20460020	Oh… what, that thing?		さっきのやつか？
+14294	20460025	That was, uh, nothing, right?		まあ、その……　楽勝だ。な？
+14766	20460030	Yeah, bring it on. 		ええ、まあね。ぜんぜん……
+15415	20460035	The bigger the better.		楽勝よ
+15874	20460040	Look, kids, you shouldn't be hanging about. We're here on business, got it?\nCould be dangerous, sod off.		
+16820	20460050	We've been waiting here for hours.		ずいぶんなご挨拶ね
+17288	20460055	And that's all the thanks we get?		せっかく迎えにきたのに
+17756	20460060	Sorry?		なんだって？
+18755	20460070	Your business is our business, tough guy.		ミフネに会いにきたんでしょ、おっちゃん
+19091	20460074	I'm here to take you to Mifune. 		だったらついてきて
+19280	20460076	So follow me.		こっちだよ
+19645	20460080	Did she just call me tough guy?		……おっちゃん、って呼んだか？
+20555	20460090	I think she did.		あんたをな
+21617	20460100	Come on tough guy.		いくわよ、おっちゃん
+22617	20460110	A bunch of bloody kids...?		クチの悪いガキだ
+20454	20470000	Which one of you is Charlie?		チャーリーってのは？
+21417	20470010	So you must be Dan -- the smart one. 		
+21618	20470012	Welcome to Shibuya. I'm Yuki.		
+22516	20470020	Aren't you a little young to be running errands for a gangster?		ずいぶん若いようだけど、あなた今いくつ？
+240	20470030	I'm fifteen.		１５だけど？
+1173	20470040	Don't mind her, she's just a farm girl from the paddy fields. 		こいつをオバサンって呼ぶのは勘弁してやってくれ
+1628	20470045	She doesn't get out to the big city much.		さすがにかわいそすぎる
+2168	20470050	Screw you, Yankee dog.		オジサンは黙ってて
+3030	20470060	So this is what, some kinda black market?		ここは？　闇市ってことか？
+3968	20470070	Kind of. 		まあね
+4432	20470075	You can get anything you want down here...		ここでならなんだって買える
+4994	20470080	So I see.		そいつはいい
+5823	20470090	...Including crabs.		彼女、男だよ
+6691	20470100	So what, doesn't the goverment care about all this?		当局からの手入れは？
+7572	20470110	The Ministry of Homeland Affairs sends security robots down here sometimes, \nbut they only really care about the Upper City.		
+8544	20470120	As far as they're concerned, we can starve down here.		
+9420	20470130	I'm guessing the feeling's mutual, huh?		眼中にないってわけか
+5824	20480000	Hey, Yuki. You here for Mifune?{t106}		よお、ユキ。ミフネに会いに来たのか？{t109}
+6692	20480010	Yep. Got some people he wants to meet.{t78}		まあね。開けてくれる？{t59}
+7573	20480020	Strange-looking group. OK, door's opening.{t211}		そこの物騒な連中も一緒か？　……まあいい。今開けるよ{t203}
+8107	20483000	Dan, wait.		ダン、待て
+9067	20483010	What is it?		なんだ？
+9914	20483020	Take a look at this.		いいから来い
+11668	20483040	Let me go!		おい離せ！　何するんだ！
+12561	20483050	What the hell are you doing?!		離してくれ！　おい！　どうなってんだ！
+15591	20483080	This is none of our business.		俺たちに関係あるか？
+16524	20483090	Let's go.		行こうぜ
+17465	20483100	This is the guy I told you about. You won't believe this.		さっき話したやつです。驚きますよ
+19370	20483120	That's...		あれは……！
+21306	20483140	Yeah. A Hollow Child.		そう。ホロウチルドレンだ
+22302	20483150	According to the kids, he was buried under the\nrubble left after we took down that Spider.		スパイダーの……　ミサイルで吹っ飛ばされてたらしい
+1077	20483170	Heh, so you were right. Never seen one up close before.		なるほどな。こんなの見たことねえ
+1981	20483180	Me neither.		俺らも驚きましたよ
+2836	20483190	What's wrong with you people?! 		おい、急になんなんだ！
+5662	20483220	Wait... Does this thing even know what it is?		あん？\nこいつ、自分の正体がわかってねえのか
+6509	20483230	Doesn't look like it.		そのようで
+7471	20483240	Well, I'll be damned. Hey, over here!		おい、俺の目ぇ見ろ
+8362	20483250	Look me in the eyes!		よおく見るんだ
+10168	20483270	I... I don't understand...		なんだ……　これは？
+10992	20483280	How... How is this possible?		嘘だろ？
+11835	20483290	Get the picture now? Piece of shit robot!		自分の立場がわかったか？　このロボット野郎
+12867	20483300	What? No! I?		違う！
+13825	20483310	I'm not a robot!		俺は人間だ！
+14767	20483320	There's been a terrible mistake!		こんな……　こんな馬鹿なことが
+20455	20483380	We've got to show this to Mifune. He'll shit bricks.		いいだろう。ミフネの親父に見せる
+21418	20483390	Heh. Always a pleasure.		へへ、どうも
+1174	20483420	Damn. This thing's pretty life-like.		よくできてやがる
+2169	20483430	Careful. We don't want to break it before we show the boss.		よせ。親父に見せる前に壊れちまう
+4995	20483460	What are you doing? Quit messing around!		おい！　なにやってんだ！
+5825	20483470	Goddamn... Asshole!		このガキぃ！
+8545	20483500	You moron! Now it's just a worthless pile of scrap!		馬鹿が！　スクラップになっちまったじゃねえか！
+9421	20483510	That couldn't be helped!		しょうがないじゃないスか
+10336	20483520	Shit!!		やべえぞ！
+18846	20483610	Dan!		ダン！
+20739	20483630	Hey, scrap-head! Over here!		こっちだ！　人間もどき！
+22812	20483650	I... I don't want to die...		し、死にたくない……
+534	20483660	You won't. Only humans can die.		死ぬ？　ロボットのくせにか？
+2431	20483680	What... What am I?		俺は……　いったいなんなんだ？
+3331	20483690	A Hollow Child. That's what we call you.		ホロウチルドレン……　俺たちはそう呼んでる
+4243	20483700	You've been programmed to think you're human.		自分を人間だと思い込んでるが……

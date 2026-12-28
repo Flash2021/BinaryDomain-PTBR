@@ -1,0 +1,228 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+339	10010040	Rendezvous with the other national squads and head for Amada.		各国部隊と合流後、ＡＭＡＤＡ社へ向かえ
+5087	10020000	Hey, Marshall.		よお、ダン
+5178	10020001	This is a covert operation without\nthe awareness or consent of the Japanese government.		なお、本作戦は\n日本政府への事前通告を行わない秘密作戦である
+5266	10020002	You may engage local forces in combat, but IRTA\nwill disavow any involvement.		現地当局との交戦が予想されるが\nＩＲＴＡは一切の関与を否定する
+5339	10020003	Good luck and godspeed.		以上だ。諸君の健闘を祈る
+5917	10020010	Welcome to Japan, brother.		ようこそ、日本へ
+6784	10020020	That's my welcome? Your ugly ass?		出迎えの芸者はどこだ、ビッグ・ボウ？
+7202	10020025	Where's all my dancing geisha girls?		天気もいいし、泣けてくるぜ
+7672	10020030	You ain't seen what I'm wearing under this wet suit.		なんなら俺の胸で泣くか？
+8624	10020040	Is it lace?		いい考えだ
+21614	10040000	Beetle 2 to base.{t48}		ＨＱ、聞こえるか{t54}
+22614	10040010	Loud and clear, Beetle 2.\n Line is secured, tracking locked.{t99}Current position 35 degrees, \n6356 seconds by 139 degrees, 7724 seconds.{t188}		こちらＨＱ。通信リンクの接続を確認した{t112}君たちの現在位置は北緯３５度６３５６、\n東経１３９度７７２４。予定通りだ{t252}
+340	10040020	Thanks, Major. Now how about in English?{t105}		了解。ここから潜入ポイントまでの距離は？{t97}
+1263	10040030	You're nearing the target infiltration point, smart-ass.\nIt's less than a klick ahead of you.{t138}		約１ｋｍだ。堤防の艦船用ゲートから潜入しろ{t131}
+2259	10040040	Yeah, we're approaching now. \nShouldn't be a problem.{t101}		お安いご用で。他に何か？{t77}
+3130	10040050	Remember, once you're inside the seawall, maintain \nradio silence -- we'll cut this link once you're through.{t161}Any famous last words?{t55}		堤防周辺は電波監視が厳しい。\n一時通信リンクを切るからそのつもりでいろ{t150}遺言があるなら今聞いといてやる{t115}
+4056	10040060	Yeah, tell your momma I loved her.{t66}		ほっとけダン。無視すりゃいい{t84}
+5088	10040070	I heard that, Boateng. Base out.{t85}		聞こえたぞ、ビッグ・ボウ。感度良好だ{t100}
+14952	10060000	Bo.		ボウ
+15871	10060010	What?		なんだ？
+16819	10060020	Dammit, busted already.		もう見つかったか。早いな
+17286	10060025	I got a visual on six... No, seven. They're flanking us.		敵は６。いや、７だ。囲まれるぜ
+17754	10060030	Major, we're under attack.		ＨＱ、攻撃だ！
+18311	10060035	How about some ground support?		支援を要請する
+18753	10060040	This is what we pay you for, Boateng.\nJust get to that rendezvous point.		自力で突破しろ。集合地点に着くまで支援はない
+19644	10060050	You expecting anything different?		助けがくるとでも？
+20553	10060060	Not since they started calling you the "Survivor".		ためしに聞いてみただけだ
+21109	10060065	Worst day of my life.		いけるか、サバイバー？
+21615	10060070	Hey, wasn't my idea.		本気出してもいいならな
+22096	10060075	Move out!		いくぜ！
+22615	10060080	Ready?		遅れんなよ
+8539	10080000	I thought you said there was only \nseven scrap-heads out here!{t89}		ダン！　敵は７機って言わなかったか！{t99}
+9416	10080010	Relax! It's nothing we can't handle!{t82}		馬鹿野郎！　過去を振り返んな！{t82}
+10256	10080020	You were saying--?!{t45}		グランランサーかよ！？{t76}
+11075	10080030	Shit! That's a Grand Lancer!\nWe don't have the firepower to take that down!{t138}		今の装備じゃ無理だ。逃げるぞボウ。得意だろ！？{t102}
+12029	10080040	That's all I needed to hear! Run!{t78}		いいから走れ！　こっちだ！{t73}
+2163	10100000	You're almost at the seawall, Beetle 2.\nCutting comms now.{t139}		こちらＨＱ。間もなく堤防だ。通信を切断する{t134}
+3026	10100010	Roger that, base.{t45}		了解！{t32}
+3965	10100020	Go on! I'll cover you!{t45}		先に行け！　援護する！{t68}
+4899	10100030	Age before beauty, my friend!{t65}		いや、年寄りが優先だ！{t71}
+5818	10100040	Everyone's a goddamn comedian...{t72}		ご立派だ。泣かせるね！{t84}
+18669	10120000	So far, so good.{t64}		極秘の潜入じゃなかったっけか？{t75}
+19545	10120010	Stop yakking and plug your wire gun into the ceiling.\nI don't know about you, but I'm freezing my nuts off, here.{t172}		ちょっと騒がせちまったか……\nま、いいからワイヤーガンを出せ。天井を狙うんだ{t187}
+11928	10140000	You gotta be kidding me.		まいったぜ、こりゃ
+14764	10140030	Do we got anything at all that'll damage this thing?!		銃はきかねえぞ。どうするダン！
+6602	10160010	What in the world did you do to me?		お前ら、俺になにをしたんだ？
+7467	10160020	Sir...?		社長？
+8361	10160030	I don't know who this man is.		ぜんぜん知らん男だ
+9337	10160040	Drop your weapon. This is your first warning.		警告します。武器を捨てなさい
+10166	10160050	All those years... 		くそ。なにを……
+10575	10160055	Nothing but lies!		なにをしたんだ！
+10991	10160060	Drop your weapon. 		武器を捨てなさい
+11505	10160065	This is your second and final warning.		これが最後の警告です
+12863	10160080	Why...?		なんで？
+13820	10160090	Why?		なんでだ！
+14199	10160094	Why you son of a bitch?		畜生、なんでこんな……！
+14481	10160096	Why?!		
+13821	10170000	Externally indistinguishable from humans.		まるっきり人間にしか見えんな
+14200	10170004	When in God's name did robotics get this advanced?		
+14765	10170010	The tech to build a robot skinned in a living layer of cells\nhas been around for some time now. It's just been illegal.		
+15774	10170020	It's much more than that, gentlemen.		ですが特に注目すべきはその人工知能です
+16723	10170030	The AI is particularly fascinating, \nfar beyond our products here at Bergen. 		
+17118	10170034	We can barely even analyze its neural structure.		
+17651	10170040	Well now, Mr. Bergen, this is ridiculous.		まるで人ごとだな、ミスター・ベルゲン
+18053	10170044	You are supposed to have the most advanced R&D in the world!		あんたの会社がロボット技術で出し抜かれたというのか？
+18231	10170046	Now you're telling us that someone is just a tinsy bit ahead of you?		どうなっとるんだ？　政府からの莫大な援助も水の泡かね？
+18670	10170050	Only because we haven't been allowed to\nventure into that potentially lucrative area, General.		ですが例のジュネーブ・コードについてはご承知のはずでしょう、将軍
+19546	10170060	Perhaps if this Government hadn't given in and signed the New Geneva Convention,		
+19901	10170064	the United States would be producing such robots already.		
+20452	10170070	We are a god-fearing country, Mr. Bergen,		生命の創造は神にしか許されない
+20923	10170075	and only He may create life.		わが国ではそれが常識だ
+21517	10170080	Mr. President, this isn't "life".		お言葉ですが、大統領
+22000	10170085	Convincing as it may be, it's still a robot.		ロボットはどこまでいってもロボットです
+22513	10170090	We call them "Hollow Children".		生命などとは……　とても呼べません
+238	10170100	If it's indistinguishable from humans, \nwhere does the machine end, and life begin?		どちらにせよ、人間と見分けのつかんロボットなど人類の脅威でしかない
+1171	10170110	This is philosophical bullshit.		まったく同感です。大統領
+1627	10170114	There are only two things that matter now. Number one:		
+2164	10170120	If you did not make this thing, then who did?		
+2503	10170124	And number two: Why did it come after you?		第二にそいつの目的がなんなのか
+3027	10170130	What do we know about this... "Hollow Child"?		あのホロウチルドレンはいつ造られたんだ？
+3966	10170140	It was granted a Green Card thirty years ago,\nunder the name Dominic Berry.		やつはグリーンカードを取得していました。日付は３０年前
+4991	10170150	Thirty years?! Jesus H. Christ--!		３０年だと？　そんなに前から？
+5819	10170160	If not for yesterday's events, \nwe may never have found out it existed.		そうです。となると、あの１体だけだったとは思えません
+6688	10170170	We're now certain there are more, \nliving among us in America.		すでに相当数、人間社会にまぎれこんでいるかと
+7673	10170180	Well... Now, that's insane...!		信じられんな
+8540	10170190	Not really, General.		そうともいえませんよ
+9417	10170200	Now just what in the hell do you think you are doing?		貴様ら、なんのつもりだ？
+9831	10170205	You see, it would appear\nthat Hollow Children actually believe they're human.		見ての通りホロウチルドレンは自分を人間だと思い込んでいる
+10332	10170210	Now this is bullshit!		ふざけたことをいうな
+10729	10170215	I'm no God damn--		俺がロボットだとでも……
+11167	10170220	Mr. President.		大統領
+11583	10170225	I can think of only one man with the knowledge and resources to build this robot.		私の知る限りこんなロボットを造り出せる人間はただ一人です
+12030	10170230	Dr. Yoji Amada, huh.		天田洋二博士……
+12474	10170235	A recognized genius in the field of AI,\nand founder of Amada -- Japan's largest robotics corporation.		人工知能の権威。そして日本のＡＭＡＤＡ社の創設者です。ただし……
+13078	10170240	You don't sound too sure...?		ただし、なんだね？
+14019	10170250	So this photograph is forty years old.\nAmada hasn't been seen in public since.		この４０年間、天田は公の場に姿を見せてません
+14953	10170260	That's crazy. He'd be eighty years old by now.		なるほど。ずいぶんと不可解な人物のようだな
+15872	10170270	The Amada Corporation is in league with Japan's New Order.		さらにＡＭＡＤＡ社はニュー・オーダーズと関係が
+16928	10170280	I've read about them. Isolationists, self-sufficiency nuts, right?		ニュー・オーダーズ……　日本政府内の孤立主義者たちか
+17856	10170290	Yes, sir.\nAnd they wield a lot of influence over the Ministry of Homeland Affairs.		ええ。日本の内務省に強い影響力を持っています
+18754	10170300	And you really think they're behind this... infiltration?		だとすると厄介な事態になりそうだな
+19732	10170310	Besides myself, Amada is the only man I know who's capable of this.		天田は非常に危険な男です、大統領。おおいに警戒すべきかと
+20645	10170320	All right.		わかった
+21110	10170325	Get me the IRTA in Geneva.		ラストクルーの派遣を要請する
+22421	10180000	Ha, ha, ha…! Whoa! There's our way out man!		よお。出口だぜ、ビッグ・ボウ！
+22922	10180005	What a plan, huh, right?		俺の読み通りだ
+131	10180010	Yeah,		
+532	10180014	Right...!		ああ、そうだろうよ
+723	10180016	This part of your big plan, too?!		これも読み通りなのか？
+1075	10180020	Whoa...!		おっと
+1978	10180030	What the hell is that?!		
+2917	10180040	Base to Beetle 2. We've re-established the comm, do you read?		こちらＨＱ。通信リンクを接続した。聞こえるな？
+3865	10180050	Loud and clear, Major, but make it fast.		聞こえますがね！　なにか御用で！？
+4801	10180060	We've detected multiple, rapid and intense heat signatures near the sea wall.		堤防付近の市街地に多数の熱源を感知
+5340	10180065	Looks like a large-scale battle.		大規模な戦闘が起きている
+5735	10180070	And?		それで？
+6603	10180080	Well, radio chatter indicates that\nthe Ministry is trying to flush out the Resistance.		どうやら内務省によるレジスタンス狩りのようだ
+7468	10180090	That's all fascinating, Major, but we got a situation over here!		興味深い話ですがね！　今それどころじゃねえ！
+9418	10180110	Point is, stay on the sea wall for a while.\nRight now, outside the wall it's crawling with security.		要するにだ。しばらくは堤防内で待機。今出ていくのは自殺行為だ
+10257	10180120	Now he tells us!		そいつを先に言え！
+11168	10180130	Thanks for nothing, Major!		貴重なアドバイスどうも！
+12031	10180140	So much for a covert op... Take them out!		こうなりゃ、いくとこまでいくぜ！
+9911	10193000	Man, this ain't fair! We ain't part of no Resistance!{t93}		くそ！　レジスタンスじゃねえんだぞ{t93}
+10730	10193010	Maybe they're flushing out illegal aliens, too!{t92}		ただの密入国者です……　ってか{t85}
+15682	10200000	Base to Beetle 3, do you read?{t76}		こちらＨＱだ。聞こえるな？{t64}
+16618	10200010	Kinda busy here, Major!{t60}		ただいま取り込み中であります！{t65}
+17563	10200020	Sitrep?{t37}		状況は？{t25}
+18479	10200030	Oh, never better!\nWhere the hell is our rendezvous point?{t106}		あー……　楽勝です。それより集合地点は？{t127}
+19452	10200040	Just keep going in that direction. \nYou're almost there.{t91}		もう間もなくだ。そのまま進め{t72}
+20353	10200050	Roger that!{t43}		了解、ＨＱ。このまま進む！{t144}
+6171	10215010	No! They're human.		ロボットじゃない！
+7045	10215020	And how in the hell can you tell that?		よく人間だってわかったな？
+7947	10215030	How in the hell can't you?		むしろなんでわからないんだ？
+8903	10215040	Look at them.		ほら見ろよ
+9755	10215050	Just kids.		子供だ
+10576	10215060	Huh. Weapon scavengers. Never seen 'em start this young...		武器を……　あさりにきたのか？
+11421	10215070	Nice guns.		あんたらいい武器持ってるな
+12387	10215080	I could get a lot of money for those. Why don't you hand them over?		そいつも高く売れそうだ　おとなしくよこしな
+13352	10215090	Kid, it's two on one.		若いの、２対１だぜ？
+14293	10215100	And these guns are way bigger than yours.		銃だって俺たちの方がずっとでかい
+17200	10215130	So much for two on one.		いっぱいくわされたぜ？
+19089	10215150	Yea. Ya know, killing kids isn't my idea of fun.		寝覚めが悪くなるって話だぜ
+19986	10215160	Drop 'em. NOW.		銃を捨てろ。ヤンキー
+21019	10215170	We gonna shoot 'em or not?		撃つの？　どうすんの？
+22001	10215180	Enough, already. Can we just kill 'em now?		いいよ。もう殺しちゃおうよ兄ちゃん
+23038	10215190	They ain't green. Reckon they wanna light us up.		殺す気満々らしいぜ
+818	10215200	I wonder what their parents would be\nthinking of them now.		ああ。まったく親の顔が見てみたいね！
+1719	10215210	Hey! I said drop your weapons! Are you deaf?!		おい！　武器を捨てろ！　聞こえねえのかよ！
+5421	10215250	Guess it wasn't quite finished.		どうやら撃ち漏らしてたようだな
+6246	10215260	Happens sometimes with scrap-heads.		ロボットにはよくあることでね
+7203	10215270	I've seen a lot of good soldiers taken out like that.		これでずいぶん仲間をやられたよ
+8103	10215280	Now, you were saying about our guns…?		よお、まだやるかい？
+8986	10215290	Nah, I figure we owe you one now.		いいや。もうやめにしとく
+9912	10215300	So I've changed my mind.		カリができたらしい
+10731	10215310	Well, how about that?		それが利口だ
+11584	10215320	Pretty dangerous work for kids.		子供の仕事じゃないだろ？
+12560	10215330	We do what we have to.		やりたくてやってんじゃねえ
+13538	10215340	The Resistance pays good money for these scrap-head weapons.		闇市に持ってきゃ武器は高く売れる
+14482	10215350	Food on the table, you know?		全部食ってくためだ
+15506	10215360	You should find a new line of work for these kids.		子供たちの顔をよく見てみろ
+16424	10215370	Seems like most of them have forgotten how to smile.		もう何年も笑ってねえって顔だぜ
+17369	10215380	Like any of us has a choice?!		ならどうしろってんだ！
+18312	10215390	Look around you, Yankee Man!		ここに未来なんてねえ！
+19279	10215400	No future!		そういう時代だ！
+20161	10215410	C'mon, Dan. Ain't nothing we can do.		俺たちには、関係ねえ
+9253	10220000	Base! Where's that rondy?{t78}		ＨＱ、集合地点はまだか？{t76}
+10075	10220010	Should be at your two o'clock. Look for a flashlight.{t91}		２時の方向。光が目印だ{t84}
+10895	10220020	Over there!{t37}		ダン、あそこだ{t66}
+11744	10220030	Man needs new batteries.{t56}		おい、あれって……{t50}
+12864	10220040	It's Morse Code! I ain't seen that in years!{t87}		モールス信号か？　２０世紀かよ！{t120}
+13822	10220050	What's next, smoke signals?{t75}		返事は狼煙で返してやろうぜ{t80}
+2918	10240000	Aw, shit--! Don't this boy ever get tired?		
+3866	10240010	Shut up and jump!		跳ぶぞ、先いけ！
+5661	10240030	That scrap-head is really starting to bug me!		いい加減しつけえんだよ、この野郎！
+6604	10240040	Fire in the hole!		伏せな！
+7469	10240050	Shit!		
+10896	10250000	Commissioner! Another red alert, in Roppongi.		本部長、六本木でもレッド・アラートです
+11338	10250005	We've also lost contact with the Grand Lancer patrol in that area.		警備行動中のグランランサーから機能停止信号
+11745	10250010	Does it match the path of those intruders who came over the seawall?		堤防に侵入した連中だな？
+12758	10250020	Yes, sir, it appears to.		ええ、そのようです
+13720	10250030	They must have some serious firepower to take down an HS unit.		グランランサーを倒したのか
+14201	10250035	Do we have a visual?		えらく重装備で来たもんだ
+14670	10250040	Only this, from the Odaiba sector.		本部長、お台場での画像です
+15683	10250050	This isn't just a couple of illegal immigrants -- this is enemy action.		ただの密入国じゃないな、こいつらは
+15873	10250052	Get me the Minister of Homeland Affairs.		内務大臣につなげ
+19453	10260000	Everybody alive?		うまくいったろ？
+19902	10260005	Holler if you're dead...!		グランランサーを、おびきだしてやったんだ
+20354	10260010	You know, it's funny, but...		お見事だよ。ただ……
+20738	10260014	My briefing said this was to be a covert operation.		私は極秘の潜入作戦と聞いてたんだがね？
+20924	10260016	Come on.		ほら
+21305	10260020	What can I say? I like to make an entrance.		登場は、派手に決めたいんでね
+21805	10260025	So you must be Charlie.		で？　あんたがチャーリーか？
+22301	10260030	It's Commander Charles Gregory, to you thanks. British division.		ああ。英国部隊所属の……　チャールズ・グレゴリーだ
+132	10260040	Yeah, ex-MI6 right?		ああ、資料は読ませてもらった
+627	10260045	I kind of guessed that.		元ＭＩ６（英国秘密情報部）とか？
+1076	10260050	Is that supposed to be me?		そういうことになるな。それから……
+1540	10260055	We all are. This is Lieutenant Rachael Townsend.		彼女はおなじくレイチェル・タウンゼント中尉
+1979	10260060	Sergeant Dan Marshall, ex-special forces.		ダンだ。ダン・マーシャル軍曹
+2919	10260070	Sergeant Roy Boateng, ditto.		同じくロイ・ボーテンだ。ビッグ・ボウでいい
+3867	10260080	So, I'm to babysit you two then yeah?		チームの指揮官は私ということになっているんでね
+4337	10260085	Think you can stay out of trouble in the future?		あまり手間をかけさせんでくれ
+4803	10260090	What can I say? They started it.		俺たち、問題ありそうに見えるか？
+5736	10260100	Base to Beetle 1.		こちら、ＨＱ
+6605	10260110	Loud and clear, base.		チャーリーだ
+7470	10260120	Sorry to burden you with my clowns.		うちの若いのが面倒かける
+8449	10260130	No disrespect intended, sir, but you Yanks 		アメリカの兵士は優秀なんだが……
+8904	10260135	......do tend to make a lot of noise. Know what I mean?		繊細さに欠ける。だろ？
+9338	10260140	Not all of us, Gregory. Just those two.		誤解だよ。そこの二人だけだ
+10167	10260150	So where's everybody else?		それで？　ほかの連中は？
+11076	10260160	Well, the French are already inside the city.		フランスの部隊は先行して上層に潜入している
+11930	10260170	They said there'd be a Chinese squad, too.		中国はここで合流だったろ？
+12865	10260180	File photo doesn't do her justice.		作戦資料より美人に見える
+13823	10260190	She looks familiar.		同感だ
+14394	10260195	Reminds me of an actress, or someone.		俺の好きな女優に似てるな
+14863	10260200	Come on Bo, you know, the only movies you watch are porn…		女優って、お前、ポルノしか見ないだろ？
+15059	10260202	Oh, yeah. Right with the...		おっと、こりゃ失礼
+15156	10260203	Hey, watch this.		よお、見てな
+15328	10260205	Excuse me.		ごめんよ
+15775	10260210	Hi, I'm Dan.		よろしく。俺はダン
+16244	10260215	And that is my partner, Bo.		後ろのは相棒のビッグ・ボウだ
+16724	10260220	Ni hao.		ニーハオ
+17755	10260230	Ah, the strong and silent type, huh?		なるほど。無口なんだな
+18233	10260235	I like that in a woman.		俺もおしゃべりは嫌いだ
+18671	10260240	Maybe if you pair learnt some manners,		我々には応答してくれた
+19090	10260245	she might not be so silent.		君らの礼儀の問題だろう
+19547	10260250	Rough with the smooth, man.		そういうお国柄でね
+19987	10260255	So this is all China sent huh, just one woman?		中国の部隊は女が一人？　お供の者は？

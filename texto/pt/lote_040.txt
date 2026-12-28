@@ -1,0 +1,182 @@
+9605|Escute, se não consegue falar sério,\npode sair agora? Isso atrapalha a missão.{t138}
+18863|Uuh, que medo.{t71}
+451|Hã? É mesmo?\nEu podia jurar que ela ia te deixar todo animado, Dan.{t140}
+5274|Tenho certeza de que todos ficaríamos bem mais à vontade\nse vocês dispensassem o bate-papo.{t152}
+9763|Concentre-se na missão, por favor. Estamos em território inimigo.\nNão se esqueça disso.{t164}
+19101|Hã? Como é? Você não fala coisa com coisa\nquando fica animado, Danny Boy.{t160}
+14493|Ô, qual é a sua? Por que ficou mudo?{t78}
+19377|Escute, se não consegue falar sério, pode sair agora?\nIsso atrapalha a missão.{t138}
+14686|Ô, Rachael. O que te fez entrar pra Rust Crew?{t97}
+1454|O quê? Por que esse interesse repentino?{t84}
+5743|É só dinheiro, pura e simplesmente?\nOu... talvez tenha um cara na história?{t162}
+10509|Ei, Dan. O seu parceiro é sempre assim?{t91}
+15250|Já vi que isso vai ser muito divertido.{t106}
+19662|Enfim, qual é a sua história?{t68}
+1638|Um conselho. Mulher não gosta de gordinho cabeça-dura--{t119}
+2279|G-Gordinho?! Eu não sou gordinho! Isso aqui é puro músculo!{t144}
+5935|He he, eu tô me comportando. Não tô?{t130}
+10671|Dá pra se concentrar na missão? Você tá me atrapalhando.{t104}
+1894|Hã? O que você disse?{t72}
+6422|Ah, esquece. Não tenho tempo pro seu papo-furado.{t103}
+15607|Um é tagarela e o outro é mudo?\nBela dupla.{t117}
+1727|Enfim, qual é a sua história?\nPor que você tá na Rust Crew?{t124}
+11090|Esquece.{t47}
+20570|Diga, sargento, talvez isto fuja um pouco do assunto,\nmas o senhor aprecia uma bebidinha?{t145}
+2280|Ah, de novo isso, não.{t57}
+6806|E então, sargento? Aposto que o senhor tem estômago para bebida.{t111}
+11182|Imaginei.{t41}
+15990|Quando a missão terminar,\nhá uma dose caprichada esperando por mim.{t85}Eu não aguentaria este ofício sem saber disso.{t76}
+2437|Charlie, se concentra na missão.{t71}
+6977|Fortalecer a equipe é\nessencial para a coesão da missão, mocinha.{t122}
+11353|Entendo. Desculpe por perguntar.{t93}
+16163|As missões costumam correr às mil maravilhas quando\ntrabalho com um homem que aprecia as coisas boas da vida.{t165}
+20840|Mas não se incomode com isso.{t55}
+2595|Ah, bem, não há problema se o senhor não aprecia bebida.{t110}
+7134|Não se incomode com isso.{t48}
+11595|Desculpe por fazê-lo perder tempo.{t63}
+16436|Ah, tudo bem. Ele deve perguntar isso para todo mundo.\nEle me perguntou mais cedo também.{t159}
+16736|Charlie, concentre-se na missão.{t76}
+22110|Ei, Dan? Posso te fazer uma pergunta?{t81}
+3699|Por que você montou essa equipe?\nPor que nós três?{t102}
+8043|Essa é fácil. Ele só pensa em sacanagem.\nNão é verdade?{t151}
+17378|Eu sabia. Que babaca.{t78}
+22316|Sério? Prefiro um homem que pelo menos seja direto sobre\no que quer a um que minta pra me agradar.{t152}
+12771|Nossa, você está mirando bem alto.{t74}
+17572|Ah, é mesmo? Não estou convencida.{t107}
+22431|Mas tudo bem. Não me importa o que você está pensando.\nIsso não me diz respeito.{t157}
+8646|Ora, ora. Parece que você fez uma amiga, Dan.{t105}
+12987|O que foi isso?\nVocê não vai se safar dessa com conversa fiada.{t107}
+17973|Ai, ai.\nParece que vocês dois começaram com o pé esquerdo.{t121}
+22638|Então você só fala quando lhe convém? Inacreditável.{t137}
+8742|Fugindo? Parece que eu acertei em cheio.{t107}
+16533|Robôs de vigilância. Parece que estão nos procurando.{t108}
+17131|O Ministério do Interior emitiu\nordens de mobilização de emergência a todas as agências de segurança.{t187}
+21822|Para facilitar a mobilização das unidades de segurança\ne a fiscalização dos postos de controle,{t117}
+2672|Enxames de robôs de vigilância?\nA coisa tá ficando feia por aqui.{t114}
+3439|todos os principais sistemas de transporte serão desativados.{t120}
+11760|Robôs de vigilância.\nQuem você acha que eles estão procurando?{t122}
+22014|A gente passa bem por ali. Fica esperto.{t84}
+22211|A nossa rota passa por ali. Fiquem atentos, pessoal.{t90}
+22317|A nossa rota é por ali. Vamos tomar cuidado.{t100}
+21122|Ótimo. Protejam-se.{t54}
+2673|Façam o que eu digo aqui. Pode haver outros inimigos à espreita.\nÉ melhor não arriscar.{t156}
+11761|Dan, por favor. Escuta o Charlie.{t88}
+16333|Ô, vamos fazer o que o comandante diz.{t93}
+2937|Segurem o fogo até o meu sinal. Entendido?{t89}
+7584|Lá vêm eles.{t45}
+11941|Ei! Não seja tão imprudente!{t72}
+16634|Ei, isso é estilo ianque! Tô na sua cobertura, mano!{t107}
+3154|Merda! Fogo!{t63}
+7689|Agora! Fogo à vontade!{t59}
+12143|Ótimo. Exatamente como planejei. Avancem com cautela.{t111}
+17037|Ei! O que está fazendo?! Tome a iniciativa!{t99}
+3249|Os robôs estão amontoados.{t64}
+7781|Com esse tanto...\nNão seria mais rápido partir pra cima deles de uma vez?{t98}
+12232|Beleza, vamos botar pra quebrar!{t77}
+17132|Esperem, vocês dois! Isso é loucura!{t80}
+22111|Vamos nessa!{t53}
+3340|Vamos!{t47}
+7956|Ah. Então eu fico na retaguarda. Vai com cuidado, Dan.{t104}
+17212|Ô, não é hora de me dizer isso.{t82}
+13097|Mechs de assalto à frente. Eles ainda não viram a gente.{t88}
+22531|Acho que consigo acertá-los daqui.\nTenho permissão, Dan?{t121}
+4075|Hora de eu brilhar.{t101}
+8743|Ah. Então deixo com você.{t78}
+18065|Como? Não consegui ouvir!{t74}
+22825|Vou considerar isso um sim.{t71}
+4345|Não deu! Eles nos viram!{t67}
+8915|Inimigos no telhado. Dan, limpe a área. Rápido.{t90}
+18066|Telhado! Inimigos no telhado!{t94}
+4540|Hostis no telhado! Cuidado!{t77}
+13737|Atirador às doze horas! Cuidado!{t78}
+23243|Merda, tem um atirador! Se protege!{t91}
+9263|Atirador! Protejam-se!{t58}
+11762|Ei, que troço era aquele fuçando no lixo?\nAlgum tipo de robô sucateiro?{t140}
+11845|O que era aquilo revirando o lixo?\nVocê acha que é um robô sucateiro?{t124}
+11942|O que era aquela coisa vasculhando o lixo?\nUm robô sucateiro, talvez?{t128}
+12045|O que era aquilo fuçando no lixo?\nÉ um robô sucateiro?{t121}
+14687|Merda! Ele tá atacando!{t84}
+14781|Cuidado! Ele quer briga!{t70}
+14872|Pestinha desgraçada! Cuidado, agora!{t86}
+14967|Cuidado! Ele parece bem bravo!{t70}
+17573|Vamos tentar não irritar\nmais nenhum desses robôs sucateiros.{t109}
+17668|Da próxima vez, não vamos esquecer de deixar\nos robôs sucateiros em paz.{t111}
+17768|Cuidado\npara não provocarmos outro desses robôs sucateiros.{t90}
+17870|É melhor não provocar\nmais nenhum desses robôs sucateiros.{t96}
+18681|Isso não é bom. Temos uns clientes perigosos.{t96}
+4817|Ah, cara... Olha só quantos.{t76}
+14033|Temos companhia, e parecem durões. Fiquem alertas!{t105}
+547|Mechs de assalto às doze horas.\nParece que ainda não nos viram.{t129}
+5275|Deixem que se aproximem e então tomamos a iniciativa.\nSegurem o fogo até o meu sinal. Entendido?{t165}
+640|O ponto de encontro com o nosso contato deve ser\npor aqui!{t95}
+4346|Vamos fazer uma limpeza primeiro!{t65}
+7957|Aqui é Gregory. Tudo limpo.{t66}
+15165|Charlie! Responde!{t47}
+19102|Aqui é Charlie. Qual é a situação?{t66}
+22826|Os reforços inimigos não param de chegar!{t77}
+3440|A gente vai ter que acabar\ncom eles antes de chegar ao contato!{t105}
+7217|Entendido.{t36}
+10589|Aqui é o Bo. Tudo limpo.{t73}
+18492|Charlie! Responde!{t58}
+2938|Não falta inimigo aqui, eles não param de vir.{t84}
+6617|A gente vai ter que eliminar eles antes\nde chegar ao nosso contato!{t96}
+11943|Aqui é a Rachael. Tudo limpo.{t64}
+13738|Charlie! Responda!{t54}
+15608|Não faltam inimigos aqui, eles não param de vir.{t106}
+16635|Teremos que eliminá-los antes\nde chegar ao nosso contato!{t107}
+18493|Aqui é a Faye. Tudo limpo.{t63}
+21434|Estou ouvindo alguma coisa.{t41}
+2178|Um Grand Lancer!{t47}
+5837|Todos se protejam!{t59}
+16940|As nossas armas não vão nem amassar a blindagem dele.{t77}
+20664|Precisamos pensar em alguma coisa.{t55}
+1186|Ô, tá ouvindo isso?{t53}
+5007|Porra. Um Grand Lancer!{t67}
+6807|Se protege!{t44}
+15991|Mas a blindagem desse troço... as nossas armas não vão nem amassar.{t104}
+19747|A gente vai ter que pensar em outra coisa, e rápido.{t94}
+835|Tô ouvindo alguma coisa. Esse som... será que é...{t117}
+8112|É. É, sim. Grand Lancer!{t80}
+9925|Todo mundo se protege!{t57}
+19293|Mas as nossas armas não vão furar a blindagem dele.{t69}
+23244|A gente precisa pensar em alguma coisa rápido.{t80}
+3532|Esperem! Tem alguma coisa vindo.{t70}
+7297|Lá está: um Grand Lancer.{t94}
+9081|Todos se protejam!{t58}
+18401|Mas as nossas armas não conseguem furar a blindagem dele.{t88}
+22318|Se não pensarmos em alguma coisa, já era.{t77}
+12144|Como eu pensava: nenhum efeito.\nTeremos que dar um jeito naquela blindagem.{t133}
+19833|Uma explosão poderosa talvez consiga arrancá-la.{t79}
+361|Merda! Eu sabia que não ia fazer nem um arranhão.\nBlindado desgraçado do caralho!{t151}
+7782|A gente tem que arrancar essa blindagem de algum jeito.\nUma explosão grande pode resolver.{t162}
+11514|Essa blindagem é grossa demais. A gente só tá gastando munição!{t115}
+15424|Vamos ter que arrancar um pouco da blindagem dele.\nUma explosão enorme pode funcionar.{t130}
+16334|Não, sargento!\nMire na parte onde a blindagem foi arrancada!{t125}
+17133|Ô, Dan! Tem que acertar onde ele tá sem blindagem!{t114}
+18319|Não, não! Mira na parte onde a gente arrancou a blindagem!{t123}
+19019|O que você está fazendo?! Atire onde não tem mais blindagem!{t94}
+20088|É isso! Está funcionando. Continue.{t76}
+20841|Boa! Você tá machucando ele de verdade!{t77}
+22112|Boa, boa! Não alivia!{t73}
+23048|Belo tiro! Agora ele é todo seu!{t82}
+836|Dan! Há um cabo elétrico grande aqui!{t95}
+1728|E está energizado. Ainda deve estar em uso!{t109}
+2674|Certo, vamos usá-lo para eletrocutar o desgraçado!{t95}
+3616|Olhe, lá em cima!{t41}
+4541|Vamos fazer bom uso daquele cabo elétrico.{t88}
+5352|Dan! Tem um cabo elétrico do caralho aqui!{t99}
+6176|E ainda tá passando energia! Um fio desencapado da porra!{t146}
+7055|Beleza, vamos usar ele pra dar um choque no filho da mãe!{t106}
+7958|Ô, olha só, irmão!{t61}
+8916|Aposto que dá pra usar aquele cabo de força lá em cima.{t93}
+10006|Dan! Encontrei um cabo elétrico grande!{t93}
+10912|É bem velho, mas continua energizado!\nAinda deve estar em uso!{t131}
+11763|Beleza, vamos usar ele pra eletrocutar o desgraçado.{t92}
+12671|Dan, lá em cima!{t53}
+13636|A gente devia usar o cabo elétrico.{t71}
+14494|Dan, há um cabo de força grande aqui.{t82}
+15425|É bem velho, mas está energizado, com certeza.\nAinda deve estar em uso!{t139}
+16335|Certo, vamos usá-lo para eletrocutar o inimigo!{t92}
+18320|Devíamos usar aquele cabo de força!{t63}
+19294|Derrube o cabo com um tiro no meu sinal!{t74}
+20268|Agora, sargento! Derrube-o!{t64}

@@ -1,0 +1,173 @@
+21343|Olhe, tem outro aqui.{t65}
+3361|Beleza, hora de fazer a sua mágica, Dan.{t91}
+7886|Dan, venha cá, rápido.{t68}
+12324|Anda logo e tenta esse terminal.{t63}
+17056|A busca falhou.\nParece que o acesso foi bloqueado mais uma vez.{t127}
+21932|Porra! E agora, o que a gente faz?{t90}
+3060|Será que há outros terminais que possamos tentar?{t89}
+8054|Sei lá.\nMas eu preferia não passar o dia inteiro procurando um.{t126}
+1655|Pode ter alguma coisa quente atrás desta porta.{t75}
+2007|Pode ter outro terminal atrás dessa porta.{t81}
+13381|Dan! Cuidado!{t48}
+18514|Uou! Desde quando a porra dos robôs anda com laser?{t110}
+62|Este modelo não consta em nenhum banco de dados conhecido.\nDeve ser um protótipo.{t151}
+4841|Ótimo, agora tão testando os brinquedos novos na gente?\nPois essas cobaias mordem!{t185}
+9018|Protejam-se! Se aquele laser acertar você, acabou!{t97}
+13951|Uou, merda! Isso parece encrenca!{t98}
+18603|Ele está bastante armado.{t75}
+377|Valeu pela informação, capitão óbvio!{t103}
+5122|Dan! Fica longe da porra daquele laser!{t92}
+9278|Você desviou o raio laser!{t62}
+14141|Você tirou o laser da mira!{t65}
+15712|Laser! Cuidado!{t56}
+16005|Detectando energia de alta potência. Cautela necessária.{t116}
+16095|Cuidado! O laser tá vindo!{t70}
+18878|Estou captando uma forte leitura de energia\nna seção da cabeça dele.{t125}
+655|E isso quer dizer... o quê?{t89}
+4932|Que é o ponto fraco do desgraçado.\nTodos, mirem na cabeça!{t117}
+9457|O sistema de tração, Dan! Está na cabeça!{t85}
+14328|Qual é o seu problema?! Arranca a porra da cabeça dele!{t107}
+19123|Isso! Conseguimos! Né?{t89}
+378|Pelo jeito ele não vai nos deixar escapar tão fácil.{t72}
+5446|Estou captando três novas leituras de energia poderosas.\nEste modelo parece ter sistemas de tração secundários.{t207}
+9627|Então vamos destruí-los também!\nVamos transformar aquela coisa em sucata!{t120}
+14604|Tô dentro, quantas balas precisar!{t79}
+21842|Dan! Tem algo errado! Pare de atirar!{t94}
+3456|Dan! Pare de atirar!{t59}
+8305|O quê? O que tá acontecendo?!{t80}
+12497|Shhhhhh... Não faça barulho alto.{t96}
+17588|Destruímos o sensor visual dele no ataque anterior,\nmas parece que ele mudou de modo.{t158}
+22450|Agora ele está operando em modo auditivo.\nEm resumo, está reagindo ao som.{t192}
+4095|Quer dizer que ele vem atrás da gente se a gente fizer barulho?\nComo diabos a gente vai atacar ele?{t141}
+8566|Saquei! Distrai ele com aquela bomba! Boa ideia!{t125}
+13117|Perfeito! Agora enche esse desgraçado de bala!{t96}
+17891|Merda. Ele voltou pro modo de detecção.{t103}
+22347|Droga! Vamos ter que tentar de novo.{t76}
+3806|Não adianta! Ele já sacou a gente.{t82}
+8389|Parece que ele não vai mais reagir a esse som.{t84}
+13382|A porcaria aprende rápido. Tecnologia de ponta do caralho!{t99}
+18177|De que adianta isso contra um inimigo que não enxerga?!{t90}
+23061|Isso! Conseguimos!{t59}
+4096|Ainda não acabou! Faltam dois sistemas de tração!{t111}
+8668|Certo, só falta um sistema de tração!\nDestrua esse e o desgraçado deve cair!{t154}
+13473|Beleza, vamos acabar logo com isso!{t88}
+7071|Olhe, tem um alarme ali.\nTalvez possamos usá-lo a nosso favor.{t131}
+11780|Esperta e gostosa. Gosto disso numa garota. Vamos tentar!{t139}
+16654|Claro, usa o alarme! Ótima ideia, Dan!{t112}
+21344|Beleza! Dan, atira no alarme!{t66}
+2955|Isso! Conseguiu!{t48}
+7606|Olha! O desgraçado tá indo pro alarme!{t87}
+11966|Robô burro do caralho! O nosso plano deu certo!{t91}
+16858|Não me surpreende,\nconsiderando os circuitos lógicos simplistas dele.{t123}
+21649|Tenta atirar no alarme de novo!{t63}
+2854|Não adianta! Ele não vai mais reagir ao alarme.{t106}
+7795|Merda! Fizeram essa coisa bem feita mesmo.{t90}
+12498|Alarme ativado.{t61}
+17402|Para a sua própria segurança,\nevacue o prédio imediatamente. Repetindo...{t166}
+21843|Porra, que barulhão!{t58}
+3061|Música para os meus ouvidos, dadas as circunstâncias.{t96}
+7973|Esse alarme é alto mesmo.\nE se ele atrair outros inimigos pra cá?{t145}
+12056|Ah, não. Reforços inimigos!{t87}
+17232|O que eu falei!? Esses caras não descansam nunca?{t103}
+21736|Afaste-se, Dan! Ele detectou você!{t74}
+22032|O senhor deve se afastar, monsieur. Ele o encontrou.{t101}
+22131|Dan, sai daí! Ele tá te rastreando!{t87}
+3261|Dan! Dá para ficar quieto? Ele detectou você!{t84}
+3549|O senhor não deveria falar agora, monsieur.\nEle travou na sua voz.{t137}
+3633|Ei, dá pra calar a boca de uma vez? Ele te achou!{t99}
+7887|Talvez esteja tudo bem agora. Essa foi por pouco.{t95}
+8127|O senhor esteve em grande perigo,\nmas parece que o inimigo perdeu o seu rastro.{t138}
+8214|Agora deve estar tudo bem.\nUfa, essa foi por pouco demais.{t123}
+12246|Não se atreva a atirar agora!{t66}
+12595|Monsieur, não seria sensato atirar neste momento.{t111}
+12696|Idiota! A gente falou pra não atirar agora!{t91}
+6987|Merda. Não quero morrer numa porra de lixão!{t126}
+11449|Acho que seria uma morte adequada pra um verme como você.{t131}
+16180|Engraçado, eu tava pensando exatamente a mesma coisa de você.{t110}
+20859|Ufa. De algum jeito a gente conseguiu.{t87}
+2529|Não vejo a hora de sair desse lixão.\nVamos apertar o passo.{t122}
+7228|Bah. Hoje não é o meu dia.{t113}
+11530|Qual era a desses robôs velhos e detonados?{t95}
+16453|Meu palpite é que são protótipos fracassados\ndo programa Hollow Children.{t145}
+21140|E aqui é onde eles são abandonados.\nÉ tipo um cemitério de robôs.{t166}
+2688|Nada disso faz muito sentido pra mim,\nmas mesmo assim tá me dando arrepios. Como a gente sai daqui?{t176}
+7229|Merda! Essas coisas tão em todo lugar!{t87}
+11781|Fiquem de olho.\nO inimigo pode estar em quase qualquer lugar.{t107}
+16754|Não preciso que você me diga isso, verme da Resistência.{t131}
+21345|Eu nem tava falando com você, babaca.{t78}
+3062|Tenho a sensação de que não somos os únicos aqui.{t97}
+7502|Faro de detetive?\nHeh heh heh, vamos ver se você tá certo.{t140}
+11967|Uou! Só pode ser brincadeira!{t99}
+16859|Eu sabia!{t40}
+21552|Ei, você ouviu alguma coisa?\nEssas coisas podem estar mais perto do que a gente pensa.{t161}
+3063|Uou! O que eu falei!?{t75}
+7703|Merda! Eles tão vindo pelos dutos!{t85}
+12247|Parece que a gente tá aqui faz uma eternidade.\nSerá que tem saída?{t113}
+17149|Como é que eu vou saber? Agora cala a boca e continua andando.\nA não ser que prefira deitar e morrer aqui mesmo.{t180}
+21844|Bah. Espertinho do caralho.{t83}
+3362|Merda... Olha só quantos.{t100}
+7974|Ei, é melhor a gente sair daqui.\nA gente tá fodido se eles acordarem.{t144}
+12325|Merda! O que eu falei!?{t75}
+562|Porra, demos num beco sem saída.{t75}
+5290|Não, isso deve abrir se a gente girar. Vem cá, Shindo.{t113}
+9704|Vocês, policiais, já ouviram falar em "por favor"?{t71}
+14232|Merda. Não vai abrir tão fácil.{t84}
+19124|Ei!\nTem um bando enorme dessas coisas vindo por trás!{t107}
+754|Só pode ser brincadeira!\nEi, Dan, parece que deu mais um atraso.{t151}
+2530|Segura eles até a gente abrir essa porta.{t77}
+5447|Quase aberta! Aguenta só mais um pouco!{t88}
+9943|Abri!{t46}
+14417|Vamos, Dan, a gente tá saindo daqui!{t65}
+19214|Que porra é essa, Dan?! Faz alguma coisa!{t89}
+1009|Achei que a Rust Crew fosse a melhor das melhores!{t90}
+5678|Como diabos a gente vai abrir isso\nse estamos sendo atacados?{t103}
+10197|Mudança de planos! Vamos ter que acabar com eles primeiro!\nDepois a gente abre a porta!{t129}
+14704|Gosto de planos fáceis de entender assim!{t85}
+19572|Beleza, agora que eles saíram do caminho,\nvamos abrir aquela porta. Shindo!{t150}
+1102|Eu sei, eu sei! Merda...{t71}
+5853|Finalmente. Vamos.{t78}
+10198|Tsc, mais uma dessas portas.{t88}
+14989|Para de choramingar. Agora vamos abrir.{t91}
+19573|Sim, senhor, senhor sargento.{t96}
+1380|Merda! Eles tão atacando por trás de novo!\nVocê já sabe o que fazer, Dan!{t127}
+8767|Arrrgh! Robôs do caralho!{t74}
+13211|Ei, você tá bem?!{t48}
+18086|Você é a última pessoa que eu esperava que fosse me ajudar.{t101}
+22846|Você nunca ia parar de choramingar\nse eu não tivesse ajudado. Você me deve uma.{t155}
+4557|Hmpf. Não por muito tempo, se depender de mim.{t104}
+8934|Heh, vou te lembrar disso quando chegar a hora.{t96}
+13474|Arrrgh! Ah, merda!{t75}
+18258|Aguenta firme!
+23166|Nunca achei que VOCÊ fosse ME ajudar.{t90}
+4648|Bom, eu ainda sou policial, caso você tenha esquecido.{t91}
+9102|Ah, é, verdade. Mesmo assim, vou te pagar essa.{t118}
+13659|Então senta e espera, que vai demorar, amigo.{t94}
+17057|Olha só isso. Ainda mais lixo do que antes.{t124}
+21845|Parece um bulevar pavimentado de lixo.\nQuanto desperdício...{t141}
+3363|Merda! Tem inimigo escondido no lixo também?!{t114}
+7975|É bom ficar esperto.\nO inimigo tá escondido no lixo.{t108}
+12326|Ei, talvez aquela ali seja a saída!{t80}
+17233|Não vejo a hora de me despedir desse buraco de merda. Sem beijo,\nse eu puder evitar.{t126}
+21933|Se isso é uma saída, por que tá tão quente, porra?\nEles tão tentando matar a gente?{t144}
+3634|Olha! Acho que tem outra saída.\nVamos tentar por aqui.{t139}
+8055|É, gostei muito mais desse caminho.{t97}
+12596|Ei, olha só! Aquilo não é um elevador?{t100}
+17502|Talvez ele leve a gente de volta pra cima! Vamos,\nvamos tentar!{t112}
+22348|Dá pra se apressar?!{t48}
+3905|Essas coisas não param de brotar!\nAgora, anda!{t104}
+2292|Tô surpreso que você tenha durado tanto, Kurosawa.\nAchei que você já estaria morto a essa altura.{t142}
+2374|Aaaah! Socorro!{t86}
+6907|Preciso de uma ajuda aqui!{t54}
+6988|Por que você não vai lá e se mata?\nVai me poupar o trabalho de te prender.{t159}
+11284|Ei, Dan, posso atirar nesse cara ou não?{t100}
+16096|Parece que eu tenho sinal verde, Kurosawa.{t92}
+21047|Não tô com saco pros seus joguinhos idiotas.{t100}
+2531|Ah, relaxa. Tô brincando. Meio brincando.{t144}
+7150|Beleza, Dan, vamos. Esses latas-velhas zumbis\nme lembram demais o Yoshiki.{t176}
+11531|Eu não entendo o que a Amada tá planejando.\nPor que fazer robôs que parecem gente?{t150}
+16360|Olha, eu não vou ficar de bobeira aqui.\nSe você não vem, vou te deixar pra trás.{t148}
+21048|Uou, pra que isso? Você é louco?{t94}
+2689|Olha, eu não vou ficar de bobeira aqui.\nSe você não vem, vou te deixar pra trás.{t139}
+7230|Para com isso. Por que você pediria desculpas?{t97}
+16549|Ei, para com isso. Não preciso de discurso motivacional seu.{t109}
+2956|Queria que você não ficasse calado desse jeito. É estranho.{t102}

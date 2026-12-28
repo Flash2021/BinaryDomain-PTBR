@@ -1,0 +1,326 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+21027	61973000	You want a cigarette?		タバコは？
+22006	61973010	I quit.		禁煙中だよ
+22525	61973015	Those things will kill you...		体に悪い
+23041	61973020	Can't argue with that.		ああ、そうだったな
+21813	61974000	Take care of her, brother...		フェイのこと……
+22308	61974005	She sure is... pretty.		大事にしてやれよ
+22818	61974010	Holler if you're dead...		あばよ、相棒……
+445	61976000	Dan.		ダン
+1363	61976010	I have to go.		もう行くわ
+2277	61976020	I know.		ああ
+7864	61985000	You know, even if I don't kill you, someone else will.		私が見逃しても……　かわりがくる
+8280	61985005	You'll have Rust Crews on your ass for the rest of your life.		ラストクルーは君を追い続ける
+8734	61985010	Probably.		でしょうね
+9601	61985020	I'll tell them you went missing in action.		報告は２時間後にする
+10083	61985025	You got two hours till I file my report.		“フェイ・リーは消息不明”
+10503	61985030	Thank you, Charlie.		ありがとう、チャーリー
+11346	61985040	Wait. I'm coming with you.		待て。俺も行く
+12220	61985050	No, Dan.		ダメよ、ダン
+12666	61985055	I have to do this alone.		私一人で行く
+12877	61985056	Besides...		だいたい……
+12983	61985057	You Americans make too much noise.		アメリカ人は騒がしすぎる
+13273	61985060	Faye, don't be stupid! You can't…		おい、ふざけてる場合かよ
+13729	61985065	you can't fly solo out there.		一人じゃ逃げきれない
+14209	61985070	Goodbye, Dan.		さよなら
+14680	61985075	Take care of yourself.		元気でね
+11751	61990000	The Ministry of Homeland Affairs is in the process of\ndismantling Amada, as agreed by the Security Council. 		安保理決議を受け、日本政府は\nＡＭＡＤＡ社の解体を受け入れると言ってきました
+12667	61990010	IRTA will oversee the destruction of all research and facilities\nrelating to the manufacture of Hollow Children.		ＩＲＴＡ立会いのもと\nＡＭＡＤＡ社の開発データや関連設備は全て破棄されます
+13730	61990020	And for the AI, too?		あのＡＩのデータもか？
+14681	61990030	Yes, sir. It's all going up in smoke.		そうです。すべては灰に
+15602	61990040	Sorry, Mr. Bergen. It had to be done.		聞こえてたな？　ミスター・ベルゲン
+16627	61990050	Oh, I understand. It's such a shame, though.		承知しております。大統領
+17569	61990060	And what about these hybrids?		“交雑種（ハイブリッド）”たちの所在は？
+18486	61990070	Geneva is pursuing 107 of them.		ＩＲＴＡが照会中です
+18937	61990075	Tracking their locations will take time, \nbut Rust Crews will be dispatched with termination orders as soon as possible.		確認でき次第ラストクルーを順次派遣し\n全員を極秘裏に処分します
+19460	61990080	Are we really considering the hybrids as robots?		ハイブリッドたちは本当にロボットなのでしょうか？
+19905	61990085	They're completely biological.		人間だともいえます
+20360	61990090	But not born of humans. Mr. Bergen,		だが純粋な人間ではない
+20833	61990095	the IRTA was very clear on this.		それがＩＲＴＡの見解だ
+20931	61990096	Besides, the last thing this world needs is more racial tension.		それに……\n“人種問題”が増えるのはもうたくさんだろう
+21311	61990100	What about the one hundred and eighth hybrid?		その後、例の女ハイブリッドは？
+22309	61990110	Faye Lee has gone underground, and remains at large.		フェイ・リーの行方はまだつかめてませんが……
+22928	61990115	But she can't stay hidden forever.		時間の問題でしょう
+142	61990120	Does it really matter?		それは結構ですな
+633	61990125	What harm can one woman do?		ではもう当面の脅威は去ったと？
+1084	61990130	Mr. Bergen...		ミスター・ベルゲン
+1364	61990133	What happens if another Amada comes along,		そう遠くない未来の話だ
+1543	61990135	only this time, instead of staying underground, \nthe Hollow Children decide we're a threat?		いつかまたロボットたちが我々人類に敵対したとしよう
+1988	61990140	If that happens... who do you think they'll look to for a leader?		そのとき彼らのリーダーはどんなやつだと思うかね？
+2927	61990150	I've got a feeling this is not the end.		私はそう思ってるよ
+7951	70190010	That don't look good...!		やべえぞ、ダン！
+8906	70190020	Jump for it!		飛ぶしかねぇ！
+11508	70190050	Hey, are you all right? Huh?		おい、大丈夫かよ
+11935	70190055	Anything broken?		怪我はねえか？
+12394	70190060	Just my inner peace.		生きてんのが不思議
+12878	70190065	Let's keep moving.		行こうぜ
+15603	70700010	Fasten your seat belts, s'il-vous plait.		シートベルトを締めてください
+16528	70700020	He's got a screw loose!		運転荒過ぎない？
+17473	70700030	Are you sure about this, uh... duh...?		スクラップにしちまうぞ！　えっと……
+18584	70700040	"Cain", monsieur.		“カイン”です
+19461	70700050	Woah! Eyes front! Eyes front!		おい、前を見ろ！　前だ！
+20361	70700060	You can look now. We made it.		やっぱスクラップだ。後で壊そう
+21427	70700070	Chance of collision was only sixty-two percent.		衝突の確率は６２％でした
+22426	70700080	"Only"?!		そんなに？
+143	70700090	We should have walked.		もう降りたい……
+13449	70920010	Dan, come on!		あなたも！　早く！
+14399	70920020	Voila. Please hurry monsieur.		今のがお手本です。あなたもどうぞ
+446	71210010	Shit! They're circling round behind us!		クソ！　後ろにつかれてる！
+1450	71210020	Open the back of the trailer! We'll take them out!		後部ドアを開けろ。俺が片付ける
+2358	71210030	I'll back you up!		援護するわ
+3244	71210040	All right, go!		わかった。行け！
+5191	71210060	Grenade!		伏せて！
+6015	71210070	Son of a bitch!		くそったれ！
+6417	71210075	Somebody shoot that bastard!		早くやつを撃ち落とせ！
+6611	71210077	We're hit!		大丈夫！？
+6971	71210080	It blew one of the wheels off! Get back in the cab!		タイヤが吹っ飛んだ！　運転台に戻れ！
+7865	71210090	Comment allez-vous?		ご無事ですか？
+8735	71210100	I'll live. Thanks, Cain.		なんとかな。ありがとよ、カイン
+10504	71210120	See? Just how I planned it.		見たろ？　俺の読み通りだ
+11347	71210130	Oh, I'm sure.		よく言うわよ
+12221	71210140	All right!		よし！
+12765	71210145	Next stop, Amada corporation!		このままいく。じきＡＭＡＤＡ社だ！
+19191	71650010	I've got you! Stick with me, son,		あぶなかったな、ダン
+19656	71650015	you'll be the Survivor for a long time!		“生還者”じゃなくなるとこだ
+20169	71650020	Don't... give yourself... too much credit!		いつもお前の……　おかげだよ！
+20657	71650025	You need to work out more.		ありがとよ
+21113	71650030	Dan...!		ダン…！
+19906	71790010	Scrap-head... bitch!		この……　ロボット女！
+21917	71790030	Faye...		フェイ……！
+22427	71790035	Drop your weapon, Dan.		武器を捨てなさい、ダン
+22929	71790040	Screw her... Dan... shoot!		やっちまえダン！　撃て！
+729	71790050	Don't listen to her, soldier... shoot!		かまうんじゃないダン！　撃て！
+1632	71790060	What are you waiting for? Shoot her!		なにやってんのあんたたち！　撃ちな！
+2509	71790070	I'm not bluffing! I'll do it!		ハッタリじゃないわ！　本気よ！
+3612	71790080	All right! You win!		わかった。負けたよ
+4535	71790090	Dan... don't do it!		ダン、何してる！
+5427	71790100	You fool... shoot her!		馬鹿な、よせ！
+6252	71790110	No... what are you doing?!		ダメ……　なにやってんの！
+7211	71790120	Goodbye, Survivor.		お別れね、サバイバー
+8109	71790130	So long, Survivor.		終わりね、サバイバー
+8992	71790140	This is the end of the line, Survivor.		これでおしまいね、サバイバー
+9919	71790150	Too close, brother!		きわどかったぜ！
+10738	71790160	Are you insane?!		無茶すぎるぞ！？
+11589	71790170	Are you trying to get me killed?!		あんた、あたしまで撃つ気！？
+9603	72000010	Beat it, fellas.		まだやるか？
+10428	72000020	Dan...?!		ダン
+10822	72000025	How did you find me?		どうしてここが？
+11266	72000030	You need to cover your tracks better, farm girl.		そんなんじゃ逃げ切れないぜ
+12222	72000040	Maybe I wanted you to find me, Yankee.		あなたが見つけるの待ってた……　って言ったら？
+13274	72000051	test		よし、いいぞ。このまま内部に侵入する。しっかり掴まっておけよ
+8455	73000010	Chapter 1 HIT AND RUN		よし、いいぞ。このまま内部に侵入する。しっかり掴まっておけよ
+9345	73000020	Chapter 2 YEARN FOR REFUGE		ふぅ……　これで一安心、か
+10178	73000030	Chapter 3 BAD GROUND		内部は静かだったらいいんだが、そうもいかねぇんだろうなぁ……　はぁ……
+11084	73000040	Chapter 4 REFUSE AND RESIST		よし、内部に入るぞ
+11936	73000050	Chapter 5 INTELLIGENT ARTIFICE		うまいこと入れたな。へっ……　案外ちょろいもんだぜ
+12879	73000060	Chapter 6 DENYING DESTINY		ま、極秘の潜入の割には、ちょっと派手になっちまったがな
+539	200001012	Big Bo's down!{t50}		
+634	200001013	Bo!{t38}		
+730	200001014	Big Bo!{t49}		
+828	200001015	Bo is in danger.{t58}		
+1365	200001021	Faye's in trouble!{t46}		
+1544	200001023	Faye! You all right?!{t63}		
+1809	200001024	Faye's down!{t51}		
+1890	200001025	Faye is down.{t55}		
+1989	200001026	Faye's down!{t41}		
+2433	200001031	Charlie's down!{t45}		
+2510	200001032	Charlie!{t39}		
+2665	200001034	Charlie!{t42}		
+2755	200001035	Charlie is hit.{t53}		
+3336	200001041	Rachael!{t37}		
+3433	200001042	Rachael!{t36}		
+3694	200001045	Rachael is in danger.{t61}		
+4251	200001051	Cain's hit!{t41}		
+4339	200001052	Cain! You okay?!{t70}		
+4437	200001053	Shit! Cain's in trouble!{t67}		
+4536	200001054	Cain! Are you okay?!{t71}		
+4812	200001056	Cain's been hit!{t46}		
+5347	200001062	Shindo's hit!{t46}		
+5586	200001065	Shindo is in danger.{t69}		
+5741	200001067	Shindo!{t33}		
+6515	200001076	Kurosawa's in trouble!{t50}		
+2434	200011191	Dan! Ready to play doctor?!{t108}		
+2511	200011192	Dan, can you go help?!{t71}		
+2593	200011193	Sergeant! Man down, can you assist?{t81}		
+2666	200011194	Dan! Man down! Can you help?!{t98}		
+2756	200011195	Monsieur, can you provide aid?{t70}		
+2840	200011196	Dan, sorry. Can you help?!{t77}		
+2928	200011197	Hey, you. Willing to go help?{t72}		
+11509	200011291	Dan! Go help, man!{t69}		
+11590	200011292	Dan, can you go help?{t61}		
+11675	200011293	Dan, can you help?{t58}		
+11752	200011294	Dan? Can you help?{t73}		
+11841	200011295	Monsieur, you can give aid?{t68}		
+12042	200011296	Dan, can you go help?{t70}		
+21028	200011391	Yo, Dan! Go help! Now!{t91}		
+21210	200011392	Dan, please, you have to go help.{t82}		
+21312	200011393	Sergeant! Provide assistance! That's an order!{t94}		
+21428	200011394	Dan! Go help!{t69}		
+21527	200011395	Monsieur, our comrade needs your assistance.{t103}		
+21626	200011396	Hey, Dan! Go help! Hurry!{t78}		
+10583	200021191	You the man!{t46}		
+10664	200021192	I'm counting on you. Thanks!{t74}		
+10739	200021193	I trust you, Dan!{t50}		
+10823	200021194	Thanks, Dan. Knew we could count on you.{t101}		
+10906	200021195	S'il vous-plait, monsieur.{t57}		
+11003	200021196	You're the man!{t50}		
+11085	200021197	It's your show.{t40}		
+19994	200021291	All you, man.{t50}		
+20081	200021292	Thank you.{t40}		
+20170	200021293	It's all yours, Sergeant.{t52}		
+20261	200021294	Thanks.{t38}		
+20362	200021295	Go, s'il vous-plait.{t55}		
+20465	200021296	All yours, man.{t49}		
+6253	200021391	Don't blow it, man.{t51}		
+6338	200021392	Don't let us down.{t68}		
+6418	200021393	Don't screw this up, Sergeant.{t69}		
+6516	200021394	Don't you dare fail!{t65}		
+6612	200021395	Very well, but I remain concerned.{t90}		
+6706	200021396	You're sure now?! Give it your best!{t82}		
+11348	200022191	It's on you, man.{t45}		
+11429	200022192	Please be quick.{t54}		
+11510	200022193	Thanks. It's all yours.{t55}		
+11591	200022194	Thanks for doing this.{t57}		
+11676	200022195	I defer to you, monsieur.{t62}		
+11753	200022196	It's all you!{t46}		
+11842	200022197	Get it done.{t40}		
+20834	200022291	You got this, man.{t55}		
+20933	200022292	Get it done.{t43}		
+21029	200022293	Take charge, Sergeant.{t52}		
+21114	200022294	I've got your back.{t51}		
+21211	200022295	I count on you, monsieur.{t65}		
+21313	200022296	I'm counting on you.{t49}		
+7052	200022391	Hustle, man!{t46}		
+7128	200022392	Hurry. I've got enough to do here.{t80}		
+7212	200022393	Good! Get going!{t57}		
+7290	200022394	Hurry! Go!{t59}		
+7383	200022395	Do your best, s'il vous-plait.{t74}		
+7479	200022396	Good! You know what to do. Go, already!{t106}		
+18938	200031191	Okay, brother.{t45}		
+19014	200031192	Okay.{t39}		
+19096	200031193	Understood.{t36}		
+19192	200031194	Okay.{t40}		
+19286	200031195	I understand.{t54}		
+19374	200031196	Okay, I got it.{t61}		
+19462	200031197	All right, fine.{t50}		
+5348	200031291	All right.{t35}		
+5428	200031292	Oh.{t34}		
+5502	200031293	Can't, eh...{t50}		
+5587	200031294	Oh. Is that so.{t55}		
+5668	200031295	I see.{t45}		
+5835	200031296	I get it.{t51}		
+14400	200031391	Man, you are useless, you know that?{t71}		
+14585	200031392	I just knew you'd say that.{t71}		
+14682	200031393	Worthless.{t43}		
+14778	200031394	Should have known better than to expect anything\nfrom you.{t106}		
+14869	200031395	Ah, well, it cannot be helped.{t71}		
+14963	200031396	What is with this guy?{t59}		
+19743	200032191	Roger that.{t41}		
+19907	200032192	Okay, understood.{t58}		
+19995	200032193	Okay.{t31}		
+20082	200032194	Roger.{t33}		
+20171	200032195	Oui. Understood.{t61}		
+20262	200032196	Roger.{t34}		
+20363	200032197	Fine, I get it.{t53}		
+6173	200032291	Got ya.{t33}		
+6254	200032292	Roger.{t44}		
+6339	200032293	Roger, Sergeant.{t45}		
+6517	200032295	Oui, roger.{t47}		
+6613	200032296	OK.{t38}		
+15332	200032391	Don't feel like working, huh?{t61}		
+15421	200032392	Try to be a little useful.{t75}		
+15511	200032393	It'd be nice if you could obey an order.{t86}		
+15604	200032394	What exactly can you do, then?{t81}		
+15687	200032395	Sometimes, I expect too much from humans.{t91}		
+15785	200032396	Hey, now...{t43}		
+4340	200041191	Come on, man, I'm busy here!{t63}		
+4438	200041192	Dan! You're the only one who can do this!{t88}		
+4537	200041193	Dan! I'm a little busy at the moment!{t82}		
+4627	200041194	I can't do it, Dan!{t58}		
+4714	200041195	Mais non, I cannot disengage now.{t85}		
+4813	200041196	Come on, you have to help!{t70}		
+4908	200041197	No. Not possible.{t56}		
+13358	200041291	Gimme a break! I'm a little busy here!{t71}		
+13451	200041292	Don't you get it? I can't!{t75}		
+13544	200041293	Sergeant, I'm ordering you.{t71}		
+13633	200041294	I'm in a tight spot, too!{t64}		
+13732	200041295	It would not be advisable for myself to go.{t91}		
+13833	200041296	Shut up and go!{t50}		
+23042	200041391	Don't be chickenshit! Do it!{t75}		
+23139	200041392	And you're supposed to be the Survivor?!{t77}		
+23235	200041393	Think about the team, Sergeant!{t74}		
+47	200041394	Go home if you won't work!{t67}		
+144	200041395	Your usefulness seems limited.{t83}		
+359	200041397	Hero in your own mind, huh?{t72}		
+12223	200051191	Yo, didn't you hear me?{t57}		
+12305	200051192	Can't you hear me?{t51}		
+12395	200051193	Sergeant, didn't you hear me?{t62}		
+12480	200051194	Dan, are you listening?{t67}		
+12567	200051195	My audio volume, was it too low?{t86}		
+12668	200051196	Didn't hear me?{t41}		
+12766	200051197	Aren't you listening?{t49}		
+21918	200051291	Yo! You hear me?{t55}		
+22007	200051292	Do you hear me?{t54}		
+22104	200051293	Are you listening?{t45}		
+22203	200051294	Are you paying attention?{t60}		
+22310	200051295	Can you hear me?{t51}		
+22526	200051296	Are you listening?{t47}		
+8035	200051391	Hey! At least answer, man!{t71}		
+8191	200051392	Could you reply at least?{t71}		
+8281	200051393	Sergeant, acknowledge, dammit!{t78}		
+8368	200051394	Would you reply at least?{t63}		
+8456	200051395	A response would be appreciated.{t79}		
+8550	200051396	Hey, will you answer at least?{t77}		
+13093	200052191	Wassup? Can't decide yet?{t75}		
+13275	200052192	Can't you decide yet?{t55}		
+13359	200052193	Can't decide?{t43}		
+13452	200052194	Tough decision?{t51}		
+13545	200052195	You cannot decide?{t58}		
+13634	200052196	You can't answer?{t44}		
+13733	200052197	Too slow! Answer me!{t54}		
+22930	200052291	Yo, answer, quick!{t56}		
+23043	200052292	I'm not getting an answer.{t62}		
+23140	200052293	Make a decision, fast.{t57}		
+23236	200052294	Dan, do you copy?{t50}		
+48	200052295	There has been no reply.{t69}		
+145	200052296	Decide already!{t51}		
+8907	200052391	Yo! You hearing me?{t52}		
+8993	200052392	Are you listening at all?!{t74}		
+9074	200052393	Are you hearing me?!{t50}		
+9164	200052394	Hey! Are you listening?!{t61}		
+9260	200052395	Are you listening?{t54}		
+9346	200052396	Can you hear me at all?!{t56}		
+14029	200053191	Man's too busy to deal...{t62}		
+14121	200053192	You're too busy to even talk, okay.{t93}		
+14210	200053193	Looks like you're busy, too.{t69}		
+14307	200053194	Okay, no time to even talk.{t79}		
+14401	200053195	You are too busy to reply, it seems.{t86}		
+14488	200053196	The going's too tough, I guess.{t62}		
+540	200053291	What, you clamming up now?{t66}		
+635	200053292	Don't ignore me, please.{t60}		
+731	200053293	Shutting up won't help.{t63}		
+829	200053294	Say something!{t50}		
+910	200053295	I have been ignored...{t59}		
+990	200053296	No reply, huh?{t53}		
+1085	200053297	Why so quiet?{t55}		
+9684	200053391	Yo! Quit ignoring me!{t65}		
+9759	200053392	Listen! Don't ignore me!{t74}		
+9835	200053393	Too slow to decide!{t59}		
+9920	200053394	Why am I being ignored here?{t68}		
+10001	200053395	Being ignored is not pleasant.{t90}		
+10085	200053396	Hey, hey, ignore me, huh?!{t138}		
+14870	200054191	Wassup? You pissed or something?{t76}		
+14964	200054192	Oh? Did I make you angry?{t75}		
+15074	200054193	What's wrong? Are you upset?{t64}		
+15163	200054194	What, are you angry?{t53}		
+15248	200054195	Perhaps it displeases you?{t74}		
+15333	200054196	What? You didn't like that?{t73}		
+1366	200054291	Wassup? That piss you off?{t59}		
+1451	200054292	What, you're not happy about something?{t78}		
+1545	200054293	What is it? You're objecting?{t68}		
+1633	200054294	Why won't you talk? Are you mad?{t78}		
+1723	200054295	Is something the matter? Are you dissatisfied?{t83}		
+1810	200054296	What now? You want to complain?{t77}		
+1891	200054297	It bothers you that much?{t66}		
+10429	200054391	What? You're that pissed at me?{t80}		
+10505	200054392	So now I get the silent treatment, because I upset you?!{t113}		

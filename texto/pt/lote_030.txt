@@ -1,0 +1,250 @@
+5180|Mas não é. 
+8823|Intervir daquele jeito foi imprudente.
+9681|Não precisamos chamar mais atenção da polícia e da yakuza.
+10496|Talvez. Mas isso me faz pensar...
+12302|...Quantos outros Hollow Children andam por aí no meio da gente?
+14295|Vamos, o Mifune tá esperando a gente.
+15242|Certo.
+14296|Ei, Mifune. Achei eles pra você.
+14768|Bem-vindos a Shibuya, meus amigos.
+15243|Desculpem a mudança repentina de planos.
+15777|Um ianque,
+15975|um inglês,
+16156|uma chinesa... 
+16325|Vocês devem ser uma Rust Crew.
+16726|Não sei do que você está falando, camarada.
+17201|Sou do MI6.
+17653|Ah, tipo o James Bond.
+18674|...Quem?
+19550|Um cara de filme antigo.
+19988|Parece que o senhor Mifune aqui curte os clássicos.
+20456|Certo. 
+20925|Não vim aqui para bater papo.
+21519|Aí estão cinco milhões.
+21914|É um sinal; 
+22098|o resto você recebe quando terminarmos.
+22518|Espero que não esteja esperando recibo.
+242|Por quê, Mifune?
+725|Isso daria a entender que eu não confio em você.
+2170|Vamos logo, não temos o dia todo.
+2590|Qual é o jeito mais seguro de entrar na Cidade Alta?
+3032|Vocês têm identidade japonesa?
+3970|Nenhum documento, nenhuma prova de que a gente esteve aqui. Sacou?
+4996|Então não existe jeito seguro de entrar.
+5826|Tá,
+6250|então qual é o jeito menos perigoso de entrar?
+6694|Ah, bem.
+7124|Aí já é outra pergunta.
+7679|A estação de metrô debaixo deste prédio\nfechou quando a velha Tóquio alagou.
+8546|Mas, quando construíram a drenagem da Cidade Alta,\nseguiram a mesma linha.
+9422|É só seguir por ela.
+10337|O quê, a gente vai ter que subir nadando?!
+11170|Claro que não, senhor MI6.
+11585|Pra isso servem os jet skis...
+12033|Ah, bem, 
+12475|então tudo bem.
+13185|...Que eu vendo pra vocês por cinco milhões cada.
+14112|...Cinco milhões?!
+15061|Sabe, você não é o único que gosta de filme antigo. 
+15507|Você é só um bandido da yakuza à moda antiga, né?
+15976|É assim que eu faço negócio.
+17022|Não percam tempo. O contato francês de vocês está esperando,
+17466|e essa informação eu dou de graça.
+17961|Ora, você é generoso demais, Mifune.
+18847|É um defeito com o qual eu tenho que viver.
+19371|Yuki, leve eles até o metrô.
+19825|Boa viagem.
+22519|Babaca metido a besta. Se divertiu às nossas custas, não foi?
+243|Fleuma britânica, meu velho. Pip-pip!
+3033|Você não disse que eles não incomodavam vocês?
+3971|Normalmente, não.
+4902|É a gente.
+5422|Eles sabem que estamos aqui.
+5827|Tá. Tem como chegar ao metrô sem passar pelo mercado?
+6695|Não.
+7574|Então vamos ter que abrir caminho lutando.
+7948|Duas equipes, uma cuidando da retaguarda. 
+8189|Todos prontos?
+9423|Vamos. Me sigam.
+15778|Ali estão os jet skis. Daqui em diante é com vocês!{t98}
+16727|Espera, e você?{t54}
+17654|Não se preocupa comigo!{t49}
+18578|Boa sorte! Sayonara!{t66}
+19551|Hunf. Essa é uma figura.{t77}
+20457|Essa menina é demais.{t65}
+21419|Essa garota é e tanto.{t55}
+22520|Podemos deixar as despedidas para depois da fuga? \nMuitíssimo obrigado!{t138}
+244|Vamos, andando!{t52}
+1177|Sobe num jet ski e me segue!{t70}
+2171|Vamos andando!{t51}
+3034|Ah, é!!!{t59}
+3972|Vamos, rápido!{t46}
+4997|Iá!!!!!!{t43}
+5828|Beleeeeeeza!{t110}
+9339|Beco sem saída! Todo mundo fora dos jet skis!{t85}
+10169|É um beco sem saída! Saiam dos jet skis!{t83}
+10993|Beco sem saída à frente! Todo mundo fora dos jet skis!{t94}
+2920|Vocês estão bem?
+3869|Todo mundo bem?
+4805|Todo mundo ainda de pé?
+7047|E aí, como a gente passa por essas portas?
+7472|Arrombando?
+7949|Não há necessidade disso. 
+8363|Rachael...?
+9756|Ah! Merda...!
+11423|Odeio quando ela faz isso...
+12390|Ainda dá para chegar à Cidade Alta por aqui.
+13353|Deve haver um elevador para subirmos.
+14297|Deve haver? Cara, tomara que não seja escada.
+15329|Confie em mim. Está lá,
+15779|com certeza. Todos atentos, nosso encontro é lá. Entendido?
+16246|Claro.
+10898|Vamos andando.
+19455|Andando. Vejo vocês lá.
+12760|Este deve ser o elevador.
+13722|A segurança foi mais fraca do que eu esperava.
+14672|Tenho que dizer, eu esperava mais segurança.
+15592|A segurança tava bem fraca, não acha?
+16620|É, talvez a gente fique devendo uma pro Mifune.
+17565|É, duvido.
+18481|Como se ele fosse mexer um dedo se não precisasse.
+19456|Sem chance.
+20356|Aqui é o Bo!
+20826|Em combate com o inimigo, e eles encurralaram a gente!
+21307|Aqui é o Charlie!
+21808|Estamos em combate com o inimigo, \ne eles nos encurralaram!
+22423|Aqui é a Rachael!
+22924|Estamos sob ataque! Eles encurralaram a gente!
+134|Copiado! Qual é a posição de vocês?
+1078|Estamos num lixão, com um monte de colunas grandes!
+2071|Algum tipo de estação de esgoto! \nTem fileiras de colunas grandes!
+2921|Estamos numa estação de esgoto, \ncom colunas grandes em volta!
+3870|Tô indo!
+4903|Merda, chegou reforço pra eles!
+5737|Rápido! Eles não param de vir!
+6606|Merda! Mais deles chegando!
+7473|Vocês vão na frente. Eu vou voltar pelos outros.
+8450|Não, não! A gente tem que ficar junto!
+9340|Ficou louco? A gente tem que continuar!
+10170|Dan. Você não devia ir sozinho.
+11077|Olha, agora vocês são a equipe avançada. Vão logo!
+6510|Mais uma que eu fico te devendo, parceiro. \nCadê os outros?{t97}
+7378|Obrigado por voltar, sargento. \nOnde estão os outros dois?{t107}
+8274|Valeu, Dan. Cadê os outros?{t93}
+9158|Mandei eles na frente. \nAchei que dava pra ser babá de vocês sozinho.{t136}
+10077|Merda, nunca vou parar de ouvir falar disso. \nBeleza, vamos pro elevador.{t165}
+10899|Então você desobedeceu completamente o protocolo? \nTípico. Vamos sair daqui.{t182}
+11746|Você dividiu a equipe?\nAposto que o Charlie adorou.{t142}
+12761|Vamos achar esse elevador antes que ele exploda.{t88}
+41|Que porra é essa?
+987|Que barulho é esse?
+1887|Que som é esse?
+2748|Tá vindo dali.
+3332|Preparem-se...
+4710|Merda! É bom esse elevador chegar rápido!
+5579|Recuem e esperem o elevador!
+6511|Cadê esse elevador?!
+7379|Tá chegando! Só segurem eles!
+16525|O elevador chegou!{t50}
+17467|É o elevador!{t45}
+18392|O elevador chegou!{t49}
+19281|Certo! Todo mundo pra dentro!{t72}
+18234|Entramos! Vamos, anda logo!
+22003|Charlie, sai da frente!
+23131|Bo, sai da frente!
+820|Faye, sai da frente!
+2922|Droga, essa foi por pouco!
+3524|Você podia ter morrido!
+3973|Relaxa. Eu consegui, não consegui?
+4904|Só mais um dia de trabalho. Sem problema.
+5738|Juro, ouvi a minha mãe me chamando.
+6696|E vocês dizem que o maluco sou eu.
+13083|Ahn, sem pânico, pessoal.
+13443|Só estamos inspecionando a rota de fuga de emergência.
+13631|Tudo certo?
+14022|Ah, sim, claro. Tudo em ordem.
+15062|Ha, ha... Excelente.
+6790|...Que porra foi essa?
+7680|Não tenho certeza.
+8629|Os franceses?
+9068|O Mifune disse que eles estavam esperando a gente aqui.
+9513|...E acho que são eles, agora mesmo.
+10338|Meu Deus. Sou o único que entende a palavra "secreto"?
+10733|Não fiquem parados aí, mes amis! Rápido! Entrem!
+11171|Vamos! Vamos! Rápido! Rápido!
+11669|Então você deve ser o Jean.
+12126|Que diabos você fez pra ter a polícia atrás de você?
+12562|Ah... uma pequena complicação. Mas o encontro foi um sucesso.
+13540|Dependendo do que você chama de "sucesso", claro...!
+14580|Cain!
+15508|Oui, monsieur?
+16426|Você deixou um lata-velha dirigir?!
+17370|E chama ele de "Cain"?
+18393|Sou um modelo de combate, mademoiselle, linha número CN-7. 
+18848|"Cain" é, como se diz, a piadinha.
+19282|Menos conversa! A polícia está alcançando a gente!
+20163|Aumentando a velocidade.
+2263|Me disseram que você sabia dirigir.
+3135|Desculpe, sargento,
+3606|não estou acostumado com tanta ação...! 
+4062|Bom… Vá se acostumando.\nTenho a sensação de que ainda vem muito mais disso por aí. 
+5092|São mesmo os mesmos caras que entraram por Odaiba?
+5921|São. Entraram pelo dique, derrubaram um Grand Lancer
+6330|e depois destruíram um Spider em Shibuya.
+6791|O que eles são, super-humanos?
+7771|Não sei. Mas com certeza são hostis.
+8190|Algum tipo de agente estrangeiro, talvez. 
+8630|Mande um esquadrão de artilharias móveis bloquear a rota deles. 
+9069|Vamos cercá-los. 
+9514|Sim, senhor.
+10339|Vou ligar para o Serviço de Inteligência.
+16821|Merde! Artilharia móvel!
+17757|Cain, tira a gente daqui! Agora!
+18756|Tarde demais--!
+19646|O francês caiu!
+20556|Droga!
+20740|Vai! Vai!
+20827|Ah, cara. É lata-velha pra caramba. \nE eles estão com artilharia pesada!
+20926|Isso não é pesado, monsieur.
+21207|...Isto é pesado.
+21420|Oh, bravo.
+21620|Certo, vamos nos dividir! Uma equipe vai na frente,
+22099|a outra segura o resto desses latas-velhas!
+22619|Boa ideia! Eu cuido desses caras!
+347|Certo, vai! Me avisa quando tiver um ponto de encontro!
+1357|Entendido! Cubram a gente!
+2264|Pode deixar! Dá cobertura pra gente!
+3136|Claro! Fogo de cobertura!
+4063|Mantenham o fogo pesado! Não podemos deixá-los passar!
+2265|Aqui é Gregory! \nEnviando agora as coordenadas do ponto de encontro!
+3137|Ô, Dan! Pegamos as coordenadas do encontro,\ntô mandando pra você!
+4064|Aqui é a Rachael! Dan,\ntô te mandando as coordenadas do encontro!
+4998|Copiado! Estamos a caminho!
+10259|Onde a gente tá?{t39}
+11078|Que lugar é este?{t65}
+12034|Onde estamos?{t38}
+12974|Onde estamos?{t45}
+13918|Uma fábrica de alimentos.\nTotalmente automatizada, pelo jeito.{t119}
+14955|Só latas-velhas... \nTomara que sejam mais mansos que os que estão na nossa cola.{t168}
+15876|Aqui é Gregory.\nEstamos indo para o terraço, encontro lá.{t84}
+16822|Dan, a gente tá subindo pro terraço. Encontra a gente lá.{t92}
+17857|Dan, aqui é a Rachael.\nEncontra a gente lá no terraço.{t112}
+18757|Ficou louco? Eles estão cercando o prédio,\ncomo a gente vai sair pelo terraço?{t141}
+19647|O Cain tem uma pistola de cabo acoplada. \nPodemos usá-la para chegar a outro prédio.{t104}
+20557|O robô francês tem uma pistola de cabo no braço. \nDá pra atravessar até o prédio ao lado.{t152}
+21621|O robô francês tem uma pistola de cabo.\nDá pra usar isso pra chegar a outro prédio.{t132}
+22620|Parece loucura… Gostei. Vamos!{t126}
+348|Uma fazenda coberta... Aposto que essas coisas têm gosto de merda.{t132}
+1358|Uma fazenda coberta.\nQue fim levaram os ranchos e os campos, cara?{t137}
+2266|Cultivo em ambiente fechado... Terrivelmente estéril, não acham?{t113}
+3138|A época da colheita está para começar.{t81}
+4157|É. Segundo os documentos do briefing,\no Japão lidera o mundo em tecnologia agrícola.{t170}
+5093|Chame do que quiser, mas isso não é comida de verdade.{t77}Na China, a gente cultiva do jeito antigo,\nna terra.{t131}
+5922|Ora, mas não é que você é a queridinha da professora?{t68}
+6964|Se esse é o futuro da comida, acho que vou fazer dieta.{t98}
+7857|Correto, monsieur. É impressionante.{t88}
+8726|Chega de aula de agricultura moderna. \nVamos ensinar umas coisinhas a esses caras.{t137}
+3974|Certo. Um de vocês vem comigo.
+4433|O outro fica aqui e dá cobertura.
+4905|Lá vai. Fica colado na minha retaguarda.
+5829|Sem problema. É só seguir o meu faro.

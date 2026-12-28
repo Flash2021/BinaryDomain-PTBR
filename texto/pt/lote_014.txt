@@ -1,0 +1,154 @@
+18444|5 abates em estado crítico nos modos VS.
+18540|15 abates em estado crítico nos modos VS.
+19061|Conclua 5 rodadas seguidas de INVASÃO.
+19155|Conclua 10 rodadas seguidas de INVASÃO.
+19247|Conclua 15 rodadas seguidas de INVASÃO.
+19336|Conclua 20 rodadas seguidas de INVASÃO.
+19511|Conclua 25 rodadas seguidas de INVASÃO.
+19610|Conclua 30 rodadas seguidas de INVASÃO.
+19707|Conclua 35 rodadas seguidas de INVASÃO.
+19796|Conclua 40 rodadas seguidas de INVASÃO.
+19873|Conclua 45 rodadas seguidas de INVASÃO.
+19955|Conclua 50 rodadas seguidas de INVASÃO.
+10472|Poder de Fogo (Nv. 2)
+10547|Poder de Fogo (Nv. 3)
+10633|Poder de Fogo (Nv. 4)
+10704|Poder de Fogo (Nv. 5)
+10792|Poder de Fogo (Nv. 6)
+10867|Poder de Fogo (Nv. 7)
+10959|Poder de Fogo (Nv. 8)
+11314|Munição (Nv. 2)
+11397|Munição (Nv. 3)
+11479|Munição (Nv. 4)
+11558|Munição (Nv. 5)
+11637|Munição (Nv. 6)
+12189|Precisão (Nv. 2)
+12279|Precisão (Nv. 3)
+12364|Precisão (Nv. 4)
+12445|Precisão (Nv. 5)
+12531|Precisão (Nv. 6)
+13156|Alcance (Nv. 2)
+13242|Alcance (Nv. 3)
+13414|Alcance (Nv. 4)
+13505|Alcance (Nv. 5)
+13597|Alcance (Nv. 6)
+14178|Cadência de Tiro (Nv. 2)
+14269|Cadência de Tiro (Nv. 3)
+14366|Cadência de Tiro (Nv. 4)
+14450|Cadência de Tiro (Nv. 5)
+14546|Cadência de Tiro (Nv. 6)
+15126|Rajada de Choque (Nv. 2)
+15214|Rajada de Choque (Nv. 3)
+15298|Rajada de Choque (Nv. 4)
+15378|Rajada de Choque (Nv. 5)
+15472|Rajada de Choque (Nv. 6)
+16043|Carga Bosônica (Nv. 2)
+16130|Carga Bosônica (Nv. 3)
+16216|Carga Bosônica (Nv. 4)
+16296|Carga Bosônica (Nv. 5)
+16491|Carga Bosônica (Nv. 6)
+17092|DAN  SOWSAR-17 SBMOD
+17179|BIG BO  Schwarzlose M-489 SAW
+17260|FAYE  Jugland R93
+17338|CHARLIE  HIG-PDW44
+17432|RACHAEL  HIG-S8
+17532|CAIN  LE-18
+17621|SHINDO  Akagi 74
+18027|Aumenta o poder de \ncada tiro.
+18635|Aumenta o número de \nbalas por pente.
+19062|Aumenta a precisão dos tiros.
+19708|Aumenta o alcance dos tiros.
+20131|Aumenta a cadência de tiro.
+20620|Aumenta o poder de cada \nRajada de Choque.
+21079|Aumenta o número de \ncargas guardadas na \nbarra Bosônica.
+14451|Tamanho do Pente
+14547|Dano
+14643|Alcance
+14737|Precisão
+14837|Cadência
+15127| DANO
+15215| M
+15299| %
+15379| SEG
+15653|Tipo: Normal
+15747|Tipo: G
+15837|Tipo: R
+16297|Voltar ao Tipo Normal.
+16392|Muda a Rajada de Choque para\ncriar uma grande onda de choque\nno impacto.
+16492|Muda a Rajada de Choque para\nperseguir o inimigo.\nNo impacto, solta uma\ngrande onda de choque.
+1331|[[KIGOU:BTN_CANCEL]] Cancelar
+1513|OK
+1775|Voltar ao checkpoint anterior?\n(Todos os dados não salvos serão perdidos.)
+1859|Voltar ao Menu Principal?\n(Todos os dados não salvos serão perdidos.)
+1949|Recomeçar do capítulo selecionado?\n(Todos os dados não salvos serão perdidos.)
+2040|Confirmar esta escalação de membros?
+2233|Restaurar o Ajuste de Ruído padrão?
+2328|Restaurar o "Limite de Reconhecimento" padrão?
+2408|Voltar ao checkpoint anterior?
+2476|Voltar ao Menu Principal?
+2559|Recomeçar do capítulo selecionado?
+2633|\nRestaurar todas as configurações de controle padrão?
+2719|Restaurar todas as configurações de tela padrão?
+2809|Restaurar todas as configurações de jogo padrão?
+2890|Restaurar o volume do chat de voz padrão?
+2997|Encerrar o teste de reconhecimento de voz?
+3105|O dispositivo de armazenamento selecionado mudou.\nVoltando à tela de título.
+3495|Voltar à tela de Configurar Habilidades\nsem salvar as alterações?
+3580|Descartar as alterações de habilidade atuais?
+3663|As alterações só serão salvas se você\nselecionar "Salvar habilidades" e confirmar.\nDescartar as alterações e sair?
+3748|Salvar as alterações?
+3840|Voltar à tela de Status \nsem salvar as alterações?
+3942|Se comprar esta arma, ela vai substituir automaticamente\na que você já tem equipada, e sua arma \natual será descartada.\nTudo bem?
+4029|Aceitar as alterações?
+4128|Fazer esta melhoria?
+4214|Começar o jogo?
+4306|Abandonar? (Os dados não salvos serão perdidos.)
+4404|Se voltar para a Seleção de Classe, seu equipamento extra\nserá removido e os pontos que você usou serão zerados.\nTudo bem?
+4500|A conexão do anfitrião caiu.\nTransferindo as funções de anfitrião.
+4591|O save será sobrescrito.\nContinuar?
+4676|Apagar este save?
+4774|Carregar este save?
+5057|Assistência de Controle para Iniciantes\n\nA Assistência de Controle é para quem nunca jogou tiro em\nterceira pessoa. Quando ligada, ela ajuda a mirar nos\ninimigos e a ajustar a câmera.\nSó está disponível na dificuldade MOLEZA. Você pode\nligá-la/desligá-la no Menu de Pausa, selecionando\n\n\n\n\n\n
+5150|\n\n\n\n\n\n\n"Opções" e depois "Configurações do Jogo". Quando se acostumar\ncom os controles do jogo, sugerimos desligar este recurso\npara suas habilidades melhorarem. Não deixe de experimentar\nas dificuldades mais altas e o jogo online!\n\nQuer ligar a Assistência de Controle?
+5473|Nenhum dispositivo de entrada de voz
+5550|Dispositivo de entrada de voz conectado
+5629|Entrada de voz LIGADA
+5703|Entrada de voz DESLIGADA
+5789|Para ativar a entrada de voz, \nligue a opção de entrada de voz.
+6064|Sem microfone
+6224|Microfone conectado
+6387|Quando conseguir nanomáquinas, você pode usá-las\nindo em Configurar Habilidades de cada personagem,\nem Status.
+6571|Você obteve
+6759|nanomáquinas.
+8160|Você obteve o SECUR-COM. Com o SECUR-COM, você\nrecebe atualizações dos Relatórios da IRTA em\nArquivos de Dados.
+8601|Neste modo, você pode selecionar e jogar qualquer fase que já\ntenha concluído. Dá para marcar um novo tempo de conclusão,\nmas o progresso não é salvo.
+9128|SELEÇÃO DE CAPÍTULO liberada.
+9220|Dificuldade SEM PIEDADE liberada.
+10794|Durante o jogo, você pode falar no microfone\npara conversar com os companheiros. Segure [[KIGOU:BTN_VOICECOMMANDS]] para ver\nexemplos de palavras para várias situações.
+10869|Para ver a lista de palavras reconhecidas no jogo,\nveja a "Lista de Palavras Reconhecidas" em "Configurações\nde Voz", no menu Opções.
+10961|No momento, não há microfone conectado.\nDá para jogar sem um, mas sua capacidade\nde se comunicar com a equipe será limitada.
+11043|Se o microfone não estiver conectado, o ícone acima\naparece no canto superior direito da tela. Ele mostra\no estado do microfone quando o jogo começa e quando\no microfone é conectado ou desconectado.
+11138|Se o microfone estiver conectado, mas aparecer o ícone\n"Voz Desligada", o jogo não aceita entrada de voz. O\njogo só aceita entrada de voz quando aparece o ícone\n"Voz Ligada".
+11227|Durante o jogo, os companheiros vão fazer\nperguntas. Quando um companheiro está esperando\numa resposta, isso aparece como acima. Avalie a\nsituação e responda de acordo.
+11316|Se não souber como responder, aperte [[KIGOU:BTN_VOICECOMMANDS]].\nIsso mostra alguns exemplos de resposta.
+11399|Se não souber como responder, aperte [[KIGOU:BTN_VOICECOMMANDS]].\nIsso mostra alguns exemplos de resposta.\nSe suas respostas não forem reconhecidas direito,\nfaça o "Teste de Reconhecimento de Voz" em "Configurações\nde Voz", no menu Opções.
+11480|Fale no microfone. Se não souber\ncomo responder, aperte [[KIGOU:BTN_VOICECOMMANDS]].\nIsso mostra alguns exemplos de resposta.\nSe o microfone não estiver captando sua voz,\no volume do microfone pode estar baixo demais.\nConfira o microfone e/ou as\nconfigurações do hardware.
+11559|Se você atacar um companheiro, o nível de confiança\ndele em você cai. Com a confiança baixa,\nesse companheiro pode não seguir as ordens de Dan,\ne a eficácia dele em combate pode cair. Saiba\nlidar com as situações para não perder a confiança\ndos companheiros.
+11638|A arma equipada e a munição restante aparecem\ncomo uma barra no canto superior direito da\ntela. Não deixe de recarregar antes de ficar sem\nmunição!
+11720|A Rajada de Choque é um ataque potentíssimo que\ndestrói inimigos e obstáculos. Para encher a\nbarra de eletricidade, segure [[KIGOU:BTN_SHOCKBURST]] e solte para\ndisparar o ataque. A Rajada de Choque só pode ser usada\ncom o fuzil de assalto exclusivo de Dan.
+11896|Os comandos que podem ser usados no jogo aparecem na\n"Lista de Palavras Reconhecidas" em "Configurações de Voz",\nno menu Opções. Às vezes, os companheiros podem recusar\nsuas ordens. Fica mais difícil recusarem uma \nordem se a confiança deles em você for alta e mais fácil\nse a confiança for baixa.
+12190|A Rajada de Choque só pode ser usada com o fuzil\nde assalto exclusivo de Dan. Troque para esse fuzil.
+12635|O fuzil de assalto do jogador acumula energia que depois é\nliberada num ataque potentíssimo chamado Rajada\nde Choque.
+12727|Dá para acumular energia coletando Células Bosônicas ou\nachando um Carregador Bosônico.
+12829|Células Bosônicas podem aparecer quando inimigos são derrotados.\nHá carregadores espalhados pelas fases.
+12941|Durante o jogo, os companheiros vão fazer\nperguntas. Avalie a situação e responda.\nSe precisar de exemplos de resposta, \nsegure [[KIGOU:BTN_VOICECOMMANDS]] para vê-los.
+13049|Durante o jogo, os companheiros vão fazer\nperguntas. Avalie a situação e responda.\nSegure [[KIGOU:BTN_VOICECOMMANDS]] para ver as respostas\ndisponíveis e aperte o botão da resposta escolhida.
+13158|O jogo pode captar ruído de fundo, e os\ncompanheiros podem reagir a ele.\nSe isso for frequente, ajuste o "LIMITE DE RUÍDO" \nem "CONFIGURAÇÕES DE VOZ", em "OPÇÕES".
+13244|Ainda dá para jogar sem entrada de voz.\nPara isso, desligue a "Entrada de Voz" em "CONFIGURAÇÕES\nDO JOGO", em "OPÇÕES". Segure [[KIGOU:BTN_VOICECOMMANDS]] para ver as respostas\ndisponíveis e aperte o botão da resposta escolhida.
+13599|Aperte [[KIGOU:BTN_PS3_MARU]] dentro da barra azul!
+3496|Quando este ícone aparece, o jogo está salvando \nautomaticamente. Não desligue o sistema PlayStation[[KIGOU:MARK_R_W]]3 \nnesse momento.
+3581|Este jogo salva automaticamente. \nNão desligue o PC nem feche \no programa quando vir este ícone.
+3664|Os dados não serão salvos se você não estiver conectado\nao seu perfil. Quer começar o jogo mesmo assim?
+3749|O progresso não será salvo porque você não está\nconectado ao seu perfil. Quer se conectar?
+3841|Os dados não serão salvos porque você não\nselecionou um dispositivo de armazenamento. Quer\ncomeçar o jogo mesmo assim?
+4030|Não foi possível acessar o dispositivo de armazenamento.\nOs dados não serão salvos. Quer começar o jogo mesmo assim?

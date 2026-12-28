@@ -1,0 +1,152 @@
+6649|O que você quer dizer com isso? Não entendo.{t101}
+6746|Tanto faz, Dan. Se cansou de mim, tudo bem.{t113}
+7005|Você está mais quieto que o normal, Dan.\nPoderia pelo menos responder quando eu pergunto algo?{t159}
+13397|Ei, Dan? Você está me distraindo aqui.\nSe importa de falar mais baixo?{t148}
+13488|Certo, obrigada. E você deveria ficar mais atento.\nNão quero que nenhum de nós morra aqui.{t181}
+13580|Certo, tudo bem, faça o que quiser.{t75}
+13671|Mas não estou com humor para papo.{t69}
+13769|Certo, tudo bem, faça o que quiser.\nConversar com você é inútil mesmo.{t137}
+13866|Ótimo. E você deveria ficar mais atento.\nNão quero que nenhum de nós morra aqui.{t162}
+13969|O quê?{t42}
+14064|Não sei o que você está tentando me dizer.{t80}
+14249|Meu Deus, Dan, cale a boca. Por favor, dá para ficar quieto?{t110}
+14344|Muito obrigada. Agora concentre-se na missão.{t107}
+14431|Eu meio que imaginei que isso estava além de você.{t76}
+14529|Diga o que quiser. Não vou prestar atenção.{t107}
+14626|Pare com isso. Não estou com humor para os seus joguinhos idiotas.{t118}
+14722|Meu Deus, qual É a sua?{t65}
+14818|Assim está muito melhor.{t67}
+15107|Dan, você está TENTANDO entregar a nossa posição?{t101}
+15197|Meu Deus, cale a boca. Idiota.{t95}
+15281|Então corte o papo e vamos andando.{t78}
+15637|Como é? Aliás, não... apenas fique quieto.{t129}
+21951|Dan, não faço ideia do que você estava tentando me dizer.\nFale de um jeito que eu entenda.{t176}
+22048|Viu, você consegue.\nPodia ter feito isso antes, mas mesmo assim...{t146}
+22150|Pare de agir feito criança.\nAliás, de onde você tirou o direito de fazer isso?{t147}
+22247|Entendo as suas palavras,\nmas não do que você está falando.{t117}
+22366|O que está tentando dizer, Dan? Vamos.{t79}
+22465|O quê, esqueceu como se fala?{t71}
+22763|Não, ainda não entendo o que você está dizendo.{t107}
+22983|Dan? Querido? Tente falar coisa com coisa, hein?{t122}
+579|Espere. Isso que você está falando ainda é inglês?{t111}
+3475|Não tem segredo nenhum.\nÉ só o básico de campo de batalha que qualquer um domina.{t125}Quer que eu lhe dê umas dicas qualquer dia?{t72}
+3561|Ah, ótimo, isso vai ser divertido.{t58}
+3647|Está pronto? Vamos.{t63}
+3726|Ah, não seja tímido, filho.{t66}
+3819|Mas, ora, se é isso que você quer. Vamos.{t80}
+3919|Parece que você precisa aprender a controlar\nessa sua boca.{t106}
+4011|Isto é perda de tempo.{t54}
+4197|Poderia ao menos me responder.{t60}
+4286|Pelo jeito é isso, então. Vamos.{t63}
+4383|O que foi, garoto?!{t37}
+4384|Não vejo por que valeria a pena mencionar.\nNão subestime do que sou capaz.{t141}
+4480|Apenas tenha isso em mente, sargento.\nBajulação não funciona comigo.{t117}
+4573|Comigo não se brinca.{t60}
+4660|Me levar muito na brincadeira é um erro que muitos já cometeram.{t107}
+4755|Tome cuidado no futuro.{t62}
+4852|Certo, já basta.{t47}
+4944|Vamos. Não temos tempo para ficar enrolando.{t95}
+5040|Terminamos? Então em frente. Vamos.{t93}
+5136|Não consigo entender o que você está dizendo.\nDo que está falando?{t98}
+5225|Vamos, em frente.{t55}
+11465|Ei, olhe a boca!\nÉ assim que se fala com um oficial superior?{t139}
+11706|Tome cuidado no futuro, sargento.{t85}
+11790|Sargento, é bom que você tenha uma maldita--\nNão, você tem razão. Eu errei lá atrás.{t164}
+11877|Desculpe. Vou manter a calma.{t67}
+12171|O que quer dizer? Esqueça,\nvamos apenas seguir em frente.{t109}
+12260|Contenha a língua, sargento! Não admito que falem\ncomigo assim. Esqueceu quem está no comando aqui?{t173}
+12343|Vou lhe dar uma pista: não é você, mas sou eu.{t113}
+12428|Fique de boca fechada e cumpra as minhas ordens.{t81}
+12514|Exato. *EU* estou no comando desta equipe.\nFique de boca fechada e cumpra ordens.{t162}
+12614|Está entendido? Então em frente!{t88}
+12710|Então deixe que eu respondo por você:\nEu sou o oficial no comando aqui.{t136}
+12808|E não vou tolerar um verme rastejante como você.\nFui claro?{t143}
+12921|Não me ouviu? Então deixe-me lembrar você,\nsargento, de que eu estou no comando aqui.{t175}
+13031|Isso é tudo. Em frente.{t67}
+13137|O que você está dizendo? Seu imprestável, inútil...{t123}
+13227|Muito bem, já basta. Em frente, soldado.{t77}
+19941|Pelo jeito as minhas habilidades estão enferrujadas.\nInferno, não chego aos pés do meu próprio subordinado.{t145}Acha que sou só um peso morto?{t58}
+20027|Heh, o garoto tem colhões. Muito bem, vou tentar acompanhá-lo, Survivor!{t142}
+20116|Não vou me envergonhar assim de novo.{t73}
+20205|Ótimo. Agora ainda por cima tenho a sua pena.{t83}
+20297|Enfie isso! Não quero a sua pena!{t77}
+20396|Apenas me deixe em paz um pouco. Vou me acalmar.{t90}
+20501|Sim, é melhor não dizer nada.{t65}
+20692|Apenas me deixe em paz um pouco. Vou me acalmar.{t75}
+20778|Do que está falando? Não entendo.{t88}
+20877|Contenha a língua, sargento,\ne guarde as suas opiniões para si.{t100}Eu pareço precisar que você seja a minha líder de torcida?{t83}
+20972|Muito bem, eu não estava na minha melhor forma lá atrás.\nMas isso não quer dizer que preciso de um ombro para chorar.{t172}
+21061|Entendido? Vamos.{t57}
+21158|Exato. Agora cuide da sua vida.{t85}
+21252|Entendido? Vamos.{t62}
+21363|Agora sim.{t48}
+21467|Vamos. E guarde a sua preocupação para si.{t103}
+21569|Nada a dizer sobre isso?{t49}
+21670|Esqueça. Vamos apenas seguir.{t63}
+21759|Não consigo entender o que você está dizendo.{t76}
+5301|Falta a você a capacidade de fazer julgamentos precisos\nem tiroteios. Primeiro, concentre-se em identificar os hostis.{t217}
+5383|Depois, comece o ataque eliminando primeiro\nos oponentes mais fracos. Entendido?{t155}
+5459|Isso não deveria ser um problema para você. Apenas pratique.\nE saiba que tenho grandes expectativas.{t167}
+5535|Não achei que o que eu disse fosse tão difícil de entender.{t106}
+5613|Olhe, quando estiver diante de vários inimigos,\napenas mantenha a cabeça fria e elimine-os um por um.{t161}
+5692|Esteja pronto para tudo. Já vi homens demais\nmorrerem por esquecer essa regra simples.{t143}
+5874|Imagino que não.{t43}
+5965|Tsc. Esqueça. Vamos.{t66}
+6048|O que você está dizendo? Não entendi bem.{t66}
+6128|Enfim, terminamos aqui. Em frente.{t72}
+6049|Ora, sargento, você deve se esforçar muito para\nestragar tudo tão rápido. Mas erros acontecem.{t178}
+6129|O verdadeiro truque é saber reconhecer quando\nse cometeu um. Entendeu?{t137}
+6211|Fico satisfeito em ver que está disposto a admitir.\nFrancamente, até me orgulho disso.{t136}
+6293|Conto com ver o seu melhor, sargento.\nContinue assim.{t96}
+6374|Não?\nBom, lá se vai a minha chance de rever a minha opinião sobre você.{t123}
+6556|Ei, o que é isso? Perdeu o juízo?{t87}
+6650|Enfim, terminamos aqui. Vamos.{t76}
+6747|Qual é o problema?\nNão era uma pergunta capciosa, sabia?{t96}
+6841|Mas, ora, se é assim que se sente. Vamos.{t79}
+6923|Do que está falando de repente?{t69}
+13312|Não precisa me agradecer. Cuidar das falhas de um subordinado\nfaz parte do trabalho de um oficial superior.{t182}
+13398|Ainda assim, você é meio imprudente lá fora.\nQue tal mostrar um pouco mais de cautela sob fogo?{t181}
+13489|Muito bom.\nVocê não deveria precisar depender tanto de mim.{t93}
+13581|Muito bem. Em frente.{t52}
+13672|Falou como um verdadeiro ianque.\nSuponho que deveria esperar isso de você.{t144}
+13770|Está me desrespeitando? Do que está falando?{t87}
+13867|Tanto faz. Vamos continuar andando.{t59}
+14250|Não consigo entender o que você está dizendo.{t80}
+14251|Eis algo que não se vê todo dia:\no sargento agradecendo aos subalternos.{t147}
+14346|Mas a sua gratidão é desnecessária. Em vez disso, dedique-se\npor inteiro à missão. Consegue fazer isso?{t197}
+14432|É isso que gosto de ouvir. Na minha opinião,\né disso que se trata o trabalho em equipe.{t131}
+14530|Muito bem, está pronto? Em frente.{t93}
+14627|Sei que você é capaz de mais do que imagina.\nNão se preocupe com isso.{t115}
+14819|Perdeu o juízo, sargento?\nNão entendo gente como você.{t113}
+14907|Vamos. Andando.{t48}
+15010|Qual é o problema? Você consegue. Não se preocupe.{t92}
+15108|O quê? Que tagarelice é essa?{t81}
+15198|Pelo jeito é isso, então. Vamos.
+21867|Não fique se achando por fazer o seu trabalho, sargento.\nTodos nós estamos fazendo o nosso. Não se esqueça disso.{t197}
+21952|Contanto que entenda isso,\nnão temos problema.{t85}
+22049|Espero o melhor de você, Survivor.{t75}
+22151|Prefere encarar isto sozinho?{t76}
+22248|Você ainda não percebeu a situação em que está.\nEstou perdendo um pouco da fé em você, sargento.{t148}
+22367|Não, não precisa se desculpar.\nContanto que entenda isso.{t124}
+22568|Você tem coragem, me ignorando descaradamente.\nIsso eu reconheço.{t113}
+22674|Vamos. Não estamos de férias.{t80}
+22765|Sim, você fez um bom trabalho, mas não deixe isso\nsubir à cabeça. Mantenha a guarda. Fui claro?{t151}
+22873|Um bom soldado não responde com insolência\nnem banca o espertinho em missão.{t130}
+22984|E, infelizmente, você adora fazer as duas coisas.\nIsso não é bom sinal.{t154}
+23082|Chega de tagarelice, soldado. Estamos perdendo tempo.{t105}
+23283|Ah, ficando atrevido, é?\nVocê está pedindo uma bronca, garoto!{t114}
+81|Responda, sargento. Estou falando sério.{t77}
+184|Hum? Do que está falando?{t70}
+7007|Se tem medo de morrer, sargento,\nestá na profissão errada! Quer correr e se esconder?{t154}
+7086|Minha nossa, você não tem orgulho, soldado?\nNão acredito que chamam você de "Survivor".{t163}
+7168|Cansei de tentar falar com você. Faça o que quiser.{t110}
+7246|Então pare com essa maldita choradeira.\nIsso não faz bem ao moral da equipe.{t123}
+7330|Vamos. Já estamos perdendo tempo aqui.{t94}
+7423|Bom, assim está um pouco melhor.{t71}
+7725|Qual é o problema, sargento? Não tem nada a dizer?{t74}
+7817|Cansei de tentar falar com você.{t66}
+7907|Prefiro as gracinhas à choradeira, sargento.\nCale essa boca!{t135}
+7994|Pronto. Fique de boca fechada e talvez\npossamos avançar nesta missão.{t147}
+8069|Muito bem, vamos. Em frente!{t67}
+8148|Insubordinação nas fileiras! No meu tempo, jamais.\nTudo bem, fique tagarelando, cansei de você.{t175}
+8320|Não tente me enrolar, sargento.\nEu escrevi o manual de puxa-saco e ainda o queimei.{t178}

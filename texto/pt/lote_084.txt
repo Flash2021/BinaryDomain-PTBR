@@ -1,0 +1,155 @@
+9478|Câmbio, desligo.{t41}
+10388|Aqui é a Faye.\nDan, você deve encontrar o nosso contato naquele bar.{t111}
+11219|Chame no rádio quando chegar lá.{t54}
+12080|Câmbio, desligo.{t42}
+13143|Aqui é a Faye. Parece que você deu com um obstáculo.{t78}
+14068|Vai ter que se virar.\nReforços nunca chegariam a tempo.{t107}
+15014|Aqui é a Faye. Você tem mesmo tempo para conversa fiada?{t103}
+16029|Concentre-se na missão, soldadinho.{t68}
+16979|Aqui é a Faye!\nVocê precisa manter a calma numa hora dessas.{t94}
+17917|É melhor se preparar, soldadinho!{t66}
+18975|Aqui é a Faye.\nReforços inimigos indo na sua direção. Cuidado.{t119}
+19862|Aqui é a Faye. É melhor se concentrar,\nDan, antes que você bata essa coisa.{t108}
+20785|Aqui é a Faye. Não posso estar em dois lugares ao mesmo tempo,\nentão resolva sozinho!{t134}
+21872|Aqui é a Faye. Eu ficaria surpresa\nse você chegasse à Cidade Alta sem nenhum incidente.{t133}
+22878|Nunca se sabe o que você vai encontrar,\nentão não baixe a guarda.{t100}
+583|Aqui é a Faye. Não nos faça esperar muito, Dan.{t88}
+1497|O tempo está correndo. Apresse esse resgate.{t77}
+2462|Aqui é a Faye. Já no limite?\nBom, vai ter que aguentar só mais um pouco.{t167}
+3387|Aqui é a Faye. As unidades de segurança estão se reunindo.{t91}
+4292|É melhor você correr para o telhado também.{t63}
+5304|Aqui é a Faye. Você está bem, Dan?{t70}
+6133|Estamos procurando outra rota. Aguente aí.{t73}
+7012|Aqui é a Faye! Estou indo para o vagão da frente. Nos vemos lá.{t101}
+7999|Aqui é a Faye. Ainda em movimento.\nIndo para a base do Shindo na sua frente.{t125}
+8869|Aqui é a Faye. Dan, se você não despistar\nos perseguidores agora, não vai ter mais para onde fugir.{t154}
+9724|Aqui é a Faye. Qual é o seu problema, Dan?{t76}
+10626|Feche a matraca. Concentre-se na missão.{t77}
+11471|Aqui é a Faye. Pare de me chamar no rádio!\nVocê não tem nada melhor para fazer?{t143}
+12351|Câmbio, desligo.{t43}
+13403|Aqui é a Faye. Nesta parte da favela dá para ver\ncomo a cidade era antigamente.{t124}
+14353|Mas a única coisa que falta são pessoas.\nNão há nada além de robôs por aqui.{t136}
+15286|Aqui é a Faye.\nSe importa de só me chamar no rádio se for importante?{t126}
+16205|Somos os dois profissionais, certo? Então, mãos à obra.{t108}
+17250|Aqui é a Faye. Na escuta, alto e claro, Dan.\nVocê não tem nada a relatar, tem?{t186}
+18197|Câmbio, desligo.{t96}
+19049|Aqui é a Faye. Ainda inteiro, é?{t80}
+20032|Bom, não preciso ter notícias suas\na não ser que haja um problema. Câmbio, desligo.{t136}
+20979|Aqui é a Faye. Pois não? Nada fora do normal por aqui.{t124}
+21957|Na verdade, estou ficando entediada. Câmbio, desligo.{t102}
+6560|Aqui é o Gregory. Lembre-se de manter a discrição.{t104}
+7428|Esta É uma operação secreta, caso tenha se esquecido.{t102}
+8324|Informe quando tiver chegado ao nosso contato.{t75}
+10129|Aqui é o Gregory.\nEvite toda comunicação desnecessária, sargento.{t114}
+10954|Não tenho intenção alguma de trocar amabilidades com você.{t92}
+11987|Informe quando tiver chegado ao nosso contato.{t79}
+12927|Câmbio, desligo.{t40}
+13871|Aqui é o Gregory.\nAgora vamos ver do que o Survivor é feito.{t104}
+14912|Mas é melhor ser rápido. O inimigo está se reunindo!{t88}
+15825|Aqui é o Gregory. O subterrâneo não está muito longe.{t86}
+16778|Por ora, só nos resta seguir as instruções do Mifune.{t97}
+17814|Aqui é o Gregory! Mantenha a calma, meu caro!{t75}
+18711|Você deve avaliar cada situação e agir de acordo.{t97}
+19597|Aqui é o Gregory.\nDan, estamos começando a atrair a atenção do inimigo.{t106}
+20608|Você deve despistar os perseguidores a todo custo,\nentendido?{t109}
+21574|Aqui é o Gregory. Parece que há uma estação de esgoto à frente.{t102}
+22572|Sem dúvida é o seu passaporte para a Cidade Alta.{t78}
+291|Aqui é o Gregory! Isso não pode esperar?\nEstou num jet ski agora!{t121}
+1314|Aqui é o Gregory. Mantenha-se sempre vigilante, sargento.{t106}
+2216|Aquela instalação que leva à Cidade Alta pode\nse mostrar extremamente perigosa.{t128}
+3086|Aqui é o Gregory. Desta vez vou deixar passar.{t102}
+4113|Agora, apresse-se e salve a sua equipe. Câmbio, desligo.{t89}
+5045|Aqui é o Gregory. Estamos procurando um ponto de encontro.{t90}
+5878|Você vai ter de aguentar só mais um pouco.{t66}
+6847|Aqui é o Gregory.\nA segurança do prédio é bem mais rigorosa do que o previsto.{t125}
+7730|O tempo é curto, mas isso não é desculpa para imprudência.{t91}
+8591|Aqui é o Gregory. Tudo bem, ianque?{t72}
+9563|Estamos procurando outra rota. Aguarde.{t78}
+10389|Aqui é o Gregory. Por Deus, Dan.{t93}
+11220|Pare de me chamar no rádio para dizer bobagens. Câmbio, desligo.{t118}
+12177|Aqui é o Gregory. Pare de se reportar sem motivo.\nTemos uma missão a cumprir.{t136}
+13144|Câmbio, desligo.{t39}
+14069|Aqui é o Gregory. Ouvi falar muito\ndos seus feitos passados, sargento.{t137}
+15015|Mas o responsável por esta operação sou eu.{t86}
+16030|Então lembre-se: nada dessa merda ianque de agir sozinho.{t118}
+16980|Aqui é o Gregory.\nVocê viu as informações sobre os Hollow Children, não viu?{t108}
+17918|Esta missão é da maior importância para a IRTA.{t107}
+18895|Em suma, não tenho tempo a perder conversando\ncom você agora. Câmbio, desligo.{t138}
+19786|Aqui é o Gregory.{t42}
+20697|Como você sem dúvida sabe, o Ministério do Interior inchou\ncom a construção da Cidade Alta.{t153}
+21764|Mantêm a segurança rigorosa contra os moradores da favela.{t96}
+22770|Isso vai ser um grande obstáculo\npara cumprirmos a nossa missão.{t98}
+491|Aqui é o Gregory. Parece que você continua são e salvo.{t95}
+1498|Mas não baixe a guarda.\nE só chame no rádio se houver um problema. Câmbio, desligo.{t142}
+2393|Aqui é o Gregory. Há algum problema, Dan?{t93}
+3288|Ainda temos um longo caminho pela frente,\nentão não se reporte a cada poucos minutos.{t113}
+5539|Aqui é a Rachael.\nPara de palhaçada e foca na missão.{t115}
+5970|Avisa quando chegar no nosso contato.
+7251|Aqui é a Rachael. Você tá perdendo tempo.{t82}
+8233|Para de falar e foca na missão.{t90}
+9121|Entendido.{t33}
+9964|Aqui é a Rachael.\nParece que a situação tá piorando rápido.{t125}
+10860|Você tem que acabar com eles rápido, Dan! Anda!{t90}
+11712|Aqui é a Rachael.\nO Mifune jogou areia nos nossos planos.{t119}
+12621|Mas não é hora de papo. Foca na missão.{t108}
+13677|Aqui é a Rachael!\nTô indo na sua direção! Aguenta firme!{t115}
+14633|Aqui é a Rachael.{t48}
+15550|Ainda aguardando.\nUma garota podia acabar curtindo relaxar assim.{t140}
+16576|Aqui é a Rachael. Parece que você tá se divertindo.{t95}
+17521|Mas só porque você é o Survivor,\nnão corre riscos desnecessários.{t126}
+18437|Aqui é a Rachael. Tô brigando com um jet ski agora!\nCâmbio, desligo!{t140}
+19411|Rachael pro Dan. Foco. Evita qualquer distração.{t144}
+20302|Isso inclui usar o rádio sem motivo.{t99}
+21259|Aqui é a Rachael.\nEu teria ido salvar eles se você não fosse.{t110}
+22255|Não vai se matar, Sr. Survivor.{t78}
+84|Aqui é a Rachael. Se me chamou no rádio pra choramingar, guarda.\nAguenta só mais um pouco!{t161}
+1031|Aqui é a Rachael. Não é hora de conversa fiada.{t103}
+1935|A gente se encontra no telhado. Anda!{t80}
+2877|Aqui é a Rachael. Você tá bem?{t71}
+3825|A gente tá procurando outra rota. Aguenta aí.{t79}
+4761|Rachael pro Dan. Não me chama no rádio sem um bom motivo.{t115}
+5695|A gente tem trabalho sério pra fazer aqui.{t68}
+6561|Aqui é a Rachael. Chega, Dan!{t94}
+8408|Rachael pro Dan, é verdade o que dizem... sabe,\nque você é um mulherengo?{t171}
+9300|Bom, só pra você saber,\neu sou totalmente devotada ao Charlie, então...{t139}
+10130|Tô brincando. Câmbio, desligo.{t82}
+11036|Aqui é a Rachael.{t45}
+11884|É impressão minha ou esses robôs japoneses atacam\ncom muito mais precisão do que a gente esperava?{t152}
+12813|Espero mesmo que seja só imaginação minha.{t77}
+13775|Aqui é a Rachael. Posso ajudar?\nVocê parece ter muito tempo livre.{t157}
+14824|A gente não veio aqui de férias, então volta ao trabalho.{t104}
+15735|Rachael pro Dan. Ainda tudo tranquilo aí?{t93}
+16682|Bom, não chama no rádio a não ser que precise mesmo de algo.\nCâmbio, desligo.{t125}
+17712|Aqui é a Rachael. Pois não? Situação normal por aqui.{t116}
+18624|Se continuar assim, vou acabar ficando entediada. Câmbio, desligo.{t99}
+4390|Aqui é o Cain. Estamos procurando\num ponto de encontro adequado. Aguarde, s'il vous plaît.{t164}
+5305|Aqui é o Cain. Este prédio será cercado\npor unidades de segurança em breve.{t140}
+6134|O senhor deve seguir para o telhado, monsieur.{t78}
+7092|Aqui é o Cain.{t43}
+8000|Estamos seguindo por uma rota alternativa.\nAguarde só mais um pouco, s'il vous plaît.{t144}
+8870|Aqui é o Cain. Estou indo para o vagão da frente.\nNos vemos lá.{t147}
+9798|Aqui é o Cain. Ainda estamos à sua frente, monsieur,\nseguindo para a base do Shindo.{t149}
+10627|Aqui é o Cain. Monsieur, sem contato com a equipe do Charlie.{t112}
+11472|Agora cabe apenas a nós despistar\nos inimigos que nos perseguem.{t121}
+12435|Aqui é o Cain. A que devo todas\nestas mensagens de rádio, monsieur?{t142}
+13404|Por favor, abstenha-se de se comunicar sem motivo.\nCâmbio, desligo.{t133}
+14354|Aqui é o Cain. Monsieur,\nabstenha-se de comunicações improdutivas, s'il vous plaît.{t146}
+15366|Câmbio, desligo.{t46}
+16289|Aqui é o Cain. Não tenho nada a relatar, monsieur.{t102}
+17251|Entrarei em contato se encontrarmos algum problema.\nCâmbio, desligo.{t124}
+18276|Aqui é o Cain. Está tudo bem, monsieur?{t99}
+19142|Conversaremos de novo mais tarde,\nse não tiver nenhum assunto urgente. Câmbio, desligo.{t132}
+3195|Aqui é o Shindo.\nDan, você tem que eliminar aqueles reforços inimigos.{t128}
+4114|Aqui é o Shindo. Foi mal, Dan, mas a gente tá meio\ndesfalcado aqui! Faz o melhor que puder.{t154}
+5046|Aqui é o Shindo.\nNão é bem a hora pra um papo amigável.{t130}
+5971|Então me faz um favor e para de me chamar no rádio a cada segundo.{t98}
+6848|Aqui é o Shindo. Agora você tá ficando chato de verdade.{t114}
+8693|Aqui é o Shindo. Você tá bem, Dan?{t77}
+9564|Fica esperto aí fora.\nNunca se sabe o que vai aparecer.{t111}
+10390|Aqui é o Shindo. Algum problema, Dan?{t90}
+11307|E aí? O quê? Só ligou pra dar oi?\nTanto faz. Câmbio, desligo.{t190}
+23287|Aqui é a Base.{t42}
+85|Vocês devem avançar direto até o dique.{t85}
+187|Devem conseguir entrar pela comporta do mar.{t91}
+292|Aqui é a Base.{t38}
+398|Aquele Grand Lancer não estava nos planos.\nVocês não têm poder de fogo para detê-lo.{t146}

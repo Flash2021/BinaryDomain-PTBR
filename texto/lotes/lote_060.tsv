@@ -1,0 +1,160 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+3360	1130021055	The communication system has returned to normal.\nI apologize for the trouble.{t158}		
+3546	1130021056	The reception's improving.\nWe should be able to hear each other now.{t115}		
+7702	1130021102	You're now at about the midway point. Hang in there.{t102}		
+7972	1130021105	I wanted to inform you that you have proceeded\nabout halfway through.{t130}		
+8053	1130021106	You're about halfway through. Keep up the good work.{t108}		
+12157	1130021152	There's an elevator up ahead. Not far now.{t84}		
+12415	1130021155	You will see an ascenseur shortly.\nBear with me, s'il vous plait.{t140}		
+12495	1130021156	You're coming to an elevator. Almost through.{t99}		
+16953	1130021202	Careful, now. Enemies ahead.{t68}		
+17230	1130021205	I have confirmed enemies ahead. Proceed with caution.{t127}		
+17312	1130021206	Enemies ahead. Watch out.{t72}		
+21735	1130021252	Enemies headed your way. Be careful!{t72}		
+22031	1130021255	I have confirmed enemies moving toward you.\nYou must be careful.{t145}		
+22129	1130021256	Hey, you got enemies heading your way. Look alive!{t105}		
+3260	1130021302	You're caught between enemies! Careful, now!{t79}		
+3547	1130021305	It would seem you are trapped between enemy forces.\nProceed with caution.{t159}		
+3632	1130021306	You got enemies on both sides!\nThink you can handle it?{t105}		
+7885	1130021352	You sure you're okay?! They have you surrounded!{t86}		
+8125	1130021355	The enemy has surrounded you.{t77}		
+8212	1130021356	Whoa! They got you surrounded!{t90}		
+8766	1130021362	How tough is its armor...!{t64}		
+9016	1130021365	The armor is rather reinfoced...\nIt is... very well manufactured.{t154}		
+9100	1130021366	God damn it's too tough!{t80}		
+9625	1130021372	Dan! It's too dangerous to take it head on!{t92}		
+9857	1130021375	Sir, approaching the enemy from the front is not advised.{t130}		
+10106	1130021376	Dan! We shouldn't take it head on!{t84}		
+10610	1130021382	Phew... You've taken it out but... Don't be so risky...{t125}		
+10844	1130021385	You have defied all statistics monsieur.\nI am, as you say, "amazed".{t171}		
+10933	1130021386	Whoa... You took it out head on...\nYou really are something...{t152}		
+12323	1130021402	Where are we?{t42}		
+12695	1130021406	What is this place?{t57}		
+17231	1130021452	Look at all these robots.\nMust be some kind of warehouse.{t122}		
+17501	1130021455	It appears to be a warehouse.\nI believe the robots here are being readied for shipment.{t189}		
+22346	1130021505	Even I find it disturbing to be among\nso many lifeless robots.{t142}		
+22448	1130021506	Yeah? Wish I had time to swipe one.{t104}		
+3548	1130021552	You've almost reached the lab.{t57}		
+3805	1130021555	You are drawing near the laboratory.{t88}		
+3904	1130021556	You're almost to the lab.{t57}		
+8126	1130021602	I'll unlock the door for you.{t54}		
+8388	1130021605	I will disengage the door lock for you.{t91}		
+8476	1130021606	I'll unlock the door for you.{t67}		
+12496	1130021652	This must be the lab. We better start searching, quick.{t109}		
+12902	1130021656	So this is the lab. Let's see what we can find.{t109}		
+17401	1130021702	We're not alone! Should've known they'd ambush us!{t94}		
+17787	1130021706	Oh, shit, we got company!{t84}		
+22130	1130021752	Looks like we fight first, search later!{t88}		
+22548	1130021756	We can search later.\nFirst we got some circuits to short.{t113}		
+4000	1130021805	Enemy defeated. Well done.{t89}		
+4093	1130021806	Okay, that's that. Phew...{t105}		
+8213	1130021852	These are all mass-market robots as far as I can tell.{t103}		
+8665	1130021856	These all look like mass-market robots to me.{t80}		
+12792	1130021902	Doesn't look like we'll find any data\non the Hollow Children here.{t102}		
+13209	1130021906	I doubt we're going to find any data\non the Hollow Children here.{t98}		
+17690	1130021952	Do you read me? It doesn't look like there's\nany data here. Anywhere else look promising?{t157}		
+18083	1130021956	You there?\nNo data here by the looks of it. Any other suggestions?{t149}		
+22449	1130022002	Well, there's a huge R&D floor that can be reached\nby an elevator ahead of you.{t123}		
+22744	1130022005	The ascenseur ahead leads to a massive R&D floor.{t123}		
+22844	1130022006	Well, there's an elevator ahead that'll take you to\na huge R&D floor.{t137}		
+4001	1130022052	You might find the data we're looking for there.{t77}		
+4272	1130022055	I believe that is the most promising location now.{t117}		
+4367	1130022056	I'd say that's the most promising location at this point.{t103}		
+8477	1130022102	Roger that. We're on our way. Just to confirm,\nwe take the elevator ahead, right?{t143}		
+8846	1130022106	Okay, let's head there now.\nWe take the elevator ahead, right?{t131}		
+13011	1130022152	Right. Just be careful.\nAnd radio me if you need anything.{t114}		
+13297	1130022155	Affirmative. Proceed with caution.\nYou may radio me again if you need help.{t157}		
+13378	1130022156	Right. Radio me whenever you need help. Good luck.{t118}		
+17788	1130022202	Tsk, it's sealed shut. Can you do something about this?{t101}		
+18084	1130022205	It appears to be sealed shut.\nIs there any way to disengage the barrier?{t159}		
+18175	1130022206	Hey, it's sealed off.\nHow're we supposed to get past this?{t111}		
+22654	1130022252	I think I can open it for you. One second.{t77}		
+22962	1130022255	I believe I could disengage the barrier. One moment.{t116}		
+23059	1130022256	I should be able to open it from here. Hang on.{t93}		
+4094	1130022302	I'm afraid there's nothing I can do. Try another way.{t97}		
+4465	1130022305	It appears to be fully locked down.\nYou must choose another route.{t129}		
+4556	1130022306	Sorry, there's nothing I can do.\nYou'll have to find another way.{t126}		
+8666	1130022352	All right, then.{t35}		
+8932	1130022355	Understood. We will find another route.{t82}		
+9017	1130022356	If you say so.{t48}		
+13298	1130022402	Okay, it should be open now.{t64}		
+13564	1130022405	Barrier disengaged. I apologize for the wait.{t120}		
+13657	1130022406	Okay, got it open.{t64}		
+18085	1130022452	The enemy. And they're heading this way.{t68}		
+18336	1130022455	Enemy units heading this way.{t75}		
+18418	1130022456	Shit, we got company heading this way!{t73}		
+22963	1130022502	Can't you get this open any faster?!{t72}		
+23265	1130022505	How much longer until you can disengage the barrier?{t110}		
+60	1130022506	You gonna get this open anytime soon?!{t81}		
+4368	1130022552	Hold on. Just a bit longer!{t65}		
+4647	1130022555	It will take but a moment longer. Stand by.{t97}		
+4739	1130022556	Don't rush me! I almost got it!{t74}		
+8933	1130022602	Damn. Looks like we're cornered.{t67}		
+9197	1130022605	It would appear that there is no escape.{t85}		
+9276	1130022606	Shit, we're boxed in.{t71}		
+13379	1130022652	Let's go while we still can!{t61}		
+13658	1130022655	We must go now while we can.{t85}		
+13854	1130022656	Let's go now, hurry!{t65}		
+18257	1130022702	It's too dangerous here. Let's move now.{t82}		
+18513	1130022705	We endanger ourselves by remaining here.\nI recommend we move at once.{t150}		
+18601	1130022706	We are toast if we stay here. Let's get moving.{t97}		
+23165	1130022752	I'm tired of this place.\nThe Hollow Children data better be on this R&D floor.{t145}		
+4930	1130022806	Guarantee it'll either be the data, or a massive ambush.{t111}		
+9366	1130022855	The probability of both finding the data\nand a large scale ambush is high.{t161}		
+13565	1130022902	Same plan as ever,\ndeal with it as it comes and try not to look surprised.{t131}		
+18876	1130022956	That floor we're headed to... Hope we find the data\nfor the Hollow Children program there.{t159}		
+5210	1130023056	We'll just smack them down,\njust like we've done every other time.{t120}		
+467	1130040102	Everyone okay? Good to see you guys again.{t99}		
+753	1130040105	I am relieved to find you unharmed.\nRendezvous complete.{t129}		
+850	1130040106	Hey, good to finally rejoin you guys.{t105}		
+5121	1130040152	Okay, let's move.{t55}		
+5368	1130040155	Let us go now.{t55}		
+5445	1130040156	Well, let's get moving.{t74}		
+4186	1130050052	This place is like a maze, I can't tell one location\nfrom another. We'd be lost without the nav system.{t196}		
+8667	1130050102	But we'll end up surrounded by reinforcements\nif we get careless.{t111}		
+13210	1130050152	I feel like things have gone OK so far,\nbut I don't know how long that will last.{t133}		
+17991	1130050202	I just have a feeling that something bad is coming.{t92}		
+22845	1130050252	And my instincts are usually right about\nthat kind of thing. So stay alert.{t127}		
+4273	1130050302	I feel like things have gone OK so far,\nbut I don't know how long that will last.{t139}		
+18176	1130050452	Dan, what's the matter? Get a grip on yourself.{t98}		
+23060	1130050502	I have a feeling that something bad is coming.{t80}		
+9101	1130050602	I know what you mean. We need to be careful, here.{t101}		
+18419	1130050702	And my intuition is usually right about\nthat kind of thing. Stay sharp.{t150}		
+61	1130050752	Please, don't. This isn't the time, and...{t103}		
+13757	1130050902	Is something wrong? Get a grip on yourself.{t100}		
+9456	1130051102	What's that supposed to mean?\nGet a grip on yourself.{t121}		
+468	1130051252	You're not fooling me. You'd be lost without it, too.{t99}		
+5211	1130051302	But we'll end up surrounded by reinforcements\nif we get careless.{t110}		
+9626	1130051352	There's no need to apologise.\nI'd be lost without it, too.{t122}		
+18957	1130051452	I know. And the same goes for you.\nWe both need to keep it together.{t145}		
+654	1130051502	We'll end up surrounded by reinforcements\nif we get careless.{t108}		
+5369	1130051552	Dan, don't. We're working.{t76}		
+14506	1130051652	Dan, are you listening to me? Come on, focus.{t112}		
+925	1130051752	What are you talking about? I need you to focus.{t109}		
+10367	1130051856	Damn, a change of scenery would be nice.{t67}Think we did the right thing\ndeploying the nav system, don't you?{t96}		
+15089	1130051906	But don't get complacent.{t35}They could still swarm us with\nbackup if we're not careful.{t107}		
+19760	1130051956	Somehow I doubt this is going to be plain sailing.{t93}		
+1472	1130052006	I just have a bad feeling.\nMakes me nervous. Stay alert, OK?{t125}		
+6028	1130052056	Sure, things have gone pretty well so far.{t87}		
+10611	1130052106	But I doubt this is all going to be plain sailing.{t97}		
+20016	1130052206	Hey, calm down. Hold it together.{t76}		
+1740	1130052256	Somehow I doubt this is going to be plain sailing.{t91}		
+6275	1130052306	I just have a bad feeling. Makes me nervous.\nStay alert, OK?{t123}		
+10764	1130052356	Yeah, you bet.\nSomehow I doubt this is going to be plain sailing.{t129}		
+20197	1130052456	What's wrong? Hold it together, man.{t81}		
+10845	1130052606	What does that mean? Hold it together, man.{t97}		
+2095	1130052756	What is with you? What did I say?{t88}		
+6732	1130052806	Just don't get complacent. They could still swarm us\nwith reinforcements if we're not careful.{t162}		
+11111	1130052856	Yeah, you bet. So don't get complacent.{t75}They could still swarm us with backup\nif we are not careful.{t97}		
+15911	1130052906	Man, what is with you Yankees? Enough bad jokes.{t126}		
+20589	1130052956	Just don't get complacent.{t40}They could still swarm us with backup\nif we are not careful.{t100}		
+2291	1130053006	Dammit, enough! Just shut up, I can't deal with this.{t135}		
+6906	1130053056	Hey, are you listening? ...Never mind.{t93}		
+11283	1130053106	Just don't get complacent. They could still swarm us\nwith reinforcements if we're not careful.{t147}		
+20858	1130053206	What are you trying to say? ...Never mind.{t98}		
+16359	1130510052	Look at this.\nI think we can access their system with this terminal.{t115}		
+21046	1130510102	Maybe we can find data\non the Hollow Children that way.{t92}		
+3059	1130510156	Sounds good to me. Dan, give it a try.{t83}		
+7605	1130510206	Dan, hurry up and use that terminal.{t78}		
+11965	1130510255	It would appear your search\nhas activated a security lock.{t116}		
+16954	1130510306	Meh, no dice, huh?\nLet's see if there are any other terminals we could use.{t171}		

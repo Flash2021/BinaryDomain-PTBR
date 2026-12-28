@@ -1,0 +1,130 @@
+13140|Ah, compreendo. Prefiro não presumir.\nPeço desculpas por qualquer constrangimento, monsieur.{t182}
+13230|Uma explosão emocional dessas não é necessária,\nmonsieur. Sugiro que se acalme.{t180}
+13315|Nenhuma resposta, monsieur?\nEntão parece que terminamos aqui.{t128}
+13675|Merci beaucoup, monsieur.\nNo entanto, o senhor é humano, e eu sou um robô.{t154}
+13773|O nosso é um amor impossível. Seria melhor\nagirmos como se esta conversa não tivesse ocorrido.{t225}
+13869|É o melhor, monsieur.{t69}
+13972|Sugiro tomar cuidado para evitar comentários\nsemelhantes no calor do momento no futuro.{t157}
+14067|Muito bem.\nNão tenho controle sobre o que o senhor sente, monsieur.{t127}
+14253|Estou aqui para servir, monsieur, porém\na missão atual deve continuar sendo a nossa prioridade.{t169}
+14348|Aguardo a sua resposta, mas a missão deve ser\na nossa prioridade. Podemos discutir isto mais tarde.{t206}
+14532|Tenhamos esta conversa mais tarde.{t105}
+21255|Instruções soberbas, monsieur.\nO senhor é um estrategista muito habilidoso.{t152}
+21364|Os humanos são de fato superiores na análise do campo\nde batalha em tempo real e na tomada de decisões.{t210}
+21470|O senhor se saiu espetacularmente.\nSou obrigado a elogiá-lo à altura.{t154}
+21571|As suas instruções agora há pouco foram notavelmente\nperspicazes. Entendo por que o chamam de "Survivor".{t195}
+21673|O senhor de fato se saiu espetacularmente.\nSou obrigado a elogiá-lo à altura.{t157}
+22251|Agradeço por instruções tão notavelmente eficientes,\nmonsieur. Continue assim, s'il vous plaît.{t189}
+22369|Os humanos costumam ter a capacidade de fazer\njulgamentos rápidos e adequados,{t125}contanto que não se deixem levar.{t82}
+22467|Tudo o que preciso fazer é seguir as suas ordens.{t87}
+22570|Nesse caso, serei forçado a agir\nsegundo o meu próprio critério, monsieur.{t156}
+22676|Confio que isso seja aceitável.{t71}
+22767|O senhor parece descontente. Minhas desculpas, monsieur.{t105}
+22875|Há algo errado, monsieur? Por favor, mantenha-se alerta.{t107}
+6558|As suas instruções prejudicaram gravemente\na nossa situação tática.{t137}Talvez precise de um curso de reciclagem no QG?{t105}
+6652|É bom ouvir isso. Nas circunstâncias atuais,\na probabilidade de uma baixa na equipe é alta demais.{t196}
+6844|Creio que esse é o sentimento de quem precisa\ncumprir as suas instruções.{t161}
+7332|Monsieur, as suas instruções anteriores tiveram\num impacto desastroso no desempenho em combate.{t193}
+7425|Eu... Bem, sugiro não se deixar\nlevar pelo negativismo.{t167}
+7524|Uma das suas qualidades é conseguir se manter\nresoluto mesmo diante do fracasso absoluto, monsieur.{t193}
+7629|Todos os humanos cometem erros. O senhor não deveria\nse repreender por suas imperfeições inatas.{t160}
+7727|Por favor, concentre-se na missão, monsieur.{t85}
+7819|Essa é uma fala que caberia a mim.\nO senhor está se sentindo bem?{t135}
+14629|Um trabalho esplêndido. No entanto,\nnão se exponha a riscos desnecessários, monsieur.{t185}
+15547|Excelente trabalho, como sempre, monsieur.\nA sua habilidade é incomparável.{t138}O senhor consegue manter este nível de desempenho?{t112}
+15639|Entendido. Então farei o possível para continuar\nlhe dando cobertura nesse aspecto. Vamos.{t181}
+15732|Talvez o senhor devesse descansar um instante, então.{t89}
+15823|Estamos fora de perigo imediato.\nAproveitarei para proteger o perímetro.{t151}
+15932|Não há de quê, monsieur,\nembora não precise mencionar.{t101}
+16026|O senhor está se sentindo bem, monsieur?\nTalvez devesse descansar um pouco.{t138}
+8230|Fico contente que o senhor esteja ileso, monsieur,{t52}embora deva dizer que a sua destreza em combate\nparece estar diminuindo. Consegue prosseguir?{t160}
+8321|Muito bem. Prossigamos, então.{t96}
+8587|Não há necessidade de agradecer, monsieur.{t66}
+8690|Não há problema, então? Muito bem. Prossigamos.{t128}
+9116|Há algo errado, monsieur? O senhor não está atuando\nno seu nível habitual. Está ferido?{t185}
+9212|Como eu suspeitava. Muito bem, monsieur.\nFarei o máximo para ajudá-lo.{t147}
+9295|Compreendo. Há algo pesando na sua mente,\nentão, talvez?{t127}
+9383|Seja como for, o senhor deveria se concentrar na operação,\nmonsieur. Por favor, recupere o foco.{t186}
+9474|Parece que falei de modo inapropriado.\nMinhas desculpas, monsieur.{t140}
+9648|O que o senhor quer dizer, monsieur? Não compreendo.{t108}
+16573|Monsieur, a minha estrutura foi\ndanificada pelos seus disparos.{t98}O senhor não consegue me distinguir\ndos modelos de robôs inimigos?{t133}
+16679|O senhor deveria se esforçar para\nconseguir, monsieur.{t108}
+16775|De agora em diante,\npor favor, olhe com muita atenção antes de abrir fogo.{t122}
+16882|Então não há motivo para o senhor atirar em mim.\nPor favor, confirme que não sou um alvo antes de disparar.{t204}
+16976|Eu não buscava um pedido de desculpas. Apenas desejo que\no senhor atire só nos robôs inimigos, e não em mim.{t202}
+17417|Monsieur, o senhor estava atirando em mim agora há pouco?{t89}
+17517|Isso vai reduzir a eficiência em combate.\nPor favor, no futuro atire apenas nos robôs inimigos.{t188}
+17606|Talvez haja uma deficiência na sua memória.{t96}
+17708|Seja como for, não há necessidade de atirar em mim.\nPor favor, no futuro atire apenas nos robôs inimigos.{t205}
+1841|Monsieur, o senhor não tem respondido.\nEstá tudo bem?{t107}
+2022|Compreendo. Talvez seja hora de um descanso.{t94}
+2118|Eu não buscava um pedido de desculpas.{t73}
+2214|Se o senhor está bem, então fico aliviado.{t88}
+2706|Há algo errado, monsieur?\nO senhor tem estado muito quieto.{t98}Talvez se sinta desconfortável falando com um robô?{t110}
+2792|Esse sentimento não é incomum.{t86}
+2874|Ainda existe um vale da estranheza entre humanos\ne robôs.{t150}
+3083|Eu não buscava um pedido de desculpas, monsieur.{t77}
+3192|Ainda assim, talvez um dia essa divisão não exista mais\ne possamos conviver em harmonia.{t195}
+10035|Creio que há um ditado, monsieur:\n"o silêncio é de ouro". Talvez devesse considerá-lo.{t191}
+10126|Merci beaucoup. Agradeço a sua cooperação,\nmonsieur. Agora, então, vamos?{t164}
+10298|Peço desculpas pelo incômodo.{t78}
+10386|Agradeço a sua cooperação, monsieur.\nAgora, então, vamos?{t129}
+10466|Permita-me reiterar o meu pedido. Por favor, fique quieto.{t127}
+10781|Monsieur, quanto mais das minhas sub-rotinas o senhor\nocupa com conversas desnecessárias,{t135}menos capaz eu fico de atuar.{t88}
+18350|Peço perdão, monsieur, mas não consegui\ndecifrar o que o senhor dizia.{t131}Por favor, fale com mais clareza, s'il vous plaît.{t93}
+18433|Vocabulário reconhecido. Merci beaucoup.{t111}
+18527|Minhas desculpas mais uma vez. Seja como for,\ndesta vez consegui entendê-lo com clareza. Merci.{t186}
+18621|Consigo compreender as suas palavras, monsieur.\nObrigado.{t121}
+18708|O senhor está me ouvindo, monsieur?{t77}
+18799|O meu processador linguístico falhou.\nPor favor, tente falar de modo mais inteligível, monsieur.{t169}
+19233|As minhas funções de processamento de linguagem não\nconseguiram interpretar isso. Por favor, fale com mais clareza.{t202}
+23189|Ei, de boa. Nada mal pra um combatente da Resistência, né?{t113}
+23284|Faz anos que eu luto contra o Ministério.\nNão é a primeira vez que eu tô na merda.{t136}
+82|Você também não é nada mau, sabia?{t73}
+185|Você não mede palavras, né?\nLá se vão aquelas coisas legais que você disse antes.{t136}
+289|Ah, bom. Entra no jogo.{t74}
+396|Ah, acha que é melhor, é? Que ousadia.{t122}
+676|Ei, pelo menos me responde. Qual é?{t102}
+776|Bah. Tanto faz. Vamos logo.{t89}
+867|Quer dar algum sentido a essas palavras?{t83}
+868|Ah, isso? Não é nada.\nVocê não tem muito respeito pelas minhas habilidades, né?{t146}
+944|Heh, você é um filho da puta direto, alguém já te disse isso?\nMas, ei, tá tudo certo.{t199}
+1027|Eu faço o meu trabalho, você faz o seu, e a gente sai dessa.{t121}
+1121|Ah, é mesmo? Bom, ei, valeu.{t97}
+1216|Você também não é nada mau. Juntos,\na gente pode até sair dessa.{t129}
+1312|Por que você tá ficando puto comigo?\nFoi algo que eu disse?{t127}
+1401|Você tem uns problemas aí, hein, cara.{t73}
+1495|Ei, não me ignora.{t68}
+1580|Tá bom. Como se eu desse a porra da mínima.{t87}
+1674|O que foi isso?{t42}
+1760|Ah, bom. Vamos continuar.{t68}
+8231|Ei, não precisa ficar no meu pé por isso.\nTodo mundo erra, né?{t155}
+8322|Nada, tá tudo certo. Vou tomar mais cuidado.{t116}
+8406|Qual é, não vamos ficar remoendo. Vamos.{t94}
+8500|Hah! Cara, você é durão, hein.{t88}
+8588|Tá bom, então.\nPor que você não me mostra como um especialista faz?{t125}
+8691|Foi mal, eu vacilei e sei disso.{t86}
+8786|Não vou cometer o mesmo erro de novo. Pode contar.{t103}
+8866|Tá me ignorando? Que frieza.{t95}
+8950|Tanto faz. Vamos logo.{t87}
+8951|Eu vacilei feio lá atrás, eu sei.\nMas prometo que não vou deixar a peteca cair de novo. Tamo de boa?{t182}
+9031|Vou te compensar. De algum jeito.{t63}
+9118|Vamos. Não dá pra ficar de papo o dia todo.{t107}
+9213|Não vou dar desculpa.\nPode falar o que quiser.{t132}
+9296|Não precisa ficar esquisito por causa disso.{t73}
+9475|Tá me ignorando?\nEi, se é isso que você precisa fazer, cara.{t121}
+9560|Não, não entendi uma palavra.{t88}
+16381|Não precisa me dizer isso.\nAcha que eu tô fazendo corpo mole ou algo assim?{t127}
+16476|Você não tem os outros em grande conta, né?{t83}
+16574|Se tudo o que você sabe falar é merda pra derrubar os outros,\nfica calado. Isso acaba com o moral.{t167}
+16680|Então por que você não fecha essa matraca, hein?{t96}
+16776|Por que tá tão bravo? Relaxa, tá?{t98}
+17326|Eu sei fazer o meu trabalho. Não precisa ficar\nde olho em mim o tempo todo.{t151}
+17418|Foi mal. É que eu não sou do tipo amiguinho, sabe?{t114}
+17518|Vamos só fazer o nosso trabalho, tá?{t70}
+17607|Foi mal. É que eu não sou do tipo amiguinho.{t90}
+17709|Se te faz sentir melhor,\npensa que é coisa de japonês.{t121}
+17812|Tá me agradecendo por quê?\nVocê não faz sentido.{t108}
+17915|Olha, tamo de boa? Então vamos.{t80}
+18014|Hã? O quê? Não entendi.{t102}
+1842|Não pede desculpa; só faz melhor. Você consegue, né?{t108}

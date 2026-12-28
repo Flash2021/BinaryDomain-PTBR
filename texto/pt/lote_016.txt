@@ -1,0 +1,349 @@
+1419|Mestre do HIG-PDW44 I
+1514|Mestre do HIG-PDW44 II
+1600|Mestre do HIG-PDW44 III
+1692|Mestre do HIG-PDW44 IV
+1776|Mestre do HIG-PDW44 V
+1860|Mestre do Akagi-77 I
+1950|Mestre do Akagi-77 II
+2041|Mestre do Akagi-77 III
+2136|Mestre do Akagi-77 IV
+2234|Mestre do Akagi-77 V
+2329|Mestre do Jagland R93 I
+2409|Mestre do Jagland R93 II
+2560|Mestre do Jagland R93 III
+2634|Mestre do Jagland R93 IV
+2720|Mestre do Jagland R93 V
+2810|Mestre do Yamato-50 I
+2891|Mestre do Yamato-50 II
+2998|Mestre do Yamato-50 III
+3106|Mestre do Yamato-50 IV
+3212|Mestre do Yamato-50 V
+3308|Usuário do RAOW-SR1
+3405|Mestre do RAOW-SR1 I
+3497|Mestre do RAOW-SR1 II
+3582|Mestre do RAOW-SR1 III
+4216|Mestre do M-489 SAW I
+4309|Mestre do M-489 SAW II
+4406|Mestre do M-489 SAW III
+4503|Mestre do M-489 SAW IV
+4593|Mestre do M-489 SAW V
+4679|Mestre do Akagi-78 I
+4775|Mestre do Akagi-78 II
+4872|Mestre do Akagi-78 III
+4961|Mestre do Akagi-78 IV
+5060|Mestre do Akagi-78 V
+5153|Mestre do HIG-S8 I
+5240|Mestre do HIG-S8 II
+5317|Mestre do HIG-S8 III
+5398|Mestre do HIG-S8 IV
+5552|Mestre do HIG-S8 V
+5632|Mestre do Yamato-51 I
+5705|Mestre do Yamato-51 II
+5792|Mestre do Yamato-51 III
+5891|Mestre do Yamato-51 IV
+5981|Mestre do Yamato-51 V
+6067|Usuário do RAOW-S7
+6147|Mestre do RAOW-S7 I
+6227|Mestre do RAOW-S7 II
+6306|Mestre do RAOW-S7 III
+6476|Mestre do Soldado 38P I
+6574|Mestre do Soldado 38P II
+6663|Mestre do Soldado 38P III
+6936|Mestre do Shinano-80 I
+7022|Mestre do Shinano-80 II
+7102|Mestre do Shinano-80 III
+7345|Usuário do LE-18
+7440|Mestre do LE-18 I
+7541|Mestre do LE-18 II
+7649|Mestre do LE-18 III
+8242|Usuário do Frag Grenade
+8419|Mestre da Granada de Fragmentação I
+8512|Mestre da Granada de Fragmentação II
+8603|Mestre da Granada de Fragmentação III
+8797|Usuário do Stun Grenade
+8877|Mestre da Granada de Atordoamento I
+8959|Mestre da Granada de Atordoamento II
+9041|Mestre da Granada de Atordoamento III
+9221|Usuário do Sticky Bomb
+9307|Mestre da Bomba Adesiva I
+9392|Mestre da Bomba Adesiva II
+9488|Mestre da Bomba Adesiva III
+9656|Usuário do Remote Bomb
+9730|Mestre da Bomba Remota I
+9806|Mestre da Bomba Remota II
+9886|Mestre da Bomba Remota III
+10048|Usuário do Claymore
+10140|Mestre da Mina Direcional I
+10229|Mestre da Mina Direcional II
+10306|Mestre da Mina Direcional III
+10398|Mestre da Remoção de Minas I
+10475|Mestre da Remoção de Minas II
+10550|Mestre da Remoção de Minas III
+10871|Usuário do Smoke Grenade
+10963|Mestre da Granada de Fumaça I
+11045|Mestre da Granada de Fumaça II
+11229|Mestre da Granada de Fumaça III
+11400|Usuário do HEMWL-3.8
+11482|Mestre do HEMWL-3.8 I
+11560|Mestre do HEMWL-3.8 II
+11639|Mestre do HEMWL-3.8 III
+11806|Usuário do Nagato-79
+11897|Mestre do Nagato-79 I
+11999|Mestre do Nagato-79 II
+12094|Mestre do Nagato-79 III
+12280|Usuário do OROCHI G6
+12365|Mestre do OROCHI G6 I
+12448|Mestre do OROCHI G6 II
+12534|Mestre do OROCHI G6 III
+12729|Usuário do IKAZUCHI M6
+12831|Mestre do IKAZUCHI M6 I
+12943|Mestre do IKAZUCHI M6 II
+13051|Mestre do IKAZUCHI M6 III
+13246|Usuário do MCGM-76
+13329|Mestre do MCGM-76 I
+13417|Mestre do MCGM-76 II
+13508|Mestre do MCGM-76 III
+13691|Usuário do Bulletproof Shield
+14086|Mestre do Escudo à Prova de Balas I
+14272|Mestre do Escudo à Prova de Balas II
+14368|Mestre do Escudo à Prova de Balas III
+13788|Saco de Pancada I
+13888|Saco de Pancada II
+13990|Saco de Pancada III
+15216|Iniciante em Todos contra Todos
+15300|Veterano em Todos contra Todos
+15381|Rei do Todos contra Todos
+15475|Iniciante em Mata-Mata em Equipe
+15562|Veterano em Mata-Mata em Equipe
+15655|Rei do Mata-Mata em Equipe
+15749|Iniciante em Sobrevivência em Equipe
+15839|Veterano em Sobrevivência em Equipe
+15945|Rei da Sobrevivência em Equipe
+16045|Iniciante em Operação
+16132|Veterano em Operação
+16218|Rei da Operação
+16299|Iniciante em Demolição
+16393|Veterano em Demolição
+16493|Rei da Demolição
+16589|Iniciante em Captura de Dados
+16695|Veterano em Captura de Dados
+16790|Rei da Captura de Dados
+16896|Iniciante em Controle de Domínio
+16993|Veterano em Controle de Domínio
+17094|Rei do Controle de Domínio
+18121|Bombardeiro I
+18208|Bombardeiro II
+18284|Bombardeiro III
+18360|Esquadrão Antibomba I
+18446|Esquadrão Antibomba II
+18542|Esquadrão Antibomba III
+18636|Portador de Dados I
+18721|Portador de Dados II
+18816|Portador de Dados III
+18909|Recuperador de Dados I
+18989|Recuperador de Dados II
+19063|Recuperador de Dados III
+19157|Conquistador I
+19249|Conquistador II
+19338|Conquistador III
+19876|Ceifador I
+19959|Ceifador II
+20046|Ceifador III
+20134|Líder de Apoio I
+20319|Líder de Apoio II
+20415|Líder de Apoio III
+20519|Atirador de Elite I
+20622|Atirador de Elite II
+20714|Atirador de Elite III
+20797|Especialista Médico I
+20895|Especialista Médico II
+20992|Especialista Médico III
+21081|Sem Rival I
+21178|Sem Rival II
+21272|Sem Rival III
+21380|Campeão de Pontos I
+21487|Campeão de Pontos II
+21587|Campeão de Pontos III
+21887|Um Tiro, Um Abate I
+21973|Um Tiro, Um Abate II
+22067|Um Tiro, Um Abate III
+22170|Dois Coelhos, Uma Cajadada I
+22270|Dois Coelhos, Uma Cajadada II
+22389|Dois Coelhos, Uma Cajadada III
+22486|Trinca I
+22589|Trinca II
+22697|Trinca III
+22790|Quadra I
+22898|Quadra II
+23008|Quadra III
+23101|Ajudante de Abate I
+23205|Ajudante de Abate II
+14|Ajudante de Abate III
+101|Ajudante de Abate IV
+312|Ajudante de Abate V
+415|Especialista em Fuzil de Assalto I
+513|Especialista em Fuzil de Assalto II
+602|Especialista em Fuzil de Assalto III
+695|Especialista em Submetralhadora I
+791|Especialista em Submetralhadora II
+882|Especialista em Submetralhadora III
+962|Especialista em Fuzil de Precisão I
+1047|Especialista em Fuzil de Precisão II
+1141|Especialista em Fuzil de Precisão III
+1236|Especialista em Metralhadora Leve I
+1332|Especialista em Metralhadora Leve II
+1420|Especialista em Metralhadora Leve III
+1515|Especialista em Espingarda I
+1601|Especialista em Espingarda II
+1693|Especialista em Espingarda III
+1777|Especialista em Pistola I
+1861|Especialista em Pistola II
+1951|Especialista em Pistola III
+2477|De Volta à Luta I
+2561|De Volta à Luta II
+2635|De Volta à Luta III
+2721|Médico I
+2811|Médico II
+2892|Médico III
+2999|Corpo a Corpo I
+3107|Corpo a Corpo II
+3309|Corpo a Corpo III
+3406|Vingador I
+3498|Vingador II
+3583|Vingador III
+3665|Resistência Final I
+3750|Resistência Final II
+3842|Resistência Final III
+4407|5 Rodadas Concluídas
+4504|10 Rodadas Concluídas
+4594|15 Rodadas Concluídas
+4680|20 Rodadas Concluídas
+4776|25 Rodadas Concluídas
+4873|30 Rodadas Concluídas
+4962|35 Rodadas Concluídas
+5061|40 Rodadas Concluídas
+5154|45 Rodadas Concluídas
+5241|50 Rodadas Concluídas
+10795|Fala?{t31}
+10872|Que foi?{t29}
+10964|Hein? Qual é?{t43}
+11046|Hã? Qual é?{t45}
+11140|Qual é, mano?{t40}
+11230|Hã?{t30}
+11317|Fala aí. Qual é?{t43}
+11401|Qual é?{t35}
+11483|Hã? Qual é?{t51}
+11640|Chega, cara. Vamos nessa.{t55}
+11721|Chega de papo, mano. Vamos nessa.{t71}
+11807|Bora. Vamos lá.{t55}
+11898|Mano, falar não vai resolver nada.\nHora de ir, cara.{t99}
+12000|Mano, a gente conversa depois. Vamos nessa.{t69}
+12095|Cara, vai ficar falando? Para com isso de uma vez.{t97}
+12535|Tô meio ocupado agora!{t57}
+12637|Tô com as mãos cheias agora!{t61}
+12730|Dá um tempo!{t46}
+13601|Tá, e daí?{t43}
+13692|Tá, e aí, qual é?{t48}
+14549|Já cansei de você!{t52}
+14645|Tá bom, tá bom! Agora dá um tempo!{t77}
+14739|Vai pro inferno, babaca!{t57}
+15476|Não me chama à toa, mano.{t73}
+15563|Que foi? Não me chama à toa, mano.{t95}
+15656|Sem resposta, é?{t52}
+15750|Mano, vai responder ou não?{t61}
+15840|Tá me ignorando agora?{t53}
+16046|Mano, não me enche à toa.{t74}
+16494|Fala de novo aí.{t50}
+16590|Hã? Não tô ouvindo.{t54}
+16696|Que que você disse?{t46}
+16897|Hein? Fica frio e depois fala.{t92}
+16994|Hã? Que que você disse?{t57}
+17095|Quê? Repete aí, cara?{t70}
+17181|Como é?{t36}
+17262|Repete aí, cara?{t54}
+17434|Do que você tá falando?{t57}
+17533|Não faço ideia do que você disse.{t83}
+17622|Tá zoando com a minha cabeça?{t54}
+17725|Foi mal, mano. Não te entendi.{t63}
+17825|Qual é a história, mano? Não tô entendendo nada.{t92}
+17932|Não te entendi. Me fala depois.{t65}
+18029|Que que você tá dizendo? Deixa pra lá, cara.{t92}
+18122|Que porra você tá dizendo? Guarda isso, cara!{t88}
+18361|Quê, eu?{t42}
+18447|Eu? Qual é?{t50}
+18543|Chamou? Qual é?{t56}
+18637|Eu? Qual é, mano?{t58}
+18722|Eu? Que que você quer?{t57}
+18817|Hã? Eu? Qual é?{t67}
+18910|Tá falando comigo? Quê?{t66}
+19064|Chamou? Quê?{t53}
+20225|Valeu, mano. Mas pra mim isso não é nada.{t96}
+20320|Relaxa, cara.\nÉ o resultado natural quando eu tô por perto.{t122}
+20416|Mandei bem, né?\nTem muito mais de onde veio isso.{t120}
+20520|Valeu, mano. Mas isso não é nada perto de você.{t93}
+21179|Valeu!{t39}
+21273|Senta aí e relaxa!{t69}
+21381|Isso ainda não é nada!{t60}
+22590|Haha! Tô embalado!{t90}
+15|Beleza! O Big Bo tá na área!{t90}
+963|Guarda essa merda de torcida pra você, mano. Não esquenta.{t106}
+1048|É mesmo? Eu achei que tinha mandado mal.{t101}
+1142|Não vem com "bom trabalho" pra isso. Parece sarcasmo, mano.{t117}
+1237|Você só fala. Eu não fiz porra nenhuma que mereça elogio.{t90}
+1333|Isso já tá bom? Não esperam muita coisa de mim, né?{t105}
+1862|Foi mal, mano. Da próxima eu resolvo.{t87}
+2042|Não esquenta, cara. Eu sei que vacilei.{t75}
+2137|Foi mal, mano. Me distraí. Agora tô bem.{t98}
+2235|Foi mal você ter visto essa atuação fraca, mano.\nAgora acordei, juro.{t131}
+2812|Foi mal...{t41}
+2893|Aprendi a lição.{t53}
+3000|Foi mal, mano. Vacilei.{t68}
+4031|Te dei trabalho. Foi mal.{t61}
+4681|Mano, foi mal. Chega de te atrapalhar. Vou me proteger.{t105}
+5633|Por que você tá puto? Não te entendo, cara.{t86}
+5706|Mano, qual é a sua? Eu não fiz nada de errado.{t84}
+5793|Mano, por que você tá me enchendo o saco? Fica frio, cara.{t102}
+5892|Quieto, cara. Tô quase de saco cheio de você.{t81}
+5982|Você sempre falou umas merdas estranhas,\nmas... Mano, você tá bem ou o quê?{t130}
+6477|Quer que eu te arrebente todo?!{t68}
+6575|Cala a boca! Ficou maluco?{t74}
+6664|Porra, fecha essa matraca!{t64}
+6761|O que te irritou, mano? Não te entendo.{t95}
+7346|Valeu, mano. Tô de boa. Nada pra se preocupar.{t94}
+7441|É, eu sei, mano.\nPerdi um pouco o ritmo, só isso. Nada de mais.{t129}
+7542|Te deixei preocupado, né, mano? Foi mal, cara.\nO Big Bo tá pronto pra outra.{t140}
+7650|Valeu, mano. Vou te mostrar do que sou capaz. Pode apostar.{t126}
+8332|É, mano, a coisa tá feia, mas a gente tem que seguir.{t107}
+8420|É. E você não vacila, moleque!{t77}
+8513|É, você também, mano. Não vai desistir!{t87}
+9489|Droga! Não vou morrer num lugar desses!{t92}
+10049|Beleza! Toma essa!{t85}
+10965|Mano, eu tô bem. Mantém o seu ânimo aí.{t84}
+11047|Mano, eu tô bem. Isso não é nada. Pode contar comigo.{t96}
+11141|Mano, eu sei. Dou conta disso fácil. Pode apostar.{t111}
+11231|Confia em mim, mano, tô nessa. Você também, aguenta firme.{t93}
+11318|Isso não é nada demais. Não me desrespeita, cara.{t99}
+11808|É, mano. Só olha!{t65}
+11899|Isso não é nada demais, mano.{t73}
+12001|Beleza! Tô nessa, cara!{t56}
+12096|Que que eu sou, algum novato?{t58}
+12731|Quê, ainda tá encucado com aquilo? Esquece, mano.{t91}
+12832|Tá tranquilo, mano. Me paga lá no campo. Sem problema!{t119}
+12944|Eu sabia que você ia precisar de mim pra dar apoio.\nDeixa comigo.{t118}
+13052|Mano, se você tá apertado, eu te cubro,\nque nem você me cobre. Nada pra se preocupar.{t159}
+13789|Mano, tá na hora de levar a sério! Qual é, mano!{t88}
+13889|Por que você tá fazendo isso nas coxas? Leva a sério.{t121}
+13991|Mano, que foi isso? Aguenta firme, cara!{t98}
+14740|Mano, ia ser uma merda se você morresse do meu lado. Não esquenta, mano.{t112}
+14838|Mano, isso não é novidade. Não é nada.{t93}
+14924|É, pode agradecer, mano.\nO Survivor tá vivo graças ao Big Bo.{t154}
+15032|Haha, mano, você vive salvando a minha pele.\nUm favor pago.{t168}
+15657|É, você é mesmo poderoso, mano.\nContinua assim, ouviu?{t108}
+15751|É, você tava mandando muito bem.\nClaro, pode agradecer pelo meu apoio sensacional.{t160}
+15841|É, você tá pegando fogo, mano. Mas não vai vacilar agora.{t123}
+15946|Haha, esse é o Survivor.\nFacilita a vida do Big Bo aqui. Valeu, mano!{t184}
+16591|Tá bonito. Continua assim.{t89}
+16791|Beleza, verdade. Vamos limpar isso, mano.{t109}
+16898|Concordo totalmente. Isso tá fácil demais.{t94}
+16995|Continua descendo o cacete neles, mano!{t72}
+17623|Opa, peraí. Tem certeza que quer dizer\nisso depois desse vexame?{t114}

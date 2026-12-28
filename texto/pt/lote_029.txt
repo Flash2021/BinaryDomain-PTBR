@@ -1,0 +1,231 @@
+20554|Sou a primeira-tenente Faye Lee, do Exército de Libertação Popular.
+21518|Meus dois subordinados foram mortos por robôs de segurança no caminho.
+22514|Ah, merda. Olha, a gente não quis faltar com o respeito.
+342|Difícil acreditar que você é o tal que chamam de "Survivor".
+1264|As aparências enganam.
+2165|Ele não é tão especial. Só tem muita sorte.
+3131|Ah, sorte, ora, isso é bom,\nporque todos nós podemos precisar de um pouco de sorte.
+4057|Porque os japas consideram qualquer um sem identidade oficial \num "invasor hostil".
+4529|Então estamos todos na mira.
+4992|Por falar nisso... Senhor, é melhor irmos andando.
+5820|Muito bem. Beetle 1 para a base. \nSeguindo agora para o primeiro ponto de encontro.
+6785|Entendido. Base desligando.
+7674|Arranjei ajuda local na Zona Alagada de Shibuya.
+8104|É por aqui.
+4707|O século 21 começou bem mal, e só piorou.
+5578|O nível do mar subiu. O clima foi pro inferno.
+6508|Três quartos das grandes cidades do mundo foram inundadas,\narruinadas e ficaram inabitáveis.
+7377|Mas as pessoas não iam largar suas casas assim tão fácil.
+8273|As autoridades reconstruíram pra cima, acima da linha d'água.
+9254|Cidades inteiramente novas, usando as velhas como alicerce,\ne deixando as camadas de baixo,
+10076|as camadas alagadas, apodrecerem e se desmancharem.
+10897|Mas muita gente já tinha morrido enquanto o mundo desmoronava.\nQuem ia construir essas novas estruturas incríveis?
+11834|Robôs. Eu chamo eles de "latas-velhas", mas eu nunca fui fã deles.\nNão que alguém ligue pro que eu penso.
+12759|O fato é que a gente precisava de mão de obra robótica como nunca.
+13721|Uma empresa passou a dominar o mercado:\na Bergen Advanced Robotics Technology, dos EUA.
+14671|A Bergen tem noventa e cinco por cento da indústria robótica mundial.
+15684|Claro que ela não chegou lá sem pisar em alguns calos.
+16619|O caso mais famoso:\na Amada Corporation, do Japão, processou a Bergen por roubar sua tecnologia.
+17564|Mas, a essa altura, a Bergen já era enorme, e a Amada perdeu o processo.
+18577|Era o último obstáculo entre a Bergen e a dominação mundial.
+19454|Graças a ela, os EUA hoje são a superpotência mundial.
+20355|Em 2040 d.C., as economias que restavam no mundo\nratificaram a Nova Convenção de Genebra.
+21415|Uma das partes mais polêmicas era a Cláusula 21, 
+21806|que proibia pesquisas com robôs capazes de se passar por humanos, \nou "Hollow Children", como a imprensa os chamava.
+22422|40 anos depois, um "Hollow Child" atacou a sede da Bergen nos EUA.
+133|Ele não só enganava os humanos.\nParecia não fazer ideia de que ele mesmo era um robô.
+1265|Sou o sargento Dan Marshall. Trabalho pra IRTA,\na Associação Internacional de Tecnologia Robótica, com sede em Genebra.
+2166|A IRTA montou uma força-tarefa global, chamada "Rust Crew",\npra lidar com violações da Convenção, principalmente da Cláusula 21.
+3028|Temos apoio total do Exército dos EUA,\nque é onde eu trabalhava antes, aliás.
+3429|Algumas coisas nunca mudam.
+4058|E foi assim que eu e o meu parceiro, o Bo, viemos parar no Japão,
+4993|porque os EUA suspeitam que o Hollow Child\nque apareceu na América foi feito por Yoji Amada,
+5341|o lendário gênio da robótica e fundador da Amada Corporation.
+5821|Estamos aqui pra prender o Amada e levá-lo a Genebra, custe o que custar.
+6689|Ou seja, a gente pode arrebentar\nqualquer lata-velha que tentar nos impedir no caminho.
+7675|Tomara que eles tentem.
+1442|Certo, daqui em diante nos dividimos em duas equipes.\n
+1803|Uma vai na frente, a outra cobre a retaguarda. 
+1980|Pelo menos uma equipe passa, se acontecer o pior.
+2351|Não gosto de ficar pra trás.
+2746|Então eu vou na frente.
+3237|Permita-me lembrá-lo de que quem comanda aqui sou eu...
+3689|Não que eu espere que usar a patente melhore a sua atitude.
+4156|Então,
+4708|quem você quer na sua equipe, sargento?
+9508|Muito bem, vamos. Nosso contato está esperando.{t77}
+10333|Ele tá bem animadinho, hein, meu velho?{t74}
+11255|E se os latas-velhas pegarem a gente de novo?{t123}
+12122|Atire neles.\nÉ nisso que vocês, ianques, são melhores, não é?{t115}
+13079|Hm, viu? Ele não é tão ruim.{t95}
+17959|Muito bem, vá na frente.\nAvise pelo rádio quando chegar ao local do contato.{t124}
+18845|Sem problema. E se a gente topar com latas-velhas?{t105}
+19733|Atire neles.\nÉ nisso que vocês, ianques, são melhores, não é?{t115}
+20646|Sabe, Charlie,\ntalvez eu acabe gostando de você, no fim das contas.{t113}
+11256|Aqui é Gregory. Chegamos ao objetivo.
+11667|Encontro aqui.
+12123|Entendido.
+13080|Entendido. Já estamos chegando.
+14020|Estamos a caminho.
+19734|Deve ser aqui.
+20162|Aqui é o Dan. Estamos no local.
+20647|Copiado. Esperem a gente, vamos encontrar vocês aí.
+5089|Por que gente como vocês sempre faz tanto barulho?
+5918|Ossos do ofício, sabe como é.
+6248|Viemos falar com o Mifune.
+6414|Diga a ele que o Charlie chegou.
+6786|Nunca ouvi falar de vocês, nunca ouvi falar dele. 
+7205|Não posso ajudar.
+7676|Seu pedido, por favor.
+8625|Um dos meus clientes de sempre deu um jeito nele.
+9509|Não vai consertar?
+10334|Pra quê? Vão arrebentar ele de novo.
+11257|É bom saber que te dão valor, né?
+21616|Olha, não quero encrenca. Só tô tentando ganhar a vida aqui.
+22616|Eu quero uma cerveja.
+343|Ora, merda, moça bonita. 
+819|Era só pedir.
+1266|Ah... o sushi é por conta da casa.
+2260|Obrigada.
+2589|Então, agora talvez você possa nos dizer...
+2747|onde está o Mifune-san?
+3132|Eu já disse, nunca ouvi falar dele.
+4059|Ei!!
+4531|Escute, camarada,
+4709|não temos tempo pra palhaçada.
+4900|Onde está o Mifune?!
+5090|Ele tá aqui.
+6787|Ele tá vendo a gente por esse lata-velha.
+7769|Nada mal, ianque.
+8188|Não culpe o dono do bar, ele não sabia.
+8626|Mifune?! Que diabos é isso?
+9510|Mudança de planos.
+9913|Vão pro Shopping Subterrâneo. Vou mandar alguém buscar vocês lá.
+10423|Inacreditável.
+11258|Qual é o seu nome, ianque?
+12124|...Dan. Por quê?
+13184|Tô de olho em você, Dan.
+14110|Viu? Dinheiro jogado fora.
+15060|Certo. Defini as coordenadas do objetivo. Vamos.
+15974|Me façam um favor e saiam pelos fundos.
+17120|Vocês não passam bem despercebidos por aqui.
+18054|Valeu, irmão.
+6788|Base para Beetle 2. Pelo que sabemos, o Mifune é contrabandista.\nEspecializado em armas e tecnologia proibidas no Japão.{t231}
+7677|Típico. É só isso que vocês têm?{t86}
+8627|Receio que sim. "Mifune" nem é o nome verdadeiro dele.\nSó temos a fama dele pra nos guiar.{t151}
+9511|Não se preocupe com os detalhes, base. É só deixar comigo.{t101}
+10335|Você sabe de algo que eu não sei, Gregory?{t68}
+11259|Não sei, major. O senhor tem ampla experiência em operações \nlidando com bandidos do submundo?{t156}
+12125|Só tomem cuidado, todos vocês. Base desligando.{t113}
+13082|Você tem razão. Tô gostando cada vez mais desse cara.{t84}
+14111|Muito bem, vamos. O Mifune está esperando.{t90}
+344|Espera. Tem alguma coisa...
+1267|Espera um segundo...
+2261|Dan, espera...
+3133|Só pode ser brincadeira.
+4060|Só pode ser piada.
+5091|Só pode ser piada, sério.
+5920|Ah, cara. Vai começar a festa.
+6789|Nem quero ver o que é uma festa ruim pra você.
+7770|Você chama isso de festa?
+8628|Você tem um senso de diversão muito distorcido, sargento...!
+9512|Fogo!
+8542|Corre!{t107}
+9419|Opa... Anda!{t71}
+10258|Cuidado! Corre!{t72}
+2167|Lá vem!{t51}
+3029|Míssil!{t49}
+3967|Lá vem!{t49}
+4901|Opa!{t45}
+5822|Ugg...{t45}
+6690|Aaaah!{t65}
+7571|Droooooooga!{t39}
+8543|Ugg!{t32}
+18672|Todo mundo vivo? Quem morreu, grita...!{t127}
+19548|Dan.{t29}
+20453|Dan.{t27}
+22515|Marshall.{t30}
+239|O que foi?{t54}
+1172|Alguma coisa se mexendo na fumaça.{t64}
+2262|Tem alguma coisa se mexendo ali ainda.{t82}
+3134|Alguma coisa se mexeu. Ali.{t114}
+4061|Esses latas-velhas desgraçados nunca sabem a hora de desistir.{t126}
+11931|Certo, prontos? Vai.
+12213|Contato.
+12389|Hm.
+12866|Nunca vi ninguém vencer um Spider antes.
+13824|Ah… o quê, aquela coisa?
+14294|Aquilo foi, ahn, moleza, né?
+14766|É, pode mandar. 
+15415|Quanto maior, melhor.
+15874|Escutem, crianças, não fiquem zanzando. Viemos a trabalho, entendem?\nPode ser perigoso, deem o fora.
+16820|A gente tá esperando aqui faz horas.
+17288|E é só esse o agradecimento que a gente recebe?
+17756|Como?
+18755|O seu trabalho é o nosso trabalho, durão.
+19091|Vim levar vocês até o Mifune. 
+19280|Então me sigam.
+19645|Ela me chamou de durão?
+20555|Acho que sim.
+21617|Vem, durão.
+22617|Um bando de malditos pirralhos...?
+20454|Qual de vocês é o Charlie?
+21417|Então você deve ser o Dan, o esperto. 
+21618|Bem-vindos a Shibuya. Eu sou a Yuki.
+22516|Você não é meio nova pra fazer serviço pra um gângster?
+240|Tenho quinze anos.
+1173|Não liga pra ela, é só uma caipira dos arrozais. 
+1628|Ela não costuma vir muito pra cidade grande.
+2168|Vai se ferrar, cão ianque.
+3030|Então isso aqui é o quê, algum tipo de mercado negro?
+3968|Mais ou menos. 
+4432|Aqui embaixo dá pra conseguir qualquer coisa que você quiser...
+4994|Tô vendo.
+5823|...Inclusive chato.
+6691|E então, o governo não liga pra nada disso?
+7572|O Ministério do Interior às vezes manda robôs de segurança aqui, \nmas eles só ligam mesmo pra Cidade Alta.
+8544|Por eles, a gente pode morrer de fome aqui embaixo.
+9420|Acho que o sentimento é recíproco, né?
+5824|E aí, Yuki. Veio ver o Mifune?{t106}
+6692|É. Trouxe umas pessoas que ele quer conhecer.{t78}
+7573|Grupo esquisito. Tá, a porta tá abrindo.{t211}
+8107|Dan, espera.
+9067|O que foi?
+9914|Dá uma olhada nisso.
+11668|Me solta!
+12561|Que porra vocês tão fazendo?!
+15591|Isso não é da nossa conta.
+16524|Vamos.
+17465|Esse é o cara que eu falei. O senhor não vai acreditar.
+19370|Isso é...
+21306|É. Um Hollow Child.
+22302|Segundo a molecada, ele tava enterrado debaixo dos\nescombros depois que a gente derrubou aquele Spider.
+1077|Heh, então você tinha razão. Nunca vi um de perto.
+1981|Nem eu.
+2836|O que há de errado com vocês?! 
+5662|Peraí... Essa coisa sabe pelo menos o que ela é?
+6509|Parece que não.
+7471|Ora, vejam só. Ei, aqui!
+8362|Me olha nos olhos!
+10168|Eu... Eu não entendo...
+10992|Como... Como isso é possível?
+11835|Entendeu agora? Robô de merda!
+12867|Quê? Não! Eu?
+13825|Eu não sou um robô!
+14767|Houve um engano terrível!
+20455|Temos que mostrar isso pro chefe Mifune. Ele vai se cagar.
+21418|Heh. É sempre um prazer.
+1174|Droga. Essa coisa parece gente de verdade.
+2169|Cuidado. Não dá pra quebrar antes de mostrar pro chefe.
+4995|O que você tá fazendo? Para de palhaçada!
+5825|Desgraçado... Babaca!
+8545|Seu imbecil! Agora é só um monte de sucata inútil!
+9421|Não deu pra evitar!
+10336|Merda!!
+18846|Dan!
+20739|Ei, lata-velha! Aqui!
+22812|Eu... Eu não quero morrer...
+534|Não vai. Só humanos morrem.
+2431|O que... O que eu sou?
+3331|Um Hollow Child. É assim que a gente chama vocês.
+4243|Você foi programado pra pensar que é humano.

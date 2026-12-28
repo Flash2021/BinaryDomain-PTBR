@@ -1,0 +1,100 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+9880	20426	Dan has infiltrated the seawall\nand must fight his way through\nthe security forces to reach the\nslums.		
+9968	20427	Dan has passed the seawall\nand now heads to the lower\nslums to rendezvous with the\nmultinational forces.		
+10041	20428	The team heads to a bar in\nthe slums in order to meet\nwith their Japanese contact.		
+10135	20429	The team infiltrates the slum's\ndefenses to reach the Shibuya\nunderground where their\ncontact awaits.		
+10224	20430	The team heads further into\nthe underground in search of\ntheir contact.		
+10302	20431	Followed by Ministry of\nHomeland Affairs forces, Dan\nmakes his way to the flooded\nsubway tunnels.		
+10391	20432	The team heads for a sewer\nsystem elevator to reach the\nUpper City.		
+10468	20433	Dan has infiltrated the Upper\nCity and now waits for the\nFrench contingent.		
+10543	20434	Dan is caught in the Upper\nCity's defense net. The group\nsplits into two teams in\norder to fight their way out.		
+10629	20435	Dan presses on to meet up\nwith the advance team. He\nheads for the Agro-Center\nrooftop.		
+10788	20437	The team heads to the front\ncar to stop the enemy from\ntaking the monorail.		
+10863	20438	Dan holds a wounded Faye\nand must fend off the Ministry\nof Homeland Affairs' pursuit\nteam.		
+10957	20439	Dan teams up with the\nJapanese resistance to fight\nthe Ministry of Homeland\nAffairs' pursuit team.		
+11040	20440	Dan has arrived at the\nresistance hideout. Faye gets\ntreatment for her injuries.		
+11136	20441	Fleeing the resistance\nhideout, Dan heads for\nAmada Corp.		
+11223	20442	Dan infiltrates Amada Corp.\nto retrieve data on the\nHollow Children.		
+11310	20443	Dan fights his way through\nAmada Corp. internal security\non his way to the R&D floor.		
+11392	20444	Dan is trapped by Amada. He\nteams up with the Japanese\ndetective Kurosawa in order\nto escape.		
+11475	20445	Dan reports to HQ that he has\nfound Amada and once\nagain heads for the R&D\nfloor.		
+11553	20446	Faye turns out to be a\nhuman/machine hybrid. The\nteam heads for the\nextraction point.		
+11632	20447	Dan sets out to destroy the\nartificial intelligence that\nAmada has created.		
+11993	20450	Restart		
+12087	20451	Return to the Main Menu		
+12182	20452	Press		
+12355	20454	Team member has died		
+12625	20457	*Not available\nin the demo.		
+12718	20458	Rapid resupply system for\nsecurity teams. Use E-money\ncredits to buy equipment,\nammo and first-aid items.		
+12820	20459	Equipment upgrade system.\nUse IEMO E-money credits to\npurchase upgrades for\nequipment.		
+12932	20460	Buy item		
+13042	20461	Resupply ammo		
+13149	20462	Recharge		
+13877	20470	Upgrade weapon		
+17818	20510	Handgun Ammo		
+18807	20520	Assault Ammo		
+19699	20530	Sniper Ammo		
+20612	20540	Shotgun Ammo		
+21679	20550	LMG Ammo		
+21875	20552	SMG Ammo		
+23088	20564	EMP Grenade		
+404	20570	Bosonic Charge		
+500	20571	Rocket Launcher		
+590	20572	Kiss Grenade		
+683	20573	Assault Rifle		
+874	20575	Shotgun		
+1035	20576	Light Machine Gun		
+1129	20577	Handgun		
+2126	20588	Submachine Gun		
+2318	20590	Nanomachine		
+17086	20750	First Aid Kit\nQty: 1\n \nRecover from \ncritical condition.		
+17174	20751	Assault Rifle Ammo\nQty: 50 \n\nIncreases ammo supply for all\nequipped assault rifles by 50.		
+17254	20752	Nagato Industries Type 79 \nRocket Launcher.\nClip: 1\nMax ammo: 2\n\nFires rockets with high \nexplosive damage.\n*When purchased it will replace\nthe currently equipped\nsecondary weapon.		
+17332	20753	Frag Grenade\nQty: 1\n \nExplodes after a set time,\ndealing high explosive\ndamage.\n*Automatically equipped upon\npurchase. Previously equipped\ngrenade item will be discarded.		
+17426	20754	Kiss Grenade\nQty: 1\n\nSticky ""kiss"" grenade which\nattaches to any surface dealing\nhigh explosive damage.\n*When purchased it will\nreplace any other explosives\ncurrently equipped.		
+17525	20755	Bosonic Charge\nCharge Amount: 100\n \nCharges the Bosonic gauge\nrequired to unleash\nShock Burst.		
+17613	20756	Sniper Rifle Ammo\nQuantity: 15\n\nSupplies an equipped sniper\nrifle with 15 rounds.		
+17718	20757	Shotgun Ammo\nQuantity: 15\n\nSupplies an equipped shotgun\nwith 15 rounds.		
+17819	20758	Light Machine Gun Ammo\nQuantity: 50\n\nSupplies an equipped light\nmachine gun with 50 rounds.		
+17924	20759	Akagi-74 Assault Rifle\nClip: 30\nMax ammo: 450\n\nFires three-shot bursts in burst\nfire mode. It has high offensive\npower but also has high\nrecoil as a result.		
+18019	20760	Yamato-50 Sniper Rifle\nClip: 4\nMax ammo: 12\n\nA bolt-action sniper rifle. Its\noffensive power is quite high,\nbut so is its recoil.		
+18112	20761	Yamato-51 Shotgun\nClip: 4\nMax ammo: 16\n\nA high-power, pump-action\nshotgun. Well regarded for its\ndevastating power, but also has\nheavy recoil.		
+18200	20762	Akagi-78 Machine Gun\nClip: 65\nMax ammo: 700\n\nA light machine gun specially\ndesigned for its high ammo\ncapacity. It has high offensive\npower, but also high recoil.		
+18278	20763	Shinano-80\nClip:8\nMax ammo:[[KIGOU:INFINITE]]\n\nA handgun specially designed for\nits high fire power. However it has\nlow ammo capacity and high recoil.		
+18355	20764	HEMWL-3.8 Anti-Robot\nRPG Launcher\nClip: 1\nMax ammo: 2\n\nAn RPG launcher that carries\nquite the devastating payload.		
+18535	20766	Jugland R93\nClip: 6\nMax ammo: 16\n\nA semi-automatic sniper rifle.\nIt is renowned for its high \naccuracy and low recoil.		
+18630	20767	HIG-S8 Shotgun\nClip: 6\nMax ammo: 20\n\nA pump-action shotgun.\nHas high offensive power and\nlong range.		
+18808	20768	Schwarzlose M-489 SAW\nClip: 55\nMax ammo: 700\n\nA Light machinegun with a high\nrate of fire. It has high offensive\npower, but high recoil.		
+18980	20770	RAOW-R8 Assault Rifle\nClip: 40\nMax ammo: 350\n\nAn assault rifle with a high rate\nof fire but it deals low damage\nand has high recoil.		
+19053	20771	RAOW-SR1 Sniper Rifle\nClip: 6\nMax ammo: 24\n\nA semi-automatic sniper rifle.\nRecoil has been minimized, and\nits ammo capacity is high.		
+19146	20772	RAOW-S7 Shotgun\nClip: 8\nMax ammo: 28\n\nA fully automatic shotgun. It has\na low offensive power, but can \nfire shots in rapid succession.		
+19241	20773	LE-18 Machine Pistol\nClip: 10\nMax ammo: [[KIGOU:INFINITE]]\n\nA fully automatic machine pistol.\nWell regarded for its high rate\nof fire, its recoil is also high.		
+19330	20774	Akagi-77 Submachine Gun\nClip: 45\nMax ammo: 700\n\nA submachine gun optimized for\nits ammo capacity and is geared\ntowards prolonged firefights,\nbut it has low offensive power.		
+19414	20775	HIG-PDW44 Submachine Gun\nClip: 40\nMax ammo: 600\n\nA submachine gun with a high\nrate of fire. It has low offensive\npower but also has low recoil.		
+19505	20776	Chaff Grenade\nQuantity: 1\n\nExplodes on the ground,\nreleasing an electromagnetic\nblast that confuses robots.\n*Automatically equipped upon\npurchase. Previously equipped\ngrenade item will be discarded.		
+19602	20777	Hologram Decoy\nQuantity: 1\n\nProduces a hologram where it\nis thrown after a set time.\nUseful for luring the enemy.\n*Automatically equipped upon\npurchase. Previously equipped\ngrenade item will be discarded.		
+19700	20778	Remote Bomb\nQuantity: 1\n\nAfter being thrown, explodes\nupon being triggered by a\nbutton press. Causes major\ndamage.\n*Automatically equipped upon\npurchase. Previously equipped\ngrenade item will be discarded.		
+19788	20779	Assault: \nVitals Boost I\nQuantity: 1\n\nA nanomachine that boosts\nbase health by 8%.\n(For Dan only)		
+19865	20780	Assault: \nVitals Boost II\nQuantity: 1\n\nA nanomachine that boosts\nbase health by 10%.\n(For Dan only)		
+19948	20781	Assault: \nVitals Boost III\nQuantity: 1\n\nA nanomachine that boosts\nbase health by 10%.\n(For Dan only)		
+20035	20782	Assault: \nPhysical Enhancement I\nQuantity: 1\n\nA nanomachine that boosts\nbase health by 10%.\n(For Dan only)		
+20123	20783	Assault: \nPhysical Enhancement II\nQuantity: 1\n\nA nanomachine that boosts\nbase health by 12%.\n(For Dan only)		
+20214	20784	Assault: \nPhysical Enhancement III\nQuantity: 1\n\nA nanomachine that boosts\nbase health by 15%.\n(For Dan only)		
+20308	20785	Assault: \nAuto-Repair I\nQuantity: 1\n\nA nanomachine that speeds\nup auto-healing by 1.2 times\nthe normal rate.\n(For Dan only)		
+20406	20786	Assault: \nAuto-Repair II\nQuantity: 1\n\nA nanomachine that speeds\nup auto-healing by 1.5 times\nthe normal rate.\n(For Dan only)		
+20510	20787	Assault: \nShot Protection I\nQuantity: 1\n\nA nanomachine that boosts\ndefense by 8%.\n(For Dan only)		
+20613	20788	Assault: \nShot Protection II\nQuantity: 1\n\nA nanomachine that boosts\ndefense by 10%.\n(For Dan only)		
+20702	20789	Assault: \nShot Protection III\nQuantity: 1\n\nA nanomachine that boosts\ndefense by 15%.\n(For Dan only)		
+20787	20790	Assault: \nBulletproof Skin I\nQuantity: 1\n\nA nanomachine that boosts\ndefense by 10%.\n(For Dan only)		
+20884	20791	Assault: \nBulletproof Skin II\nQuantity: 1\n\nA nanomachine that boosts\ndefense by 12%.\n(For Dan only)		
+20981	20792	Assault: \nBulletproof Skin III\nQuantity: 1\n\nA nanomachine that boosts\ndefense by 18%.\n(For Dan only)		
+21069	20793	Assault: \nProtective Coating\nQuantity: 1\n\nA nanomachine that boosts\ndefense by 10%.\n(For Dan only)		
+21166	20794	Assault: \nMuscle Regeneration I\nQuantity: 1\n\nA nanomachine that boosts\nclose-range attack power by\n10%.\n(For Dan only)		
+21262	20795	Assault: \nMuscle Regeneration II\nQuantity: 1\n\nA nanomachine that boosts\nclose-range attack power by\n15%.\n(For Dan only)		
+21371	20796	Assault: \nAvoidance Booster I\nQuantity: 1\n\nA nanomachine that boosts\nthe ability to dodge attacks\nwhile evading.\n(For Dan only)		
+21476	20797	Assault: \nAvoidance Booster II\nQuantity: 1\n\nA nanomachine that boosts\nthe ability to dodge attacks\nwhile evading.\n(For Dan only)		
+21577	20798	Assault: \nQuick Prompt  \nQuantity: 1\n\nA nanomachine that boosts\nhand speed, accelerating\nreload time by a factor of 1.5.\n(For Dan only)		
+21680	20799	Assault: \nWeapon Harness\nQuantity: 1\n\nA unit for storing grenades.\nIncreases max\nnumber of grenades\nby one.\n(For Dan only)		
+21876	20800	Assault: \nTrust Enhancement\nQuantity: 1\n\nFacilitates increases in Trust.\n(For Dan only)		
+21961	20801	Assault: \nMedi-Pouch I\nQuantity: 1\n\n\nA unit that alllows more \nfirst aid kits to be carried.\nIncreases max number of\nfirst aid kits by one.\n(For Dan only)		
+22055	20802	Assault:\nMedi-Pouch II\nQuantity: 1\n\nA unit that alllows more\nfirst aid kits to be carried.\nIncreases max number of\nfirst aid kits by two.\n(For Dan only)		

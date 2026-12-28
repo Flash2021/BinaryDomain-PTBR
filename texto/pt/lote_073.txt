@@ -1,0 +1,169 @@
+23077|Então você não consegue nem responder.\nQue infantil.{t133}
+23180|Então primeiro você falha em ajudar, e agora falha em responder.\nBasicamente, você falha.{t165}
+23276|Bom, isso me ensina a não contar com alguém\nque nem fala comigo.{t106}
+73|Este robô não merece nem uma resposta, pelo que vejo.\nMuito bem.{t130}
+177|Me ignorando, é?\nNão espera que eu confie mais em você!{t126}
+7987|Cara, que porra você tá falando? Esquece!{t83}
+8065|Não preciso das suas desculpas esfarrapadas.\nEu só queria um pedido de desculpas sincero.{t134}
+8142|Primeiro você falha em ajudar, e agora fica balbuciando desculpas?\nQue desperdício de espaço.{t137}
+8224|Do que diabos você tá falando? Esquece!{t100}
+8315|Ah, o senhor tenta justificar as suas ações.\nTão típico de um humano.{t156}
+8397|O quê? Nem consegue pedir desculpas? Vai pro inferno.{t136}
+16196|Que porra você tá fazendo, cara?! Esquece!{t90}
+16281|Ei, eu estava tentando falar sério, sabia? Tanto faz.{t127}
+16374|Inferno,\neu nunca deveria ter tentado argumentar com você. Muito bem.{t126}
+16469|O que você tá fazendo?! Eu tava falando sério, Dan.\nEsquece.{t148}
+16565|Agora vejo que há humanos\nque nunca conseguem ser sérios. Que instrutivo.{t170}
+16671|Tinha que bancar o palhaço, né? Vai pro inferno!{t106}
+19774|Beleza, antes de partir, vamos dar uma levantada no moral!{t102}
+20599|Prontos? Nós somos!{t78}
+5378|Hã?{t30}
+5454|Oui?{t33}
+13132|Qual é, pessoal, entrem no clima.{t104}
+13963|Quando eu gritar "Nós somos", vocês respondem\n"a Rust Crew!". Todo mundo sabe disso.{t197}
+14812|Não me diz.\nVocês não faziam esse tipo de coisa no seu antigo time?{t115}
+21753|Isso não é algo que\nse faça no Exército de Libertação Popular.{t118}
+21862|Não é exatamente um procedimento padrão do MI6.{t110}
+21947|Não muito, não. Mas que se dane, se funciona pra você...{t115}
+22044|Nunca fiz antes,\nmas o ritual parece bastante interessante.{t127}
+6918|Ei, ei, não fiquem tão tensos.{t86}
+7623|Heheh, agora vocês entenderam.{t72}
+8398|Beleza, lá vai! Eu grito "Nós somos!" e vocês\nrespondem "a Rust Crew", beleza?{t57}
+9208|Nós somos!{t162}
+15004|A Rust Crew!{t49}
+15101|A Rust Crew!{t59}
+15192|A Rust Crew, por Deus...{t90}
+15276|A Rust Crew...{t51}
+15356|A Rust Crew!{t58}
+482|Isso aí! Esse é o espírito! A gente tá virando um time!{t124}
+1303|Tô sentindo! Vamos nessa!{t106}
+8581|Ô, Dan, cadê o seu espírito, cara?{t87}
+9376|Homem não sobe na vida\nse tem medo de passar vergonha!{t120}
+19040|Permitam-me ajudar a elevar o moral.{t89}
+19775|"Nós somos--!"{t58}
+4380|Como é?{t44}
+12339|Todos parecem estar com falta de entusiasmo.{t108}
+13223|Segundo o Grande Bo, quando se ouve o chamado\n"Nós somos--!", a resposta correta é "A Rust Crew".{t247}
+13964|Disseram-me que esta é uma forma eficaz\nde fortalecer o nosso espírito de equipe.{t131}
+20392|Hahah! Você tá ficando mais humano a cada dia,\nCain!{t136}
+20497|Só pode ser brincadeira.{t61}
+20600|Não acredito que ele caiu nessa.{t60}
+20873|E eu nem faço parte da sua Rust Crew.{t77}
+6124|Tentemos de novo. "Nós somos--!"{t112}
+14245|A Rust Crew...{t53}
+22867|Pronto. Fortalecemos o laço da nossa equipe.\nIsso é algo bom, n'est-ce pas? Então prossigamos.{t225}
+7517|A gente vai fazer isso mesmo?{t77}
+7624|Não acredito que isso está pegando.{t66}
+7720|Sei lá, eu meio que gosto. Acho que a gente devia manter.{t115}
+7901|Eu nem SOU da sua Rust Crew...{t80}
+16108|Vejo que o senhor de fato tem problemas de moral, monsieur.{t119}
+16971|Ouvi dizer que não se sobe na vida\nquando se tem medo de passar vergonha.{t115}Acho que o senhor deveria saber disso.{t90}
+5687|Ei, eu sou bom assim mesmo. Porra, se quiser,\neu cuido do resto sozinho. Que me diz?{t196}
+5773|Era piada, irmão.\nQuer que eu morra?{t109}
+5869|Credo. Essa foi fria.{t72}
+5961|Você sabe que eu tava brincando, né? Quer dizer, qual é, Dan.{t116}
+6044|Vamos continuar.{t44}
+6125|Sem problema, cara. Tô de boa. Só cuida das minhas costas, hein?{t105}
+6207|Não me decepciona, irmão.{t54}
+6369|Ficou tímido de repente? Qual é?{t83}
+6458|Tanto faz. Vamos.{t61}
+6549|Hã? Que foi isso?{t65}
+6550|É, é assim que se faz. Eu sou demais.\nConfirma aí, Dan. Eu sou demais, né?{t166}
+6644|Ei, que bom que você reconhece.\nA gente tá na mesma página, irmão.{t127}
+6741|Pode contar com mais pura demais-ice pela frente.{t87}
+6836|O quê? Ah, qual é, irmão. Que jeito de cortar o barato.{t142}
+7001|Hã? Cara, não precisa ficar puxando o meu saco\nsó porque eu sou o cara.{t156}
+7082|Credo.{t42}
+7162|Sabe, um "é nóis" já resolve.{t97}
+7242|Cria vergonha e vamos dançar.{t55}
+7325|O quê? Fala coisa com coisa, cara.{t93}
+7418|Ah, foda-se, vamos andando.{t63}
+7326|Isso foi brincadeira de criança, cara. Faço isso o dia todo.\nE você? Acha que aguenta acompanhar, irmão?{t207}
+7419|Porra, isso aí! Vamos nessa, baby!{t89}
+7518|Beleza, vamos nessa. Tô doido pra encher essa porra toda de bala.{t132}
+7625|Ei, qual é, não me vem com essa.\nQue bicho te mordeu?{t108}
+7813|Ei, cara, bajulação não te leva a lugar nenhum comigo.\nMas valeu.{t141}
+7902|Heh. Você sabe mesmo tirar uma com a cara dos outros, Dan.{t108}
+7988|Não vai me responder? Qual é.{t79}
+8143|Fala coisa com coisa, por favor, irmão?{t65}
+13862|Foi mal, cara, a cagada lá atrás foi minha.\nVacilo do dia.{t122}
+13965|Cara, você é frio. Tem que relaxar.{t79}
+14060|Tem certeza? Nada, tá de boa.\nNão vou te decepcionar de novo, mano.{t136}
+14156|Só conta comigo, beleza?{t65}
+14246|Heh. Imaginei que você ia dizer uma coisa dessas.{t89}
+14341|Você me cobre, irmão, né?{t67}
+14428|Uau, tô levando gelo do homem de gelo aqui.{t91}
+14717|É, é, eu sei, não precisa falar.\nMas todo mundo vacila de vez em quando, né?{t155}
+14813|Não precisa cair matando em cima disso, cara.\nNão é do seu feitio.{t111}
+14901|Credo, não precisa ficar no meu pé por isso.{t89}
+15005|É, tô te ouvindo. Mas já chega, não acha?{t100}
+15102|Ô, vamos só seguir.\nNão quero mais falar disso.{t193}
+15193|Cara, cansei do seu senso de humor.\nPara com isso.{t106}
+15357|É? Quer dizer que a gente tá de boa, então? Beleza, massa.{t105}
+15454|Qual é. A gente tem um trabalho pra fazer.{t78}
+15540|Bom, tanto faz. Contanto que a gente esteja de boa. Vamos.{t103}
+15632|Não tem tempo pra papo mesmo.{t70}
+15541|Ô, cala a boca, cara. Falar é fácil. Além disso,\nvocê também não mandou tão bem lá atrás.{t179}
+15633|Mesmo barco, baby, mesmo barco.{t70}
+15727|Mas uma merda dessas me dá vontade\nde largar tudo e ir pra casa.{t106}
+15817|Ah, é, desculpa. Esqueci que você era perfeito, irmão.{t97}
+15926|Pelo jeito você nem precisa da minha ajuda, né?\nQual é, vamos só seguir.{t114}
+16019|Cara, eu só... Nada, tá tudo bem. Tô de boa.{t100}
+16109|Foi mal, irmão. Só tô meio nervoso, é isso.{t90}
+16282|É... Também tô sem fôlego pra papo.{t104}
+16375|Para de tagarelar, cara.{t65}
+16470|Já tô puto o bastante. Para com isso.{t80}
+22362|Ei, valeu por isso, cara.\nVocê é um bom parceiro pra cuidar das minhas costas.{t127}
+22462|Continua lutando o bom combate, cara, beleza? Vamos.{t118}
+22563|Ô, cara, só tô tentando te mostrar respeito, sabe?\nPega leve.{t117}
+22670|Qual é, tô contando com você, mano.{t64}
+22760|Ouvi da primeira vez. Tá tudo certo.{t83}
+22868|Você e eu temos história. É nóis.{t81}
+75|Ei, peraí, eu tô me esforçando muito mais que você aqui.\nAcha que eu tô mentindo?{t118}
+178|Cara, que balde de água fria.\nDepois de todos esses anos trabalhando juntos?{t129}
+281|Credo. Qual é?{t62}
+389|Qual é, se anima aí.{t63}
+483|Entra na ação, cara, é aí que tá a parada.{t74}
+575|É isso que eu tô dizendo, mano! Credo, presta atenção.{t96}
+770|Ô, Dan? Que foi? Ficou quieto do nada.{t107}
+936|Hã? Que foi isso? Não ouvi.{t85}
+937|Ufa, tô morto.\nVocê não tá nem um pouquinho cansado, cara?{t129}
+1021|Pelo jeito nenhum de nós é tão novo quanto antes,\nné, mano? Bem que eu queria que fosse.{t156}
+1114|Ah, bom, até chegarem uns modelos mais novos,\na gente é tudo o que eles têm.{t111}
+1210|Cara, você não para nunca, né?\nNão sei como você consegue.{t125}
+1304|Beleza. Tô pronto, Dan.{t75}
+1394|Uou, merda, eu não queria te deixar puto.{t93}
+1487|Credo, que bicho morreu dentro de você?{t73}
+7519|Tá tudo certo, Dan. Não esquenta.{t87}
+7626|Olha, se você vacilar,\né pra isso que servem os parceiros, pra segurar as pontas.{t114}
+7722|Então é, tira isso da cabeça e vamos.{t80}
+7814|Ah, qual é, cara, não é do seu feitio agir feito\num frouxo. Para com essa merda.{t171}
+7903|Sério, qual é?{t61}
+7989|O quê, agora você ficou puto do nada?\nQue porra é essa, cara?{t119}
+8067|Pelo jeito isso claramente não te incomoda.{t67}
+8144|Ô, não resmunga. Não tô ouvindo uma palavra do que você diz.{t97}
+8316|Ô, que tanto pedido de desculpas é esse?\nVocê tá com a cabeça no lugar?{t154}
+8399|Beleza, não quis presumir.\nSó tô conferindo se tá tudo bem.{t107}
+8493|A gente tem lugares pra ir.\nLugares de merda, infestados de lata-velha.{t132}
+8582|Peraí, o quê? Tá com um parafuso solto?\nEi, cara, foi você que disse, não eu.{t139}
+8684|Cara, qual é a sua, sério?{t76}
+8861|Ei, cabeça no jogo, mano. Não fica calado.{t84}
+9112|Qual é, mano. Você sabe que não precisa me pedir\ndesculpas. Se liga.{t134}
+9209|Beleza, então tá resolvido. Ótimo.{t68}
+9290|Vamos nessa, Dan.{t50}
+9377|Cara, às vezes você é um babaca.\nTá bom, fica assim.{t125}
+9468|Só não se surpreende se levar um tapa na\ncabeça um dia desses.{t122}
+9552|Eu falei, para com isso. Qual é.{t81}
+9642|Preciso ter certeza de que a gente cobre um ao outro, mano.{t87}
+9871|Hã? Tinha alguma palavra no meio disso?{t93}
+15634|Ei, não esquenta com isso, cara.\nMas você vai ficar me devendo uma. Com juros.{t145}
+15728|Tranquilo. É só isso que eu peço, baby, lembra das dívidas.{t124}
+15818|Beleza, mano, o trabalho chama.{t70}
+15927|Não, cara, eu tava só brincando. Tá tudo bem.{t91}
+16020|Mas tanto faz. Vamos.{t50}
+16110|É, é isso aí!{t54}
+16672|Você disse alguma coisa, otário?!{t54}
+16567|Ei, eu te cubro. Você não seria o Survivor\nse eu não fosse o seu parceiro. Não esquece disso.{t188}
+16673|Haha, um homem que sabe quem são os amigos dele. Gostei.{t133}
+16769|Vamos continuar andando, beleza?{t51}
+16876|Cara, você é um ingrato filho da puta.\nNão que isso seja novidade.{t128}

@@ -1,0 +1,155 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+4215	32008	Continue without saving system data?\n(If you do not save system data, individual game\nsettings and clear info will not be saved.)		
+4307	32009	Save data has been corrupted and cannot be loaded.\nThe corrupted data will be overwritten. 		
+4405	32010	Game data will be installed.\n(While installing, do not remove the game disc or \nswitch off the power when the HDD indicator is flashing.)		
+4501	32011	Game data is corrupt.\nPlease quit the game and delete the game data.		
+4592	32012	Installing game data. Please do not remove the\ngame disc or switch off the power off until \ninstallation is complete.		
+4677	32013	Game data installation complete.		
+4870	32015	Game data installation failed.\nPlease restart the game and try again.		
+4959	32016	Failed to copy files.		
+5058	32017	Checking trophies.		
+5151	32018	There is insufficient space on the HDD. At least\n50MB of free space is required to play the game.\nPlease quit the game and free up the necessary\nspace.		
+5238	32019	This system data belongs to another user. \nYou will be unable to earn trophies, \nsave your progress or save system data.		
+5316	32020	You cannot save system data because you have\nloaded another user's system data or save data.		
+5396	32021	This save data belongs to another user. \nYou cannot use this save data.\nSave data will be overwritten.		
+5551	32023	No new updates found.		
+5630	32024	Update canceled.		
+5704	32025	An error has occurred with your trophies.\nPlease restart the game.		
+5790	32026	An error has occurred with your trophies.\n(%08x)		
+5889	32027	Failed to obtain trophy.\n(%08x)		
+5979	32028	Sign into PlayStation[[KIGOU:MARK_R]]Network?		
+6065	32029	An error has occurred.		
+6145	32030	You are not signed in to PlayStation[[KIGOU:MARK_R]]Network.		
+6225	32031	Use of this online service is disabled due \nto the Parental Controls settings on \nyour PlayStation[[KIGOU:MARK_R]]Network account.		
+6388	32032	A connection error has occurred.\nExiting online mode.		
+6474	32033	You have been disconnected from\nPlayStation[[KIGOU:MARK_R]]Network.		
+6572	32034	Installing trophies.		
+6662	32035	Reinstalling trophies.		
+6760	32036	Loading trophies.		
+6858	32037	Updating trophies.		
+6935	32038	New save data will be created.		
+7020	32039	System data		
+7101	32040	Binary Domain system data.		
+7182	32041	System data will be created.		
+7260	32042	There is no save data.		
+7344	32043	There is no system data.		
+8010	32050	You need to sign into a gamer profile \nin order to continue.		
+8161	32052	You need to select a storage device \nin order to continue.		
+8241	32053	Save data cannot be created due \nto insufficient space. Please select a storage device with at least 6MB.		
+8331	32054	The selected storage device has \ninsufficient space for save data. \nPlease select a storage \ndevice with at least 6MB.		
+8418	32055	Selected storage device has been removed.\nYou must have a storage device with save \ndata present to continue.\nReturning to title screen.		
+8602	32057	There was a communication error.\nLeaving lobby.		
+8703	32058	There was a communication error.\nLobby closed.		
+8876	32060	Your gamer profile does not have the correct permissions \nto access Xbox LIVE functionality.		
+8958	32061	The Binary Domain server is not available at this time. \nPlease try again later.		
+9729	32069	You must be signed into PlayStation[[KIGOU:MARK_R]]Network to \naccess online features of this game.		
+9805	32070	Lost connection to Xbox LIVE.\nReturning to main menu.		
+9973	32072	You need to be connected to the internet\nto use the Online features of this game. 		
+10047	32073	You have been disconnected from the internet,\nplease reconnect to play Online.		
+10139	32074	Could not enter lobby as the next match\nis being prepared.		
+10228	32075	You have been kicked from the session.		
+10474	32078	Could not join game. Game is already in progress.		
+10549	32079	Data will not be saved.		
+10635	32080	You have signed out of your Gamer Profile. All current \nun-saved progress will be lost. Returning to the title \nscreen.		
+10706	32081	You have lost connection to PlayStation[[KIGOU:MARK_R]]Network.\nYou are unable to access Online Multiplayer or view \nthe Leaderboards.		
+10870	32083	Save data cannot be created due \nto insufficient space. Either \noverwrite exisitng save data or\nexit the game and free up at\nleast 260KB.		
+10962	32084	The save data has been corrupted \nand cannot be loaded.		
+11044	32085	Save data has been corrupted.\nPlease delete the corrupted \ndata in the Xbox Dashboard.		
+11139	32086	Save data has been corrupted.\nExit the game and delete the corrupted data.		
+11481	32090	Downloadable Content data has been corrupted.\nDelete the corrupted contents data and\ndownload the contents again.		
+12447	32100	Searching...		
+12533	32101	Connection timed out...		
+12636	32102	No joinable session found...		
+12830	32104	Search has been cancelled.		
+12942	32105	Your PlayStation[[KIGOU:MARK_R_O]]Network account has communication restrictions turned on. Chat feature will not be available.		
+13050	32106	Your PlayStation[[KIGOU:MARK_R]]Network account has \ncommunication restrictions turned on. \nLobby names cannot be viewed.		
+13159	32107	Maximum number of players are in the lobby.\nYou can not enter the lobby.		
+13245	32108	Leaderboard update failed.		
+13328	32109	Updating Leaderboard...		
+13416	32110	Match cancelled due to insufficient number of players.\nThe match requires a minimum of 6 players.		
+13507	32111	Chat is disabled on your account due to chat \nrestrictions.		
+13600	32112	The lobby has already closed.		
+13690	32113	You have quit entering the lobby.		
+13787	32114	Could not start game due to insufficient\nnumber of players.		
+13887	32115	Creating match...		
+13989	32116	Match creation failed.		
+14179	32118	Connection to host failed.		
+14271	32119	Host disconnected.		
+14367	32120	You have quit updating the Leaderboard.		
+14452	32121	Checking information...		
+14548	32122	Text edit has been cancelled.		
+14644	32123	Lobby information has been changed\ndue to inappropriate terms.		
+14738	32124	You have quit lobby creation.		
+15031	32127	You have quit quick chat edits.		
+15380	32130	Your PlayStation[[KIGOU:MARK_R]]Network account has communication \nrestrictions turned on. You are unable to set the Lobby name.		
+15474	32131	Use of this online service is disabled due to\nParental Control settings on your \nPlayStation[[KIGOU:MARK_R]]Network account.		
+15561	32132	Your PlayStation[[KIGOU:MARK_R]]Network account has communication \nrestrictions turned on. You cannot set Clan Tag.		
+15654	32133	Cannot join this game as a user who\nhas blocked your\nPlayStation[[KIGOU:MARK_R]]Network account\nis already in the game.		
+15748	32134	Your PlayStation[[KIGOU:MARK_R]]Network account has\nbeen blocked by another player.\nYou cannot enter this game.		
+15838	32135	Transferring host functions failed.		
+16044	32137	6 or more players are required.		
+16131	32138	4 or more players are required.		
+16217	32139	2 or more players are required.		
+16298	32140	You do not have the required DLC \nto be able to join this game session.		
+16588	32143	Cannot join this game as a user who\nhas blocked your\nPlayStation[[KIGOU:MARK_R_W]]Network account\nis already in the game.		
+16694	32144	Your PlayStation[[KIGOU:MARK_R_W]]Network account has\nbeen blocked by another player.\nYou cannot enter this game.		
+16789	32145	Cannot enter as you have\npreviously been kicked\nfrom this lobby.		
+16992	32147	You are unable to join the lobby\nas you have been kicked or your\naccount has been blocked.		
+17180	32149	Quit Binary Domain		
+17339	32151	Match cancelled due to insufficient number of players.\nThe match requires a minimum of 4 players.		
+17433	32152	Match cancelled due to insufficient number of players.\nThe match requires a minimum of 2 players.		
+22065	32200	Awaiting the lobby to contain 6 or more players.		
+22168	32201	Sufficient number of players. Please select START MATCH from the pause menu.		
+22268	32202	Selecting START MATCH from the pause menu will begin the match.		
+22387	32203	Waiting for host to start match.		
+22587	32205	Awaiting the lobby to contain 4 or more players.		
+22695	32206	Awaiting the lobby to contain 2 or more players.		
+18028	32900	BD Invite		
+18120	32901	Would you like to join a Binary Domain online match?		
+4308	33000	You got Bosonic Cells.		
+4502	33002	An energy source obtained from destroyed enemies.\nCollect them to charge your assault rifle. When the gun is\nsufficiently charged, it enables a powerful Shock Burst.		
+4678	33004	You can now fire Shock Bursts.		
+4871	33006	When Dan's rifle is equipped, \npress and hold[[KIGOU:BTN_SHOCKBURST]] \nto activate Shock Burst.		
+5059	33008	Accessed shop terminal\n \nFirst-aid kits and ammunition can be \npurchased at the shop terminal with \ncredits earned by defeating enemies.		
+5152	33009	First-aid kits and ammunition can be \npurchased at the shop terminal with \ncredits earned by defeating enemies.		
+5239	33010	Shibuya Slum		
+5631	33015	Precautions		
+6066	33020	Play a portion of the Campaign Mode.		
+6146	33021	Online Mode. Not available in demo.		
+6226	33022	Xbox LIVE Mode. Not available in demo.		
+6305	33023	Set various options.		
+6475	33024	UNNECESSARY		
+6573	33025	Exit the demo.		
+7439	33035	Play the lower city, Shibuya area.		
+7540	33036	Play the Upper City, Shinjuku Station Terminal 3 area.		
+7922	33040	The ultimate challenge.\nNot available in demo.		
+19957	33170	Move/Dash		
+20317	33174	Look/Melee Attack		
+20795	33179	Evade/Hide\nClimb Over		
+23005	33200	[The Consequence System] 1/3\n\nDuring gameplay, you can communicate with your \nteammates and give them tactical orders and \nhave conversations.  \nIf you have a headset connected, you can interact\nwith teammates using your own voice.		
+23098	33201	[The Consequence System] 2/3\n\nPress [[KIGOU:BTN_PS3_L2]] to display the keyword list.\nThese are keywords which indicate what type of\nresponses are available.		
+23202	33202	[The Consequence System] 3/3\n\nIf a headset is not connected, press one of the \ndisplayed buttons while holding down [[KIGOU:BTN_PS3_L2]] \nto make that reply.		
+204	33205	[Cover Action] 1/2\n\nPress [[KIGOU:BTN_PS3_BATSU]] in front of an obstacle to hide behind it.  \nThis will be essential to avoid enemy attacks.\nPress [[KIGOU:BTN_PS3_LSTICK]][[KIGOU:ARROW_LEGACY_DOWN]] to come out of cover.		
+310	33206	[Cover Action] 2/2\n\nWhen available,\npress [[KIGOU:BTN_PS3_LSTICK]][[KIGOU:ARROW_LEGACY_UP]] + [[KIGOU:BTN_PS3_BATSU]] to leap over the obstacle.		
+19798	35150	Menu screen		
+19875	35151	Score board		
+20224	35155	Quickchat list display		
+20713	35160	Pick Up\nPlant Bomb/Deactivate		
+22789	38400	SOWSAR-17 Master I		
+22897	38401	SOWSAR-17 Master II		
+23007	38402	SOWSAR-17 Master III		
+23100	38403	SOWSAR-17 Master IV		
+23204	38404	SOWSAR-17 Master V		
+13	38405	Akagi-74 Master I		
+100	38406	Akagi-74 Master II		
+205	38407	Akagi-74 Master III		
+311	38408	Akagi-74 Master IV		
+414	38409	Akagi-74 Master V		
+512	38410	RAOW-R8 User		
+601	38411	RAOW-R8 Master I		
+694	38412	RAOW-R8 Master II		
+790	38413	RAOW-R8 Master III		
+961	38415	Raiden-80 User		
+1046	38416	Raiden-80 Master I		
+1140	38417	Raiden-80 Master II		
+1235	38418	Raiden-80 Master III		

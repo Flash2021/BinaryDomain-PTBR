@@ -1,0 +1,229 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+6138	20880	EMP Grenade\nQty: 1\n\nExplodes a set time after being\nthrown, triggering an electro-\nmagnetic pulse that disables\nsmall- to medium-sized\nrobotic enemies.\n*When purchased it will replace \nany other explosives currently\nequipped.		
+6565	20885	Submachine Gun Ammo\nQuantity: 50\n\nSupplies an equipped\nsubmachine gun with 50\nrounds.		
+17255	20999	Quick Match		
+18020	21007	Original(DUMMY)		
+19054	21019	Search for a match to join\nwithout setting any requirements.		
+19147	21020	It's every man for himself! Kill \nopponents as many times as \npossible in the allotted time.\nPlayers can respawn an unlimited \nnumber of times.		
+19242	21021	Players are split into two teams.\nKill players on the opposing\nteam as many times as possible\nin the allotted time. \nPlayers can respawn an unlimited\nnumber of times.\nThe first team to win 2 rounds\nwins the match.		
+19331	21022	Players are split into two teams.\nKill all members of the opposing\nteam within the allotted time\nto win the round. \nPlayers who are killed do not\nrespawn until the next round.\nThe first team to win 3 rounds\nwins the match.		
+19415	21023	Players are split into an attacking\nteam and a defending team.\nThe attacking team must acquire\na bomb and use it to blow up\nthe defending team's supplies\nwithin the time limit.\nThe defending team must keep\ntheir supply point intact until\ntime runs out.\nPlayers who are killed do not\nrespawn until the next round.\nThe first team to win 3 rounds\nwins the match.		
+19603	21024	Players are split into two teams.\nFind bombs and destroy the\nopposing team's supplies to\nwin the round.\nPlayers who are killed do not\nrespawn until the next round.\nThe first team to win 3 rounds\nwins the match.		
+19701	21025	Players are split into two teams. \nEach team must find the opposing \nteam's data and bring it back to \ntheir data recovery point to score. \nThe team with the highest score \nat the end of the allotted time \nwins the round. Data must be \nrecovered before the opposing\nteam's data can be captured.\nPlayers can respawn an unlimited \nnumber of times.		
+19789	21026	Players are split into an attacking\nteam and a defending team.\nThe attacking team must\noccupy all control points within\nthe allotted time to win the round.\nThe defending team must hold at\nleast one control point to win\nthe round.\nPlayers can respawn an unlimited\nnumber of times.\nThe first team to win 3 rounds\nwins the match.		
+20124	21030	Revival: Yes\nChat: All		
+20215	21031	Revival: Yes\nChat: Team		
+20309	21032	Respawn: No\nChat: Team		
+20614	21035	Respawn: Yes\nChat: Team		
+953	21071	Players are split into two teams.\nKill players on the opposing\nteam as many times as possible\nin the allotted time. \nPlayers can respawn an unlimited\nnumber of times.		
+1037	21072	Players are split into two teams.\nKill all members of the opposing\nteam within the allotted time\nto win the round. \nPlayers who are killed do not\nrespawn until the next round.		
+1131	21073	Players are split into an attacking\nteam and a defending team.\nThe attacking team must acquire\na bomb and use it to blow up\nthe defending team's supplies\nwithin the time limit.\nThe defending team must keep\ntheir supply point intact until\ntime runs out.\nPlayers who are killed do not\nrespawn until the next round.		
+1227	21074	Players are split into two teams.\nFind bombs and destroy the\nopposing team's supplies to\nwin the round.\nPlayers who are killed do not\nrespawn until the next round.		
+1411	21076	Players are split into an attacking\nteam and a defending team.\nThe attacking team must\noccupy all control points within\nthe allotted time to win the round.\nThe defending team must hold at\nleast one control point to win\nthe round.\nPlayers can respawn an unlimited\nnumber of times.		
+1767	21080	Creating a game with this stage will\nlimit the players to those who own\nthe downloadable map.		
+1851	21081	Creating a lobby with this stage will\nnot let you play with the\ndownloadable map.		
+2223	21085	Only players who own the\ndownloadable map,\n"Outside High-rise, Upper City"\nare able to join.		
+3656	21100	test stage(DUMMY)		
+3739	21101	test map(DUMMY)		
+3832	21102	Roppongi Expressway		
+3932	21103	weapon test(DUMMY)		
+4022	21104	Shibuya Station Square		
+4121	21105	Treatment Tank, West Sector 1		
+4207	21106	Outside Agro-Center, Upper City		
+4298	21107	Station Platform, Upper City		
+4395	21108	Underground Parking Lot, Upper City		
+4491	21109	Underground Warehouse, Upper City		
+4584	21110	Outside High-rise, Upper City		
+5697	21122	An expressway that's fallen into disrepair\ndue to rising sea levels and construction\nof the Upper City. This is a linear stage,\nsplit into highway and tunnel areas.\nThis stage is for Domain Control only.		
+5883	21124	This area includes the famous intersection\nof the once-bustling Shibuya.\nThis stage is a slum peppered with cargo\ncontainers and the dilapidated wrecks of old cars.		
+5974	21125	A huge automated sewage treatment\nplant operated by the Upper City's Sewage\nTreatment Bureau.\nThis stage is full of narrow passageways\nand staircases.		
+6058	21126	An agricultural plant run by the National\nAdvanced Agricultural Systems Organization.\nThis stage features varied elevations.		
+6139	21127	The Shinjuku Level 3 terminal for the Upper City's\ntransportation network.\nThe stage features two corridors that weave the\ntrain platforms together, forming a variety\nof elevations.		
+6219	21128	An underground vehicle storage facility beneath\nthe Upper City's major roadways.\nCombat here tends to be intense for both\nfirefights and close-quarters engagements.		
+6299	21129	A warehouse area built off the\nunderground parking lot. A complex\nstage, rewarding strategy.		
+6383	21130	The area in front of a skyscraper set in the\nmiddle of a political district. Cramped quarters\ncreate choke points for high-intensity firefights\nwith assault rifles and submachine guns.		
+6566	21132	PUBLIC GAME		
+12626	21200	Public match		
+12719	21201	Private match		
+13589	21210	Select rules		
+13681	21211	Select stage		
+13878	21213	Set lobby name		
+13980	21214	Create match		
+14076	21215	Proceed to rule settings		
+14261	21216	Turn friendly fire on/off		
+14637	21220	Refresh		
+14731	21221	Invite Friend		
+14831	21222	Invite Xbox LIVE Party		
+14917	21223	Invite Friends		
+15022	21224	Xbox LIVE Party Sessions		
+15118	21225	Check game invites		
+15555	21230	Revival: Yes		
+15741	21232	Respawn: No		
+16036	21235	Respawn: Yes		
+17527	21250	Survive until the end!		
+17615	21251	NEED TRANSLATION		
+17926	21254	Win the match!\n\n(No attacker/defender switch from previous match)		
+18021	21255	Grab the bomb near the center of the stage before\nthe other team does!		
+18113	21256	Capture the enemy's data before they get yours!		
+18441	21260	Check teams		
+18809	21264	Check members		
+19148	21268	Select class		
+19506	21272	Ready		
+19866	21276	Add gear		
+20310	21280	Play score		
+20704	21284	Results		
+22376	21301	Scout		
+22474	21302	Sniper		
+22686	21304	Striker		
+22777	21305	Ninja		
+22885	21306	Fighter		
+22995	21307	Crusher		
+23090	21308	Gunner		
+23195	21309	Defender		
+4	21310	Ghost		
+90	21311	Hollow Children		
+1038	21320	[[KIGOU:BTN_PS3_R2]] Move to "The Resistance"		
+1132	21321	[[KIGOU:BTN_PS3_L2]] Move to "The Ministry"		
+1324	21323	[[KIGOU:BTN_PS3_START]] [START] Next		
+1506	21325	Add Equipment		
+3833	21350	This will discard the currently equipped weapon.\nAre you sure you want to continue?		
+3933	21351	You have reached the maximum number of\nweapons that you can purchase.		
+12821	21450	Player Camera		
+12933	21451	Fixed Camera		
+13780	21460	Change Camera		
+14732	21470	Fixed Camera 1		
+14832	21471	Fixed Camera 2		
+15023	21472	Fixed Camera 3		
+15119	21473	Fixed Camera 4		
+15207	21474	Fixed Camera 5		
+15292	21475	Fixed Camera 6		
+15373	21476	Fixed Camera 7		
+15467	21477	Fixed Camera 8		
+15556	21478	Fixed Camera 9		
+15647	21479	Fixed Camera 10		
+15742	21480	Fixed Camera 11		
+15832	21481	Fixed Camera 12		
+15941	21482	Fixed Camera 13		
+16037	21483	Fixed Camera 14		
+16124	21484	Fixed Camera 15		
+16210	21485	Fixed Camera 16		
+16292	21486	Fixed Camera 17		
+16387	21487	Fixed Camera 18		
+16485	21488	Fixed Camera 19		
+16582	21489	Fixed Camera 20		
+17616	21500	Enter a message.		
+17721	21501	Enter a clan name.		
+18715	21510	%s has been kicked.		
+18810	21511	Kick vote on %s.		
+18900	21512	%s was not kicked.		
+19604	21520	%s has joined the lobby.		
+19790	21522	%s has left the lobby.		
+4208	21601	Operate		
+4492	21604	Open door		
+4585	21605	Kick		
+4670	21606	Turn		
+4767	21607	Tackle		
+4953	21609	Drop		
+5051	21610	Dive		
+5146	21611	Speed up		
+5310	21613	Shake off		
+5389	21614	Pull Faye up		
+5546	21616	Jump off		
+5623	21617	Close		
+5698	21618	Hide		
+5785	21619	Detonate		
+5884	21620	Plant Bomb		
+5975	21621	Deactivate		
+6059	21622	Pick up		
+6140	21623	Shock Burst		
+6220	21624	Press and hold		
+6300	21625	Escape		
+6470	21627	Pick up the remote		
+6567	21628	Swim through		
+6756	21630	Climb		
+6854	21631	Dodge		
+13150	21700	Operation time		
+13235	21701	Score limit		
+13320	21702	Rounds		
+13407	21703	Skill effects		
+13497	21704	Weapon purchases		
+13590	21705	Missions		
+13981	21709	3 min.		
+14077	21710	5 min.		
+14170	21711	10 min.		
+14262	21712	20 min.		
+15024	21720	5		
+15120	21721	30		
+15208	21722	99		
+16038	21730	1		
+16125	21731	2		
+16211	21732	3		
+16293	21733	4		
+16486	21735	6		
+16583	21736	7		
+16689	21737	8		
+16785	21738	9		
+16987	21740	Disabled		
+17087	21741	Enabled		
+17927	21750	No		
+18022	21751	Yes		
+20705	21780	Match Results		
+20788	21781	Personal Results		
+20885	21782	Awards		
+20982	21783	Skill		
+21071	21784	Variety		
+21681	21790	Assault rifles		
+21767	21791	Submachine guns		
+21962	21792	Sniper rifles		
+22057	21793	Light machine guns		
+22159	21794	Shotguns		
+22260	21795	Handguns		
+22377	21796	Grenades		
+22475	21797	Special weapons		
+22778	21800	Leaderboards		
+22886	21801	Challenge		
+22996	21802	Play Records		
+502	21810	VS Score		
+592	21811	VS K/D Ratio		
+685	21812	Co-op Score		
+1412	21820	Rank		
+1507	21821	Level		
+1592	21822	Online ID		
+1683	21823	Score		
+1852	21824	Kills		
+1941	21825	Deaths		
+2032	21826	K/D		
+2128	21827	Round		
+2224	21828	Gamertag		
+2399	21830	Weapon		
+2468	21831	Match Score		
+3295	21840	Basic Info		
+3394	21841	VS		
+3570	21843	Xbox LIVE CO-OP		
+3740	21845	EXP		
+3934	21847	Completion		
+18114	22000	Skip scene		
+18203	22001	Resume		
+4493	22100	Voice Recognition Test		
+4586	22101	Recognized Word List		
+4671	22102	Calibrate Score Thresholds		
+4768	22103	Noise Setting		
+5390	22110	Recognition OK		
+5469	22111	Recognition Insufficient		
+5624	22112	Recognition Error		
+5699	22113	Not Recognized		
+6301	22120	Recognition Results		
+6384	22121	Recognition Threshold		
+6471	22122	Reset to Defaults		
+7175	22130	Please say the following words clearly into the microphone.		
+7638	22135	Recognition successful.\nPress [[KIGOU:BTN_DECIDE]] to proceed to the next word.		
+7737	22136	Your voice was not clear, and was not recognized properly.\nPress [[KIGOU:BTN_DECIDE]] to proceed to the next word.		
+7826	22137	A different word was recognized.\nPress [[KIGOU:BTN_DECIDE]] to proceed to the next word.		
+7914	22138	The word was not properly recognized.\nPress [[KIGOU:BTN_DECIDE]] to proceed to the next word.		
+8004	22139	The microphone is not properly connected.\nPlease reconnect the microphone.\nPress any button to cancel the voice recognition test.		
+8076	22140	All words were properly recognized.\nYou can now play the game using voice recognition.		
+8154	22141	Not all words were properly recognized. You may encounter\ndifficulty playing with voice recognition. There may be\na problem with your microphone or your settings.		
+8236	22142	Most words were properly recognized.\nYou should be able to play with voice recognition by speaking\nsimply and clearly.		
+8327	22143	Words were not recognized correctly. Playing with voice\nrecognition may be difficult with these settings. There may\nbe a problem with your microphone or your settings.		
+8507	22144	Is there a problem with your microphone volume? Please\ncheck to make sure there are no issues with the microphone\nor system volume. Also, confirm that the Mute setting on\nyour microphone is not turned on.		
+8597	22145	When the voice recognition does not\nseem to work for you. You can still\nuse button inputs. Goto OPTIONS and\nin GAME SETTINGS turn Voice\nRecogntion OFF or simply do not have\na mic plugged in.		

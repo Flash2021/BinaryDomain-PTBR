@@ -1,0 +1,148 @@
+492|Vocês precisam passar daquele dique.\nNem pensem em enfrentá-lo.{t134}
+584|Boa sorte.{t37}
+679|Aqui é a Base. Parece que o meu conselho foi em vão com você.\nVocê é imprudente demais.{t167}
+780|Mas a missão continua.\nContinue avançando até o ponto de encontro.{t130}
+871|Aqui é a Base. Beetle 2, unidades inimigas estão se reunindo.\nCoordene com o Boateng.{t152}
+947|Dê comandos táticos para enfrentar\no inimigo em equipe.{t112}
+1032|Base, câmbio, desligo.{t44}
+1124|Aqui é a Base. Lembre-se, sargento,\nse você se desonrar, envergonha os Estados Unidos.{t170}
+1218|Tome cuidado especial com a sua conduta com as mulheres.\nFui claro?{t142}
+1315|Aqui é a Base. Todos prestando atenção?\nO Grand Lancer tem um sistema de tração na cabeça.{t196}
+1403|Pode ser destruído acertando ali.{t80}
+1499|Aqui é a Base. Está me ouvindo?\nA Arachne tem sistemas de tração nas pernas.{t157}
+1584|Dá para destruí-los concentrando o fogo ali.{t98}
+1678|Aqui é a Base. Há um mercado negro\nsob Shibuya. Pelo jeito, o Mifune é quem está por trás.{t211}
+1762|Vai haver muitas distrações lá, mas cuide\npara não esquecer o seu objetivo. Base, câmbio, desligo.{t193}
+1844|Aqui é a Base. Beetle 2,\nquero que você passe um recado ao Gregory.{t133}
+1936|A negociação desastrada dele com o Mifune nos custou uma fortuna.\nDinheiro não dá em árvore, sabia?!{t185}
+2025|Ele é uma figura, isso sim.{t61}
+2121|Aqui é a Base. Cada um desses brinquedos custou cinco milhões\nredondos, sargento. Trate-os à altura.{t196}
+2217|Vocês devem conseguir chegar à Cidade Alta\npela estação de esgoto à frente. Base, câmbio, desligo.{t157}
+2311|Aqui é a Base. Um helicóptero de ataque,\nhein? Isso pode dar problema.{t156}
+2394|Beetle 2, você vai ter de destruir todos os motores dele.{t98}
+2463|Derrube-o do céu. Mire nos motores!{t106}
+2548|Aqui é a Base. Vocês conseguem chegar à Cidade Alta\nde onde estão agora.{t135}Parece que o Mifune valeu o preço.\nBase, câmbio, desligo.{t122}
+2622|Aqui é a Base. A equipe do Boateng está em apuros.\nDê cobertura imediatamente! Boa sorte.{t163}
+2709|Aqui é a Base. A equipe do Gregory está em apuros.\nDê cobertura imediatamente! Boa sorte.{t161}
+2878|Aqui é a Base. A equipe da Townsend está em apuros.\nDê cobertura imediatamente! Boa sorte.{t157}
+2982|Aqui é a Base. A equipe francesa está indo até vocês.{t111}
+3087|Aguardem onde estão\ne mantenham a discrição. Base, câmbio, desligo.{t163}
+3196|Aqui é a Base. O que você não entendeu\nem "manter a discrição"?{t105}É melhor despistá-los antes que cheguem mais.\nBoa sorte.{t119}
+3289|Aqui é a Base. Soube que vocês perderam o Jean.\nLamentável, mas todos conheciam os riscos.{t171}
+3388|Não deixem que a morte dele seja em vão.\nComecem despistando os perseguidores.{t146}
+3480|Não me decepcionem.{t44}
+3567|Aqui é a Base. O prédio em que vocês estão está prestes\na ser cercado por unidades de segurança.{t148}
+3652|Eles não vão esperar para invadir o lugar.\nO tempo está acabando. Vá para o telhado, já, Beetle 2.{t150}Base, câmbio, desligo.{t54}
+3732|Aqui é a Base. Esses obuseiros são encrenca.\nAcerte um de cada vez, entendeu, Beetle 2?{t175}
+3826|Use fogo concentrado.\nTalvez sejam a maior ameaça até agora. Boa sorte.{t175}
+3925|Aqui é a Base. A sua equipe tem dois objetivos:\na obtenção dos dados do programa Hollow Children...{t183}
+4017|E a captura de Yoji Amada. Só cuide de\ntrazê-lo de volta vivo. Entendeu? Base, câmbio, desligo.{t197}
+4115|Aqui é a Base. Não temos dados sobre esse modelo, Beetle 2.\nDeve ser um dos projetos ultrassecretos do Amada.{t190}
+4202|Não tenha pressa. Encontre o ponto fraco. Boa sorte.{t119}
+4294|Aqui é a Base. O tempo é crucial.\nDestrua a antena, já, sargento!{t149}
+4391|Rápido!{t33}
+4487|Aqui é a Base. A sua frequência de relatórios é impressionante,\nmas não posso passar o dia todo no rádio com você.{t180}Base, câmbio, desligo.{t52}
+4579|Aqui é a Base. Agradeço as atualizações frequentes,\nmas você não está negligenciando a missão, está?{t161}
+4665|Mais relatórios sem nenhuma novidade são\ninúteis. Base, câmbio, desligo.{t143}
+4762|Aqui é a Base. Você está mirando em partes específicas\ndas unidades inimigas? É assim que se enfraquece o inimigo.{t178}
+4857|Destruir a cabeça é especialmente eficaz.\nBoa sorte.{t137}
+4949|Aqui é a Base. Você está se comunicando bem\ncom os outros membros da equipe?{t128}
+5047|A confiança deles em você afeta o trabalho em equipe.\nLembre-se disso. Base, câmbio, desligo.{t166}
+5142|Aqui é a Base. Você já conheceu bem\nos membros da sua equipe?{t88}Cada um tem o seu próprio jeito de lutar.{t80}
+5230|Usá-los com sabedoria pode muito bem virar o rumo da batalha.{t115}
+5306|E, ao formar a equipe, escolha membros\nque compensem as suas deficiências.{t125}Base, câmbio, desligo.{t56}
+5386|Aqui é a Base.\nVocê está se certificando de estar bem equipado?{t110}
+5464|Aproveite ao máximo as máquinas de venda\nsempre que encontrar uma.{t90}Lembre-se: não há tantas assim.\nBase, câmbio, desligo.{t108}
+5540|Aqui é a Base. Você está usando as nanomáquinas?\nAs suas habilidades mudam conforme a combinação.{t191}
+5617|Encontre a combinação certa para o seu jeito de lutar.\nBase, câmbio, desligo.{t127}
+20609|Merda, isso tá feio.{t72}
+20698|Precisamos fazer algo para virar o jogo.{t85}
+20786|Inferno. Precisamos de algo para virar a maré.{t104}
+20883|Tsc, isso não tá indo nada bem.{t88}
+20980|O rumo da batalha não nos favorece.{t94}
+21066|A gente tem que sair desse impasse.{t65}
+21473|A gente tem que fazer alguma coisa.{t59}
+21575|Isso não está com uma cara boa. É melhor fazermos algo.{t88}
+21676|Isso não está com uma cara muito boa.{t59}
+21765|Precisamos fazer algo, senão...{t67}
+21873|Isto pede táticas especiais.{t93}
+21959|Merda, a coisa tá ficando feia.{t74}
+5780|Dan! Vou distrair o inimigo com uma isca\nenquanto você descarrega nele! Entendeu?!{t165}
+5879|Dan, vou jogar uma Granada de Chaff para abrir uma brecha.\nPode ser?{t130}
+6054|Dan, uso um lança-foguetes pra equilibrar as coisas?{t97}
+6135|Monsieur, devo absorver o ataque inimigo\nenquanto o senhor parte para a ofensiva?{t164}
+6215|Dan! Que tal eu jogar uma das minhas granadas?!{t97}
+6849|Sargento, vou plantar uma mina remota,\ncerto?!{t108}
+7822|Sargento, vou usar uma Bomba Adesiva, certo?!{t88}
+8694|Sargento, vou jogar uma granada, certo?!{t83}
+6562|Vou usar uma isca, irmão!\nExplode o desgraçado enquanto ele tá distraído!{t133}
+6654|Dan, vou confundir o inimigo com uma Granada de Chaff.\nPode ser?{t120}
+6850|Dan, vou usar o lança-foguetes, tá?{t87}
+6928|Monsieur,\ndevo servir de escudo enquanto o senhor destrói o inimigo?{t147}
+7013|Dan! Vou usar uma das minhas granadas. Pode ser?{t98}
+7732|Sargento, vou tentar uma mina remota,\ncerto?!{t105}
+8592|Sargento, vou tentar uma Bomba Adesiva, certo?!{t91}
+9479|Sargento, vou tentar uma granada, certo?!{t90}
+13974|Ô, Dan! Deixa comigo! Eu atraio o inimigo\ncom uma isca enquanto você descarrega nele. Entendeu?!{t192}
+14070|Simples. Vou jogar uma Granada de Chaff lá dentro, certo?{t103}
+14256|Deixa comigo, Dan! Vou mandar eles pelos ares com o foguete!{t112}
+14355|Permita-me, monsieur.\nAbsorverei o fogo inimigo enquanto o senhor ataca, oui?{t162}
+14438|Dan, deixa comigo!\nUma granada deve resolver! Pode ser?{t116}
+15112|Deixe comigo, sargento!\nVou desbaratar o inimigo com uma mina remota!{t136}
+16031|Deixe comigo, sargento!\nVou desbaratar o inimigo com uma Bomba Adesiva!{t110}
+17082|Deixe comigo, sargento!\nVou desbaratar o inimigo com uma granada!{t108}
+14825|Beleza, Danny Boy, deixa com o seu Grande Bo!\nEu distraio ele com uma isca. Você explode ele, beleza?!{t213}
+14913|Ei, Dan, quer me ver jogar uma Granada de Chaff\nlá dentro?{t105}
+15113|Dan! Deixa que eu cuido disso.\nUm lança-foguetes deve dar uma lição neles!{t128}
+15202|É aqui que eu entro, monsieur. Absorverei\no ataque deles enquanto o senhor acaba com o inimigo, oui?{t220}
+15287|Deixa comigo, Dan!\nVou mandar o inimigo pro inferno com uma granada! Pode ser?{t129}
+15935|Sargento! Eu cuido disto.\nQue tal eu usar uma mina remota?!{t134}
+16885|Sargento! Eu cuido disto.\nQue tal eu usar uma Bomba Adesiva?!{t105}
+17919|Sargento! Eu cuido disto.\nQue tal eu usar uma granada?!{t108}
+22470|Deixa comigo!{t50}
+22573|Certo, entendido!{t44}
+22679|Muito bem, iniciando a operação!{t76}
+22771|Entendido! Aproveita o show!{t83}
+22879|Então, comecemos.{t75}
+22989|Beleza, esse é meu!{t68}
+86|Pode deixar!{t46}
+188|Entendido. Lá vai!{t61}
+293|Muito bem, vou lhe mostrar como se faz!{t79}
+399|Que bom que você disse isso! Lá vai!{t74}
+493|Oui, monsieur, permita-me.{t74}
+585|Beleza! Lá vai!{t66}
+7631|É? Beleza, eu recuo.{t106}
+7733|Ah, tudo bem, deixe para lá.{t67}
+7823|Entendido, guardando para depois.{t59}
+7911|Ah, que pena.{t57}
+8001|Muito bem, então, tática cancelada.{t93}
+8073|Beleza, eu seguro.{t67}
+8409|Beleza, guardo pra depois.{t63}
+8502|Entendido. Cedo demais para isso, é?{t79}
+8593|Certo. Suponho que seja um pouco cedo para isso.{t83}
+8695|Tá bom, vou segurar por enquanto.{t70}
+8789|Oui, monsieur, cancelando a tática.{t91}
+8871|É? Pelo jeito é cedo demais pra isso.{t99}
+15736|Hã? Tanto faz, vou usar uma isca!{t113}
+15826|O quê? Deixe para lá, vou usar uma Granada de Chaff!{t116}
+16032|O quê? Usar o lança-foguetes?! Beleza!{t117}
+16118|Não compreendo.\nVou prosseguir absorvendo os ataques inimigos.{t158}
+16206|Que cê disse? Bom, lá vai uma granada!{t111}
+16886|Do que você está falando?\nVou usar uma mina remota!{t119}
+17920|Do que você está falando? Vou usar uma Bomba Adesiva!{t95}
+18802|Do que você está falando? Vou usar uma granada!{t99}
+1219|Deixa pra lá, vou usar uma isca!{t86}
+1316|Esqueça. Vou usar uma Granada de Chaff!{t84}
+1500|Deixa pra lá. Hora do lança-foguetes!{t86}
+1585|Muito bem, vou prosseguir absorvendo os ataques inimigos.{t134}
+1679|Esquece. Vou usar uma granada!{t90}
+2312|Esqueça. Vou usar uma mina remota!{t103}
+3197|Esqueça. Vou usar uma Bomba Adesiva!{t83}
+4203|Esqueça. Vou usar uma granada!{t78}
+9301|Deixa pra lá.{t49}
+9386|Pelo jeito não era necessário.{t63}
+9480|Não adianta usar agora.{t63}
+9565|Ou... Que tal da próxima vez?{t90}
+9652|Tais táticas não são mais necessárias.{t102}
+9725|Não adianta agora.{t54}
+17713|Porra, funcionou! Agora explode esse filho da puta!{t134}

@@ -1,0 +1,237 @@
+17726|Mano, tô de saco cheio dessa sua conversa fiada.{t83}
+17826|Mano, fala essas merdas quando for útil de verdade.{t114}
+17933|Mano, você foi praticamente inútil.\nVocê não tem moral pra dizer isso, cara.{t125}
+18030|Mano, seu Inútil, que merda é essa?\nDá vergonha de ouvir.{t148}
+18544|Mano, fica esperto! Ainda não acabou!{t95}
+18638|Mano, não tem tempo pra ficar contando vantagem!{t99}
+18723|Então vai lá chutar uns traseiros, você!{t76}
+18818|Fica esperto, cara! Você vai se ferrar!{t83}
+19421|Beleza, essa foi difícil.\nA gente ainda não saiu do sufoco, moleque. Fica esperto.{t158}
+19512|Mano, não é do seu feitio reclamar.\nMas tenho que admitir, essa foi cabeluda.{t129}
+19612|Ufa, é, concordo. Dá pra descansar antes de ir.{t134}
+19799|Tá tranquilo, mano. Eu te salvo se a coisa ficar feia.{t93}
+20417|Mano, quê? Isso não é do seu feitio, cara.\nNão tem nada de errado com você.{t113}
+20521|Mano, cadê aquela sua marra de sempre?\nIsso não é do seu feitio, cara.{t120}
+20623|Mano, quê? Qual é, nenê, cala a boca e luta.{t121}
+20715|Não chora por isso, cara. Você sabe que não é tão difícil.{t110}
+20798|Para de choramingar, cara. Cansei de ser sua babá.{t100}
+21382|Não desiste! Aguenta, cara!{t85}
+21488|Não perde a cabeça, mano!{t53}
+21588|Ainda não, mano! Dá pra virar!{t82}
+22390|Não desiste! Tô indo te buscar!{t87}
+206|Só mais um pouco! Não choraminga, cara.{t99}
+313|Mano, por que tá choramingando com isso? Tá de boa!{t123}
+416|Mano, qual é? Os inimigos são bem fracos.{t106}
+514|Se tá com medo, se esconde, mano!{t68}
+1143|Que porra é essa?\nQual é, cara, você tá me fazendo passar vergonha.{t105}
+1238|Para de me provocar, mano. Posso acabar levando a sério!{t99}
+3001|Mano, você tá ouvindo o que sai\nda sua boca?{t83}Você tá me dando arrepio de verdade, cara.{t78}
+3108|Mano, como é?\nVocê tá me dando nojo, cara. Olha, fiquei arrepiado.{t166}
+3213|Mano, não tem graça. Para com isso, cara.\nVocê tá acabando com a minha vontade de viver.{t139}
+3310|Opa, então você é desses?{t72}
+3943|Para! Tá me dando arrepio, cara!{t91}
+4032|Você tá me dando arrepio, irmão!{t70}
+4129|Você tá me desconcentrando, cara! Para com isso!{t94}
+4217|Não é hora nem lugar pra isso, cara!{t81}
+4874|Relaxa, mano. Fica de olho na luta.{t94}
+4963|Detona os latas-velhas, mano. A gente conversa depois.{t95}
+5062|Não preciso dessa merda! Entra na luta, cara!{t94}
+5155|Não esquenta, cara. Temos companhia!{t71}
+5794|Me paga depois!{t62}
+5893|Esquece isso. Vamos!{t66}
+5983|Mano, não tem nada de errado com você. Arrebenta!{t115}
+6937|Opa! Tem que ser mais firme que isso!{t84}
+7543|Eu te cubro, cara! Faz o que quiser!{t89}
+8421|Do que se trata isso? Não te entendo, cara.{t79}
+8704|É? Não sei do que se trata, mas... Bom, beleza.{t114}
+8798|Não esquenta, mano.\nEu nem entendo do que você tá falando mesmo.{t108}
+8878|Hã? Bom, ahn, claro...{t77}
+8960|Pra quê? Levou um tiro na cabeça?\nVocê tá bem ou o quê?{t105}
+11142|Aaaaaargh!{t55}
+11232|Chupa essa!{t57}
+12097|Entendido!{t40}
+12191|Tô nessa!{t49}
+12281|Pode deixar, mano!{t48}
+12449|Beleza!{t38}
+12536|Ah, tá bom.{t54}
+12638|Copiado.{t35}
+12732|Entendido.{t38}
+12833|Ah, tá bom.{t49}
+13053|Copiado! Só me dá um segundo.{t83}
+13160|Tá! Mas espera um segundo.{t80}
+13992|Mano, tá tranquilo. Já entendi.{t67}
+14087|Tô fazendo agora, mano. Calma, cara.{t91}
+14180|Relaxa, mano. Eu sei.{t71}
+14273|Tô fazendo agora, mano!{t56}
+14369|Tá tranquilo, mano. Eu sei.{t60}
+14550|Tô fazendo agora. Fica frio, cara.{t81}
+15033|Nem fodendo!{t66}
+15128|Ficou maluco?!{t51}
+15217|Depois, mano.{t46}
+15382|Nem a pau! Não dá!{t78}
+15477|Quieto, mano!{t47}
+15564|Não. Não dá.{t54}
+15658|Foi mal, mano. Não tem como.{t66}
+15752|Foi mal, mano. Não dá.{t56}
+15947|Não tem inimigo nenhum aqui, mano.{t63}
+16047|Onde é que tem inimigo?{t46}
+16899|Mano! A gente tem outras merdas pra fazer!{t80}
+16996|A gente não tem tempo pra isso agora!{t70}
+17934|Merda, não consigo me mexer.\nAgora não, cara!{t114}
+18031|Tô machucado, cara.\nEspera um pouco.{t85}
+18819|Eles são muitos, cara! Não dá!{t92}
+18911|Só pode ser brincadeira! Eles são muitos, cara.{t109}
+19709|Isso é loucura, mano! Perigoso demais, cara.{t100}
+19800|De jeito nenhum. Não vou morrer à toa.{t88}
+20716|A gente consegue romper isso! Vou com tudo!{t99}
+20799|Antes tenho que chutar uns traseiros!{t89}
+21691|Espera um segundo, cara.{t55}
+21779|Espera, cara. Termino rapidinho.{t74}
+22698|Droga! Tô com inimigos aqui, mano!{t90}
+22791|Deixa eu limpar esses desgraçados primeiro!{t85}
+417|Droga! Não consigo um tiro bom!{t82}
+603|Fica parado, filho da puta!{t86}
+1421|Haha! Uuh, nenê, funcionou!{t113}
+1516|Bam! Isso é perfeição, cara!{t79}
+1602|Heh! A gente virou o jogo neles!{t92}
+2330|Pronto. Tá bonito.{t63}
+2410|É, nada mal.{t65}
+2478|Mano, foi uma boa, essa sua decisão.{t99}
+3214|Merda! Não tá funcionando, cara!{t86}
+3311|Não rolou, cara.{t83}
+3407|Mano, suas ordens foram inúteis, cara.{t77}
+4218|Mano! Não consegue dar ordens melhores?!{t86}
+4310|Que porra foi essa? Foi completamente inútil, mano!{t119}
+4408|Droga, cara! Suas ordens são uma merda!{t73}
+5156|Estraguei tudo, cara. Foi mal.{t83}
+5242|Droga! Não deu certo.{t63}
+5318|Foi mal, cara. Vacilei.{t69}
+5984|Beleza, o Big Bo tá indo!{t89}
+6068|Chega. Lá vai!{t77}
+6938|Nem a pau! Chega!{t58}
+7023|Tô no limite, cara!{t63}
+7834|Beleza, isso deve bastar.{t60}
+7923|Beleza. Isso deve servir.{t53}
+8011|Beleza, é. Isso é o bastante, né?{t85}
+8705|Beleza, isso deve bastar, né?{t63}
+8799|Beleza. Isso deve resolver.{t49}
+8879|Beleza, é. Isso é o bastante, né?{t77}
+9657|Cheguei no destino, mano!{t64}
+9731|Beleza, deslocamento concluído!{t69}
+9807|Aguardando, mano!{t54}
+9887|Beleza, e agora, mano?{t53}
+11561|Que foi?{t30}
+11641|Hm?{t29}
+11722|Sim? O que foi?{t51}
+11809|Hm? O que foi?{t46}
+11900|Sim, Dan?{t35}
+12002|Que foi?{t27}
+12098|O que é?{t38}
+12192|Qual é o problema?{t44}
+12282|Quê? O que foi?{t55}
+12450|Chega. A gente tem que ir.{t63}
+12537|Já não falou o bastante? A gente tem que ir.{t85}
+12639|Precisamos nos apressar agora. Vamos andando.{t74}
+12733|Não adianta mais falar. Vamos.{t84}
+12834|Podemos conversar depois. Vamos indo.{t74}
+13054|Já cansei da sua conversa. Vamos.{t78}
+13509|Não pode esperar?! Estou ocupada!{t71}
+13602|Estou meio enrolada no momento!{t72}
+13693|Para de me encher!{t56}
+14453|Sim? E daí?{t52}
+14551|E daí? O que foi?{t53}
+15383|Você nunca cala a boca?!{t59}
+15478|Está bem, está bem! Agora vai calar a boca?!{t70}
+15565|Americano folgado! Sai da minha frente!{t88}
+16394|Não fala comigo se não tiver motivo.{t71}
+16495|Para de falar comigo se não tiver motivo.{t87}
+16592|Não vai responder?{t53}
+16697|Sem resposta?{t45}
+16792|Como se eu não existisse.{t59}
+16900|Não me chama se não tiver motivo.{t76}
+17340|Fala de novo.{t41}
+17435|Quê? Não ouvi.{t59}
+17534|Quê?{t33}
+17727|Sim? Primeiro se acalma.{t77}
+17827|Quê? O que você disse?{t65}
+17935|Quê? Repete, por favor.{t69}
+18032|O que você disse?{t46}
+18123|Repete, por favor.{t55}
+18285|O que você disse?{t43}
+18362|Você não está falando coisa com coisa.{t59}
+18448|E com isso você quer dizer...?{t67}
+18545|Desculpa. Não entendi.{t79}
+18639|Do que você está falando? Isso não faz sentido.{t94}
+18724|Não entendi. Vamos conversar depois.{t81}
+18820|Não entendi. Conversamos depois.{t74}
+18912|O que você está dizendo? Isso pode esperar.{t83}
+19250|Quem, eu?{t34}
+19339|Quem, eu? Qual é o problema?{t60}
+19422|Me chamou? Sim?{t55}
+19513|Quem, eu? Qual é o problema, Dan?{t69}
+19613|Quem? Quer alguma coisa de mim?{t76}
+19710|Eu? O que foi?{t53}
+19801|Eu? Qual é o problema?{t63}
+19877|Me chamou? O que foi?{t61}
+21082|Obrigada. Não sou tão ruim, né?{t76}
+21180|Não tinha nenhum inimigo difícil de verdade.\nSem problema.{t116}
+21274|Haha. Sua vez agora, Dan. É com você!{t95}
+21383|Obrigada. Você sabe que não gosto de ser peso morto.{t93}
+22068|Obrigada!{t42}
+22271|Só fiz minha obrigação.{t59}
+22391|Mas é claro. É fácil demais!{t83}
+207|Haha. Estou me sentindo ótima!{t73}
+883|Beleza! Deixa comigo!{t66}
+1778|Isso é só bajulação. Pode guardar.{t80}
+1863|Eu não fui tão eficiente assim. Não me trata como criança.{t101}
+1952|Se for para me bajular, faz isso quando eu for boa de verdade.{t104}
+2138|Que lábia, hein? Não confio nem um pouco em você.{t116}
+2236|Por que esse papo meloso? Que coisa esquisita.{t108}
+2722|Desculpa. Me descuidei. Da próxima vez vou tomar cuidado.{t116}
+2813|Eu sei. Estraguei tudo. Desculpa, de verdade.{t97}
+2894|Não vou errar mais. Pode ter certeza disso.{t100}
+3002|Eu tava pensando em outra coisa.\nVou ficar bem. Desculpa te deixar preocupado.{t155}
+3666|Me perdoa.{t44}
+3751|Da próxima vez vou saber.{t58}
+3843|Desculpa, erro meu.{t59}
+4875|Sério, desculpa.{t56}
+5553|Não vou mais te atrapalhar. Vou ficar para trás e me esconder.{t111}
+6389|Por que você está bravo? Perdeu o juízo?{t94}
+6478|Como assim?\nPor que eu tenho que aguentar isso de você?{t99}
+6576|Não vejo por que levar bronca. Simplesmente não entendo.{t100}
+6665|Cala a boca. Esse seu teatro já está ficando velho.{t84}
+6762|Por que ele explodiu comigo do nada?\nTomara que não esteja usando nenhuma droga esquisita...{t149}
+7261|Você tem muita cara de pau!{t61}
+7442|Quê?! Fica quieto!{t64}
+7544|Por que você está bravo? Não te entendo.{t93}
+8243|Obrigada. Estou bem. Não se preocupa comigo.{t84}
+8333|Obrigada. Só errei o tempo.\nNão é nada para se preocupar.{t128}
+8422|Te deixei preocupado? Agora estou bem.{t101}
+8514|Obrigada. Você não vai mais precisar se preocupar comigo.{t100}
+9129|É difícil, mas a gente tem que fazer isso!{t75}
+9222|Sim. Precisamos manter a calma.{t89}
+9308|Você também. Se esforça um pouco mais!{t90}
+10230|Ngh! Isso não é nada! Aguento mais!{t100}
+10873|Pronto! Toma essa!{t57}
+11723|Sim, estou bem. Você também, fica concentrado.{t89}
+11810|Pode confiar, isso não é grande desafio.{t81}
+11901|Eu sei. Ainda tenho muito gás. Não se preocupa.{t99}
+12003|Estou bem. Você também devia ficar calmo.{t88}
+12099|Que conversa é essa? Só não me cria problema.{t102}
+12640|Hunf. Isso é fácil.{t72}
+12734|Isso não é bem um desafio.{t78}
+12835|É. Ainda estou inteira!{t59}
+12945|Nem estou suando aqui.{t77}
+13603|Não deixa isso te abalar. Todo mundo tem dia ruim.{t96}
+13790|Tudo bem. Se está se sentindo mal, me mostra com ações.{t124}
+13890|Ora, que sincero da sua parte.\nJá que você se sente mal, desculpas aceitas.{t160}
+13993|Tudo bem. Você também sempre está lá por mim.\nNão precisa se preocupar.{t143}
+14646|Você consegue fazer melhor que isso. O que houve?{t87}
+14741|Você tem que levar a sério! Ou isso é o seu melhor?{t113}
+14839|O que você está fazendo? Se recompõe.{t81}
+15566|Só fiz o que tinha que fazer. Nem se preocupa com isso.{t99}
+15659|Legal. Você até sabe agradecer. Bom saber.{t121}
+15753|Claro. Mas tenta ficar mais calmo daqui para frente.{t104}
+15842|Não se preocupa. Eu te devo muito mais.{t94}
+16496|Ora, mas você é bom. Continua assim, por favor.{t113}
+16593|Claro. Mas não fica tão convencido a ponto de se descuidar.{t114}

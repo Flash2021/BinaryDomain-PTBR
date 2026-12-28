@@ -1,0 +1,318 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+16983	14059	Amada Corp. Scrap Area 2		
+17084	14060	Amada Corp. - Elevator		
+17172	14061	Amada Corp. - R&D Floor		
+17253	14062	Amada Corp. Rooftop Area 1		
+17331	14063	Amada Corp. Rooftop Area 2		
+17424	14064	Amada Admin. Building		
+17523	14065	Amada Corp. - Chapel 1		
+17612	14066	Amada Corp. - Chapel 2		
+17716	14067	Amada Corp. - A.I. Room 1		
+17817	14068	Amada Corp. - A.I. Room 2		
+17922	14069	Amada Corp. - A.I. Room 3		
+18017	14070	Epilogue		
+12085	15000	Search for a game others have created.		
+12180	15001	Host a game for other to join.		
+13147	15010	Select a lobby to enter.		
+14074	15020	A public game open for anyone. All rankings and statistics are recorded.		
+14168	15021	A private game joinable by invites only. Rankings and statistics are not recorded.		
+15020	15030	Select rules.		
+15116	15031	Stage select.		
+15205	15032	Change the Friendly Fire setting.		
+15290	15033	Set a lobby name.		
+15370	15034	Create a match with selected conditions.		
+16482	15045	Look for a match to join without setting requirements.		
+16984	15050	Play the Online Versus Mode.		
+17085	15051	Play the INVASION Mode.		
+17173	15052	Play the Xbox LIVE Battle Mode.		
+18199	15063	Set detailed rules.		
+22772	15110	SOWSAR-17		
+22880	15111	Akagi-74		
+22990	15112	RAOW-R8		
+23086	15113	Raiden-80		
+23192	15114	HIG-PDW44		
+1	15115	Akagi-77		
+87	15116	Jugland R93		
+191	15117	Yamato-50		
+296	15118	RAOW-SR1		
+400	15119	Hoga Type 69		
+496	15120	M-489 SAW		
+586	15121	Akagi-78		
+680	15122	HIG-S8		
+781	15123	Yamato-51		
+873	15124	RAOW-S7		
+950	15125	Soldado 38P		
+1034	15126	Shinano-80		
+1127	15127	LE-18		
+1222	15128	Yamato-0		
+1319	15129	Frag Grenade		
+1406	15130	Sticky Bomb		
+1502	15131	Remote Bomb		
+1587	15132	Claymore		
+1681	15133	Chaff Grenade		
+1764	15134	Smoke Grenade		
+1847	15135	Hologram Decoy		
+2028	15136	HEMWL-3.8		
+2124	15137	Nagato-79		
+2219	15138	OROCHI G6		
+2316	15139	IKAZUCHI M6		
+2396	15140	MCGM-76		
+2465	15141	Bulletproof Shield		
+2550	15142	First Aid Kit		
+2624	15143	Stun Grenade		
+4204	15160	Fully automatic assault rifle.\nLow power, but also low recoil.		
+4295	15161	Automatic assault rifle that fires 3-shot bursts.\nHigh power, but high recoil.		
+4392	15162	High-end assault rifle with minimal recoil,\nhigh rate of fire and a small clip.		
+4488	15163	Touted as the most powerful assault rifle,\nbut has extremely high recoil.		
+4581	15164	Submachine gun with high rate of fire,\ngood power and high recoil.		
+4668	15165	Submachine gun with a large magazine and\nlow power for prolonged firefights.		
+4764	15166	Semi-automatic sniper rifle. Well regarded\nfor its low recoil and high accuracy.		
+4860	15167	Bolt-action sniper rifle. Extremely high\noffensive power, but high recoil.		
+5048	15168	Sniper rifle with minimized recoil.\nSemi-automatic firing with a large magazine.		
+5143	15169	Kurosawa's custom bolt-action sniper rifle.\nHigh power, and reloads quickly.		
+5231	15170	Light machine gun with high rate of fire.\nHigh attack power with high recoil.		
+5307	15171	Light machine gun with a large magazine.\nHigh attack power with high recoil.		
+5387	15172	Pump-action shotgun.\nHas high attack power and longer range.		
+5465	15173	Pump-action shotgun with devastating power.\nPacks a punch, but has short range.		
+5542	15174	Full-auto shotgun. Has small ammo capacity,\nbut can fire in rapid succession.		
+5620	15175	Standard-issue handgun.\nA reliable choice for any situation.		
+5696	15176	Handgun with power but\nlow ammo and high recoil.		
+5783	15177	Machine pistol with high rate of fire.\nCapable of full auto, but has high recoil.		
+5882	15178	Renowned as the most powerful handgun\navailable, but has excessive recoil.		
+5972	15179	A thrown explosive on a timer.\nDeals considerable damage.		
+6056	15180	Sticks to the surface it's thrown on and\nexplodes on a timer. Does heavy damage.		
+6136	15181	A thrown explosive activated by pressing\na detonator switch. Does heavy damage.		
+6217	15182	Explodes when enemies enter its blast radius.\nDeals massive damage.		
+6297	15183	Thrown explosive that explodes on impact,\nconfusing enemies.		
+6381	15184	Thrown explosive that explodes on impact,\nobstructing line-of-sight.		
+6468	15185	After being thrown, projects a hologram\nto distract enemies.		
+6564	15186	Extremely powerful RPG launcher.\nHas a single-rocket payload.		
+6657	15187	Powerful, repeat-firing RPG launcher.\nHas a two-rocket payload.		
+6754	15188	Specialized weapon with maximized rate of fire.\nIts weight reduces user's mobility.		
+6852	15189	A mobile weapon which fires small missiles.\nWeight reduces user's mobility.		
+6929	15190	Missile launcher system equipped with\non-board target lock-on functionality.		
+7014	15191	Forward-facing projectile defense shield.\nIts weight reduces user's mobility.		
+7093	15192	Allows user to come back from the brink\nof death.		
+7173	15193	Thrown explosive that detonates on\nimpact and stuns nearby enemies.		
+13040	16000	Campaign		
+13148	16001	Online		
+13234	16002	Options		
+13319	16003	Xbox LIVE		
+13979	16010	Resume the last played game.		
+14075	16011	Start a new game.		
+14169	16012	Select save data to resume a game.		
+14260	16013	Select a chapter to play.		
+14359	16014	Select a chapter to load and replay.		
+14443	16015	Select a chapter to load.		
+14539	16016	Select a scene to load.		
+14636	16017	Select a slot to save.		
+14730	16018	Select a slot to load.		
+14916	16020	An easy difficulty setting.		
+15021	16021	The standard difficulty setting.		
+15117	16022	A difficulty setting for experienced TPS players.		
+15206	16023	A difficulty setting for players confident in their skills.		
+15371	16025	Battle the intemediate boss, Grand Lancer in this mode.		
+15464	16026	Battle the large spider boss, Arachnid, in this mode.		
+15829	16030	Beginner mode with easy alignments.		
+15939	16031	Intermediate mode for used to TPS.		
+16122	16032	Hardcore mode for TPS experts.		
+16386	16035	A mode for players who are not used to third-person shooter controls.\nBy default, Aim Assist will be turned on to help with targeting enemies.		
+16483	16036	A mode for players who are familiar with third-person controls.\nThis is the game's standard difficulty.		
+16579	16037	A mode for third-person shooter veterans.\nPrepare yourself for full-on action!		
+16686	16038	The ultimate challenge.\nOnly for those who want to experience the true hell of combat.		
+13876	17000	 		
+14830	17010	Select a class.		
+15291	17015	Players in the match.		
+15372	17016	Confirm sides.		
+15739	17020	Please wait a moment while the host sets up the match.		
+16782	17030	Add equipment by selecting "Add Equipment." Note that it costs points to do this. Select "Ready" when you are ready to deploy.		
+16985	17032	Select "Ready" when you are ready to deploy.		
+17717	17040	Select an item to buy.		
+18805	17052	Results after all rounds.		
+18977	17054	Starting match.		
+19239	17056	Returning to class selection.		
+19412	17058	Controls, voice chat settings etc.		
+19601	17060	Leave game.		
+19787	17062	Round results.		
+19863	17063	Round statistics.		
+20122	17066	Experience gained.		
+20305	17068	Select stage.		
+20508	17070	Press [[KIGOU:BTN_PS3_START]] to retry.		
+20610	17071	Waiting for host.		
+297	17100	Test voice recognition to see whether it accurately understands what you say.		
+401	17101	View the words that voice recognition understands and check recognition results with a voice recognition test.		
+497	17102	You can adjust the acceptable recognition score. Do so after testing voice recognition.		
+587	17103	Set background noise volume to keep ambient sounds and game music from being picked up.		
+1223	17110	You can run a voice recognition test by selecting a word.		
+15465	19990	Select the function you want to use.		
+15645	19992	Select the bearer.		
+15740	19993	Select a weapon to upgrade.		
+15830	19994	Select an item to upgrade.		
+16484	20000	Allies' status and skills.		
+16580	20001	View a variety of data.		
+16687	20002	Return to the previous checkpoint.		
+16890	20004	Adjust game controls, screen settings, etc.		
+16986	20005	Quit and return to the Title Screen.		
+17425	20010	Select a character to check status.		
+17524	20011	This is the character status.		
+18354	20020	Select a skill.		
+18439	20021	Equip a skill.		
+18534	20022	Customize a skill.		
+18629	20023	Save changes made to skills.		
+18714	20024	Select a nanomachine from inventory and set it to a skill.		
+18806	20025	Move a set nanomachine.		
+18898	20026	Remove a set nanomachine.		
+18978	20027	Select nanomachines from the list on the right to set skills you've collected. Select set nanomachines to remove them.		
+19051	20028	Select a location to set the nanomachine.		
+19144	20029	Select a nanomachine to move.		
+19240	20030	Select a location to move the nanomachine.		
+19329	20031	Select a nanomachine to remove.		
+20306	20041	Select a stage to play.		
+21164	20050	Adjust controls.		
+21261	20051	Adjust screen brightness, aspect, etc.		
+21369	20052	Adjust various game settings.		
+21475	20053	Test voice recognition and adjust settings.		
+21678	20055	Select a control type.		
+21766	20056	Set the camera control direction.		
+21874	20057	Adjust the camera control speed.		
+21960	20058	Turn vibration on/off.		
+22054	20059	Reset controls to default.		
+22157	20060	Adjust the screen brightness.		
+22257	20061	Adjust the brightness of midtones.		
+22373	20062	Adjust the screen display size.		
+22471	20063	Reset screen settings to defaults.		
+22682	20064	Turn enemy targeting and camera assistance ON/OFF.		
+22773	20065	Reset voice chat volumes to default.		
+22881	20066	Reset game settings to default.		
+22991	20067	Set voice chat volume for Online Play.		
+23087	20068	Set voice chat volume for Xbox LIVE.		
+23193	20069	Switch voice input on/off.		
+2	20070	Turn subtitles on/off.		
+88	20071	Select a storage device.		
+192	20072	Change Aim Assist settings. "Beginner" is available only on CAKEWALK difficulty. While "Control Assist" is ON the "Aim Assist" will always be set to "Beginner".		
+402	20074	Only available when Campaign Mode is set to "Cakewalk". When this is ON the "Aim Assist" will always be set to "Beginner".		
+498	20075	View reports on IRTA missions.		
+588	20076	View weapon data.		
+681	20077	View robot data.		
+951	20080	Select the report you want to view.		
+1407	20085	Select the weapon for which you want to view data.		
+1848	20090	Select the robot for which you want to view data.		
+2798	20100	Activate the elevator		
+2879	20101	Press the switch		
+2986	20102	Use mounted weapon		
+3092	20103	Push the tank		
+3199	20104	Open the shutter		
+3292	20105	Fire		
+3391	20106	Access the shop		
+3737	20110	Swim		
+3830	20111	Grab on		
+4118	20114	Climb over		
+4205	20115	Ready wire gun		
+4296	20116	Shoot		
+4393	20117	Aim		
+4489	20118	Pick up ammo		
+4582	20119	Load ammo		
+4669	20120	Ride		
+4765	20121	Advance		
+4861	20122	Reverse		
+4951	20123	Throttle		
+5049	20124	Brake		
+5144	20125	Rotate		
+5308	20127	Lower		
+5466	20128	Move		
+5543	20129	Operate crane		
+5973	20134	Get off		
+6057	20135	Duck		
+6137	20136	Jump on		
+6218	20137	Maintain balance		
+6469	20140	Control type		
+7335	20150	Pause		
+7430	20151	Toggle Member Info		
+7529	20152	Change Weapon		
+7734	20154	Look		
+8002	20157	Display Voice Commands		
+8074	20158	Reload\nShock Burst		
+8325	20160	Shoot Weapon		
+8505	20162	Evade/Hide/Dash\nClimb Over		
+8595	20163	Climb Over		
+8790	20165	Dash		
+8872	20166	Examine\nPick Up		
+8954	20167	Melee Attack		
+9035	20168	Focus		
+9123	20169	Reload		
+10040	20180	Unassigned		
+11800	20200	Reverse Camera Control		
+11889	20201	Default		
+11992	20202	Invert Horizontal		
+12086	20203	Invert Vertical		
+12181	20204	Invert Vertical/Horizontal		
+12270	20205	Look Sensitivity		
+12354	20206	Vibration		
+12438	20207	On		
+12523	20208	Off		
+12624	20209	Reset to defaults		
+12717	20210	Assault Style		
+12819	20211	Scout Style		
+12931	20212	Type C		
+13041	20213	Type D		
+16581	20250	Brightness		
+16688	20251	Gamma Value		
+16784	20252	Screen size		
+18979	20275	Subtitles		
+19413	20280	Storage device		
+19698	20283	Aim Assist		
+19864	20285	Beginner		
+20034	20287	Normal		
+20405	20290	Voice Input		
+20701	20293	Voice Chat Volume		
+21165	20298	Control Assist		
+21370	20300	Please select party members.		
+22576	20312	Charlie		
+193	20320	Heavy Gunner		
+299	20321	Recon		
+403	20322	Spec Ops		
+499	20323	Demolitions		
+589	20324	Juggernaut		
+682	20325	Soldier		
+1128	20330	LMG, Decoy Device		
+1224	20331	Sniper Rifle		
+1320	20332	SMG, Various Explosives		
+1408	20333	Shotgun, RPG		
+1503	20334	Machine Pistol		
+1588	20335	Assault Rifle, Grenade		
+2029	20340	High stamina and firepower		
+2125	20341	Expert marksman		
+2220	20342	Tactical Specialist		
+2317	20343	CQC expert		
+2397	20344	Heavy Shield Drone		
+2466	20345	Resistance		
+2880	20350	American		
+2987	20351	Chinese		
+3200	20352	British		
+3392	20354	French		
+3482	20355	Japanese		
+3930	20360	No save data		
+4020	20361	Create new save data		
+4119	20362	Delete		
+7530	20400	Odaiba, Tokyo Bay		
+7636	20401	Seawall Interior		
+7735	20402	Seawall, Tokyo Bay		
+7824	20403	Shibuya Slums		
+7912	20404	Rotary (Bar)		
+8003	20405	Shibuya Underground		
+8075	20406	Mifune's Room		
+8152	20407	West 1 Treatment Tank		
+8235	20408	Patio Café, Upper City		
+8326	20409	Highway, Upper City		
+8413	20410	Agro-Center, NAASO		
+8506	20411	Agro-Center Lab, NAASO		
+8596	20412	Monorail, Upper City		
+8697	20413	Station Platform		
+8791	20414	Underground Parking Lot		
+8873	20415	Secret Resistance Base		
+9036	20416	Outside Amada Corp.		
+9216	20418	Surveillance Room, Amada		
+9303	20419	Scrap Area, Amada		
+9388	20420	R&D Floor, Amada		
+9566	20422	Chapel, Amada		
+9800	20425	Dan arrives in Odaiba and\nattempts to infiltrate the\nseawall.		

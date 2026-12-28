@@ -1,0 +1,147 @@
+20193|Para nós, creio que protegê-la seja uma questão prioritária.{t134}
+1911|Então prossigamos.{t66}
+6440|Peço desculpas, monsieur.\nDevo me abster de dar opiniões.{t138}
+10927|Se me fosse permitido operar de forma independente,\neu poderia proteger a Faye.{t145}No entanto, essa abordagem não é recomendada.{t105}
+15616|Creio que o senhor deveria me acompanhar.{t78}
+20380|Monsieur, devemos partir imediatamente.{t89}
+2191|Precisamos mesmo ir, monsieur.{t70}
+6726|Então peço que ao menos mantenha a sua determinação,\nmonsieur.{t119}
+15905|Entendo, monsieur. Muito obrigado.{t113}
+2286|De nada, monsieur.{t65}
+11278|Não há obrigação de responder, monsieur.\nRecupere o fôlego.{t140}
+11193|Dan, estou me sentindo muito melhor agora. Pronta para o combate de novo.\nObrigada.{t133}
+11778|Vocês têm um equipamento bem bacana.{t71}
+15906|Então, vamos encontrar o Shindo.\nTemos que planejar o próximo passo.{t104}
+16545|Mas quando o assunto é lutar contra robô,\na gente é o melhor. Quer ver por quê?{t145}
+20676|E descobrir o que aconteceu com o grupo do Charlie também.\nDesgraça pouca é bobagem.{t156}
+2287|Bem, isso foi inesperado.{t60}
+6903|Não sei o que fiz para merecer isso, mas...\nTalvez a gente precise de um pouco de distância por um tempo.{t150}
+7497|As nossas armas são feitas pra derrubar.{t70}Nenhum lata-velha leva um tiro\ne sobrevive pra baixar a informação.{t116}
+11279|Enfim, devemos encontrar o Shindo.\nTemos que planejar o próximo passo.{t116}
+11960|Claro, só uma bala a cada umas dezenas acerta\no alvo, mas uma dessas vale por cem caras.{t214}
+16090|Não, não se desculpe. Eu é que deveria pedir desculpas.{t114}
+16750|Não que a gente fosse reclamar de mais cem caras.{t97}
+21548|Os seus parceiros são o que mantém você vivo no fim das contas.\nSem querer ser meloso nem nada.{t159}
+7066|Estou bem, sério. Não se preocupe comigo.{t89}
+21041|Eu sei. Mas ainda temos um trabalho a fazer.\nNão vamos começar a agir feito crianças de escola.{t183}
+11689|Algo errado? Mudou de ideia?{t111}
+12320|Não tá interessado? Bom, tudo bem, então.{t104}
+16546|Não se preocupe com isso. Ainda temos um trabalho a fazer.\nE não vou começar a agir feito uma colegial.{t163}
+17225|Ei, pelo menos fala alguma coisa.{t71}
+21930|Tá bom, então eu falo. Escuta aqui!{t113}
+3542|Relaxa. Enquanto a gente estiver por perto, você não tem nada a temer.{t129}
+7397|Não estamos exatamente em sintonia, não é?\nÀs vezes não consigo entender você.{t147}
+8123|Não faz muito tempo que tô aqui.\nNão posso dizer que espero fazer parte do grupo.{t127}
+12492|Eles vivem falando coisas tipo "Acredite nos seus irmãos!"\nou "Valorize os laços entre vocês".{t147}
+17496|Mas eles são só um bando de favelados\nque acham que o medo basta pra unir as pessoas.{t148}
+21838|Dan. O tratamento da Faye parece estar concluído.{t115}
+22229|Esse Shindo se acha o tal, mas...\nVocê confia mesmo nele?{t122}
+3455|Fico satisfeito. Mantive-me afastado por consideração\na vocês dois. Sinto que valeu a pena.{t227}
+7970|Além disso, foi interessante ver a interação\nentre dois humanos aproximados dessa maneira.{t204}
+12411|Jean, o falecido, não tinha parceira romântica,\npelo que me lembro.{t126}
+12787|Então você não sabe julgar as pessoas.\nAquele cara é só conversa.{t107}
+14795|Ele vai pular fora quando a merda bater no ventilador.\nAs pessoas são assim. Lembre-se disso.{t144}
+17226|Talvez isso explique o alto índice de palavrões\nnas conversas dele comigo.{t151}
+17584|Justo. Se você não confia em ninguém,\nninguém pode te apunhalar pelas costas.{t129}
+22026|Ele era divertido, para um humano. Um espírito brincalhão.{t131}
+3543|Creio que o IRTA francês perdeu um recurso inestimável\nquando ele morreu.{t154}
+3997|É o tipo de mundo em que a gente vive.\nO único em quem dá pra confiar é você mesmo. Lembre-se disso.{t182}
+8124|Ainda assim, não consigo sentir tristeza pela morte dele.\nSei apenas que é lógico lamentá-la.{t195}
+8473|Hã, não entendi. Ah, que seja.{t99}
+12591|Além disso, os meus sistemas de conversação são limitados.{t100}O meu vocabulário é limitado demais para discutir com humanos\nassuntos tão delicados como a morte.{t176}
+13005|Só tô tentando dizer pra não sair confiando cegamente em ninguém.\nLembre-se disso.{t147}
+17497|Lamento não poder compartilhar com o senhor\num sentimento de tristeza pela morte do Jean.{t134}
+22340|Monsieur, eu o irritei?{t73}
+22740|Acho que te irritei.\nEsquece que eu falei disso.{t113}
+1378|Lembre-se: pense primeiro em você.{t91}
+3802|Os meus sistemas de conversação são limitados.{t75}O meu vocabulário é limitado demais para discutir com humanos\nassuntos tão delicados como a morte.{t180}
+4182|Ouvi dizer que vocês passaram pelo inferno.{t79}
+8386|Se lhe causei aflição, peço desculpas.{t101}
+8760|Aqueles babacas do Interior nunca desistem.\nAposto que vocês já tão de saco cheio deles.{t164}
+12788|Não há motivo para se desculpar, monsieur.\nNa verdade, só consigo compreender a tristeza por meio da lógica.{t216}
+13295|Que merda que o Kurosawa tá na cola de vocês.{t95}
+18078|Enfim, vocês tão seguros aqui, então descansem.{t105}
+22953|Durão, é? Acho que vou gostar de você.{t119}
+3998|Algo errado? Monsieur, o senhor precisa se concentrar,\ns'il vous plaît.{t108}É lamentável\nque eu só consiga compreender a tristeza por meio da lógica.{t141}
+4362|Além do mais, a gente tem um inimigo em comum.\nTamo torcendo por vocês.{t141}
+8930|Que tipo de resposta é essa?{t70}
+17990|Desculpe, monsieur.\nNão consigo processar o significado das suas palavras.{t177}
+18332|Pelo jeito você não é do tipo amigável.{t87}
+22741|Estou incomodando, monsieur? Jean, o falecido,\nnão tinha parceira romântica, pelo que me lembro.{t203}
+23161|Você devia relaxar aqui um pouco.{t90}
+8761|Ele era divertido, para um humano. Um espírito brincalhão.{t135}
+18173|Por que o senhor se desculpa, monsieur?\nNão consigo discernir motivo algum.{t126}
+18253|Eu lhe agradeço, monsieur. Jean, o falecido,\nmuitas vezes falava comigo desse jeito.{t158}
+23262|Jean, veja bem, não tinha parceira romântica humana,\npelo que me lembro.{t137}
+13755|Jean, o falecido, não tinha parceira romântica,\npelo que me lembro.{t130}
+9361|Algo errado, monsieur? O senhor parece irritado.{t135}
+13847|Algo deu errado\nna sua conversa com a Faye?{t110}
+18694|Para mim, foi interessante ver a interação\nentre dois humanos aproximados dessa maneira.{t209}
+463|Não há motivo para se desculpar, monsieur.\nMantive-me afastado por consideração a vocês dois.{t205}Sinto que valeu a pena.{t83}
+5116|Para mim, foi interessante ver a interação\nentre dois humanos aproximados dessa maneira.{t210}
+9620|Há algum problema, monsieur? Não vejo nada de errado.\nEstamos seguros aqui por ora.{t155}
+14138|A propósito, observei a sua conversa anterior\ncom a Faye.{t144}
+558|O senhor não me ouve, monsieur?{t71}
+14325|Não compreendo esta resposta, monsieur.{t99}
+20194|O Shindo-san às vezes é meio ingênuo.{t94}
+1912|Quer dizer, acolher gente que ele nunca tinha visto\nantes só porque o Mifune pediu?{t141}
+6441|Onde aquele seu robô foi fabricado?\nNunca vi um modelo daqueles.{t150}
+15705|O Mifune conseguiu todas as armas pra gente.{t70}
+20483|Não tem muita opção, mas tem umas boas.{t109}
+2192|Como vai aquela moça que tá com vocês?\nMelhor não forçar muito ela agora.{t144}
+10842|Considero as emoções humanas bastante interessantes,\nmas difíceis de compreender.{t163}
+15907|Você é o Dan, né?{t49}
+20677|O Shindo disse pra você ir falar com ele quando estiver pronto.{t80}
+2371|E aí, tá pronto?{t67}
+6904|Beleza, pode entrar.{t71}
+11366|Tá.{t43}
+16091|Volta quando estiver pronto.{t54}
+20952|O Shindo tá lá dentro. Volta quando estiver pronto.{t90}
+22955|Pode entrar. Não deixa o Shindo esperando muito.{t116}
+749|Droga, Shindo! Aquele robô é seu, não é?!\nVocê não pode fazer alguma coisa?{t126}
+5757|Você acha que eu programei ele pra pirar e tentar me matar?!{t99}
+10101|Ele parece completamente fora de controle.\nA nossa única opção é destruí-lo.{t162}
+9362|Merda! Ele pirou de vez!{t87}
+18695|Merda, eles têm cilindros de gás nas costas!{t90}
+4926|Unidades suicidas são espécimes fascinantes. À distância,\né claro.{t146}
+9096|Cuidado! Ele vai arremessar aquele barril!{t87}
+9452|Projétil a caminho! Prossigam com cautela.{t112}
+9534|Atenção! Ele vai arremessar aquela coisa!{t83}
+13652|Boa! Você sabia direitinho o que fazer!{t81}
+13948|Magnifique. Uma ótima decisão, monsieur.{t104}
+14044|Bem pensado! Tô impressionado de verdade.{t89}
+9363|Hã?! Ele está atacando de cima!{t77}
+9621|Há unidades inimigas acima de nós.{t86}
+9701|Uou! Tá vindo de cima!{t84}
+13949|Aquela coisa bate forte! É melhor tomar cuidado!{t92}
+14227|A força destrutiva dele é considerável.\nProssigam com cautela.{t138}
+14326|Aquela coisa faz um estrago! Não deixa ela te pegar!{t94}
+373|Que diabos ele está fazendo?!{t58}
+14500|Tá tentando passar o rodo na gente! Cuidado!{t84}
+18875|Ele está vindo atrás de você, Dan! Saia daí!{t89}
+19117|Ele o escolheu como alvo, monsieur.\nO senhor deve se afastar imediatamente.{t128}
+19209|Ele tá com você na mira! É bom pensar rápido!{t101}
+5288|Não atire no cilindro de gás! Ele vai explodir!{t97}
+5520|Cuidado com o cilindro de gás. Ele explodirá.{t103}
+5601|Cuidado! Atira nesse cilindro de gás e é bum!{t106}
+14327|Dan! Aguente, já estou indo!{t71}
+14699|Eu o salvarei, monsieur,\nmas o senhor deve manter a calma.{t131}
+14796|Tá tudo bem?! Já tô indo!{t82}
+19118|Cheguei bem a tempo. Pode me agradecer depois.{t93}
+19388|Resgate concluído. Fico aliviado em encontrá-lo ileso.{t136}
+19476|Essa foi por pouco! Espero que você dê valor!{t102}
+845|Nada bom! Não consigo me mexer!{t71}
+1098|Fui imobilizado. Não previ isto.{t122}
+1197|Merda! Eles não me soltam!{t78}
+5442|Você salvou a minha pele. Desculpe pelo trabalho todo!{t91}
+5675|Merci beaucoup, monsieur. Agora estou em dívida com o senhor.{t109}
+5758|Valeu pela ajuda. Não queria te dar trabalho.{t94}
+9940|Está tentando me matar ou o quê?!{t62}
+10194|Isso foi uma tentativa de me destruir junto\ncom o inimigo, monsieur?{t134}
+10277|Ei, que porra foi essa?!{t76}
+14501|Isso! Bom trabalho!{t57}
+14797|Muito bem, monsieur. Um ataque muito eficaz.{t115}
+14883|Uou! Você acabou com eles!{t95}
+17227|Mais reforços.{t56}
+17498|Confirmei unidades adicionais carregando cilindros de gás.{t124}
+22341|O inimigo está começando a atacar em grupos.\nProssigam com cautela.{t140}

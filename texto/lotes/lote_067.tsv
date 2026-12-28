@@ -1,0 +1,162 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+21240	2010000002	We're too far forward. Let's pull back a bit, okay?{t106}		
+21352	2010000003	Dammit,\nwe're overextended! Drop back and regroup, OK?{t115}		
+21457	2010000004	We're overextended! Should we withdraw?{t89}		
+21558	2010000005	Fighting at the very front is risky.\nShall we pull back temporarily?{t158}		
+21660	2010000006	We're in too deep.\nThink it might be better if we pulled back?{t112}		
+21745	2010000007	We're too far forward.\nLet's drop back and reorganize, okay?{t126}		
+6282	2010010001	Aight, let's drop back a tad.{t66}		
+6362	2010010002	Roger. Let's back off!{t65}		
+6451	2010010003	Good. People, we're pulling back!{t90}		
+6541	2010010004	Team, we're dropping back!{t64}		
+6635	2010010005	Understood. Let us retreat.{t86}		
+6737	2010010006	All right! We're dropping back!{t66}		
+6829	2010010007	Okay! We'll pull back! Move quickly!{t89}		
+14517	2010020001	Aight then. Let's ride this out.{t87}		
+14612	2010020002	Fine. Let's force the issue.{t74}		
+14709	2010020003	Fine. We'll do it the Yankee way and go for it.{t120}		
+14807	2010020004	Okay, then we'll just have to tough it out!{t82}		
+14896	2010020005	Ah, then we shall weather this storm.{t101}		
+15000	2010020006	You're right, running away isn't for warriors!{t92}		
+15097	2010020007	Then we'll just smash them right here!{t69}		
+23069	2010030001	Yo! We gotta pull back!{t66}		
+23173	2010030002	Don't argue! Drop back!{t68}		
+23271	2010030003	I said retreat. Withdraw!{t83}		
+67	2010030004	We need to pull back. Do it!{t78}		
+171	2010030005	The situation calls for withdrawal. We must.{t106}		
+275	2010030006	We're pulling back! Just for now!{t63}		
+383	2010030007	Pull back! That's all there is to it!{t74}		
+8136	2010040001	Shoulda known you were on it. Pull back!{t95}		
+8220	2010040002	Didn't even need to ask. Let's drop back!{t84}		
+8310	2010040003	I see you're already there. Everyone, withdraw!{t109}		
+8393	2010040004	I guess I didn't need to ask. Pull back!{t92}		
+8487	2010040005	Ah, bon. I need not have asked. Withdrawing.{t116}		
+8575	2010040006	Oh, yeah! It goes without saying? Pull back!{t111}		
+8679	2010040007	You know the drill. Pull back!{t71}		
+16274	2010050001	Yo! Didn't I say pull back?!{t64}		
+16367	2010050002	Hey! Weren't you going to drop back?{t76}		
+16462	2010050003	Sergeant! Retreat before you get picked off!{t97}		
+16557	2010050004	Hey! You're supposed to be puling back!{t78}		
+16663	2010050005	Why are you not withdrawing as planned?{t96}		
+16761	2010050006	Hey! Why aren't you pulling back?{t75}		
+16870	2010050007	Come on! Back off like you're supposed to!{t81}		
+1746	2010060001	That's far enough. Let's get it together!{t91}		
+1830	2010060002	We've pulled back far enough. Let's strike back!{t93}		
+1920	2010060003	A bit hairy, but here we are. Time to push back.{t95}		
+2012	2010060004	Okay, pull back complete. Let's get at 'em!{t103}		
+2105	2010060005	Withdrawal completed. Let us resume engagement.{t120}		
+2203	2010060006	All right, let's regroup!{t67}		
+2296	2010060007	That's enough distance. Okay, let's go!{t92}		
+9785	2010070001	Pull back, fool! Damn it. Abort mission!{t113}		
+9867	2010070002	Pull back! Pull back! ...We have to abort this mission.{t116}		
+9952	2010070003	I said pull back, dammit! Shit... Abort mission!{t126}		
+10026	2010070004	Dan, I told you to retreat! That's it,\nmission terminated!{t142}		
+10115	2010070005	You will not retreat? Then the mission is over.{t101}		
+10209	2010070006	Can't pull back yet? Forget it, then!{t92}		
+10288	2010070007	You still haven't pulled back? Okay, forget it then.{t97}		
+20869	2011000011	Dan, we'll split this up. I'll deal\nwith enemies in front of us. You take the rear, aight?!{t155}		
+20966	2011000012	Dan, I'll take out anything in the front.\nWatch the back, please!{t112}		
+21055	2011000013	Zone coverage.\nI'll watch out in front of us, you mind the rear.{t118}		
+21150	2011000014	Let's cover zones.\nI'll take the front, you take the rear, OK?{t124}		
+21241	2011000015	I will take hostiles to the front.\nYou handle those at the rear, oui?{t143}		
+21353	2011000016	Let's split this up. I'll take the enemies in the front.\nYou handle the back, Dan. Sound good?{t180}		
+21458	2011000017	I'll take the hostiles in front of us.\nI'm trusting you with the back, okay?{t108}		
+21857	2011000021	Dan, we'll split this up. I'll deal with enemies behind us.\nYou take the front, aight?!{t137}		
+21942	2011000022	Dan, I'll take out anything in the back.\nWatch the front, please!{t115}		
+22039	2011000023	Zone coverage.\nI'll watch out behind us, you mind the front.{t120}		
+22138	2011000024	Let's cover zones.\nI'll take the rear, you take the front, OK?{t118}		
+22239	2011000025	I will take hostiles to the rear.\nYou handle those at the front, oui?{t131}		
+22356	2011000026	Let's split this up. I'll take the enemies in the back.\nYou handle the front, Dan. Sound good?{t173}		
+22457	2011000027	I'll take the hostiles behind us.\nI'm trusting you with the front, okay?{t107}		
+21746	2011001011	Dan, we'll split this up. We'll deal with enemies\nin front of us. You take the rear, aight?!{t167}		
+21858	2011001012	Dan, we'll take out anything in the front.\nWatch the back, please!{t113}		
+21943	2011001013	Zone coverage.\nWe'll watch out in front of us, you mind the rear.{t114}		
+22040	2011001014	Let's cover zones.\nWe'll take the front, you take the rear, OK?{t116}		
+22139	2011001015	We will take hostiles to the front.\nYou handle those at the rear, oui?{t130}		
+22240	2011001016	Let's split this up. We'll take the enemies in the front.\nYou handle the back, Dan. Sound good?{t167}		
+22357	2011001017	We'll take the hostiles in front of us.\nI'm trusting you with the back, okay?{t106}		
+22751	2011001021	Dan, we'll split this up. We'll deal\nwith enemies behind us. You take the front, aight?!{t146}		
+22859	2011001022	Dan, we'll take out anything in the back.\nWatch the front, please!{t118}		
+22970	2011001023	Zone coverage.\nWe'll watch out behind us, you mind the front.{t117}		
+23174	2011001024	Let's cover zones.\nWe'll take the rear, you take the front, OK?{t130}		
+23272	2011001025	We will take hostiles to the rear.\nYou handle those at the front, oui?{t133}		
+68	2011001026	Let's split this up. We'll take the enemies in the back.\nYou handle the front, Dan. Sound good?{t172}		
+172	2011001027	We'll take the hostiles behind us.\nI'm trusting you with the front, okay?{t107}		
+6037	2011010011	Aight, you got the back. The front's mine.\nGet on it, bro.{t112}		
+6118	2011010012	Okay, you watch behind. I've got the front.\nLet's not blow this.{t128}		
+6201	2011010013	If you don't like it, Sergeant, you mind the rear\nand I'll take the front. Go!{t141}		
+6283	2011010014	Then you go on the rear watch.\nI'm on front. Here we go!{t110}		
+6363	2011010015	Ah, then I shall take the front.\nThe rear is your responsibility.{t123}		
+6542	2011010016	All right, then you get the back. I'm on front side.\nCounting on ya!{t127}		
+6636	2011010017	Okay, take the rear then. I'll cover the front. Showtime!{t99}		
+6995	2011010021	Aight, you got the front.\nThe rear's mine. Get on it, bro.{t113}		
+7077	2011010022	Okay, you watch the front. I've got the rear.\nLet's not blow this.{t116}		
+7156	2011010023	If you don't like it, Sergeant, you mind the front\nand I'll take the rear. Go!{t142}		
+7237	2011010024	Then you go on the front watch.\nI'm on back. Here we go!{t109}		
+7319	2011010025	Ah, then I shall take the back.\nThe front is your responsibility.{t120}		
+7411	2011010026	All right, then you get the front.\nI'm on back side. Counting on ya!{t129}		
+7510	2011010027	Okay, take the front then. I'll cover the rear.\nShowtime!{t117}		
+14239	2011020011	You got the rear, bro!{t53}		
+14335	2011020012	The enemies in the back are yours. Let's do it!{t86}		
+14422	2011020013	You're covering the back zone!{t71}		
+14518	2011020014	Deal with the enemies in the rear!{t66}		
+14613	2011020015	The rear hostiles are yours.{t74}		
+14710	2011020016	The rear's yours!{t50}		
+14808	2011020017	Okay, the hostiles in the back are your problem.{t83}		
+15187	2011020021	You got the front, bro!{t56}		
+15271	2011020022	The enemies in front are yours. Let's do it!{t96}		
+15350	2011020023	You're covering the front zone!{t58}		
+15447	2011020024	Deal with the enemies in front!{t61}		
+15533	2011020025	The front hostiles are yours.{t81}		
+15623	2011020026	The front's yours!{t48}		
+15719	2011020027	Okay, the hostiles in the front are your problem.{t83}		
+22752	2011030011	Yo! Didn't I say you got the back?{t73}		
+22860	2011030012	Hey! Didn't I say to watch the rear?!{t78}		
+22971	2011030013	Oi! I said to mind the rear!{t84}		
+23070	2011030014	Listen! I said to take the rear, didn't I?!{t92}		
+23175	2011030015	Dan, were you not supposed to watch the back?{t90}		
+173	2011030016	Hey! You're supposed to handle the rear, right?!{t89}		
+276	2011030017	Didn't I tell you to take the enemies in the back?{t76}		
+664	2011030021	Yo! Didn't I say you got the front?!{t72}		
+762	2011030022	Hey! Didn't I say to watch the front?!{t78}		
+856	2011030023	Oi! I said to mind the front!{t83}		
+931	2011030024	Listen! I said to take the front, didn't I?!{t91}		
+1014	2011030025	Dan, were you not supposed to watch the front?{t95}		
+1108	2011030026	Hey! You're supposed to handle the front, right?!{t100}		
+1206	2011030027	Didn't I tell you to take the enemies in front?{t77}		
+6996	2011040001	You wiped 'em out already! Quite something, brother.{t105}		
+7078	2011040002	That was quick. Nicely done.{t73}		
+7157	2011040003	That was fast. Good work.{t72}		
+7238	2011040004	You finished them already? You really are something!{t110}		
+7320	2011040005	You are very quick. Quite impressive.{t106}		
+7412	2011040006	You finished up already? Impressive.{t90}		
+7511	2011040007	That was fast. Well done.{t81}		
+15188	2011050001	Yo! Help over here!{t57}		
+15272	2011050002	Sorry, but I need a hand here!{t69}		
+15351	2011050003	Good work, Sergeant.\nNow swing over to assist our side.{t102}		
+15448	2011050004	Help! Over here!{t48}		
+15534	2011050005	Your help is necessary, s'il vous-plait.{t79}		
+15624	2011050006	Hate to ask, but can you help over here?{t82}		
+15720	2011050007	Help over here too?{t51}		
+568	2011060001	This side's done, yo! I'll help you out!{t79}		
+665	2011060002	All done over here. I'll assist you.{t88}		
+763	2011060003	This end is cleared. I'll swing over to assist.{t96}		
+857	2011060004	Enemies down on this side! I'll back you up now, Dan.{t107}		
+932	2011060005	This side is neutralised.\nI will commence to assist you.{t119}		
+1015	2011060006	It's all cleaned up on this end.\nIf you're not done, I'll help out!{t123}		
+1109	2011060007	I'm finished here. I'll help you out now.{t80}		
+21559	2012000031	Dan, we'll split this up. I'll deal with the right.\nYou take the left, aight?!{t130}		
+21747	2012000032	Dan, I'll take out the enemies on the right.\nWatch the left, please!{t109}		
+21859	2012000033	Zone coverage. I'll watch the right, you mind the left.{t104}		
+21944	2012000034	Let's cover zones.\nI'll take the right, you take the left, OK?{t113}		
+22041	2012000035	I will take hostiles to the right.\nYou handle those on the left, oui?{t130}		
+22140	2012000036	Let's split this up. I'll take on the enemies on the right.\nYou handle the left, Dan. Sound good?{t172}		
+22663	2012000041	Dan, we'll split this up.\nI'll deal with the left. You take the right, aight?!{t122}		
+22753	2012000042	Dan, I'll take out the enemies on the left.\nWatch the right, please!{t116}		
+22861	2012000043	Zone coverage. I'll watch the left, you mind the right.{t114}		
+22972	2012000044	Let's cover zones.\nI'll take the left, you take the right, OK?{t113}		
+23071	2012000045	I will take hostiles to the left.\nYou handle those on the right, oui?{t129}		
+23176	2012000046	Let's split this up. I'll take on the enemies on the left.\nYou handle the right, Dan. Sound good?{t174}		
+22557	2012001031	Dan, we'll split this up. We'll deal with the right.\nYou take the left, aight?!{t127}		
+22664	2012001032	Dan, we'll take out the enemies on the right.\nWatch the left, please!{t107}		
+22754	2012001033	Zone coverage. We'll watch the right,\nyou mind the left.{t103}		

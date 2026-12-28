@@ -1,0 +1,9 @@
+backup/
+saida/
+venv/
+__pycache__/
+instalador/arquivos/
+instalador/saida/
+teste_inst/
+teste_jogo/
+trabalho/

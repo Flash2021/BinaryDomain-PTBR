@@ -1,0 +1,143 @@
+16978|Cala a boca!{t69}
+677|Daniel-san, você parece meio aéreo.\nAinda tá na missão?{t116}
+777|Beleza, é que você tava muito quieto.\nQue bom que ainda tá com a gente.{t143}
+869|Não me faz ficar enchendo o saco, tá?{t70}
+945|O quê? Qual é, sério.{t87}
+1028|Foco, Daniel-san. Não me faz ter que encher o seu saco.{t118}
+1122|É só isso que você tem a dizer?\nTalvez eu devesse ter te deixado quieto.{t149}
+1581|Podia pelo menos responder. Qual é a sua?{t100}
+1675|O que você tá dizendo?\nTalvez eu devesse ter te deixado calado.{t130}
+1582|Algum problema? Você não tá falando nada.\nVocê consegue me ouvir, pelo menos?{t141}
+1676|Então devia dizer alguma coisa\nquando eu te pergunto algo. Entra no esquema.{t136}
+1761|Sério? Eu-- ei! Ah, ha ha. Muito engraçado.{t184}
+1843|Opa, que atitude é essa? Se controla.{t129}
+1933|Cara, a gente tá numa merda das grandes.{t85}
+2024|Ei! Você não consegue me ouvir mesmo?\nSério, você tá me assustando!{t158}
+8952|Ei. Você fala e fala sem parar.\nDá pra calar a boca um pouco?{t151}
+9032|Ótimo. Então cala a boca.{t69}
+9119|Não dá pra ficar parado falando o dia todo. Vamos.{t101}
+9214|Olha, por favor, só cala a boca!{t94}
+9385|Cala a boca! Guarda a besteira pra depois.{t107}
+9561|Viu, não foi tão difícil, foi?\nPeraí, não responde.{t167}
+9721|A sua tagarelice tá começando a me dar\nnos nervos. Só cala a boca uns minutos.{t151}
+9796|Não precisa dizer nada. Só fica quieto.{t100}
+9877|Isso é coisa de americano, né?\nEssa falação sem parar?{t115}
+9962|Olha, eu só pedi pra você ficar quieto.\nGrr. Isso é coisa de americano, né?{t211}
+10128|Pelo jeito você não tá a fim de calar a boca. Beleza, tá bom.\nFica assim.{t147}
+17169|Mais devagar, Daniel-san. Não consigo entender nada\ndo que você tá dizendo. Dá pra falar de um jeito que eu entenda?{t202}
+17247|Pronto, assim ficou bem melhor. Faz exatamente assim.{t115}
+17327|Hum? Não, olha, isso eu entendi perfeitamente.{t125}
+17419|Bom, enfim, é assim que se faz. Desse jeito.{t102}
+17519|Hã... Eu reconheci uma palavra aí, com certeza.{t106}
+17608|Enfim, quando você fala\nassim eu entendo direitinho. Continua assim.{t153}
+17710|Você não tá me entendendo, né?{t64}
+18015|Isso vai ser um problema.{t71}
+18107|É, não adianta. Isso vai ser um problema.{t128}
+18108|Ei, Daniel-san, não consegui entender o que\nvocê acabou de dizer. Tá falando em código?{t150}
+18195|Entendi. Então talvez devesse me passar a cifra?{t116}
+18275|Ou, sei lá, só falar feito um ser humano normal?{t123}
+18352|Nesse caso,\nfala de um jeito que eu entenda, beleza?{t106}
+18623|Tá me ignorando? Que maravilha.{t100}
+18801|Não adianta. Não consigo te entender.{t106}
+21871|Acha que eu preciso de tapinha nas costas?\nAlém disso, tenho certeza de que você faria melhor.{t194}
+21955|Você é bem direto, não é? Isso é bom.\nPrefiro esse tipo de honestidade.{t169}
+22155|Não seja tão modesto. Você nunca teria chegado\naté aqui se não fosse tão bom.{t155}
+22253|Chega disso. Vamos.{t84}
+22371|Hah, um homem sem medo. Isso eu aceito.\nÉ uma qualidade útil.{t171}
+22678|Vai mesmo me ignorar?\nVocê tem uma bela atitude, hein.{t139}
+22769|Deixa pra lá. Vamos.{t70}
+22877|Que diabos você está tentando dizer?{t75}
+7091|Você está mesmo em posição de reclamar?{t80}Ou prefere que eu jogue todos vocês\nnuma cela pra apodrecer?{t118}
+7334|Então olha essa boca. Estamos nisso pro bem\nou pro mal; não vamos focar no segundo.{t210}
+7427|Vamos, andando.{t51}
+7526|Você é patético. Não tem moral nenhuma\npra ficar respondendo desse jeito.{t145}
+7821|Deixa pra lá. Vamos.
+15201|Para com isso. Não preciso que me trate como criança.{t85}A gente só está se ajudando a sair daqui;\nisso não faz de nós amigos.{t137}
+15284|Contanto que você entenda isso.\nNão vamos deixar isso mais esquisito do que já é.{t148}
+15461|Estou aqui por necessidade.\nNão pense que é mais do que isso.{t139}
+15734|O quê? Não me diga que achou que a gente\nvirou camarada do nada. Continue sonhando.{t158}
+678|Me espanta que você tenha conseguido sobreviver até agora.\nSe quer o meu perdão, vai ter que implorar.{t219}
+778|Eu estava brincando. Relaxa.{t77}
+946|Ei, se ainda tem energia pra reclamar,\ntem energia pra lutar.{t156}
+1123|Haha. É fácil demais tirar uma com você.{t90}
+1313|Não vai morder a isca?\nEu estava só brincando mesmo. Relaxa.{t170}
+1496|Do que você está tagarelando?\nFoi só uma piada. Relaxa.{t142}
+8788|Você não pode morrer, é só isso.{t55}Não consigo sair daqui sozinho, consigo?\nEntão não precisa agradecer.{t147}
+9033|Não fiz isso por você. Fiz por mim. Não se engane.{t150}
+9298|Se é assim, você nunca devia ter vacilado,\npra começo de conversa. Preciso de você no seu melhor.{t177}
+9562|O quê, isso te incomoda? Relaxa.{t130}
+17170|Você é ainda melhor do que eu pensava. Imagino que\nnão consiga encarar todos os inimigos sozinho, né?{t186}
+17248|Você é bem confiante. E parece que\nnão é só conversa. Mesmo assim, vou te dar cobertura.{t228}
+17420|Vamos, fique à vontade! Tenho certeza de que vai ser moleza.\nVai. Eu fico olhando daqui de trás.{t208}
+17609|Por que amarelou do nada?\nO que aconteceu com toda aquela gabolice?{t150}
+2392|Ah, qual é o problema? Tomado pelo medo?{t107}
+2461|Você é patético.\nComo conseguiu chegar até aqui?{t126}
+2621|Então faça o favor de fechar a boca e parar\ncom esse negativismo.{t121}
+2794|Está com raiva? Ótimo.\nTransforma essa raiva em algo construtivo.{t157}
+3287|Tá chorando por quê?\nPara de reclamar e luta feito homem.{t147}
+18894|Ei, foram boas decisões lá atrás.{t105}Pelo jeito você tem a cabeça\nmais no lugar do que eu pensava.{t134}
+18974|Você é bem confiante. Vamos torcer pra que\naquilo lá atrás não tenha sido só sorte.{t157}
+19141|Eu estava te elogiando.\nPodia pelo menos agradecer.{t134}
+19325|Era pra ser um elogio.\nTalvez eu tenha me expressado mal.{t147}
+4291|Que instruções foram aquelas?\nEstá tentando me matar?{t122}
+4389|Olha o quadro geral! Se não deixarmos as diferenças de lado\ne trabalharmos juntos, morremos os dois! Entendeu?{t199}
+4577|É? Bom, lá atrás não pareceu.\nNão há espaço pra incompetência. Pense da próxima vez.{t212}
+4760|Ótimo. Não tenho vontade nenhuma de morrer aqui.\nSó pense antes de dar instruções da próxima vez.{t182}
+4948|Pelo jeito não adianta tentar conversar com você.{t90}
+12176|Ei, bom trabalho, mas você não deixou nenhum pra mim.{t105}Talvez eu devesse deixar você encarar\ntodos os inimigos daqui em diante.{t104}
+20784|Obrigado por me salvar lá atrás. Agora te devo uma.\nMas mesmo assim vou ter que te prender.{t163}
+20882|Heh, você tem colhões, hein?{t86}
+21065|Não se faça de surpreso. É claro\nque vou te prender depois que sairmos daqui.{t138}
+21472|Podia pelo menos dizer alguma coisa.\nAfinal, eu te agradeci.{t120}
+5969|Ei, se vai atrapalhar, deita e morre\nque eu uso o seu cadáver de cobertura.{t183}
+6214|Então lute pra valer.\nNão vou mais arriscar o pescoço por você.{t130}
+14164|Ei, para de atirar em mim! Está tentando me matar?{t110}
+14437|Espera que eu acredite nisso?\nAssim que sairmos daqui, você vai direto pro xadrez!{t166}
+14631|É? Então tome mais cuidado. Não quero morrer aqui,\nlogo aqui.{t140}
+15013|Não me venha com desculpas! Assim que sairmos daqui,\nvocê vai direto pro xadrez!{t145}
+8868|Aqui é o Bo. Tudo tranquilo. Nada fora do normal pra relatar.{t148}
+9723|Me avisa quando chegar no nosso contato.{t74}
+10541|Câmbio, desligo.{t38}
+11470|Aqui é o Bo. Qual é o problema, irmão?\nFoco na missão.{t122}
+12350|E faz amizade com os nossos novos camaradas.{t72}
+13316|Câmbio, desligo.{t37}
+14352|Aqui é o Bo. Você tá bem, irmão?!{t70}
+15285|Você consegue. O Survivor sempre sobrevive!{t96}
+16204|Aqui é o Bo. Você ainda tem um bom caminho pela frente.{t84}
+17249|Além disso, a segurança tá estranhamente reforçada pra uma favela.\nFica esperto, irmão.{t130}
+18196|Aqui é o Bo! Ô, Dan, que porra tá acontecendo?!{t101}
+19048|Parece que a porra da cidade inteira vai explodir!{t84}
+20031|Aqui é o Bo. Ainda aguardando.{t76}
+20978|Só tô esperando você abrir caminho pra mim.{t74}
+21956|Aqui é o Bo. Curtindo o jet ski, irmão?{t82}
+23085|Não vai ficar se exibindo.{t55}
+779|Aqui é o Bo. Foi mal, irmão, mas tô enrolado aqui.{t109}
+1677|Então não espera ajuda nenhuma do seu Grande Bo!{t89}
+2547|Aqui é o Bo. Ô, Dan, toma um banho bem demorado e quente\nquando chegar na Cidade Alta.{t155}
+3651|Quer dizer, você deve estar fedendo a esgoto pra caramba.{t137}
+4578|Aqui é o Bo. Que porra é essa, cara?{t68}
+5463|Tô te esperando na Cidade Alta.\nNão vai se matar.{t111}
+6378|Aqui é o Bo. Segura só mais um pouquinho, irmão.{t95}
+7250|Eu te retorno assim que o ponto de encontro for decidido.\nCâmbio, desligo!{t116}
+8151|Aqui é o Bo. Indo pro telhado.{t64}
+9120|É bom vocês se apressarem.{t47}
+9963|Aqui é o Bo. Tudo bem, Danny Boy?{t66}
+10784|A gente tá procurando outra rota. Aguenta aí.{t79}
+11711|Aqui é o Bo. Que porra é essa, cara?{t75}
+12620|Não tenho tempo pra essa merda.{t60}
+13585|Aqui é o Bo. Dá um tempo, irmão. Isso é chato pra caralho.{t131}
+14632|Câmbio, desligo.{t45}
+15549|Aqui é o Bo. E aí, irmão? Tá com saudade do seu Grande Bo?{t112}
+16478|Bom, aguenta firme. Afinal, você é o Survivor.{t104}
+17421|Ô, aqui é o Bo. Tá quieto pra caralho por aqui.{t114}
+18436|Favela é tudo igual, não importa o país.{t90}
+19326|Aqui é o Grande Bo. E aí, irmão?{t70}
+20210|Se dando bem com os nossos novos camaradas? Eu tô aguentando.{t111}
+21258|Não é má ideia variar de vez em quando.{t92}
+22254|Aqui é o Bo. Que bom que você ainda tá inteiro, irmão.{t92}
+23286|Mas não posso dizer que tô surpreso,\nporque você É o Survivor.{t146}
+1030|Aqui é o Bo. E aí? Nada acontecendo por aqui.{t108}
+1934|Essa missão pode ser muito mais tranquila do que me disseram.{t92}
+2795|Então por que chamou no rádio? Nada de especial? Beleza, então.\nCâmbio, desligo.{t157}
+7729|Aqui é a Faye. Precisa de alguma coisa?\nNão me incomode se estiver só de brincadeira.{t130}
+8590|Chame no rádio quando chegar ao nosso contato.{t69}

@@ -1,0 +1,228 @@
+11811|Merda! Você não me derruba assim tão fácil!{t100}
+12452|Toma! Engole essa!{t85}
+13421|Tô bem. Você também, ânimo.{t78}
+13514|Isso? Não tem nada demais. Pode contar comigo.{t118}
+13608|Tô ouvindo. Aguento muito mais, não se preocupa.{t103}
+13699|Confia em mim. Você também, não desiste.{t84}
+13794|Isso não é nada de mais, sério.\nVocê também, se esforça.{t121}
+14457|É. Senta aí e me olha!{t78}
+14555|O que tem de difícil nisso?{t61}
+14649|É. Sem problema aqui!{t73}
+14743|Hunf. Até parece que isso é desafio.{t85}
+15386|Quê? Todo mundo tem seus dias ruins.\nNão se preocupa.{t114}
+15480|Tudo bem, se você sabe que errou.\nToma cuidado da próxima vez.{t117}
+15568|Não dá conta sem mim, né? Não se preocupa,\neu te cubro.{t137}
+15661|Não se preocupa. Tudo bem vacilar de vez em quando.\nVocê sempre se esforça.{t149}
+16303|Acorda! O que deu em você?{t72}
+16398|Você tá me deprimindo. Mostra que tem coragem!{t100}
+16500|O que você tá fazendo? Leva isso a sério.{t100}
+17344|Tudo bem. É natural ajudar um companheiro.{t113}
+17439|Se você morrer, quem se ferra sou eu. Não se preocupa com isso.{t124}
+17538|É. Não abusa da sorte.{t87}
+17628|Não quero deixar você morrer. Não é nada pra se preocupar.{t95}
+18288|Você não é só papo. Vou contar com você de novo.{t101}
+18366|Bom pra você.\nMas fica atento. Você não quer morrer, né?{t124}
+18452|Tem razão. Mas fica atento, senão os erros acontecem.{t108}
+18550|Haha, tá se divertindo, né?\nDeixa umas chances pra eu me exibir também.{t158}
+19159|Você tá embalado. Vamos continuar.{t77}
+19253|Com certeza. Dá pra passar na força bruta.{t105}
+19343|É. Nenhuma emoção.{t79}
+19427|Beleza! Hora de encerrar!{t79}
+20137|Guarda essa conversa de valentão pra\nquando fizer alguma coisa útil de verdade.{t106}
+20229|Você não é tão bom assim.\nComo pode ser tão cheio de si?{t106}
+20325|Só papo e mais nada, né? O que a gente faz com você?{t111}
+20423|Não fica convencido. Você vai morrer.{t82}
+20528|Que atitude é essa?\nMuita conversa pra quem nem vai na frente.{t130}
+21084|Não se descuida! Ainda tem mais!{t92}
+21183|Não é hora de bancar o durão!{t74}
+21278|Então cala a boca e atira em mais robôs!{t89}
+21387|Não fica convencido! Isso vai te derrubar!{t82}
+22070|É, o inimigo foi duro.\nMas ainda não estamos livres. Fica atento.{t136}
+22173|Não é do seu feitio reclamar. Mas, é, a coisa ficou feia.{t115}
+22274|É, concordo. Tô moída.{t93}
+22395|Ânimo, soldado. Eu vou te buscar se a coisa ficar feia.{t112}
+23104|Não seja tão fracassado.\nVocê sabe que pode mais.{t101}
+19|Cadê aquele fanfarrão de sempre?\nTô com vergonha por você.{t138}
+104|Não tô aqui pra te ouvir choramingar.\nCala a boca e luta.{t112}
+210|Por que tá chorando por isso? Ainda tá moleza.{t107}
+316|E você se diz o Survivor?\nVocê é tão patético que nem gosto de olhar.{t149}
+885|Nada de se render! Aguenta firme!{t82}
+965|Aguenta! Não entrega os pontos!{t83}
+1051|Mostra que tem coragem! Você consegue continuar!{t87}
+1779|Aguenta! Tô contigo!{t69}
+2637|Tá quase acabando! Aguenta!{t82}
+2725|Por que isso é tão difícil pra você? É moleza!{t101}
+2815|Você tá me irritando. Deixa as lágrimas pra depois.{t100}
+3005|Então eu faço. Vai se esconder!{t79}
+3669|Você tá se ouvindo?\nGuarda isso pra garota de quem você gosta de verdade.{t133}
+3754|Se não fosse por isso, eu até te respeitaria, mas...{t90}
+5476|Que porra é essa! Vai à merda!{t83}
+5556|Seu babaca. Eu me enganei feio com você.{t101}
+5636|Vai à merda, porco ianque!{t68}
+5709|Ahã, tá bom. Você não tem mais jeito.{t103}
+6390|Para de brincadeira!{t64}
+6481|Ei! Olha onde pisa!{t73}
+6579|Depois eu acerto as contas com você!{t61}
+6668|Esquece! Só luta agora!{t80}
+7263|Tudo bem. Agora presta atenção na luta.{t98}
+7350|Termina de destruir o inimigo. Aí a gente conversa.{t98}
+7445|Guarda essa baboseira. Atira no inimigo!{t100}
+7547|Ah, esquece. Estamos em combate agora!{t91}
+8164|Você fica me devendo uma!{t59}
+8246|Esquece. Vamos!{t61}
+8337|Você tá bem? Descansa se precisar!{t102}
+9395|Calma! Fica de olho no que o inimigo tá fazendo!{t101}
+9976|Tudo bem! Eu te cubro! Pode ir com tudo!{t98}
+10797|Pelo quê? Não lembro de ter feito nada especial.{t100}
+10874|Hã? Não sei por que você diria isso, mas aguenta firme.{t133}
+10966|Tudo bem. Além disso, nem sei do que se trata.{t115}
+11049|Hã? Bom, então toma cuidado.{t90}
+11144|Que história é essa? Levou uma pancada na cabeça?\nVocê me preocupa.{t104}
+13609|Rrrrrrrrgh!{t46}
+13700|Engole essa!{t49}
+14556|Entendido!{t42}
+14744|Pode contar comigo!{t54}
+14842|Ouvi!{t44}
+15131|Beleza.{t38}
+15304|Entendido.{t39}
+15387|Se não tem jeito.{t40}
+15569|Copiado! Só me dá um minuto.{t66}
+15662|Sem problema, só me dá uns segundos!{t90}
+16501|Tudo bem. Eu sei, eu sei.{t82}
+16596|Tô fazendo. Fica quieto.{t82}
+16701|Pode ficar tranquilo. Eu sei, eu sei.{t100}
+16795|Tô fazendo agora!{t56}
+16904|Beleza. Eu sei, eu sei.{t85}
+16997|Não tá vendo que eu tô fazendo? Cala a boca.{t85}
+17440|Acho que não!{t51}
+17539|Você é completamente pirado!{t58}
+17629|Depois.{t37}
+18033|Desculpa, não dá!{t54}
+18125|Só pode ser piada!{t57}
+18211|Nem pensar. Não dá.{t63}
+18289|Desculpa, não rola.{t67}
+18367|Não dá. Foi mal.{t63}
+18551|Não tô vendo nenhum inimigo.{t65}
+18644|Inimigos onde? Não tô vendo.{t79}
+19428|Agora não é hora pra isso!{t66}
+19519|A gente não tem tempo pra isso agora!{t73}
+20326|Não consigo me mexer.\nAgora não dá!{t102}
+20424|Nem pensar. Esse ferimento é fundo.{t100}
+21388|Olha quantos eles são! Sem chance!{t96}
+21493|Você é doido? Eles são muitos.{t95}
+22396|Isso é imprudência! Arriscado demais.{t95}
+22490|Nem morta. Morrer não é comigo.{t106}
+105|É a nossa chance! Vai, vai, vai!{t100}
+211|Primeiro acaba com o inimigo! Depois a gente conversa!{t92}
+1145|Espera um segundo.{t44}
+1241|Calma. Tô quase acabando.{t74}
+2045|Tem inimigo no meu caminho.{t71}
+2141|Deixa eu só passar o rodo nesses desgraçados!{t77}
+2897|Não consigo mirar!{t60}
+3006|O inimigo tá rápido demais!{t73}
+3945|Haha! É assim que se faz!{t81}
+4035|Pronto! Perfeito!{t75}
+4133|As coisas estão indo do nosso jeito!{t59}
+4878|Beleza. Tá com cara boa.{t74}
+4967|É. Acho que tá bom.{t49}
+5066|Ei, não foi uma ordem ruim.{t83}
+5710|Merda! Não tá indo bem.{t81}
+5797|Isso não deu em nada.{t83}
+5898|Sua ordem foi inútil.{t68}
+6580|Ei! Você precisa comandar a gente melhor!{t103}
+6766|Mas que-- Isso não funcionou nada!{t104}
+6861|Merda! Suas ordens são uma bosta!{t86}
+7548|Não rolou. A culpa é minha.{t78}
+7652|Merda! Estraguei essa!{t86}
+7749|Foi mal. Vacilei.{t80}
+8425|Beleza! Voltei!{t57}
+8517|Beleza, hora do show! Tô entrando!{t86}
+9311|Não consigo segurar a linha!{t60}
+9396|Não aguento mais!{t60}
+10232|Beleza, isso serve.{t57}
+10309|Beleza, já chega disso.{t61}
+10402|Beleza. Isso deve bastar.{t72}
+11050|Beleza, isso serve.{t59}
+11145|Beleza, já chega disso.{t65}
+11234|Beleza. Isso deve bastar.{t65}
+11902|Cheguei ao destino!{t67}
+12101|Aguardando!{t45}
+12193|E agora, Dan?{t43}
+14089|Posso ajudar?{t42}
+14183|Algum problema?{t61}
+14276|O que foi? Posso ajudar?{t70}
+14373|Sim? Como posso ajudar?{t63}
+14458|Chamou, monsieur?{t55}
+14557|Oui?{t29}
+14650|Perdão?{t46}
+14745|Como disse?{t60}
+14843|Perdão? Qual é o problema?{t76}
+15036|Devemos seguir caminho.{t60}
+15132|Chega de conversa. Devemos partir.{t88}
+15221|Devemos nos apressar.{t68}
+15305|Devemos deixar a conversa para depois. Devemos ir.{t99}
+15388|Terei prazer em conversar depois. Vamos?{t93}
+15481|Não há sentido em conversar mais. Precisamos ir.{t102}
+15950|Estou ocupado no momento!{t80}
+16051|Depois, se não se importa. Estou com as mãos ocupadas agora!{t121}
+16134|Receio que terá de esperar!{t87}
+16998|De novo, o que foi?{t58}
+17097|De novo, qual é o problema?{t65}
+17937|Chega dessa sua conversa tediosa.{t87}
+18034|Muito bem. Agora vai manter os lábios fechados?{t87}
+18126|Chega! Você é um tremendo incômodo.{t82}
+18824|Aparentemente você não precisa de mim.{t79}
+18914|Não me chame sem motivo, por favor.{t91}
+18991|Não mereço uma resposta?{t82}
+19067|Não há resposta?{t68}
+19160|Devo ser ignorado?{t65}
+19429|Aparentemente não há necessidade de mim?{t89}
+19878|Repita de novo, s'il vous plaît!{t72}
+19961|Poderia repetir, por favor?{t73}
+20049|O que foi mesmo?{t56}
+20230|Perdão, mas pode repetir?{t91}
+20327|Sim? Repita, por favor.{t88}
+20425|Sim? Por favor, repita.{t85}
+20627|Por favor, repita.{t74}
+20800|O que está tentando dizer?{t77}
+20897|Não entendo.{t71}
+20994|Isso não foi processado.{t61}
+21085|Peço desculpas por não entender.{t89}
+21184|O que deseja dizer? Não compreendo nada.{t101}
+21279|Não compreendo. Explique depois, por favor.{t130}
+21389|Do que estamos falando? Por favor, espere até depois.{t130}
+21494|O que deseja dizer? Depois, por favor, me diga.{t114}
+21780|Estava falando com moi?{t67}
+21888|Estava falando comigo? Sim?{t72}
+21975|Você me convocou? Sim?{t71}
+22071|Sim? Sargento, como posso ajudar?{t89}
+22174|Sim? O que deseja de mim?{t76}
+22275|Queria falar comigo? Sobre o quê?{t94}
+22397|Queria falar comigo? Para quê?{t108}
+22594|Você me chamou? Posso ajudar?{t83}
+604|Muito obrigado. Tentarei manter este nível.{t106}
+697|Muito obrigado.\nFico feliz por ter sido útil.{t107}
+793|Obrigado pela confiança. Vou honrá-la de novo da próxima vez.{t120}
+886|Obrigado. Fico contente por ter agradado você.{t106}
+1517|Merci beaucoup!{t59}
+1603|De rien!{t57}
+1695|Tentarei manter este desempenho.{t102}
+2726|É uma honra.{t65}
+3408|Confie isto a mim!{t80}
+4312|Obrigado.\nCorresponder às suas expectativas não é desafio algum.{t121}
+4410|De nada. Não pude contribuir muito,\nmas você parece satisfeito.{t160}
+4507|Entendo. Não há problema se você está satisfeito.{t127}
+4597|Entendo. Isso é tudo que se espera de mim. Compreendido.{t120}
+4685|Só esse pouco é o que espera de mim. Esta é uma tarefa fácil.{t141}
+5244|Por favor, perdoe o transtorno que causei.{t99}
+5400|Houve um problema nos meus circuitos. Agora estou bem.{t116}
+5477|Sinto muito. Ficarei mais atento daqui em diante.{t114}
+5557|Sinto muito. Provarei meu valor na próxima batalha.{t123}
+6148|Excusez-moi!{t53}
+6228|Terei mais cuidado da próxima vez.{t87}
+6308|Culpa minha, por não prestar atenção.{t72}
+7264|Peço sinceras desculpas.{t79}
+7924|Parece que só atrapalho você.\nFicarei de prontidão na retaguarda.{t152}
+8880|Não consigo compreender por que está bravo.{t95}
+8962|Não consigo determinar por que você ficaria irritado.\nEstou confuso...{t121}
+9044|O que provocou sua raiva? Os humanos são tão complexos.{t112}

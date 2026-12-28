@@ -1,0 +1,209 @@
+16848|Oui, monsieur. Pode contar comigo.{t73}
+16643|Ah, cara, acho que vou vomitar.{t120}
+21642|Nem pensa nisso!{t59}
+3163|Não há tempo para vomitar. Segure aí.{t74}
+7493|Falar é fácil.{t64}
+12048|Dan, tem companhia atrás da gente!{t70}
+17048|Dan, inimigo logo à frente!{t71}
+21833|Dan, inimigo às três horas!{t73}
+3348|Inimigo, às nove horas!{t53}
+7965|Dan, eles estão acima de nós!{t55}
+12239|Nem sete vidas bastam pra sobreviver a isso.{t85}
+17049|É a receita perfeita pra um ataque do coração.{t72}
+22121|Nunca falta emoção.{t61}
+3448|Eu sei. Sem risco de dormir ao volante.{t111}
+8119|Bem, o nosso motorista É um robô.{t71}
+12581|Ah, é mesmo.{t54}
+17393|Desvie!{t38}
+3988|Direita ou esquerda?{t109}
+13000|Oui, monsieur.{t44}
+14792|Direita! Da próxima vez, responda à pergunta, sargento!{t104}
+15699|Esquerda! Da próxima vez, responda à pergunta, sargento!{t109}
+17679|Ei, atenção! Eles têm um lança-granadas!{t98}
+22440|Cuidado! Saia da frente!{t68}
+10752|Droga, eles não sabem a hora de desistir.{t77}
+15523|Dan, já está na hora de tirá-los do nosso encalço.{t100}
+20276|Os pneus. Mire nos pneus!{t79}
+1905|Que diabos está fazendo?\nAtire nos pneus deles, agora!{t110}
+6430|O que é tão difícil em acertar uns pneus?!{t82}
+10921|Não podemos deixá-los nos atrasar mais.\nFogo à vontade, sargento!!{t117}
+15801|Concentre o fogo no veículo!\nVamos despistá-los se simplesmente o destruirmos!!{t144}
+20578|Que diabos está fazendo,\nmire no veículo, sargento!!{t102}
+2085|Você está demorando. Cale-os de uma vez...!{t98}
+19111|Dan! Abaixe-se!{t47}
+746|Uou!{t31}
+5362|(grita de dor){t54}
+4454|Uma barreira! E agora?!{t75}
+9269|A nossa melhor opção seria atravessá-la.{t86}
+13645|Por mim, tudo bem.{t49}
+18411|Vamos nessa!{t42}
+259|Oui, monsieur.{t56}
+5014|Heh! Vai precisar de muito mais que isso pra parar a gente!{t109}
+15171|Acho que despistamos eles por enquanto.{t66}
+19567|Ah, cara, agora eu tô mal mesmo. Me deixa sair antes que eu vomite.{t122}
+1376|Parece que estamos seguros por enquanto.{t72}
+6024|Não, eles não são do tipo que desiste tão fácil.{t97}
+10597|Viram o que eu quis dizer?{t48}
+15433|Esses desgraçados tão falando sério.{t73}
+20007|Teremos que aguentar firme mais um pouco!{t77}
+154|Uou!{t42}
+14221|Os pneus, Dan. Ande logo e atire neles!{t95}
+8465|Uou! Melhor segurarem firme, pessoal!{t94}
+13200|A gente não vai durar muito! Alguém faz alguma coisa!{t114}
+17880|Dan! Ainda hoje, por favor!{t76}
+22648|Achei que fôssemos morrer.{t77}
+4455|Essa gente não dá trégua, não?{t71}
+8655|A gente esteve a isso de despencar\nna cidade velha.{t123}
+16946|Droga! Não creio que possamos passar à força desta vez!{t97}
+21541|Não temos escolha!{t58}
+9847|Felizmente, ainda temos uma saída. Há uma rota por baixo.{t120}
+12049|Lá embaixo? Tá maluco!{t77}
+13109|Quer dizer que a gente vai pular?! Você pirou, homem de lata!!{t140}
+14409|Estou funcionando em níveis ideais no momento, monsieur.\nHá algum problema, senhor?{t142}
+14979|Pode apostar que tem problema, porra...! Eu não curto montanha-russa...{t111}
+16345|Lá vamos nós. Por favor, tenham cautela.{t83}
+16849|Uoooooooaaaahhhh!!!{t63}
+16947|Ah, meeeeeeeeeeeerda!!!{t91}
+17142|Uoooooooaaaahhhh!!!{t73}
+17218|AAAAhhhhhhhhhhhh!!!{t60}
+21542|(gemidos com o impacto da aterrissagem){t60}
+4456|Atenção! Aquela artilharia vai encher a gente de bala!{t91}
+4548|Aquela artilharia está pronta para disparar! Cuidado!{t96}
+4635|Aquela artilharia vai disparar. Cuidado!{t91}
+4824|Bombardeio da artilharia iminente!{t80}
+9771|Tem companhia atrás da gente!{t69}
+9848|Há reforços inimigos atrás de nós!{t85}
+9935|Reforços inimigos atrás de nós!{t74}
+10012|Atrás da gente! Reforços inimigos!{t96}
+10098|Reforços inimigos confirmados na nossa retaguarda.{t109}
+12408|Passa o rodo em todos esses desgraçados!\nNão cede nem um centímetro!{t146}
+12488|Vou eliminá-los um por um! Deixe comigo!{t99}
+12582|Espalhem-se pelos lados e enfrentem o inimigo!\nNão deixem que se aproximem demais!{t129}
+12685|Deixa comigo! Eu paro eles na hora!{t91}
+22122|Tô sendo sobrecarregado aqui! Recuando por enquanto!{t104}
+22221|São muitos! Estou sendo sobrecarregada!{t57}
+22333|Não dá! O ataque inimigo é intenso demais!\nRecuando!{t134}
+22441|De onde estão vindo todos eles?! Não dá pra aguentar isso!{t110}
+6184|É uma cortina de fumaça!\nEsses desgraçados vão invadir!{t119}
+6264|Uma cortina de fumaça! Cuidado!{t70}
+6350|Granadas de fumaça! Mantenham as posições!{t88}
+6527|Eles lançaram granadas de fumaça.\nO inimigo vai nos invadir a qualquer momento.{t150}
+20099|Merda! Não tô enxergando nada!{t74}
+20188|Argh! Não consigo mirar assim!{t86}
+20277|Inferno! Mantenham as posições!{t99}
+20477|Todos, recuem, s'il vous plaît. Eu cuidarei disto.{t121}
+12318|A equipe avançada deve chamar a gente pelo rádio a qualquer momento.\nA gente tem que aguentar até lá!{t162}
+12489|Temos que aguentar aqui até\ntermos notícias da equipe avançada.{t108}
+12583|Devemos ter notícias da equipe avançada\na qualquer momento. Temos que aguentar até lá!{t124}
+12686|A gente resiste aqui até ter notícia\nda equipe avançada!{t124}
+23053|Aqui é o Bo. Acabei de mandar as coordenadas do encontro!{t103}
+23255|Aqui é o Charlie. Confiram as coordenadas\ndo ponto de encontro que acabei de enviar!{t125}
+55|Aqui é a Rachael. Acabei de mandar as coordenadas\ndo ponto de encontro!{t132}
+4457|Entendido. A gente tá a caminho.{t71}
+4549|Certo, vamos direto para lá.{t63}
+4636|Entendido. Seguindo para lá agora.{t65}
+4729|Positivo. A gente vai pra lá agora.{t80}
+22020|O portão abriu!{t52}
+22123|O portão abriu!{t49}
+22222|O portão abriu!{t45}
+22334|O portão abriu!{t48}
+22442|O portão se abriu!{t70}
+3537|Dan, deixa comigo! Vai na frente!{t84}
+3623|Dan, eu cuido disto. Siga em frente!{t90}
+3705|Dan, deixe isto comigo! Avance!{t75}
+3793|Dan, eu dou conta disso! Continua!{t88}
+3890|Dan, permita-me cuidar disto.{t76}
+12584|Te alcanço quando terminar aqui!{t77}
+12784|Encontro você quando terminar aqui!{t73}
+12895|Eu os alcanço quando terminar aqui!{t76}
+13001|A gente se vê quando eu terminar aqui!{t74}
+13110|Eu me reunirei com vocês quando terminar aqui.{t99}
+17493|Vai na frente enquanto ainda dá, irmão!{t87}
+17581|Não se preocupe comigo, apenas vá enquanto ainda pode!{t97}
+17680|Depressa, antes que fiquem presos!\nNão se preocupem comigo, vão!{t117}
+17779|Você vai ficar preso se não se apressar!{t84}
+17881|O senhor deve avançar, monsieur,\nantes que todas as rotas sejam fechadas.{t132}
+3794|Qual é o seu problema? Vaza daqui, porra! Agora!{t101}
+3891|Do que você está falando? Rápido, antes que seja tarde!{t112}
+3989|Você não está fazendo sentido. Não há tempo! Vá!{t91}
+4084|O que você tá dizendo? O tempo tá acabando! Vai!{t112}
+4174|Não consigo ouvi-lo com clareza.\nO tempo é essencial. Avance, s'il vous plaît.{t155}
+17681|Anda, agora!{t58}
+17780|Rápido! Vá!{t54}
+17882|Vão, agora!{t51}
+17983|Rápido!{t40}
+18070|O senhor precisa ir agora.{t60}
+22443|Dan, não se preocupa comigo! Anda, agora!{t82}
+22543|Dan, não precisa se preocupar comigo!{t82}
+22649|Dan, eu falei sério quando mandei ir! Vá, agora!{t79}
+22837|Dan, eu não falei pra você ir?{t73}
+22947|O que está fazendo? Não é lógico que o senhor\npermaneça aqui. Deve ir agora.{t132}
+16259|O quê, eles não tão abertos?!{t70}
+16346|Parece que estão fechando!{t79}
+16445|Merda! As malditas portas de aço se fecharam!{t92}
+16539|As portas de aço tão fechando!{t64}
+16644|As portas de aço foram fechadas.{t70}
+20949|A gente contorna por aqui!{t55}
+21040|Por aqui.{t33}
+21130|Vamos contornar por aqui!{t55}
+21222|Vamos contornar por aqui.{t59}
+21332|Vamos contornar por aqui.{t72}
+2603|O encontro é por aqui!{t57}
+2681|Por aqui para o ponto de encontro!{t65}
+2768|O ponto de encontro é por aqui!{t60}
+2848|Por aqui pro ponto de encontro!{t71}
+2947|O ponto de encontro fica por aqui!{t95}
+16347|Tem um transporte aqui!{t61}
+16446|Um transporte!{t46}
+16540|Um transporte!{t44}
+16745|É um transporte!{t55}
+16850|Um transporte chegou!{t70}
+21131|Ei, ele soltou alguma coisa.{t75}
+21223|Ele soltou alguma coisa!{t51}
+21333|O que é aquilo?{t36}
+21442|Mas que diabos--?{t46}
+21543|Reforços inimigos.{t68}
+2769|Preparem-se. Temos companhia!{t73}
+2849|Preparem-se! Lá vêm eles!{t62}
+2948|Preparem-se. Lá vêm eles!{t67}
+3050|Prontos?! Lá vêm eles!{t79}
+3164|Fiquem prontos. Inimigo se aproximando.{t82}
+6351|Dan, dentro do prédio à frente você vai ver\num elevador lá no fundo. A gente vai pegar carona nele.{t152}
+6626|Dan, entre naquele prédio no fim da rua.\nVocê vai encontrar um elevador mais adiante.{t143}
+6720|Dan, entra naquele prédio no fim da rua.\nA gente vai usar o elevador lá dentro.{t140}
+10837|É esse! Sobe, rápido!{t80}
+10922|Lá está! Todos para dentro, agora!{t75}
+11015|Certo, entrem! Rápido!{t68}
+11100|Deve ser esse o elevador que a gente quer. Todo mundo pra dentro!{t109}
+11190|Este é o elevador de que precisamos.\nTodos a bordo, s'il vous plaît.{t138}
+10923|Este é um aviso. Larguem as armas e rendam-se.{t113}
+20375|Repetindo o aviso. Larguem as armas e rendam-se.{t119}
+5941|Esses robôs de segurança do caralho farejaram a gente.{t85}
+6025|Parece que os robôs de segurança nos descobriram.{t82}
+6105|Ah, inferno, os robôs de segurança nos descobriram.{t83}
+6185|Os robôs de segurança acharam a gente.{t64}
+6265|Parece que fomos detectados\npor robôs de segurança.{t115}
+10362|Esses modelos da Amada parecem ser uma porra de primeira linha,\nentão fiquem espertos.{t138}
+10445|Teremos que eliminá-los. Fiquem alertas, agora.{t81}
+10515|Teremos que eliminá-los. Atenção, agora.{t88}
+10679|A gente vai ter que eliminar eles. Fiquem espertos, pessoal.{t87}
+10753|Devemos eliminá-los. Por favor, procedam com cautela,\nsão modelos formidáveis.{t170}
+20579|Vocês não obedeceram ao aviso.{t91}
+2188|Iniciando programa de contenção de intrusos.{t99}
+6186|A porta tá abrindo!{t53}
+6266|A porta está abrindo!{t48}
+6352|A porta está abrindo!{t47}
+6431|A porta tá abrindo!{t55}
+6528|A porta está se abrindo.{t63}
+10598|Isso aqui é uma área de expedição?{t59}
+10680|Isto é uma área de expedição?{t63}
+10754|Parece uma área de expedição.{t62}
+10838|É uma área de expedição?{t62}
+10924|Esta parece ser uma área de expedição.\nNenhum robô de segurança à vista.{t128}
+15343|Olha, tem um elevador lá no fundo!\nVamos subir nele.{t111}
+15434|Vamos usar aquele elevador no fundo.{t65}
+15524|Usaremos aquele elevador lá atrás.{t60}
+15612|Vamos usar aquele elevador no fundo.{t62}
+20376|Vejo um elevador no fundo. Devemos utilizá-lo.{t106}
+6267|Desculpa atrapalhar o trabalho de vocês, rapaziada!\nAbelhinhas ocupadas, né?{t135}
+6432|A gente vai ficar soterrado de robô de segurança\nse não se apressar! Agora vamos!{t139}

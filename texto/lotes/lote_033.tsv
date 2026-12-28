@@ -1,0 +1,270 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+18762	51400000	This is it!		よし
+19188	51400005	Shindo, hurry up!		新堂、早くしろ！
+19652	51400010	On my way!		わかってる！
+21522	51400030	What are you doing? Come on!		おい、何やってんだ！
+22626	51400040	...No. 		俺はいい
+23135	51400045	You go on ahead.		先に行け！
+353	51400050	What the hell's that supposed to mean?!		なんだと？　わけわかんねえぞ！
+1271	51400060	Just go!		俺には……
+1805	51400065	I've got some unfinished business to take care of!		まだやり残しがある！
+3608	51400085	How could you?		お前を……
+5096	51400100	This is how it has to end?		置いてきはしねえよ……！
+4067	51410000	What was up with him?{t55}		どうしたんだ、新堂は？{t64}
+5002	51410010	I guess we'll never know.{t65}		さあな。わかんねえ{t77}
+5423	51410015	We've got to keep moving.{t61}		無事だといいがな{t51}
+5926	51410020	Base to Beetle 2, are you receiving...?\nBase to Beetle 2, are you receiving...?{t141}		こちらＨＱ。生きていたようだな、軍曹{t117}
+6795	51410030	Base, this is Beetle 2! Loud and clear.{t88}		ええ。今、エレベーターの中です{t99}
+7684	51410040	There you are!\nI thought the Survivor's luck had finally run out.{t114}		なるほど。“生還者”とはよくいったものだ{t98}
+8635	51410050	Yeah, well stick around, it could still happen.\nWhat's Beetle 1's twenty?{t155}		フェイとカインがつかまりました。チャーリーたちは？　今どこに？{t118}
+9519	51410060	R&D floor. I'll notify him you're on your way.{t88}		Ｒ＆Ｄフロアだ。お前もそこで降りろ{t96}
+10344	51410070	Yeah well, we found Amada.\nHe's no spring chicken, but he's no pushover, either.{t150}		少佐、天田に会いました。ピンピン生きていましたよ{t130}
+11262	51410080	In other words, you failed to apprehend him.{t77}		みすみす取り逃がしたのか？{t64}
+12130	51410090	Yeah well, you know, I figured I'd wait till\nthe whole team could share in the glory.{t148}		抜け駆けしちゃあ他のメンバーに悪いと思いましてね{t106}
+13089	51410100	Very funny. Base out.{t77}		チームワークは大事だからな。以上、ＨＱ通信終了{t144}
+21523	51430010	Dammit is right. I almost shot you!		そりゃこっちの台詞だ
+22627	51430020	It's about time you showed up.		感動の再会だが……
+23136	51430025	And who's your friend?		見慣れない顔だ
+354	51430030	Hey, relax.		落ち着けって
+442	51430031	It's a long story,		こいつは味方だ
+537	51430032	but he's good,		今んとこは……
+630	51430033	all right?		いいな？
+728	51430034	Now listen, we met up with Amada,		それより天田に会ったぜ
+823	51430035	but he got away		フェイはつかまった
+908	51430036	-- and took Faye and Cain with him.		カインは乗っ取られちまった
+1272	51430040	Well that's too bad...		なるほどね
+1722	51430045	But look what we found.		こっちは……　これを見つけた
+2273	51430050	Is that the production data on the Hollow Children?		データか？　ホロウチルドレンの？
+3143	51430060	Yes it is. And it's all the evidence we need.		そうだ。やはり天田の仕業だった
+4068	51430070	There's one problem, though.		目的の証拠はそろった
+4533	51430075	It proves Amada violated Clause 21, \nand a whole bunch of other clauses besides		だが俺らのいうホロウチルドレンってのはもう過去のモデルだ
+5097	51430080	--but it also proves something else, too.		俺たちは気付くのが遅すぎた
+5927	51430090	Amada's tech is fifty years ahead of everyone else, 		ＡＭＡＤＡの技術は世界の５０年先を行っている
+6334	51430095	including Bergen.		まさに……　悪夢だよ
+6796	51430100	Well that's -- that's impossible.		いったい……　何の話だ？
+7685	51430110	Holy crap!		
+8636	51430120	Earthquake!		なんだよ！
+9520	51430130	Or not.		収まった？
+10345	51430140	Base to Beetle 2! We have a situation!		こちらＨＱ。緊急事態だ
+11263	51430150	Uh... Anything to do with that tremor we just felt?		今の揺れと関係が？
+12131	51430160	Be thankful that's all you felt.\nThe US milcomm network is under attack -- by Amada.		
+13090	51430170	Cyberops is fighting it, but they're moving too fast.		
+13269	51430172	Amada already has executive-level access.		
+14116	51430180	Uhh... that's bad, right?		ＣＯＭＰＬＡＮ０９８８？
+15069	51430190	All autonomous NC vessels, worldwide,\nhave initiated Complan Order 0988.		
+15244	51430192	They're broadcasting a counterfeit satellite signal to maintain control.		
+15983	51430200	0988?! That's a mutual destruction order!		それってただの仮想作戦だったろ？
+17026	51430210	But why would Amada do that?		どうやってハッキングを？
+17965	51430220	We don't know. 		わからん
+18313	51430224	Wait a minute. 		いや、待て
+18483	51430226	We just found out how he's doing it!		新しい報告が届いた
+18854	51430230	Amada-made robots worldwide have powered down.		
+909	51434000	Major, I don't understand.		どういうことです？
+1806	51434010	They're being networked together.		
+2752	51434020	Every Amada machine in the world\nis joining up to form a massive distributed system,		
+3144	51434024	and attacking milcomm with it.		
+3693	51434030	Wait, rewind -- so what was that tremor?		それで今、ＣＯＭＰＬＡＮ０９８８は？
+4623	51434040	The order test missile was fired at the Tokyo seawall.		すでに最初のミサイル着弾が確認された
+8033	51470005	What other targets are in the Complan?		じゃあさっきの揺れはそれか……！
+8454	51470010	The usual suspects, every capital city around the globe... 		本番はこれからだ。\n間もなく発射されるミサイルで北半球の６０％が消滅することになる
+8826	51470014	And there's one new target, not in 0988. 		君らの今いる……
+9072	51470016	The Amada Corp building.		東京全域もだ
+9429	51470020	What?!		なに！？
+9834	51470025	This right here is the most insane shit I ever heard!		東京ごと自爆ってことかよ！
+10265	51470030	It's because of this, ain't it?!		まさか、これのせいか？
+11082	51470040	They're going to blow themselves up rather than risk being exposed.		秘密を守るために世界を道連れにすると？
+11506	51470045	Bloody hell.		馬鹿な！
+12040	51470050	Come on! There's gotta be something we can do!		少佐、なにか止める方法は？
+12979	51470060	Sure, just stop that counterfeit signal... 		ＡＭＡＤＡ社からの作戦継続信号を止めろ
+13446	51470065	But first you have to find it.		発信源を探せ
+13924	51470070	You need a clear line of sight to broadcast a satellite uplink.		作戦継続信号は衛星経由で送信される
+14960	51470080	Right, and that means it has to be somewhere exposed.		このビルから発信されてるとなると……
+15330	51470084	Does this building have a large antenna?		おい、チャーリー、このビルにアンテナは？
+15509	51470086	Something really big?		バカでかいやつだ
+15882	51470090	Just let me think... 		今考えてるとこだ！
+16247	51470094	Yes! 		そうだ
+16428	51470096	Yes, there's a large parabolic dish up on the roof!		このビルの屋上に巨大なパラボラがあった
+16828	51470100	Jesus. 		それだな
+17291	51470105	Major, how long till launch?		少佐、発射までの猶予は？
+17760	51470110	Fifteen minutes.		１５分だ
+18057	51470112	Ten minutes.		１０分だ
+18235	51470114	Twenty minutes.		２０分だ
+18394	51470116	Twenty-five minutes.		２５分だ
+18580	51470118	Five minutes.		５分だ
+18763	51470120	All right, we got fifteen minutes to take it out.		よし、今からアンテナを破壊に向かう
+355	51470170	Kurosawa! Alert the Japanese authorities:		黒澤、日本の当局に知らせろ
+824	51470175	missile incoming.		海からミサイルが来る
+1360	51470180	Are you serious?!		なんだと？
+2275	51470190	Just hurry. Now go!		いいから急ぐんだ！
+3145	51470200	Kuso!		くそ、どうなってんだ！
+5098	51470220	Let's do this.		やるしかねえな
+1184	51490000	Oh, man.		でけえ
+1631	51490005	We ain't gonna disable that thing with a monkey wrench.		こりゃスパナじゃぶっ壊せねえな
+2075	51490010	Hey, Rachael!		レイチェル
+2506	51490015	Could an RPG hit take out that thing?		ロケットランチャーならいけるか？
+3038	51490020	Sure,		たぶんね
+3432	51490024	but only if you hit it dead center, from the front.		ただ皿の正面から撃ち込まないと
+3609	51490026	We'll have to go around.		こっからじゃ無理だね
+3978	51490030	You heard the lady!		皿の正面に行く
+4435	51490035	Let's go!		移動だ！
+17658	51510000	Uh... Nice doggy?		あー……　おすわりだっ
+18581	51510010	Guess he ain't housebroken.		しつけが、なってねえな
+7050	51525000	Rachael! Your RPG!{t62}		レイチェル！　ロケットランチャーよこせ！{t75}
+10998	51530000	Hey, this dog ain't done yet!		おい……　まだ生きてやがる！
+12303	51530015	Bo!		ビッグ・ボウ！
+12873	51530020	Booo!		ボウ！！
+19554	51540000	We'll deal with this!		ダン、こっちはいい！
+19992	51540005	You take out that dish, or we're all screwed!		早くアンテナを壊しにいくんだ！
+4810	51550000	Dan! Bo needs help!		ダン！　ボウを助けるぞ！
+5665	51550010	No! We can do this!		何言ってんの！
+6094	51550015	Dan, take out the dish!		ダン、アンテナを優先すんだ！
+6608	51550020	We still have time!		ダンにならできるはずだ！
+12874	51560000	Dan! Help us!		ダン！　ボウを助けて！
+13830	51560010	We can deal with this!		おい何を言ってる！
+14302	51560015	Dan, take out the dish or we're all dead!		早くアンテナをやらないと全員死ぬんだ！
+14773	51560020	We still have time! Dan!		彼にならやれる！　ダン！
+8366	51580020	Bad dog!		この……　クソ犬！
+9257	51580030	Hold on, Bo!		もう少しだ、ボウ！
+10999	51580050	Booooooo!		ボウ！
+14675	51590000	All right mate. Come on!{t145}		よし、やった。……もう大丈夫だ{t103}
+15597	51590010	I owe you one.{t45}		す、すまねえ……{t94}
+16622	51590020	Thank him later! Dan, take out that dish!{t110}		礼なら後だ。ダン！　アンテナへ急げ！{t117}
+138	51600000	God dammit...!		くそったれ！
+17027	51620004	0988 is disengaged, \nand Cyberops has re-established control of milcomm.		０９８８は解除\n米軍の指揮情報ネットワークへのハッキングも排除された
+1889	51630000	Hey guys, excuse me...		ちょっと……　休むぜ
+2753	51630010	Dan! Over there!		ダン！　あそこ！
+3777	51630020	Holy shit! Hey, Bo!		サバイバーだな、ビッグ・ボウ
+4712	51630030	About time some of that Survivor shit rubbed off on me, brother.		しんどいもんだな、サバイバーってのは……
+10080	51640000	Did we make it in time?		やったな、ダン
+10901	51640010	Not bad for a day's work.		もう給料分働いたな
+11747	51640020	Can we go home now?		同感だね
+12663	51640030	The President is conducting an emergency UN summit right now.		さきほどＩＲＴＡの公式な査察が決まった
+13270	51640035	Whatever happens, Amada is finished.		米軍も東京に軍事介入する
+13727	51640040	The President has agreed to a military intervention in Tokyo,		どのみち、これでもうＡＭＡＤＡ社は終わりだ
+14117	51640044	to enable Geneva to conduct a full and proper inspection.		日本の内務省の連中もただではすまん
+14303	51640046	Amada's arrest is only a matter of time.		天田の逮捕も時間の問題だろう
+14676	51640050	Now that's more like it.\nCome and get us out of here, Major.		なら早く迎えをよこしてもらいたいんですがね
+15598	51640060	Woah, woah, hold on.		おい待てよ
+16077	51640064	We're not going anywhere without Faye.		まだフェイが残ってる
+16248	51640066	Amada's still got her somewhere.		天田に捕まったままだ
+16624	51640070	Dan... listen, forget about Faye.		忘れるんだ、フェイのことは
+17567	51640080	No, screw that!		なんだと？
+17966	51640084	You go on ahead if you want to,		仲間が敵につかまってんだ
+18148	51640086	but I'm not leaving Faye alone with that madman!		あいつを見殺しにする気か？
+18484	51640090	That is not it; there is something you should know...		違う。そういう問題じゃねえんだ
+19459	51640100	Oh, shit...		おい、なんだよ
+20358	51640110	There's an airborne unit on its way to you now.		航空連隊を向かわせた
+20829	51640115	Hold your current position.		全員その場で待て
+21309	51640120	No can do, base, this building's falling down around our ears!		あー……　ビルが崩れ始めている
+21810	51640125	We'll get to a safe location and resume contact!		少佐、ここで待つことはできない\n別棟のヘリポートへ向かう
+139	51640140	You know what I said about the Survivor thing rubbing off on me?		これで生き残ったら俺も名乗っていいよな？
+631	51640145	Think I could do with some more...!		サバイバーってよ
+1082	51640150	Now would be a good time for some of that Survivor shit to rub off on me,		これで生きて帰ったら俺も名乗らせてもらっていいか？
+1542	51640155	know what I'm saying?		サバイバーって
+3778	51660000	Everybody here? 		もうダメかと思ったよ
+4248	51660005	Was it?\nHoller if you're dead...! Huh!		全員……　そろってるな？
+4713	51660010	Oh, that's very funny.		寝ぼけんな
+5099	51660014	Really cute...		全員じゃねえ
+5269	51660016	And no, not everyone's here.		まだ、フェイが残っている
+5582	51660020	Dan, man, listen--		ダン、ちょっと待て
+6415	51660030	No, Bo! Faye is still somewhere in that complex.		彼女は天田につかまっているだけだ
+6969	51660035	And Amada has her.		助けにいく
+7381	51660040	Yes, he does. But--		その必要はないんだ
+8277	51660050	Look, you go get airlifted out of here if you want to, OK?		自分らだけさっさと助かりたいってのか？
+8637	51660054	Go ahead!		なら行け！
+8827	51660056	But I am not leaving without Faye!		俺はフェイを、見捨てない
+9160	51660060	Dan! Faye being alive is not the issue here, brother.		ダン。お前はまだ何にもわかっちゃいない
+10081	51660070	Amada's Hollow Children don't just look like us.		こいつは覚えてるな？　ホロウチルドレンの開発データだ
+10500	51660075	They are incredibly advanced tech.		これに、何が……　入っていたと思う？
+10902	51660080	What are you saying?		もったいぶんな
+11748	51660090	I'm saying that the females he created.		女性型の、ホロウチルドレンについてだ
+12216	51660095	The ones that are named on this chip--		ダン。フェイは人間じゃない
+12980	51660102	No, 		おい
+13187	51660104	No, that's bullshit.		フェイなら違う
+13355	51660106	Look don't you dare try to tell me that Faye's a scrap-head!		まさかお前らフェイが……　ロボットだってのか？
+13728	51660110	Look, she took a bullet for me!		フェイはロボットじゃない
+14205	51660115	I stitched her shoulder back up myself, she's just flesh and blood!		この作戦のメンバーは\n精密なメディカルチェックを受けたはずだ！
+14677	51660120	You're not listening, Soldier! 		そんなことはわかっている！
+15160	51660125	Female Hollow Children can be impregnated by a human male.		だが、聞け\nホロウチルドレンは人間との間に子供を……　はらむ
+15686	51660130	...What?		なに？
+16625	51660140	We told you Amada's tech was insane, man.		女ロボットは人間の子を受胎して……
+17122	51660145	The women can have kids.		産めると言ったんだ
+17568	51660150	So you're right! Ok! \nFaye is not a Hollow Child. 		
+17659	51660151	But her mother was.		
+443	61670000	There.		こいつを見ろ、ダン
+1361	61670010	No -- that's impossible...		これは……　なんなんだ？
+2355	61670020	Look, mate, the data here proves it. Ok!? And Faye is not alone.		女性型ホロウチルドレンの受胎機能に関するデータ
+3242	61670030	Amada records show 108 undocumented births\nby both robot and human parents.		および、人間とロボットの間に生まれた“交雑種（ハイブリッド）”\n１０８人の出生記録
+4161	61670040	It's some sick shit.		１０８人だぜ
+4624	61670045	Dude thinks he's settling down with a nice girl, \nturns out he's knocking up some Hollow Child.		半分機械のバケモンがもう１０８人もいやがるんだ
+5187	61670050	And the hybrid offspring leave no mechanical traces.		
+5270	61670051	They're strong, they're fast, resistant to disease,\nbut completely undetectable.		
+6416	61670065	no this is all wrong...		何かの間違いだ！
+6887	61670070	Faye probably didn't even know it herself until Amada got hold of her.		おそらくフェイ自身も気づいてなかったはずだ
+7862	61670080	But ignorance is no defense,		だがそんなことは関係ない
+8278	61670085	and the brass wants her taken out.\nShe's a direct violation of Clause 21.		ＩＲＴＡは彼女の存在を決して認めはしない
+8732	61670090	You son of a bitch!		ふざけるな！
+9161	61670095	Without her, we never would have made it here in the first place!		あいつは、フェイはロボットなんかじゃねえ！
+9600	61670100	Speak for yourself, Sergeant.		人間でもないがな！
+10425	61670110	I'll kill you. Get off me. Get off me!		この野郎！
+11342	61670120	Dan... 		ダン！
+13188	61670140	This party ain't over yet.		その話は後だ
+14206	61670150	Exfil team's on its way, and the heliport's still a ways up ahead.		航空連隊が救援にくる。ヘリポートはまだ先だ
+14582	61670154	We ain't got time to argue,		ここでやり合ってるヒマはねえ
+14774	61670156	you know what I'm saying?		わかってるはずだ
+15161	61670160	I'm not done with you, Commander.		続きはあいつらを倒してからだ
+16078	61670170	Grow up, Marshall.		頭を冷やせ
+16934	61690000	A chapel? In the middle of a corporation?		なんなんだ、この場所は？
+17865	61690010	Yeah well, don't get your hopes up,		礼拝堂のつもりらしい
+18314	61690015	they probably pray to Amada.\nHe's the one playing god around here.		祭られているのは……　天田かな？
+18855	61690020	Well, looks clear.		静かなもんだ
+21719	61690050	She's not human, man. You got to forget about her.		フェイはロボットだ。もう忘れろ
+22721	61690060	Faye's not a scrap-head.		あいつはロボットじゃない
+23233	61690065	You heard Charlie -- no mechanical traces.		親が違うだけで人間と変わらない
+444	61690070	Exactly. Which makes her more dangerous.		だからなおさら危険なんだ
+1448	61690080	Dangerous?		危険？
+1807	61690084	To who, Bo?		どこがだ？
+1985	61690086	She saved my life, man!\nI'm not gonna abandon her to some sick experiment of Amada's!		あいつは俺の命を救った\nあいつのおかげで俺は生きてるんだ！
+2356	61690090	Listen to yourself!		あいつはロボットだ！
+2507	61690092	Her momma was a scrap-head! 		人間の女そっくりのな
+2663	61690094	That makes Faye a scrap-head, and you a... 		ガキさえ産まなきゃ最高の……
+2837	61690096	A scrap-lover!		おもちゃだぜ！
+3243	61690100	You say that again! Say it again, dammit!		聞こえなかったぜ。もう一度言ってみろ！
+4162	61690110	Oi, you pair!		おい、そこの二人！
+5188	61690120	You two been married long?		喧嘩は後にしろ
+5344	61690122	Pipe down and get over here and help!		手を貸してくれ
+5583	61690125	Shit...		くそ……
+6014	61690130	Charlie... what exactly do you expect to find?		チャーリー。この棺がなんだっていうの？
+7289	61690144	I got a bad feeling about this.		開けて確かめる
+7477	61690146	Now... heave!		いくぞ
+7863	61690150	Huh? A dead body, who could have expected that?		棺桶から死体だ。こりゃ意外だったな
+8733	61690160	Very funny.		面白いね
+9073	61690164	What I'm more interested in is 		だが問題は……
+9258	61690166	who this is... and why he has pride of place here.		これが誰の……　遺体かってことだ
+10501	61690180	Who cares?		どうでもいい
+10903	61690185	It's probably just Amada's father, or something.		天田の親父とか、そんなとこだろ？
+11343	61690190	Just, give it a second while I analyze the DNA.		ＤＮＡを分析中だ。少し黙っててくれ
+12218	61690200	What this can't be right.		なんてこった
+13271	61690210	What? It's not his dad?		もうわかったのか？
+14207	61690220	No,		ああ……
+14583	61690224	it's Amada.		こいつは……
+14775	61690226	Yoji Amada.		天田
+15162	61690230	I think your little gadget is broken there.		残念だったな、チャーリー
+15599	61690235	We just saw Amada a couple hours ago!		天田なら２時間前に会ったぜ
+16158	61690240	I...		しかし……
+17123	61690250	Shit! Incoming!		くそ……　上等だぜ！
+10346	61710000	Amada...?		天田……？
+11176	61710010	You were in fact correct, Sergeant.		天田博士なら……
+11587	61710015	The body in the casket is my father.		その棺で眠っている
+12132	61710020	That's bollocks.		だったら……
+12564	61710025	Nobody is an exact DNA match to their parent.		こいつはいったい誰なんだ？　ダン
+13091	61710030	I don't think he means biological, Charlie. \nScan him.		やつの体をスキャンしてみてくれ。チャーリー
+14027	61710040	I had to kill him. It was... 		私は天田博士の……
+14486	61710045	necessary to my survival.		ただ一人の息子
+15070	61710050	It's just a basic robot, remote controlled.		こいつはロボットだ
+15420	61710054	The central unit must be nearby.		
+15984	61710060	Listen, and I will tell you the truth.		ＩＲＴＡの諸君
+16429	61710065	Perhaps then, \nyou will understand that I have already achieved victory.		私は天田の創り出した人工知能だ
+18764	61720000	Forty years ago,		４０年前
+19095	61720004	Alexander Bergen stole Dr. Amada's life's work.		
+19653	61720010	Patents and inventions that would change robotics forever.		

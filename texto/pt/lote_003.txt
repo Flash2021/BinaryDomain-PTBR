@@ -1,0 +1,99 @@
+9880|Dan se infiltrou no dique\ne precisa abrir caminho pelas\nforças de segurança até\nas favelas.
+9968|Dan passou pelo dique e\nagora segue para as favelas\nbaixas para se reunir com\nas forças multinacionais.
+10041|A equipe vai a um bar nas\nfavelas para se encontrar\ncom o contato japonês.
+10135|A equipe atravessa as defesas\ndas favelas para chegar ao\nsubterrâneo de Shibuya, onde\no contato os espera.
+10224|A equipe avança pelo\nsubterrâneo em busca\ndo contato.
+10302|Perseguido pelas forças do\nMinistério do Interior, Dan\nsegue para os túneis\nalagados do metrô.
+10391|A equipe vai até um elevador\ndo sistema de esgoto para\nchegar à Cidade Alta.
+10468|Dan se infiltrou na Cidade\nAlta e agora espera o\ncontingente francês.
+10543|Dan cai na rede de defesa\nda Cidade Alta. O grupo se\ndivide em duas equipes para\nabrir caminho e escapar.
+10629|Dan avança para encontrar a\nequipe avançada. Ele segue\npara o terraço do\nAgrocentro.
+10788|A equipe vai até o vagão da\nfrente para impedir que o\ninimigo tome o\nmonotrilho.
+10863|Dan segura Faye, ferida,\ne precisa repelir a equipe\nde perseguição do Ministério\ndo Interior.
+10957|Dan se une à Resistência\njaponesa para enfrentar\na equipe de perseguição do\nMinistério do Interior.
+11040|Dan chegou ao esconderijo\nda Resistência. Faye recebe\ntratamento para os ferimentos.
+11136|Fugindo do esconderijo\nda Resistência, Dan segue\npara a Amada Corp.
+11223|Dan se infiltra na Amada Corp.\npara obter dados sobre\nos Hollow Children.
+11310|Dan abre caminho pela\nsegurança interna da Amada\nCorp. a caminho do\nandar de P&D.
+11392|Dan cai numa armadilha de\nAmada. Ele se une ao\ndetetive japonês Kurosawa\npara escapar.
+11475|Dan informa ao QG que\nencontrou Amada e mais\numa vez segue para o\nandar de P&D.
+11553|Faye se revela um híbrido\nde humano e máquina. A\nequipe segue para o\nponto de extração.
+11632|Dan parte para destruir a\ninteligência artificial que\nAmada criou.
+11993|Reiniciar
+12087|Voltar ao Menu Principal
+12182|Pressione
+12355|Um membro da equipe morreu
+12625|*Indisponível\nna demo.
+12718|Sistema de reabastecimento rápido\npara equipes de segurança. Use\ncréditos de dinheiro eletrônico para\ncomprar equipamento, munição e kits.
+12820|Sistema de melhoria de equipamento.\nUse créditos de dinheiro eletrônico\nIEMO para comprar melhorias\npara o equipamento.
+12932|Comprar item
+13042|Reabastecer munição
+13149|Recarregar
+13877|Melhorar arma
+17818|Munição de Pistola
+18807|Munição de Fuzil de Assalto
+19699|Munição de Fuzil de Precisão
+20612|Munição de Espingarda
+21679|Munição de Metralhadora Leve
+21875|Munição de Submetralhadora
+23088|Granada PEM
+404|Carga Bosônica
+500|Lança-Foguetes
+590|Granada Kiss
+683|Fuzil de Assalto
+874|Espingarda
+1035|Metralhadora Leve
+1129|Pistola
+2126|Submetralhadora
+2318|Nanomáquina
+17086|Kit de Primeiros Socorros\nQtd.: 1\n \nRecupera do\nestado crítico.
+17174|Munição de Fuzil de Assalto\nQtd.: 50 \n\nAumenta em 50 a munição de\ntodos os fuzis de assalto equipados.
+17254|Lança-Foguetes Tipo 79 da \nNagato Industries.\nPente: 1\nMunição máx.: 2\n\nDispara foguetes de alto \ndano explosivo.\n*Ao comprar, substitui a\narma secundária\nequipada no momento.
+17332|Granada de Fragmentação\nQtd.: 1\n \nExplode após um tempo,\ncausando alto dano\nexplosivo.\n*Equipada automaticamente\nao comprar. A granada equipada\nantes será descartada.
+17426|Granada Kiss\nQtd.: 1\n\nGranada adesiva "kiss" que\ngruda em qualquer superfície,\ncausando alto dano explosivo.\n*Ao comprar, substitui\nqualquer outro explosivo\nequipado no momento.
+17525|Carga Bosônica\nQtd. de carga: 100\n \nCarrega a barra Bosônica\nnecessária para disparar a\nRajada de Choque.
+17613|Munição de Fuzil de Precisão\nQuantidade: 15\n\nAbastece o fuzil de precisão\nequipado com 15 balas.
+17718|Munição de Espingarda\nQuantidade: 15\n\nAbastece a espingarda\nequipada com 15 cartuchos.
+17819|Munição de Metralhadora Leve\nQuantidade: 50\n\nAbastece a metralhadora leve\nequipada com 50 balas.
+17924|Fuzil de Assalto Akagi-74\nPente: 30\nMunição máx.: 450\n\nNo modo rajada, dispara rajadas\nde três tiros. Tem alto poder\nofensivo, mas em troca tem\nmuito recuo.
+18019|Fuzil de Precisão Yamato-50\nPente: 4\nMunição máx.: 12\n\nFuzil de precisão de ferrolho.\nO poder ofensivo é bem alto,\nmas o recuo também.
+18112|Espingarda Yamato-51\nPente: 4\nMunição máx.: 16\n\nEspingarda de bombeamento de\nalta potência. Elogiada pelo\npoder devastador, mas também\ntem recuo forte.
+18200|Metralhadora Akagi-78\nPente: 65\nMunição máx.: 700\n\nMetralhadora leve projetada\npara ter muita munição.\nTem alto poder ofensivo,\nmas também muito recuo.
+18278|Shinano-80\nPente: 8\nMunição máx.: [[KIGOU:INFINITE]]\n\nPistola projetada para ter\nalto poder de fogo. Mas tem\npouca munição e muito recuo.
+18355|Lança-Foguetes Antirrobô\nHEMWL-3.8\nPente: 1\nMunição máx.: 2\n\nLança-foguetes com uma\ncarga bem devastadora.
+18535|Jugland R93\nPente: 6\nMunição máx.: 16\n\nFuzil de precisão semiautomático.\nFamoso pela alta \nprecisão e pelo pouco recuo.
+18630|Espingarda HIG-S8\nPente: 6\nMunição máx.: 20\n\nEspingarda de bombeamento.\nTem alto poder ofensivo e\nlongo alcance.
+18808|Schwarzlose M-489 SAW\nPente: 55\nMunição máx.: 700\n\nMetralhadora leve com alta\ncadência de tiro. Tem alto poder\nofensivo, mas muito recuo.
+18980|Fuzil de Assalto RAOW-R8\nPente: 40\nMunição máx.: 350\n\nFuzil de assalto com alta cadência\nde tiro, mas causa pouco dano\ne tem muito recuo.
+19053|Fuzil de Precisão RAOW-SR1\nPente: 6\nMunição máx.: 24\n\nFuzil de precisão semiautomático.\nO recuo foi minimizado e a\ncapacidade de munição é alta.
+19146|Espingarda RAOW-S7\nPente: 8\nMunição máx.: 28\n\nEspingarda totalmente automática.\nTem pouco poder ofensivo, mas \natira em sequência rápida.
+19241|Pistola-Metralhadora LE-18\nPente: 10\nMunição máx.: [[KIGOU:INFINITE]]\n\nPistola-metralhadora totalmente\nautomática. Elogiada pela alta\ncadência de tiro; o recuo também é alto.
+19330|Submetralhadora Akagi-77\nPente: 45\nMunição máx.: 700\n\nSubmetralhadora otimizada para\nter muita munição, voltada\npara tiroteios prolongados,\nmas tem pouco poder ofensivo.
+19414|Submetralhadora HIG-PDW44\nPente: 40\nMunição máx.: 600\n\nSubmetralhadora com alta\ncadência de tiro. Tem pouco poder\nofensivo, mas também pouco recuo.
+19505|Granada de Chaff\nQuantidade: 1\n\nExplode no chão e libera\numa descarga eletromagnética\nque confunde os robôs.\n*Equipada automaticamente\nao comprar. A granada equipada\nantes será descartada.
+19602|Isca Holográfica\nQuantidade: 1\n\nApós um tempo, projeta um\nholograma onde foi lançada.\nÚtil para atrair o inimigo.\n*Equipada automaticamente\nao comprar. A granada equipada\nantes será descartada.
+19700|Bomba Remota\nQuantidade: 1\n\nDepois de lançada, explode\nquando o botão é apertado.\nCausa dano grande.\n\n*Equipada automaticamente\nao comprar. A granada equipada\nantes será descartada.
+19788|Assalto: \nReforço Vital I\nQuantidade: 1\n\nNanomáquina que aumenta\na vida base em 8%.\n(Só para Dan)
+19865|Assalto: \nReforço Vital II\nQuantidade: 1\n\nNanomáquina que aumenta\na vida base em 10%.\n(Só para Dan)
+19948|Assalto: \nReforço Vital III\nQuantidade: 1\n\nNanomáquina que aumenta\na vida base em 10%.\n(Só para Dan)
+20035|Assalto: \nAprimoramento Físico I\nQuantidade: 1\n\nNanomáquina que aumenta\na vida base em 10%.\n(Só para Dan)
+20123|Assalto: \nAprimoramento Físico II\nQuantidade: 1\n\nNanomáquina que aumenta\na vida base em 12%.\n(Só para Dan)
+20214|Assalto: \nAprimoramento Físico III\nQuantidade: 1\n\nNanomáquina que aumenta\na vida base em 15%.\n(Só para Dan)
+20308|Assalto: \nAutorreparo I\nQuantidade: 1\n\nNanomáquina que acelera\na cura automática em 1,2 vez\no ritmo normal.\n(Só para Dan)
+20406|Assalto: \nAutorreparo II\nQuantidade: 1\n\nNanomáquina que acelera\na cura automática em 1,5 vez\no ritmo normal.\n(Só para Dan)
+20510|Assalto: \nProteção contra Tiros I\nQuantidade: 1\n\nNanomáquina que aumenta\na defesa em 8%.\n(Só para Dan)
+20613|Assalto: \nProteção contra Tiros II\nQuantidade: 1\n\nNanomáquina que aumenta\na defesa em 10%.\n(Só para Dan)
+20702|Assalto: \nProteção contra Tiros III\nQuantidade: 1\n\nNanomáquina que aumenta\na defesa em 15%.\n(Só para Dan)
+20787|Assalto: \nPele à Prova de Balas I\nQuantidade: 1\n\nNanomáquina que aumenta\na defesa em 10%.\n(Só para Dan)
+20884|Assalto: \nPele à Prova de Balas II\nQuantidade: 1\n\nNanomáquina que aumenta\na defesa em 12%.\n(Só para Dan)
+20981|Assalto: \nPele à Prova de Balas III\nQuantidade: 1\n\nNanomáquina que aumenta\na defesa em 18%.\n(Só para Dan)
+21069|Assalto: \nRevestimento Protetor\nQuantidade: 1\n\nNanomáquina que aumenta\na defesa em 10%.\n(Só para Dan)
+21166|Assalto: \nRegeneração Muscular I\nQuantidade: 1\n\nNanomáquina que aumenta\no poder de ataque corpo a corpo\nem 10%.\n(Só para Dan)
+21262|Assalto: \nRegeneração Muscular II\nQuantidade: 1\n\nNanomáquina que aumenta\no poder de ataque corpo a corpo\nem 15%.\n(Só para Dan)
+21371|Assalto: \nReforço de Esquiva I\nQuantidade: 1\n\nNanomáquina que melhora\na capacidade de desviar de\nataques ao se esquivar.\n(Só para Dan)
+21476|Assalto: \nReforço de Esquiva II\nQuantidade: 1\n\nNanomáquina que melhora\na capacidade de desviar de\nataques ao se esquivar.\n(Só para Dan)
+21577|Assalto: \nMão Rápida  \nQuantidade: 1\n\nNanomáquina que aumenta a\nagilidade das mãos, acelerando\na recarga em 1,5 vez.\n(Só para Dan)
+21680|Assalto: \nPorta-Granadas\nQuantidade: 1\n\nUnidade para guardar granadas.\nAumenta em um o número\nmáximo de granadas\nque dá para levar.\n(Só para Dan)
+21876|Assalto: \nReforço de Confiança\nQuantidade: 1\n\nFacilita o aumento da Confiança.\n(Só para Dan)
+21961|Assalto: \nBolsa Médica I\nQuantidade: 1\n\n\nUnidade que permite levar \nmais kits de primeiros socorros.\nAumenta em um o número\nmáximo de kits.\n(Só para Dan)
+22055|Assalto:\nBolsa Médica II\nQuantidade: 1\n\nUnidade que permite levar\nmais kits de primeiros socorros.\nAumenta em dois o número\nmáximo de kits.\n(Só para Dan)

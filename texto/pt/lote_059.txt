@@ -1,0 +1,162 @@
+3715|Bem, não é hora nem lugar, então aguente.{t99}
+8765|Falar é fácil!\nNão é você que tá prestes a se cagar todo.{t126}
+14229|Ocupado!{t61}
+15176|Que barulheira é essa lá fora?{t74}
+16177|O inimigo?! Logo agora?!{t123}
+18080|Isso! Um banheiro!{t73}
+22959|A natureza chama!{t60}
+4365|(geme){t68}
+8845|Os humanos são criaturas tão inconvenientes.{t109}
+13009|T-temos companhia!{t57}
+17890|Shindo! Dá para se apressar e nos dar uma mão?!{t94}
+23164|M-me dá um minuto, pode ser?! Tô quase acabando!{t110}
+4185|Ande logo!{t55}
+18511|Ufa. Por um minuto,\nachei que não ia dar tempo.{t102}
+22960|Ei, essa fala é minha!{t63}
+4839|Tô me sentindo ótimo agora, um novo homem!\nVamos continuar! Mexam-se!{t154}
+9195|Então os banheiros são um lugar onde os humanos\nse rejuvenescem? C'est magnifique.{t192}
+21139|Vamos passar por aqui.{t51}
+3169|A gente não tá sozinho. Cuidado aí.{t87}
+6357|Um beco sem saída. Teremos que encontrar outro caminho.{t83}
+11019|Há uma escada de emergência adiante.\nDevemos tentar por ali.{t119}
+15177|Localização dos intrusos confirmada.{t70}
+19928|Eles estão na passarela do prédio B.{t86}
+5947|Tem certeza de que é uma boa ideia?\nTem que ter outro caminho.{t139}
+10280|Esta é a única rota. Devemos seguir por aqui.{t110}
+14701|Bem, vocês ouviram. Vamos pelo caminho difícil.{t90}
+20106|Entrando no modo de eliminação de intrusos.{t93}
+1471|A gente tem que dar um jeito no escudo!{t72}
+5852|Dê um jeito naquele escudo!{t68}
+10523|Devemos dar um jeito naquele escudo à prova de balas.{t99}
+15345|Ha ha! Boa! Segura as balas com essa coisa!{t128}
+19671|Perfeito! Esse escudo é exatamente do que precisamos!{t94}
+1654|Magnifique, monsieur.\nPodemos avançar direto em frente com esse escudo.{t136}
+6358|Beleza, vamos empurrar esse carrinho pra fora do caminho.{t95}
+10762|Dan, me dá uma mão.{t62}
+15178|Vamos!{t40}
+166|Esta passagem leva à linha de P&D.{t103}
+4555|Talvez encontremos os dados de desenvolvimento\ndo programa Hollow Children lá.{t116}
+9537|Bah. Um monte de lixo inútil, se quer saber.{t106}
+13655|Bem, podemos pelo menos encontrar algumas pistas.\nVamos apertar o passo.{t108}
+8474|A segurança não demorou pra aparecer.{t80}
+12594|Há hostis dos dois lados.{t77}
+17689|Mudando para o modo de combate.{t79}
+4840|A porra do portão tá fechada. E agora?{t100}
+9196|É improvável conseguirmos abri-lo, mas talvez eu consiga\nliberar a trava desta porta. Um momento, por favor.{t221}
+13851|Ele é muito útil mesmo. Agora eu quero um.{t109}
+18599|Agora está aberta. Entrez, s'il vous plaît.{t97}
+14046|Alguém mais reparou que a gente é os únicos humanos aqui dentro?\nNem um funcionário sequer.{t165}
+18784|Mesmo de noite, isso não é normal pra esse lugar.{t86}
+465|Talvez a Amada já saiba faz tempo que vocês vinham.{t96}
+5120|E se for o caso,\nvai saber o que mais eles previram.{t143}
+9624|Eles podem estar vigiando a gente agora mesmo\ne dando boas risadas.{t112}
+14230|Afinal, eles são uma turma hilária.{t67}Por baixo dos panos, eles despejam milhões\nno Ministério do Interior.{t152}
+18956|E em troca ganham contratos enormes\npra construir os níveis superiores de Tóquio.{t152}Enquanto a terra afundava, a Amada ficava gorda e rica.{t103}
+652|Pra mim, a Amada e o Ministério são\nduas cobras do mesmo ninho venenoso.{t153}Não existe gente mais baixa.{t66}
+4928|Sei que você tem opiniões fortes sobre isso, Shindo,\nmas precisa calar a boca.{t105}Podemos ser atacados a qualquer momento.{t75}
+9855|Eu sei disso. Não sou nenhum amador, né?\nVocês não teriam chegado tão longe sem mim.{t177}
+14415|Não adianta negar. Não tem dúvida. A Amada\ne o Ministério dá no mesmo.{t192}
+19210|E são esses desgraçados que deixaram todo mundo\nlá embaixo nas favelas apodrecendo.{t135}
+10018|O quê? Que porra você tá dizendo?!{t83}
+14603|Se você não enxerga o que há de errado com os dois,\na gente tem um problema. De que lado você tá?{t140}
+1008|[Para o Dan] Tinha que dar uma de engraçadinho, né? Merdinha...{t96}
+5677|Que bicho te mordeu?\nEu é que devia estar puto aqui.{t121}
+10104|A Amada e o Ministério são os desgraçados\nque deixaram todo mundo lá embaixo nas favelas apodrecendo.{t140}
+14886|Eles são o inimigo. Não eu.{t72}
+5948|O quê, tá tirando com a minha cara? Isso não é piada, Dan.{t110}
+19759|Ei, Dan! Tá me ouvindo?{t83}
+10524|O quê? Você não tá falando coisa com coisa.{t80}
+15346|Esquece.\nEu sei que os problemas do Japão não significam porra nenhuma pra você.{t119}
+20015|Ei, é com esse tipo de gente que a gente tá lidando.{t88}
+10763|Não é hora pra gracinha, Dan.\nÉ com esse tipo de gente que a gente tá lidando.{t144}
+1915|Que foi, finalmente ficou com medo?\nTô te falando, é com esse tipo de gente que a gente tá lidando.{t169}
+15710|O que você tá dizendo? Não tô te entendendo, cara.{t97}
+20484|Quer dizer, a Amada é hilária mesmo.{t65}Por baixo dos panos, eles despejam milhões\nno Ministério do Interior.{t131}
+6731|Você acha que não? Eu não teria tanta certeza.{t101}
+11198|Se eu estiver certo e eles estiverem esperando a gente,\nvai saber o que mais eles previram.{t161}
+20678|Calma. Só tô pensando alto.{t86}
+2290|Se eu estiver certo e eles estiverem esperando a gente,\nvai saber o que mais eles previram.{t141}
+11281|Porra, que excesso de confiança, hein?{t79}
+2527|Dan, tá me ouvindo?{t78}
+7148|Se eu estiver certo e eles estiverem esperando a gente,\nvai saber o que mais eles previram.{t152}
+16356|O quê? Você ao menos sabe do que eu tô falando?{t96}
+21043|Se eu estiver certo e eles estiverem esperando a gente,\nvai saber o que mais eles previram.{t149}
+22127|Então aquela coisa era só um robô de segurança?{t90}Meio pesado para uma empresa de robótica,\nnão acha? Mal posso esperar para ver o que vem a seguir.{t167}
+3716|Talvez haja mesmo Hollow Children aqui.{t75}Eles não precisariam de uma segurança dessas\nse não estivessem escondendo alguma coisa.{t101}
+8211|Claro, quanto mais difícil a fechadura,\nmais vontade você tem de arrombá-la. Certo?{t130}
+12694|É, imaginei.\nAcho que finalmente estou começando a entender você.{t125}
+18081|Ei, chega de papo. Vamos andando logo.{t100}
+22743|Shindo. Talvez devêssemos demonstrar tato\ne dar um tempo ao jovem casal.{t170}
+3999|Tudo bem, tudo bem! Vamos, Dan.\nEstamos atrasando os irmãos chatos.{t131}
+8475|Próxima parada, o andar de P&D. Fique em guarda.{t102}
+13010|Bem, eu não vou ficar aqui.\nEntão, a menos que queira ir sozinho, pare de criar caso.{t149}
+17786|Vamos. Próxima parada, o andar de P&D.\nFique em guarda.{t126}
+22653|Não é bem uma boa hora, Dan. Infelizmente.{t109}
+8664|Algo errado? Queria que você conversasse comigo.{t110}
+18082|O quê?\nÀs vezes sinto que não estamos nos comunicando direito.{t127}
+4366|Sério?\nTalvez você não se conheça tão bem quanto pensa.{t115}
+23058|Ei, não fique bravo comigo. O que eu disse?{t104}
+18512|Tudo bem, tudo bem! Vamos, Dan.\nEstamos atrasando os irmãos chatos.{t130}
+59|Por que está pedindo desculpas? Algo errado?{t96}
+18600|Hora de trabalhar, sargento. Podemos brincar depois.{t117}
+14047|Por que tão quieto? Está me escutando?{t95}
+9703|Isso... Não sei o que você quer dizer.\nO que está dizendo?{t129}
+9856|Sem tempo para piadas, certo? Tente se concentrar.{t98}
+14416|Talvez haja mesmo Hollow Children aqui.{t78}Eles não precisariam de uma segurança dessas\nse não estivessem escondendo alguma coisa.{t103}
+924|Qual é o problema?\nDan, está me escutando? ...Deixe para lá.{t127}
+14703|Não foi isso que eu quis dizer. Só estou dizendo...{t93}
+16951|Destranquei o portão, vamos logo.{t82}
+17229|Liberei a trava daquele portão.\nPodem prosseguir dali.{t140}
+17311|O portão tá destrancado agora. Pode passar.{t75}
+21648|Argh, nem sei por onde começar.\nUma busca completa levaria uma eternidade.{t141}
+22030|Por onde a gente começa a procurar? Vamos ficar aqui\no dia inteiro se não tiver uma pista.{t146}
+3359|Ei, viram algum lugar onde eles possam guardar dados\nsobre o programa Hollow Children?{t127}
+3717|Ei, viram alguma coisa suspeita, tipo um lugar onde eles\npossam guardar dados sobre os Hollow Children?{t146}
+7884|Encontrei um laboratório no fundo deste andar.\nVocês devem começar a busca por lá.{t126}
+12322|Este andar é um labirinto, mas eu ajudo a orientar vocês.\nApenas sigam as minhas instruções.{t145}
+17586|Entendido. Mostra o caminho.{t72}
+22345|Parece que tem um laboratório no fundo desse andar.\nComecem a procurar por lá.{t116}
+3903|Esse andar inteiro é uma bagunça,\nentão deixa que eu oriento vocês. É só ouvir o que eu disser.{t152}
+8052|Entendido, senhor navegador.{t66}
+12791|Parece haver um laboratório no fundo\ndeste andar. A busca deve começar por lá.{t171}
+17587|Eu os ajudarei a se orientar. Devem ouvir\nas minhas instruções para não se perderem de vez.{t178}
+11282|Avise se se perder.{t59}
+11528|Eu ajudarei se o senhor se perder.{t83}
+11610|Dá um grito se se perder.{t63}
+16094|O quê? Você se perdeu?{t59}
+16357|O senhor se perdeu?{t64}
+16451|O quê, se perdeu?{t69}
+20760|Vire à direita ali.{t45}
+21044|Siga à direita a partir daquele ponto.{t76}
+21231|Vira à direita ali.{t48}
+2443|Vire à esquerda ali.{t44}
+2686|Siga à esquerda a partir daquele ponto.{t83}
+2774|Vira à esquerda ali.{t45}
+7149|Continue em frente.{t48}
+7401|Continue seguindo em frente, s'il vous plaît.{t83}
+7500|Continua seguindo em frente.{t57}
+11529|Depois, você vai virar à direita.{t61}
+11779|Em seguida, o senhor deve ir à direita.{t67}
+11863|Depois, vira à direita.{t51}
+16358|Agora, vire à esquerda.{t59}
+16653|Desta vez, o senhor deve ir à esquerda.{t78}
+16753|Dessa vez vai pra esquerda.{t50}
+21045|Volte.{t36}
+21342|Volte, s'il vous plaît.{t65}
+21449|Não, volta.{t52}
+2687|Não! Por aí, não!{t54}
+2954|Receio que o senhor tenha ido pelo caminho errado.{t94}
+3057|Você tá indo pelo caminho errado!{t55}
+7227|Ei, está me escutando?{t57}
+7501|Pardon, monsieur, mas consegue me ouvir com clareza?{t95}
+7604|Qual é! Você tá me ouvindo?{t79}
+11691|Não, pare!{t46}
+11964|Pare, s'il vous plaît!{t66}
+12055|Para aí mesmo!{t46}
+16452|Espere, vou verificar uma coisa.{t58}
+16857|Aguarde um momento,\ns'il vous plaît. Preciso verificar uma coisa.{t108}
+16952|Espera. Quero verificar uma coisa.{t84}
+21551|A recepção aqui é péssima.\nSerá que o sinal está fraco?{t116}
+21841|A qualidade do sinal aqui está abaixo do padrão.\nConsegue me ouvir, monsieur?{t139}
+21931|A recepção aqui é uma bosta. Ei, tá me ouvindo?{t117}
+3058|O sinal voltou. Deve ficar mais fácil conversar agora.{t99}

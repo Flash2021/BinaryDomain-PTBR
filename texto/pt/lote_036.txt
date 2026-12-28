@@ -1,0 +1,220 @@
+10584|O que é isso? Tá puto e por isso me ignora?!{t102}
+10665|Então agora você me odeia a ponto de me dar gelo?!{t79}
+10740|Monsieur,\nsua insatisfação deve ser grande para não merecer resposta.{t143}
+10824|Me ignorando, é? Tá furioso assim?{t112}
+20835|Foi mal, cara, não deu pra ouvir!{t63}
+20934|Desculpe, não estou ouvindo direito!{t84}
+21030|Desculpe, só estou ouvindo chiado!{t61}
+21115|Foi mal, não entendi!{t58}
+21212|Está muito difícil de ouvir.{t77}
+21314|Tô com dificuldade pra te ouvir.{t70}
+21430|Tá difícil de ouvir.{t56}
+7053|Não tô te ouvindo bem, cara.{t66}
+7129|Não estou ouvindo você direito.{t61}
+7213|Barulho demais. O quê?{t66}
+7291|Não ouvi isso.{t44}
+7384|Estou com dificuldade para ouvir.{t75}
+7480|Não tô te ouvindo muito bem.{t63}
+16250|Que porra você tá dizendo?!{t63}
+16328|O que você está dizendo?!{t58}
+16432|Você está balbuciando!{t49}
+16529|Não dá pra entender o que você tá dizendo!{t69}
+16628|Não consigo ouvi-lo.{t58}
+16732|O que você acabou de dizer?!{t55}
+21723|Hã? O que você disse?{t67}
+21814|Desculpe, o que você está dizendo?{t65}
+21919|Não ficou claro, repita, por favor.{t61}
+22008|O quê? O que você disse?{t63}
+22105|Pardon? O senhor disse o quê?{t63}
+22204|O que você disse?{t44}
+7866|O que você disse?{t41}
+7952|O que você está dizendo?{t52}
+8036|O que você está me dizendo?{t45}
+8110|Espera. O que você tá me dizendo?{t55}
+8192|Pardon? O que foi que o senhor disse?{t84}
+8282|Hã? O que foi isso?{t62}
+17125|Como é que é?!{t40}
+17207|Mais devagar. O que foi isso?{t69}
+17294|Que lenga-lenga é essa?{t62}
+17374|Você não está falando coisa com coisa.{t66}
+17474|Pardon, monsieur? O senhor não está fazendo sentido.{t99}
+17570|Hã? O que você disse?!{t71}
+22633|Calma aí, mano, você tá enrolando.{t70}
+22723|Não estou entendendo, Dan. Repita.{t88}
+22819|Não fique esquisito comigo, sargento. Fale direito.{t85}
+22931|Você não tá falando muito coisa com coisa.{t63}
+23044|Sinto muito, mas não consigo compreender.{t96}
+23141|Opa, opa, calma.{t77}
+17970|Para de enrolar!{t47}
+18151|Tente fazer algum sentido!{t63}
+18237|Quer parar de tagarelar?!{t65}
+18315|O quê? Você não tá falando coisa com coisa!{t82}
+18395|Não compreendo!{t67}
+18487|Ficar enrolando comigo não vai ajudar!{t63}
+251|Que foi isso? Ficou puto, foi?{t67}
+447|O que você disse? Eu te deixei com raiva?{t95}
+541|O quê? O que foi? Está chateado?{t82}
+636|Como é? Eu te irritei?{t72}
+732|Pardon, monsieur. Está descontente?{t104}
+830|O que você tá dizendo? Não gostou?{t85}
+9524|O quê? Ficou puto?{t64}
+9604|O que você disse? Ficou bravo ou algo assim?{t94}
+9685|O quê? Está tão chateado assim?{t59}
+9760|Como é? O que te deixou tão chateado?{t75}
+9836|Pardon. Está tão descontente assim?{t88}
+9921|O que você tá dizendo? Ficou tão engasgado assim?{t101}
+10002|Peraí, o quê? Odiou tanto assim a minha sugestão?{t108}
+18857|Porra, olha você enrolando. Tá puto assim, saquei.{t114}
+18939|Não entendo você. Eu te chateei tanto assim?{t122}
+19015|Pare de tagarelar, sargento! O que deu em você?{t96}
+19097|Como é? Você me odeia tanto assim?{t86}
+19193|O senhor desafia a compreensão.\nEstá tão descontente assim?{t117}
+19287|O que você tá dizendo? Não confia nem um pouco em mim?{t101}
+19744|Nem precisei pedir, né? Mandou bem, mano.{t93}
+19827|Que ação rápida. Bem impressionante.{t100}
+19908|Trabalho rápido, sargento. Continue assim!{t68}
+19996|Eu devia ter poupado o fôlego. Você é bom.{t84}
+20083|A sua presteza é inspiradora, monsieur.{t99}
+20172|Da próxima vez eu já sei que é pra ficar quieto. Boa.{t137}
+20263|Rápido como sempre. Eu não devia ter me preocupado.{t106}
+14211|Ô, eu vou! Me cobre, mano!{t68}
+14308|Deixe comigo! Dan, me dê cobertura!{t74}
+14402|Eu faço o resgate. Proteja a minha retaguarda!{t80}
+14489|Eu vou! Me dá apoio, por favor!{t74}
+14586|Eu farei o resgate. Me dê apoio, s'il vous plaît!{t130}
+14683|Beleza, deixa comigo. Dan, você é o meu apoio!{t116}
+14779|Não tem jeito. Eu vou. Você dá o apoio.{t79}
+637|Porra, acho que eu vou ter que fazer isso. Me cobre!{t115}
+733|Tudo bem, eu vou. Por favor, me dê cobertura.{t99}
+831|Não há escolha, eu faço o resgate.\nDan, você fica no apoio.{t116}
+911|Tá bom, então. Eu vou. Você faz o apoio!{t111}
+991|Então eu irei. Me dê apoio, s'il vous plaît.{t102}
+1086|Tá, eu tenho que ir. Me dá cobertura!{t87}
+9761|Ô, chega. Eu vou. Pelo menos me cobre!{t109}
+9837|Esquece, eu faço. Só me dê cobertura ou algo assim.{t109}
+9922|Quer algo bem feito, faça você mesmo...\nPelo menos me dê cobertura!{t113}
+10003|Que seja, eu faço. Dá pelo menos pra me dar apoio?{t106}
+10086|Monsieur, no mínimo, espera-se o seu apoio.{t104}
+10179|Vai pro inferno! Pelo menos me cobre enquanto eu vou!{t98}
+22820|O serviço de médico é todo seu, mano!{t84}
+22932|Estou contando com você para o resgate!{t71}
+23045|Desculpe, mas este resgate é todo seu. Vá logo!{t98}
+23142|Esse resgate é com você. Vai lá!{t89}
+23237|Sinto muito impor isso. Deixarei o resgate com o senhor.{t135}
+49|Beleza, Dan, tô confiando em você pra ser o herói!{t101}
+146|O nosso companheiro tá morrendo! Anda!{t64}
+8829|Então o médico é você, cara! Vai!{t73}
+8909|Ande logo com o resgate! Estou contando com você!{t97}
+8995|Vá ajudar! Estou dependendo de você!{t78}
+9075|Esse resgate é com você! Não faz cagada!{t92}
+9166|Monsieur, o senhor deve fazer o resgate, s'il vous plaît.{t104}
+9347|Vai ajudar, cara! Rápido!{t82}
+18152|Anda logo, médico! Mexe-se!{t67}
+18316|Pegue o kit médico e vá! Agora!{t82}
+18396|O tempo está acabando! Faça o resgate!{t99}
+18488|Para de enrolar e ajuda! Vai, vai, vai!{t110}
+18585|O senhor deve prosseguir com o resgate imediatamente.{t92}
+18678|Não tem tempo a perder! Corre, desgraçado!{t85}
+21724|Você tá mais perto, cara.{t52}
+21815|Você está mais perto, não está?{t62}
+21920|Dan, você está mais perto do que eu.{t55}
+22009|Você não tá mais perto?{t48}
+22106|O senhor está mais próximo.{t73}
+22205|Você tá mais perto, né?{t49}
+22312|Você tá mais perto, de qualquer jeito.{t53}
+6802|Anda com esse resgate, mano! O tempo tá correndo!{t88}
+6890|Dan, rápido! Não podemos perder ninguém!{t104}
+6972|Cadê o resgate?! Rápido!{t79}
+7054|Ei, você! Faz logo esse resgate!{t90}
+7130|Se o senhor não se apressar, a morte é inevitável.{t91}
+7214|Esse ferimento não vai sarar sozinho! Anda!{t91}
+7292|Por que você tá enrolando?! Rápido com o kit médico!{t86}
+1452|Qual é, Dan? Não tava escutando, mano?{t75}
+1546|O que foi, Dan? Você não me ouviu?{t85}
+1634|Algum problema, sargento?\nO senhor não costuma ignorar ordens.{t100}
+1724|Dan, você tava me escutando, afinal?{t83}
+1811|O que há de errado? O senhor não estava escutando?{t79}
+1892|Ei, ei, qual é? Tava prestando atenção?{t133}
+10506|Ô! Você me desligou ou o quê?!{t80}
+10585|Ei! Você não me ouviu?{t86}
+10666|Dan! Não ignore as minhas ordens!{t80}
+10741|Ei! Você não me ouviu?!{t65}
+10825|Não consigo compreender o seu comportamento, monsieur.{t97}
+10907|Ei! Prestou atenção no que eu falei?!{t89}
+11004|Que porra você tá fazendo? Trabalha em equipe!{t85}
+19997|Ei! Que porra você tá aprontando?!{t73}
+20084|Ei! Quer criar juízo de uma vez?!{t79}
+20173|Chega de insubordinação, sargento!{t89}
+20264|Tá pensando o quê?! Para de palhaçada!{t93}
+20364|O que o senhor está fazendo? Chega, s'il vous plaît.{t102}
+20466|Por que você tá sendo tão babaca?! Faz o seu trabalho direito!{t113}
+448|Valeu, cara. Mais uma que eu fico te devendo.{t92}
+542|Obrigada. Você me salvou.{t69}
+638|Obrigado, soldado. Agradeço.{t65}
+734|Valeu por me resgatar.{t66}
+832|Sinto muito por incomodá-lo.{t73}
+912|Valeu. Sem você eu tava morto.{t103}
+992|Obrigado por essa. Fico te devendo uma.{t78}
+8642|Ô, eu falei pra me cobrir!{t68}
+8737|Preciso de um apoio melhor que esse.{t82}
+8830|Ei! Preciso de mais fogo de cobertura!{t74}
+8910|Me dá cobertura, pode ser?!{t59}
+8996|Preciso de reforço, s'il vous plaît.{t80}
+9076|Ei! Me cobre!{t69}
+9167|Você não devia estar me dando cobertura?{t72}
+16937|Merda. Meus kits médicos acabaram.{t100}
+17031|Isso é ruim. Estou sem kits médicos.{t92}
+17126|O meu estoque de kits médicos acabou.{t71}
+17208|Não! Não sobrou nenhum kit médico!{t94}
+17295|Infelizmente, não tenho mais kits médicos.{t91}
+17375|Merda! Não tem mais kit médico!{t72}
+17475|Droga. Tô sem kits médicos.{t74}
+10350|Eu falei, os meus kits médicos acabaram!{t93}
+10430|Você tem um kit médico, não tem?{t64}
+10507|Você é o único com kit médico.{t68}
+10586|Eu disse que não tenho mais kit médico!{t74}
+10667|O senhor é quem tem um kit médico, monsieur.{t85}
+10742|Você tem um kit médico, não tem?!{t57}
+10826|Eu não tenho kit médico nenhum!{t61}
+4072|Mexe esse rabo! Quer que eu vá no seu lugar?!{t110}
+4163|Desse jeito vai ser fatal! Quer que eu vá no seu lugar?{t100}
+4252|Depressa, sargento! Qual é a demora?!\nPrecisa que eu vá no seu lugar?!!{t132}
+4341|O que você tá fazendo? Precisa que eu vá no seu lugar?{t98}
+4439|Chance de morte iminente.\nMonsieur, devo ir no seu lugar?{t122}
+4538|Merda, a coisa tá feia! Dan, quer que eu vá no seu lugar?{t120}
+12043|Porra, cara...! Então eu vou!{t83}
+12136|Argh! O quê?! Esquece, eu vou!{t91}
+12224|Então diga logo de cara! Eu vou no seu lugar!{t107}
+12306|Então eu vou...! Droga...{t76}
+12396|Se é assim, irei no seu lugar.{t99}
+12481|Merda! Então eu vou ajudar!{t97}
+20568|Beleza! Então deixo com você! Rápido!{t104}
+20658|Certo, então rápido! A coisa está muito feia!{t92}
+20747|Então seja rápido, sargento! Desse jeito, é a morte!{t104}
+20836|Então anda logo, Dan! A coisa tá muito feia lá!{t106}
+20935|Então deixarei em suas mãos, monsieur.{t91}
+21031|Então vai ajudar rápido! Senão já era!{t104}
+5836|Porra, cara?! Eu vou ajudar!{t90}
+5933|Ah, esquece! Eu vou!{t77}
+6016|Esquece! Estou indo para lá!{t76}
+6096|Deixa pra lá! Tô indo ajudar!{t88}
+6174|O tempo é crítico. Irei ajudar no seu lugar.{t122}
+6255|Ah, esquece! Eu vou ajudar!{t114}
+13929|Porra! Meus kits de reparo acabaram!{t87}
+14030|Isso é ruim. Meus kits de reparo acabaram!{t92}
+14122|Estou sem kits de reparo!{t60}
+14212|Meus kits de reparo acabaram!{t70}
+14309|Esgotei o meu estoque de kits de reparo.{t105}
+14403|Merda. Não tenho mais kit de reparo!{t91}
+22527|Eu falei, cara! Não tenho mais kit de reparo nenhum!{t111}
+22634|Dan, você tem kits de reparo, não tem?{t79}
+22724|Sargento, só você tem os kits de reparo.
+22821|Eu disse que não tenho mais kit de reparo!{t94}
+22933|Monsieur, só o senhor possui os kits de reparo.{t107}
+23046|Dan, você tem um kit de reparo, não tem?!{t96}
+3040|Tá bem, Dan?! Precisa de ajuda?{t88}
+3148|Dan, você está bem?! Quer que eu vá ajudar?{t86}
+3245|Sargento, está tudo bem?! Precisa de assistência?{t99}
+3337|Dan, você tá bem?! Precisa da minha ajuda?{t92}
+3434|Monsieur, o senhor está bem? Precisa da minha assistência?{t118}
+3530|Ei, Dan, tá tudo bem? Precisa da minha ajuda?{t109}

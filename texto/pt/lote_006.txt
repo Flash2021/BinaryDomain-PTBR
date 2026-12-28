@@ -1,0 +1,183 @@
+8698|Será que o ruído de fundo está alto\ndemais? Quando a música e outros\nruídos de fundo estão altos demais, o\njogo capta esses sons e eles atrapalham\no reconhecimento de voz. Você pode ajustar\no "Ajuste de Ruído" em CONFIGURAÇÕES DE\nRECONHECIMENTO DE VOZ para que o\nruído de fundo não seja captado.
+8792|Será que você está falando rápido\nou baixo demais? Para o reconhecimento\nde voz detectar melhor a sua voz,\ntente falar com clareza. Você também\npode calibrar para funcionar melhor com\na sua voz em CONFIGURAÇÕES DE\nRECONHECIMENTO DE VOZ.
+8874|Baixar o "Limite de Reconhecimento" diminui a\nexigência do reconhecimento, fazendo o jogo aceitar palavras\nque antes não eram reconhecidas. Mas isso pode\naumentar os erros de reconhecimento.
+8955|Não há problemas com a sua taxa atual de reconhecimento\nde voz. Se tentar ajustar, há grande chance de\npiorar a taxa de reconhecimento. Recomendamos\nnão mexer nesta opção.
+9037|Há poucos problemas com a sua taxa atual de reconhecimento\nde voz. Se tentar ajustar, há grande chance de\npiorar a taxa de reconhecimento. Recomendamos\nnão mexer nesta opção.
+9125|No momento, várias palavras não estão sendo\nreconhecidas. Tente baixar o "Limite de Reconhecimento" em 3.\nIsso pode aumentar o número de palavras reconhecidas.
+9217|O "Limite de Reconhecimento" já está baixo o bastante.\nSe baixar mais, há grande chance de aumentar os\nerros de reconhecimento. Recomendamos não\nbaixar mais esta opção.
+9304|No momento, várias palavras não estão sendo\nreconhecidas. Tente baixar o "Limite de Reconhecimento" em 5.\nIsso pode aumentar o número de palavras reconhecidas.
+9567|No momento, há vários casos de reconhecimento\nerrado. Tente baixar o Limite de Reconhecimento. Isso pode\naumentar o número de palavras reconhecidas direito.
+9653|Não é possível baixar mais o Limite de Reconhecimento.
+9881|Reconhecimento bem-sucedido.\nPressione [[KIGOU:BTN_DECIDE]] para testar de novo.
+10042|O reconhecimento falhou porque a voz não saiu clara.\nPressione [[KIGOU:BTN_DECIDE]] para testar de novo.
+10225|Outra palavra foi reconhecida no lugar.\nPressione [[KIGOU:BTN_DECIDE]] para testar de novo.
+10392|Não foi possível reconhecer a palavra direito.\nPressione [[KIGOU:BTN_DECIDE]] para testar de novo.
+10701|Fale no headset e observe o indicador de volume acima. Os sons que passam da linha rosa são \nreconhecidos como voz, e os que não passam são ignorados como ruído. Se algum som passar da\nlinha rosa quando você não está falando, aumente o Ajuste de Ruído. Se a sua voz não passar da linha,\ntente baixar o Ajuste de Ruído. Assim, só a sua voz será captada.
+18537|Dica: dá para inverter a câmera e \ntrocar o esquema de controle em Opções >\nConfigurações de Controle.
+18632|Dica: dá para atirar às cegas apertando\no botão de tiro atrás de uma cobertura.
+18716|Dica: compre kits de primeiros socorros e munição\ne melhore suas armas nos\nterminais de compra das fases.
+18811|Dica: destruindo mais partes dos inimigos,\nvocê ganha mais créditos para gastar nos\nterminais de compra.
+18902|Dica: com tiros na cabeça, você pode\nfazer os inimigos atacarem uns aos outros.
+18982|Dica: aperte o botão SELECT para mostrar o status\nda equipe na tela.
+686|Dica: aperte o botão [[KIGOU:BTN_PS3_SELECT]] para mostrar o status\nda equipe na tela.
+18903|Iniciar Partida
+18983|Selecionar Classe
+19150|Sair da Partida
+19333|Configurações de Controle
+19417|Volume do Chat de Voz
+19868|Enviar Avaliação do Jogador
+19950|Silenciar
+20038|Ver Gamer Card
+20126|Ver Perfil
+20217|Votar para Expulsar
+20789|Topo
+20886|Você
+20706|Ponto de reanimação
+20790|Jogador
+20887|Aliado
+20983|Bomba
+21072|Suprimentos da Resistência
+21168|Suprimentos do MI
+21263|Dados da Resistência
+21372|Dados do MI
+21477|Ponto de recuperação  de dados da Resistência
+21578|Ponto do MI
+21682|Ponto da Resistência
+21768|Ponto de recuperação  de dados do MI
+22160|Ninguém pode entrar nem ser convidado\npara uma partida de INVASÃO que\njá começou.
+22687|Todos os outros jogadores são inimigos.\nAtire em tudo que se mexer.
+22779|Você não tem aliados para proteger\nsuas costas. Fique com as costas\nna parede.
+22997|Quem tiver mais abates vence.\nNão se preocupe em levar dano;\nsó vá lá e acabe com os inimigos.
+23091|Fique atento a qualquer som. Se\nouvir alguma coisa, é o inimigo.
+23196|Depois de renascer, vá para um lugar seguro.\nSua prioridade é avaliar a\nsituação em volta.
+5|O esquadrão com mais abates vence.\nTrabalhe com a sua equipe para\nacumular abates.
+91|Você pode renascer quantas vezes\nquiser, mas cada morte sua deixa o\ninimigo mais perto da vitória. Fique vivo!
+195|Passe informações do inimigo para os\nseus companheiros. Não deixe mais ninguém\nmorrer do mesmo jeito que você.
+503|O lado que for eliminado primeiro\nperde. Fique vivo, simples\nassim.
+593|Se você for o último de pé,\nnão tenha medo de correr. Não\ntem vergonha nenhuma nisso.
+687|Atacar primeiro é crucial. Diminuir\no número de inimigos é o\núnico jeito de vencer.
+954|Os membros da equipe de ataque\ndevem fazer de tudo para proteger o\njogador que leva a bomba.
+1039|A equipe de defesa não pode levar\nbombas. Concentre-se em proteger os\npontos de suprimentos.
+1133|Na equipe de ataque, se perder\nterreno, fique na moita e procure\numa brecha para destruir os suprimentos.
+1228|A equipe de defesa também pode\navançar com cuidado e eliminar\no inimigo para vencer.
+1413|Depois de plantar a bomba, proteja-a\ncom a vida se for preciso. Se ela\nexplodir, você vence.
+1508|Se uma bomba for plantada, desarme-a\no mais rápido possível. Se os\nsuprimentos explodirem, você perde.
+1593|Pegue a bomba e avancem todos juntos\nnos suprimentos. Assim dá para\nesmagar as defesas inimigas.
+1684|Ficar de tocaia sem pegar a\nbomba também funciona, mas fique\nde olho no tempo limite.
+1768|Quando você pega a bomba, o\ninimigo provavelmente entra em pânico.\nAcabe com quem voltar aos suprimentos.
+1853|Concentre-se em pegar os dados do inimigo,\nmas não deixe levarem os seus.
+1942|O trabalho em equipe é crucial. Atuem juntos\ne passem informações da situação\npara os companheiros.
+2033|Faça o possível para apoiar o\ncompanheiro que está com os dados. Vá\nna frente e acabe com os inimigos.
+2320|Na equipe de ataque, cuidado\ncom emboscadas, principalmente perto\ndos pontos de controle.
+2400|A equipe de defesa pode recuar para\numa posição mais atrás, mas precisa\nmanter o último ponto seguro.
+2469|Quem ataca não deve se preocupar em morrer.\nDá para voltar sempre, então\nconcentre-se em ocupar os pontos.
+2552|Quem defende deve tentar não morrer.\nSeus companheiros ficam em desvantagem\naté você voltar para a linha de frente.
+2882|Mate o enxame de inimigos e sobreviva\naté o fim. Trabalhe junto com os\naliados e protejam uns aos outros.
+2989|Você pode adicionar novas armas e \nequipamentos a cada 5 rodadas. Pense\nno trabalho em equipe ao escolher.
+3094|O número de caixas de munição de uma\nfase é limitado. Combine com \nos aliados para usar bem os suprimentos.
+3202|Não ligue para o relógio. Não precisa\nter pressa. Recuar pode ser uma escolha\nsensata em situações críticas.
+3395|Renascer
+4300|Fogo Amigo
+5233|Chat
+5311|Todos
+5391|Equipe
+6141|Bomba largada.
+6221|Bomba plantada.
+6302|Bomba plantada pelo inimigo.
+6385|Bomba desarmada.
+6472|Bomba desarmada pelo inimigo.
+6568|Bomba obtida.
+6658|O inimigo pegou a bomba.
+6757|Dados obtidos.
+6855|O inimigo pegou os dados.
+6931|Dados recuperados.
+7016|O inimigo recuperou os dados.
+7095|Dados largados.
+7176|O inimigo largou os dados.
+7254|Recupere seus dados primeiro.
+7337|Ponto A capturado.
+7432|O inimigo capturou o Ponto A.
+7532|Capturando o Ponto A.
+7639|Retomando o Ponto A.
+7915|Ponto B capturado.
+8005|O inimigo capturou o Ponto B.
+8077|Capturando o Ponto B.
+8155|Retomando o Ponto B.
+8414|Ponto C capturado.
+8508|O inimigo capturou o Ponto C.
+8699|Capturando o Ponto C.
+8793|Retomando o Ponto C.
+12822|A Resistência
+12934|O Ministério
+20615|Assalto: Reforço Vital I
+20707|Assalto: Reforço Vital II
+20791|Assalto: Reforço Vital III
+20888|Assalto: Aprimoramento Físico I
+20984|Assalto: Aprimoramento Físico II
+21073|Assalto: Aprimoramento Físico III
+21169|Assalto: Autorreparo I
+21264|Assalto: Autorreparo II
+21373|Assalto: Proteção contra Tiros I
+21478|Assalto: Proteção contra Tiros II
+21579|Assalto: Proteção contra Tiros III
+21683|Assalto: Pele à Prova de Balas I
+21769|Assalto: Pele à Prova de Balas II
+21877|Assalto: Pele à Prova de Balas III
+21963|Assalto: Revestimento Protetor
+22058|Assalto: Regeneração Muscular I
+22161|Assalto: Regeneração Muscular II
+22261|Assalto: Reforço de Esquiva I
+22378|Assalto: Reforço de Esquiva II
+22476|Assalto: Mão Rápida
+22579|Assalto: Porta-Granadas
+22688|Assalto: Reforço de Confiança
+22780|Assalto: Bolsa Médica I
+22887|Assalto: Bolsa Médica II
+2226|Artilheiro Pesado: Força Giga I
+2321|Artilheiro Pesado: Força Giga II
+2401|Artilheiro Pesado: Força Giga III
+2470|Artilheiro Pesado: Força Giga IV
+2553|Artilheiro Pesado: Força Giga V
+2626|Artilheiro Pesado: Blindado I
+2801|Artilheiro Pesado: Blindado II
+2883|Artilheiro Pesado: Blindado III
+2990|Artilheiro Pesado: Reforço de Força I
+3095|Artilheiro Pesado: Reforço de Força II
+3203|Artilheiro Pesado: Reforço de Força III
+3296|Artilheiro Pesado: Bolsa Médica
+6932|Demolição: Aprimoramento Físico I
+7017|Demolição: Aprimoramento Físico II
+7096|Demolição: Aprimoramento Físico III
+7177|Demolição: Autorreparo I
+7255|Demolição: Autorreparo II
+7338|Demolição: Revestimento à Prova de Balas I
+7433|Demolição: Revestimento à Prova de Balas II
+7533|Demolição: Revestimento à Prova de Balas III
+7640|Demolição: Reforço de Esquiva I
+7738|Demolição: Reforço de Esquiva II
+7827|Demolição: Mão Rápida
+7916|Demolição: Bolsa Médica
+11311|Operações Especiais: Reforço Vital I
+11393|Operações Especiais: Reforço Vital II
+11554|Operações Especiais: Reforço Vital III
+11633|Operações Especiais: Autorreparo I
+11715|Operações Especiais: Autorreparo II
+11801|Operações Especiais: Pele à Prova de Balas I
+11890|Operações Especiais: Pele à Prova de Balas II
+11994|Operações Especiais: Pele à Prova de Balas III
+12088|Operações Especiais: Vantagem no Resgate
+12183|Operações Especiais: Reforço de Esquiva
+12272|Operações Especiais: Bolsa Médica I
+12356|Operações Especiais: Bolsa Médica II
+16126|Reconhecimento: Aprimoramento Físico I
+16212|Reconhecimento: Aprimoramento Físico II
+16294|Reconhecimento: Aprimoramento Físico III
+16389|Reconhecimento: Autorreparo
+16487|Reconhecimento: Revestimento à Prova de Balas I
+16584|Reconhecimento: Revestimento à Prova de Balas II
+16690|Reconhecimento: Revestimento à Prova de Balas III
+16786|Reconhecimento: Reforço de Esquiva
+16893|Reconhecimento: Foco na Mira I
+16988|Reconhecimento: Foco na Mira II
+17088|Reconhecimento: Mão Rápida
+17175|Reconhecimento: Bolsa Médica

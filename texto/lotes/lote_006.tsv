@@ -1,0 +1,184 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+8698	22146	Perhaps the background noise is too\nloud? When the game's BGM and other\nbackground noise is too loud the\ngame will pick this up and interfere\nwith voice recogntion. You can adjust\nthe "Noise Setting" in VOICE\nRECOGNITION SETTINGS so that\nbackground noise is not picked up.		
+8792	22147	Perhaps you are speaking too fast\nor too quietly? In order for the\nvoice recogntion to better detect\nyour voice you should try speaking\nclearly. You can also calibrate to\nbetter work with your voice in\nVOICE RECOGNITION SETTINGS.		
+8874	22148	Lowering the "Recognition Threshold" will lower the\nbar for recognition, allowing the game to treat previously\nunrecognized words as successfully recognized. This may\nresult in more recognition errors, however.		
+8955	22149	There are no issues with your current voice recognition\nrate. If you attempt adjustments, there is a high chance of\nworsening your recognition rate. It is recommended that you\ndo not adjust this setting.		
+9037	22150	There are few issues with your current voice recognition\nrate. If you attempt adjustments, there is a high chance of\nworsening your recognition rate. It is recommended that you\ndo not adjust this setting.		
+9125	22151	There are currently a number of words that are not being\nrecognized. Try lowering the "Recognition Threshold" by 3.\nThis may increase the number of recognized words.		
+9217	22152	The "Recognition Threshold" is already low enough.\nIf you lower it further, there is a high chance of increasing\nrecognition errors. It is recommended that you do not\nadjust this setting further.		
+9304	22153	There are currently a number of words that are not being\nrecognized. Try lowering the "Recognition Threshold" by 5.\nThis may increase the number of recognized words.		
+9567	22156	There are currently a number of improperly recognized\ncases. Try lowering the Recognition Threshold. This may\nincrease the number of properly recognized words.		
+9653	22157	You cannot lower the Recognition Threshold any further.		
+9881	22160	Recognition successful.\nPress [[KIGOU:BTN_DECIDE]] to test again.		
+10042	22162	Recognition was not successful due to unclear voice input.\nPress [[KIGOU:BTN_DECIDE]] to test again.		
+10225	22164	A different word was recognized instead.\nPress [[KIGOU:BTN_DECIDE]] to test again.		
+10392	22166	Could not properly recognize the word.\nPress [[KIGOU:BTN_DECIDE]] to test again.		
+10701	22170	Speak into your headset and watch the volume indicator above. Sounds that pass the pink line are \nrecognized as voice, and those that do not are ignored as noise. If any sounds are at a volume that crosses\nthe pink line when not speaking, raise the Noise Setting. If your speaking voice does not cross the line,\ntry lowering the Noise Setting. This will ensure that only your speaking voice will be picked up.		
+18537	22500	Tip: You can invert camera controls and \nchange control layouts in Options >\nControl Settings.		
+18632	22501	Tip: You can blind fire by pressing the\nFire button while you are behind cover.		
+18716	22502	Tip: Purchase first-aid kits and ammunition\nas well as upgrade your weapons\nat shopping terminals within stages.		
+18811	22503	Tip: By destroying more enemy parts,\nyou can earn more credits to spend at\nshopping terminals.		
+18902	22504	Tip: By performing headshots, you can\ncause enemies to attack each other.		
+18982	22505	Tip: Press the SELECT button to display team status\ninformation on the HUD.		
+686	22555	Tip: Press the [[KIGOU:BTN_PS3_SELECT]] button to display team status\ninformation on the HUD.		
+18903	23000	Start Match		
+18983	23001	Select Class		
+19150	23003	Leave Game		
+19333	23005	Game Control Settings		
+19417	23006	Voice Chat Volume Setting		
+19868	23010	Send Player Rating		
+19950	23011	Mute		
+20038	23012	View Gamer Card		
+20126	23013	View Profile		
+20217	23014	Vote to Kick		
+20789	23020	Top		
+20886	23021	You		
+20706	24010	Revival point		
+20790	24011	Player		
+20887	24012	Ally		
+20983	24013	Bomb		
+21072	24014	Resistance supplies		
+21168	24015	MHA supplies		
+21263	24016	Resistance data		
+21372	24017	MHA data		
+21477	24018	Resistance data  recovery point		
+21578	24019	MHA Point		
+21682	24020	Resistance Point		
+21768	24021	MHA data  recovery point		
+22160	24025	Others cannot join or be invited to an\nINVASION game which is already in\nprogress.		
+22687	24030	All other players are your enemy.\nShoot anything that moves.		
+22779	24031	You don't have any allies to watch\nyour back. Keep your back to the\nwall.		
+22997	24032	The one with the most kills wins.\nDon't worry about taking damage;\njust go take out enemies.		
+23091	24033	Keep an ear out for any sounds. If you\nhear anything, it's the enemy.		
+23196	24034	After respawning, get to a safe place.\nYour first priority is to take stock of\nthe situation nearby.		
+5	24035	The squad with the most kills wins.\nWork with your team to rack up\nthe kills.		
+91	24036	You can respawn an unlimited number\nof times, but your death brings the\nenemy closer to victory. Stay alive!		
+195	24037	Pass intel on the enemy to your\nteammates. Don't let anyone else\nget killed the same way you did.		
+503	24040	Whichever side gets wiped out first\nis the loser. Stay alive, plain and\nsimple.		
+593	24041	If you're the last man standing,\ndon't be afraid to run. Ain't no\nshame in it.		
+687	24042	It's crucial to strike first. Getting\nthe enemy's number down is the\nonly way to win.		
+954	24045	Members of the attacking team\nshould do all they can to protect the\nplayer carrying the bomb.		
+1039	24046	The defending team can't carry\nbombs. Focus on protecting the\nsupply points.		
+1133	24047	For the attacking team, if you lose\nground, lay low and look for an\nopening to destroy the supply point.		
+1228	24048	The defending team has the option\nof advancing carefully and wiping\nout the enemy to win.		
+1413	24050	After setting a bomb, guard it with\nyour life if you have to. As long as it\ngoes off, you win.		
+1508	24051	If a bomb is placed, defuse it as\nquickly as possible. If the supply\npoint is blown up, you lose.		
+1593	24052	Get the bomb and rush the supply\npoint all at once. You can overwhelm\nthe enemy defenses that way.		
+1684	24053	Waiting in ambush without taking\nthe bomb is also effective, but be\nmindful of the time limit.		
+1768	24054	When you pick up the bomb, the\nenemy will likely panic. Wipe out\nfoes returning to the supply point.		
+1853	24055	Focus on obtaining the enemy's data,\nbut don't let your own get taken.		
+1942	24056	Teamwork is crucial. Work together\nand share situational information\nwith your teammates.		
+2033	24057	Do your best to support whichever\nteammate has the data. Take point\nand wipe out any enemies.		
+2320	24060	If you're on the attacking team, be\nwary of ambushes, especially around\nthe control points.		
+2400	24061	The defending team can fall back to\na position further back, but must\nkeep the final point safe.		
+2469	24062	Attackers shouldn't worry about dying.\nYou can keep on coming back, so just\nfocus on occupying points.		
+2552	24063	Defenders, try not to die. Your\nteammates will be at a disadvantage\nuntil you return to the front lines.		
+2882	24065	Kill the swarm of enemies and survive\ntill the end. Work together with your\nallies and defend each other.		
+2989	24066	You can add new weapons and \nequipment every 5 rounds. Consider\nteamwork when deciding.		
+3094	24067	The number of ammunition boxes in a\nstage is limited. Communicate with \nyour allies to use your supplies wisely.		
+3202	24068	Don't mind the clock. There's no need\nto rush. Evacuation could be a wise\nchoice in critical situations.		
+3395	24070	Respawn		
+4300	24080	Friendly Fire		
+5233	24090	Chat		
+5311	24091	All		
+5391	24092	Team		
+6141	24100	Bomb dropped.		
+6221	24101	Bomb set.		
+6302	24102	Bomb set by enemy.		
+6385	24103	Bomb disarmed.		
+6472	24104	Bomb disarmed by enemy.		
+6568	24105	Bomb acquired.		
+6658	24106	Bomb taken by enemy.		
+6757	24107	Data acquired.		
+6855	24108	Data taken by enemy.		
+6931	24109	Data recovered.		
+7016	24110	Data recovered by enemy.		
+7095	24111	Data dropped.		
+7176	24112	Data dropped by enemy.		
+7254	24113	Recover your data first.		
+7337	24114	Point A captured.		
+7432	24115	Point A captured by enemy.		
+7532	24116	Capturing Point A.		
+7639	24117	Retaking Point A.		
+7915	24120	Point B captured.		
+8005	24121	Point B captured by enemy.		
+8077	24122	Capturing Point B.		
+8155	24123	Retaking Point B.		
+8414	24126	Point C captured.		
+8508	24127	Point C captured by enemy.		
+8699	24128	Capturing Point C.		
+8793	24129	Retaking Point C.		
+12822	24175	The Resistance		
+12934	24176	The Ministry		
+20615	25000	Assault: Vitals Boost I		
+20707	25001	Assault: Vitals Boost II		
+20791	25002	Assault: Vitals Boost III		
+20888	25003	Assault: Physical Enhancement I		
+20984	25004	Assault: Physical Enhancement II		
+21073	25005	Assault: Physical Enhancement III		
+21169	25006	Assault: Auto-Repair I		
+21264	25007	Assault: Auto-Repair II		
+21373	25008	Assault: Shot Protection I		
+21478	25009	Assault: Shot Protection II		
+21579	25010	Assault: Shot Protection III		
+21683	25011	Assault: Bulletproof Skin I		
+21769	25012	Assault: Bulletproof Skin II		
+21877	25013	Assault: Bulletproof Skin III		
+21963	25014	Assault: Protective Coating		
+22058	25015	Assault: Muscle Regeneration I		
+22161	25016	Assault: Muscle Regeneration II		
+22261	25017	Assault: Avoidance Booster I		
+22378	25018	Assault: Avoidance Booster II		
+22476	25019	Assault: Quick Prompt		
+22579	25020	Assault: Weapon Harness		
+22688	25021	Assault: Trust Enhancement		
+22780	25022	Assault: Medi-Pouch I		
+22887	25023	Assault: Medi-Pouch II		
+2226	25050	Heavy Gunner: Giga Strength I		
+2321	25051	Heavy Gunner: Giga Strength II		
+2401	25052	Heavy Gunner: Giga Strength III		
+2470	25053	Heavy Gunner: Giga Strength IV		
+2553	25054	Heavy Gunner: Giga Strength V		
+2626	25055	Heavy Gunner: Armor-Clad I		
+2801	25056	Heavy Gunner: Armor-Clad II		
+2883	25057	Heavy Gunner: Armor-Clad III		
+2990	25058	Heavy Gunner: Power Boost I		
+3095	25059	Heavy Gunner: Power Boost II		
+3203	25060	Heavy Gunner: Power Boost III		
+3296	25061	Heavy Gunner: Medi-Pouch		
+6932	25100	Demolitions: Physical Enhancement I		
+7017	25101	Demolitions: Physical Enhancement II		
+7096	25102	Demolitions: Physical Enhancement III		
+7177	25103	Demolitions: Auto-Repair I		
+7255	25104	Demolitions: Auto-Repair II		
+7338	25105	Demolitions: Bulletproof Coating I		
+7433	25106	Demolitions: Bulletproof Coating II		
+7533	25107	Demolitions: Bulletproof Coating III		
+7640	25108	Demolitions: Avoidance Booster I		
+7738	25109	Demolitions: Avoidance Booster II		
+7827	25110	Demolitions: Quick Prompt		
+7916	25111	Demolitions: Medi-Pouch		
+11311	25150	Spec Ops: Vitals Boost I		
+11393	25151	Spec Ops: Vitals Boost II		
+11554	25152	Spec Ops: Vitals Boost III		
+11633	25153	Spec Ops: Auto-Repair I		
+11715	25154	Spec Ops: Auto-Repair II		
+11801	25155	Spec Ops: Bulletproof Skin I		
+11890	25156	Spec Ops: Bulletproof Skin II		
+11994	25157	Spec Ops: Bulletproof Skin III		
+12088	25158	Spec Ops: Rescue Advantage		
+12183	25159	Spec Ops: Avoidance Booster		
+12272	25160	Spec Ops: Medi-Pouch I		
+12356	25161	Spec Ops: Medi-Pouch II		
+16126	25200	Recon: Physical Enhancement I		
+16212	25201	Recon: Physical Enhancement II		
+16294	25202	Recon: Physical Enhancement III		
+16389	25203	Recon: Auto-Repair		
+16487	25204	Recon: Bulletproof Coating I		
+16584	25205	Recon: Bulletproof Coating II		
+16690	25206	Recon: Bulletproof Coating III		
+16786	25207	Recon: Avoidance Booster		
+16893	25208	Recon: Aim Focus I		
+16988	25209	Recon: Aim Focus II		
+17088	25210	Recon: Quick Prompt		
+17175	25211	Recon: Medi-Pouch		

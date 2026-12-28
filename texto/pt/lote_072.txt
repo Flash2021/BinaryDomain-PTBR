@@ -1,0 +1,220 @@
+20023|Não deixa nenhum deles de pé, Dan!{t86}
+20111|Isto exige a neutralização total do inimigo, monsieur.{t136}
+20202|Dan! Derruba todos eles!{t87}
+280|Tem umas bombas remotas ali, mano.\nPega elas!{t109}
+388|Dan, pegue aquelas bombas remotas.{t83}
+481|Sargento, pegue aquelas bombas remotas.{t84}
+574|Dan, tem umas bombas remotas ali. Pega elas.{t113}
+670|Recolha aquelas bombas remotas, monsieur.{t88}
+769|Dan! Pega aquelas bombas remotas.{t88}
+8492|Ei, cara, vai pegar aquilo!{t56}
+8580|Dan, pegue aquilo!{t51}
+8683|Vá buscar aquilo, sargento!{t53}
+8779|Dan, pega aquilo!{t68}
+8860|O senhor deveria pegar aquilo, monsieur.{t71}
+8945|Dan! Pega aquilo!{t58}
+16767|Ô, Dan! Pega aquele escudo!{t74}
+16875|Dan, pegue aquele escudo!{t62}
+16970|Pegue aquele escudo, sargento!{t61}
+17073|Dan! Pega aquele escudo!{t76}
+17161|Pegue aquele escudo, monsieur.{t70}
+17241|Dan, pega aquele escudo!{t72}
+2109|Pega aquela minigun, mano!{t60}
+2207|Dan! Pegue aquela minigun!{t64}
+2300|Vá pegar aquela minigun, sargento!{t59}
+2382|Dan! Pega aquela minigun!{t78}
+2452|Pegue aquela minigun, monsieur.{t65}
+2540|Dan, pega aquela minigun.{t72}
+10212|Um fuzil de precisão. Pega, Dan!{t78}
+10291|Dan, é um fuzil de precisão. Vá pegar!{t82}
+10379|Sargento, pegue aquele fuzil de precisão.{t72}
+10459|Dan! Pega aquele fuzil de precisão!{t88}
+10533|Monsieur, pegue aquele fuzil de precisão.{t85}
+10618|Pega aquele fuzil de precisão, Dan!{t62}
+18614|Pega aquele lança-foguetes, mano!{t71}
+18702|Dan! Pegue aquele lança-foguetes!{t76}
+18791|Sargento! Pegue aquele lança-foguetes!{t70}
+18886|Dan, pega aquele lança-foguetes.{t70}
+18966|Monsieur, pegue aquele lança-foguetes.{t84}
+19039|Dan! Pega aquele lança-foguetes!{t80}
+3915|Dan, pega aquelas Granadas Kiss!{t80}
+4007|Dan! Pegue aquelas Granadas Kiss!{t76}
+4104|Pegue aquelas Granadas Kiss, sargento!{t67}
+4195|Dan! Pega aquelas Granadas Kiss!{t99}
+4284|O senhor deveria pegar aquelas Granadas Kiss, monsieur.{t99}
+4379|Ei, pega aquelas Granadas Kiss, Dan!{t81}
+11873|Ei, cara, pega aquela isca!{t64}
+11979|Dan! Pegue aquela isca!{t59}
+12070|Sargento! Pegue aquela isca!{t66}
+12168|Dan! Pega aquela isca!{t81}
+12256|Pegue aquela isca, monsieur.{t74}
+12338|Ei, Dan! Pega aquela isca!{t70}
+20391|Pega aquelas Granadas PEM, mano!{t72}
+20496|Dan! Pegue aquelas Granadas PEM!{t82}
+20598|Pegue aquelas Granadas PEM, sargento!{t65}
+20688|Dan, pega aquelas Granadas PEM!{t89}
+20774|Pegue aquelas Granadas PEM, monsieur.{t98}
+20872|Pega aquelas Granadas PEM, Dan!{t70}
+5686|Ô, Dan! Pega aquelas granadas!{t80}
+5772|Pegue aquelas granadas, Dan!{t59}
+5868|Sargento! Pegue aquelas granadas!{t70}
+5960|Dan, pega aquelas granadas!{t73}
+6043|Monsieur, pegue aquelas granadas!{t90}
+6123|Pega aquelas granadas, Dan!{t56}
+13764|Pega aquelas granadas de fumaça, Dan!{t71}
+13861|Pegue aquelas granadas de fumaça, Dan!{t66}
+13962|Sargento, pegue aquelas granadas de fumaça!{t68}
+14059|Dan, pega aquelas granadas de fumaça!{t75}
+14155|Monsieur, pegue aquelas granadas de fumaça.{t104}
+14244|Ei! Pega aquelas granadas de fumaça, Dan.{t84}
+22360|Pega aquele lança-mísseis, mano!{t67}
+22460|Dan, pegue aquele lança-mísseis!{t79}
+22561|Sargento! Pegue aquele lança-mísseis!{t77}
+22668|Dan, pega aquele lança-mísseis!{t74}
+22758|Monsieur, pegue aquele lança-mísseis.{t85}
+22866|Pega aquele lança-mísseis, Dan!{t64}
+7416|Tem umas bombas remotas aqui.\nVem pegar!{t104}
+7515|Dan, pegue estas bombas remotas.{t84}
+7621|Sargento, pegue estas bombas remotas.{t79}
+7718|Dan, tem umas bombas remotas aqui.\nPega elas!{t114}
+7811|Recolha estas bombas remotas, monsieur.{t96}
+7900|Dan! Pega essas bombas remotas.{t85}
+15630|Ei, cara, vem pegar isso!{t59}
+15725|Dan, pegue isto!{t52}
+15815|Pegue isto, sargento!{t45}
+15924|Dan, pega isso!{t60}
+16017|O senhor deveria pegar isto, monsieur.{t74}
+16107|Dan! Pega isso!{t55}
+1018|Ô, Dan! Pega esse escudo!{t73}
+1112|Dan, pegue este escudo!{t61}
+1208|Pegue este escudo, sargento!{t57}
+1301|Dan! Pega esse escudo!{t69}
+1392|Pegue este escudo, monsieur.{t68}
+1486|Dan, pega esse escudo!{t65}
+9206|Pega essa minigun, mano!{t68}
+9288|Dan! Pegue esta minigun!{t63}
+9374|Pegue esta minigun, sargento!{t57}
+9466|Dan! Pega essa minigun!{t76}
+9550|Pegue esta minigun, monsieur.{t71}
+9641|Dan, pega essa minigun.{t75}
+17598|Tem um fuzil de precisão aqui. Pega, Dan!{t89}
+17702|Dan, pegue este fuzil de precisão!{t68}
+17803|Sargento, pegue este fuzil de precisão.{t66}
+17906|Dan! Pega esse fuzil de precisão!{t77}
+18006|Monsieur, pegue este fuzil de precisão.{t85}
+18099|Pega esse fuzil de precisão, Dan!{t61}
+2785|Pega esse lança-foguetes, mano!{t70}
+2866|Dan! Pegue este lança-foguetes!{t71}
+2970|Sargento! Pegue este lança-foguetes!{t76}
+3074|Dan, pega esse lança-foguetes.{t74}
+3181|Monsieur, pegue este lança-foguetes.{t89}
+3277|Dan! Pega esse lança-foguetes!{t76}
+10943|Dan, pega essas Granadas Kiss!{t79}
+11028|Dan! Pegue estas Granadas Kiss!{t74}
+11122|Pegue estas Granadas Kiss, sargento!{t63}
+11210|Dan! Pega essas Granadas Kiss!{t87}
+11299|O senhor deveria pegar estas Granadas Kiss, monsieur.{t98}
+11381|Ei! Pega essas Granadas Kiss, Dan!{t84}
+19315|Ei, cara, pega essa isca!{t63}
+19401|Dan! Pegue esta isca!{t60}
+19491|Sargento! Pegue esta isca!{t66}
+19585|Dan! Pega essa isca!{t76}
+19683|Pegue esta isca, monsieur.{t75}
+19773|Ei, Dan! Pega essa isca!{t73}
+4750|Pega essas Granadas PEM, mano!{t74}
+4847|Dan! Pegue estas Granadas PEM!{t77}
+4939|Pegue estas Granadas PEM, sargento!{t72}
+5035|Dan, pega essas Granadas PEM!{t81}
+5131|Pegue estas Granadas PEM, monsieur.{t94}
+5220|Pega essas Granadas PEM, Dan!{t75}
+12609|Ei, cara, pega essas granadas!{t65}
+12705|Pegue estas granadas, Dan!{t57}
+12803|Sargento! Pegue estas granadas!{t71}
+12916|Dan, pega essas granadas!{t81}
+13026|Monsieur, pegue estas granadas!{t88}
+13131|Pega essas granadas, Dan!{t60}
+21246|Ô! Pega essas granadas de fumaça, Dan!{t89}
+21357|Pegue estas granadas de fumaça, Dan!{t63}
+21461|Sargento, pegue estas granadas de fumaça!{t72}
+21564|Dan, pega essas granadas de fumaça!{t79}
+21665|Monsieur, pegue estas granadas de fumaça.{t103}
+21752|Ei! Pega essas granadas de fumaça, Dan.{t91}
+6367|Pega esse lança-mísseis, mano!{t67}
+6456|Dan, pegue este lança-mísseis!{t73}
+6547|Sargento! Pegue este lança-mísseis!{t77}
+6641|Dan, pega esse lança-mísseis!{t80}
+6740|Monsieur, pegue este lança-mísseis.{t88}
+6835|Pega esse lança-mísseis, Dan!{t65}
+22243|Ei, mano, que tal uma Rajada de Choque?{t80}
+22361|Dan! Tente usar a sua Rajada de Choque!{t78}
+22461|Sargento! Isto pede uma Rajada de Choque!{t89}
+22562|Dan! Usa a sua Rajada de Choque nele!{t99}
+22669|Monsieur, tente atacar com a sua Rajada de Choque.{t116}
+22759|Acho que é hora da Rajada de Choque, Dan!{t76}
+7324|Ei, talvez uma Rajada de Choque\nderrube aquela coisa?{t99}
+7417|Dan, tente abrir caminho com uma Rajada de Choque.{t100}
+7516|Sargento, acho que uma Rajada de Choque pode funcionar aqui.{t88}
+7622|Que tal tentar a Rajada de Choque, Dan?{t80}
+7719|Talvez uma Rajada de Choque baste para passar?{t105}
+7812|Dan, derruba essa coisa com uma Rajada de Choque!{t95}
+15539|Uou! Porra! Isso fez um estrago!{t105}
+15631|Essa coisa bate forte mesmo!{t66}
+15726|Agora isso chamou a atenção dele.{t55}
+15816|Uou, olha só isso! Boa!{t124}
+15925|Muito bem, monsieur. Foi impressionante.{t103}
+16018|Uhu! Isso é que é poder!{t106}
+935|Heheh. Bombardeia tudo lá da órbita. É o único jeito de ter certeza.{t127}
+1019|Bem, isso certamente simplificou as coisas. Muito conveniente.{t113}
+1113|Um disparo, várias baixas. Eficiência em ação!{t112}
+1209|Cara, me lembra de nunca deixar VOCÊ puto!{t103}
+1302|É a arma mais notável que já vi, devo dizer.{t118}
+1393|Você soltou o inferno ali!{t77}
+9111|Não funcionou?! Droga!{t70}
+9207|Como a Rajada de Choque pode não ter efeito?{t79}
+9289|Não funcionou nada? Droga!{t72}
+9375|Então a Rajada de Choque não funciona?{t72}
+9467|A Rajada de Choque foi ineficaz? Isso foi inesperado.{t115}
+9551|Bom, não funcionou. E agora, o que a gente faz?{t94}
+17411|Ah, qual é, mano! Que foi isso?!{t89}
+17512|Ei! Não dispare essa coisa de qualquer jeito!{t90}
+17599|O senhor ao menos estava mirando, sargento?!{t73}
+17703|Não dá pra desperdiçar tiro com essa coisa!{t85}
+17804|Parece que a sua energia foi desperdiçada.{t108}
+17907|Idiota! Olha pra onde tá mirando!{t76}
+2699|Que foi, mano? Ficou sem bateria?{t72}
+2786|Está sem energia? Você precisa recarregar, rápido!{t96}
+2867|É isso que acontece quando não se planeja.{t85}
+2971|Tá sem energia? Sério?{t83}
+3075|Está sem energia? Ah, céus.{t109}
+3182|Sem energia? Não vai vacilar com a gente, cara!{t111}
+10774|Nem a Rajada de Choque passa?{t74}
+10852|Nem a Rajada de Choque resolveu?{t72}
+10944|Do que é feita essa porta?{t54}
+11029|Pelo jeito nem uma Rajada de Choque bastou.{t76}
+11123|Estou perplexo que nem uma Rajada de Choque\ntenha conseguido passar.{t122}
+11211|A Rajada de Choque não funcionou? Droga.{t98}
+19226|Cara, essa Rajada de Choque é massa demais.{t93}
+19316|Seria útil se eu também tivesse uma.\nPelo menos a minha mira seria melhor!{t130}
+19402|Essa é uma arma muito útil, sem dúvida.{t64}
+19492|Não mexe com a Rajada de Choque!{t74}
+19586|A Rajada de Choque é extraordinariamente útil.{t113}
+19684|Ainda bem que temos a Rajada de Choque pra nos ajudar.{t81}
+20969|Ô! Eu quase morri ali, cara!\nNão consegue cuidar das costas do seu parceiro?!{t140}
+21058|Eu precisava da sua ajuda, Dan.\nA gente deveria ser uma equipe, não é?{t117}
+21153|Onde diabos você estava, sargento?\nSomos uma equipe ou não?{t93}
+21247|Não dava pra me ajudar lá atrás?\nAcho que mereço um pedido de desculpas!{t119}
+21358|A sua ajuda teria sido de grande valia, monsieur.\nMas o senhor ajudaria um robô?{t159}
+21462|Ei! Eu tava em apuros sérios ali!\nNa próxima você me ajuda, né?{t119}
+6206|Beleza, não foi nada. Mas da próxima vez, mostra serviço.\nSou bonito demais pra morrer!{t178}
+6288|Muito bem, então. Vou contar com você da próxima vez.{t96}
+6368|O que está feito está feito.\nMas todos precisamos prestar mais atenção à segurança da equipe.{t139}
+6457|Tá bom, desculpa ter perdido a cabeça.\nMas vamos nos apoiar melhor.{t124}
+6548|Muito bem. Obrigado, monsieur. Prossigamos.{t108}
+6642|Da próxima vez, não esquece. Eu também vou tomar mais cuidado.{t97}
+14340|Cara, todos esses anos não valem nada?\nVocê não é meu irmão.{t125}
+14427|Nem vai pedir desculpas?\nEstou surpresa com a sua criancice.{t125}
+14523|Bem, goste ou não,\nsomos uma equipe! Então aprenda a trabalhar em equipe, e rápido!{t153}
+14619|Ah, entendi. Tá bom! Não vou mais contar com você!{t119}
+14715|Entendo. Os humanos não têm a compaixão\nnecessária para enxergar além de si mesmos.{t147}
+14811|Mas que--?! Ah, vai pro inferno!{t129}
+22978|Cara, você tá me ouvindo, pelo menos? Esquece!{t100}

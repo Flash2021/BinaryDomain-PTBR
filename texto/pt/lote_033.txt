@@ -1,0 +1,269 @@
+18762|É aqui!
+19188|Shindo, anda logo!
+19652|Tô indo!
+21522|O que você tá fazendo? Vem!
+22626|...Não. 
+23135|Vai na frente.
+353|Que porra isso quer dizer?!
+1271|Só vai!
+1805|Tenho um assunto pendente pra resolver!
+3608|Como você pôde?
+5096|É assim que tem que terminar?
+4067|O que deu nele?{t55}
+5002|Acho que nunca vamos saber.{t65}
+5423|A gente tem que continuar.{t61}
+5926|Base para Beetle 2, estão ouvindo...?\nBase para Beetle 2, estão ouvindo...?{t141}
+6795|Base, aqui é o Beetle 2! Alto e claro.{t88}
+7684|Aí está você!\nAchei que a sorte do Survivor finalmente tinha acabado.{t114}
+8635|É, bom, espera um pouco, ainda pode acontecer.\nQual é a posição do Beetle 1?{t155}
+9519|Andar de P&D. Vou avisar que você está a caminho.{t88}
+10344|Bom, achamos o Amada.\nEle não é nenhum garotão, mas também não é nenhum molenga.{t150}
+11262|Em outras palavras, você não conseguiu capturá-lo.{t77}
+12130|É, bom, sabe como é, achei melhor esperar\na equipe toda pra dividir a glória.{t148}
+13089|Muito engraçado. Base desligando.{t77}
+21523|Droga mesmo. Eu quase atirei em você!
+22627|Já não era sem tempo você aparecer.
+23136|E quem é o seu amigo?
+354|Ei, calma.
+442|É uma longa história,
+537|mas ele é gente boa,
+630|tá?
+728|Agora escuta, a gente encontrou o Amada,
+823|mas ele fugiu
+908|e levou a Faye e o Cain com ele.
+1272|Bom, que pena...
+1722|Mas olha o que a gente achou.
+2273|São os dados de produção dos Hollow Children?
+3143|São, sim. E é toda a prova de que precisamos.
+4068|Mas há um problema.
+4533|Prova que a Amada violou a Cláusula 21 \ne mais um monte de outras cláusulas,
+5097|mas também prova outra coisa.
+5927|A tecnologia da Amada está cinquenta anos à frente de todo mundo, 
+6334|incluindo a Bergen.
+6796|Bom, isso... isso é impossível.
+7685|Puta merda!
+8636|Terremoto!
+9520|Ou não.
+10345|Base para Beetle 2! Temos uma emergência!
+11263|Ahn... Tem a ver com esse tremor que a gente acabou de sentir?
+12131|Agradeça por ter sido só isso que sentiu.\nA rede de comando militar dos EUA está sob ataque, da Amada.
+13090|A Guerra Cibernética está combatendo, mas eles são rápidos demais.
+13269|A Amada já tem acesso de nível executivo.
+14116|Ahn... isso é ruim, né?
+15069|Todas as embarcações autônomas da NC no mundo inteiro\niniciaram a Ordem Complan 0988.
+15244|Estão transmitindo um sinal de satélite falso para manter o controle.
+15983|0988?! Isso é uma ordem de destruição mútua!
+17026|Mas por que a Amada faria isso?
+17965|Não sabemos. 
+18313|Espere um pouco. 
+18483|Acabamos de descobrir como ele está fazendo isso!
+18854|Os robôs da Amada no mundo todo se desligaram.
+909|Major, não entendo.
+1806|Eles estão sendo ligados em rede.
+2752|Todas as máquinas da Amada no mundo\nestão se unindo para formar um enorme sistema distribuído,
+3144|e estão atacando a rede militar com ele.
+3693|Espera, volta: então o que foi aquele tremor?
+4623|O míssil de teste da ordem foi disparado contra o dique de Tóquio.
+8033|Que outros alvos estão no Complan?
+8454|Os de sempre, todas as capitais do planeta... 
+8826|E há um alvo novo, que não está na 0988. 
+9072|O prédio da Amada Corp.
+9429|O quê?!
+9834|Essa é a merda mais insana que eu já ouvi!
+10265|É por causa disso, não é?!
+11082|Eles vão se explodir em vez de arriscar serem expostos.
+11506|Puta que pariu.
+12040|Qual é! Tem que ter alguma coisa que a gente possa fazer!
+12979|Claro, é só parar aquele sinal falso... 
+13446|Mas, primeiro, vocês precisam encontrá-lo.
+13924|É preciso visão direta do céu para transmitir para um satélite.
+14960|Certo, então tem que estar em algum lugar exposto.
+15330|Este prédio tem uma antena grande?
+15509|Alguma coisa bem grande?
+15882|Deixa eu pensar... 
+16247|Sim! 
+16428|Sim, tem uma enorme antena parabólica lá no terraço!
+16828|Meu Deus. 
+17291|Major, quanto tempo até o lançamento?
+17760|Quinze minutos.
+18057|Dez minutos.
+18235|Vinte minutos.
+18394|Vinte e cinco minutos.
+18580|Cinco minutos.
+18763|Certo, temos quinze minutos pra destruir aquilo.
+355|Kurosawa! Alerte as autoridades japonesas:
+824|tem um míssil vindo.
+1360|Tá falando sério?!
+2275|Só se apressa. Agora vai!
+3145|Kuso!
+5098|Vamos nessa.
+1184|Ah, cara.
+1631|A gente não vai desativar aquele troço com uma chave inglesa.
+2075|Ei, Rachael!
+2506|Um tiro de RPG derruba aquilo?
+3038|Claro,
+3432|mas só se você acertar bem no centro, de frente.
+3609|Vamos ter que dar a volta.
+3978|Vocês ouviram a moça!
+4435|Vamos!
+17658|Ahn... Cachorrinho bonzinho?
+18581|Acho que ele não foi adestrado.
+7050|Rachael! O seu RPG!{t62}
+10998|Ei, esse cachorro ainda não acabou!
+12303|Bo!
+12873|Booo!
+19554|A gente cuida disso!
+19992|Destrói aquela antena, ou estamos todos fodidos!
+4810|Dan! O Bo precisa de ajuda!
+5665|Não! A gente dá conta!
+6094|Dan, destrói a antena!
+6608|Ainda temos tempo!
+12874|Dan! Ajuda a gente!
+13830|A gente dá conta disso!
+14302|Dan, destrói a antena ou vamos todos morrer!
+14773|Ainda temos tempo! Dan!
+8366|Cachorro mau!
+9257|Aguenta, Bo!
+10999|Booooooo!
+14675|Muito bem, meu caro. Vamos!{t145}
+15597|Fico te devendo uma.{t45}
+16622|Agradeça depois! Dan, destrua aquela antena!{t110}
+138|Porra...!
+17027|A 0988 foi desativada, \ne a Guerra Cibernética retomou o controle da rede militar.
+1889|Ei, pessoal, com licença...
+2753|Dan! Ali!
+3777|Puta merda! Ei, Bo!
+4712|Já tava na hora dessa porra de Survivor pegar em mim, irmão.
+10080|A gente chegou a tempo?
+10901|Nada mal pra um dia de trabalho.
+11747|Agora a gente pode ir pra casa?
+12663|O presidente está conduzindo agora uma cúpula de emergência da ONU.
+13270|Aconteça o que acontecer, a Amada está acabada.
+13727|O presidente aprovou uma intervenção militar em Tóquio,
+14117|para que Genebra possa fazer uma inspeção completa e adequada.
+14303|A prisão do Amada é só questão de tempo.
+14676|Agora sim.\nVenha tirar a gente daqui, major.
+15598|Opa, opa, espera aí.
+16077|A gente não vai a lugar nenhum sem a Faye.
+16248|O Amada ainda tá com ela em algum lugar.
+16624|Dan... escuta, esquece a Faye.
+17567|Não, que se foda isso!
+17966|Vai na frente, se quiser,
+18148|mas eu não vou deixar a Faye sozinha com aquele louco!
+18484|Não é isso; tem uma coisa que você precisa saber...
+19459|Ah, merda...
+20358|Há uma unidade aérea a caminho de vocês agora.
+20829|Mantenham a posição atual.
+21309|Não dá, base, este prédio está desabando em cima da gente!
+21810|Vamos para um lugar seguro e retomamos o contato!
+139|Lembra do que eu disse sobre esse lance de Survivor pegar em mim?
+631|Acho que eu ia precisar de mais um pouco...!
+1082|Agora seria uma boa hora pra essa porra de Survivor pegar em mim,
+1542|sacou?
+3778|Todo mundo aqui? 
+4248|Estão?\nGrita se estiver morto...! Hã!
+4713|Ah, muito engraçado.
+5099|Uma gracinha...
+5269|E não, nem todo mundo tá aqui.
+5582|Dan, cara, escuta--
+6415|Não, Bo! A Faye ainda tá em algum lugar daquele complexo.
+6969|E o Amada tá com ela.
+7381|Tá, sim. Mas--
+8277|Olha, vão embora de helicóptero se quiserem, tá?
+8637|Vão!
+8827|Mas eu não vou embora sem a Faye!
+9160|Dan! A questão não é a Faye estar viva, irmão.
+10081|Os Hollow Children do Amada não só parecem com a gente.
+10500|São uma tecnologia incrivelmente avançada.
+10902|O que você tá dizendo?
+11748|Tô falando das fêmeas que ele criou.
+12216|As que estão listadas neste chip--
+12980|Não, 
+13187|não, isso é papo de merda.
+13355|Olha, nem ouse me dizer que a Faye é uma lata-velha!
+13728|Olha, ela levou um tiro por mim!
+14205|Eu mesmo costurei o ombro dela, ela é de carne e osso!
+14677|Você não está escutando, soldado! 
+15160|Os Hollow Children fêmeas podem ser engravidadas por um homem humano.
+15686|...O quê?
+16625|A gente te disse que a tecnologia do Amada era insana, cara.
+17122|As mulheres podem ter filhos.
+17568|Então você tem razão! Tá! \nA Faye não é um Hollow Child. 
+17659|Mas a mãe dela era.
+443|Aí.
+1361|Não... isso é impossível...
+2355|Veja, meu caro, os dados provam isso. Certo!? E a Faye não é a única.
+3242|Os registros da Amada mostram 108 nascimentos não documentados\nde filhos de pais robôs e humanos.
+4161|Isso é doentio pra caralho.
+4624|O cara acha que vai sossegar com uma moça bacana \ne no fim tá engravidando uma Hollow Child.
+5187|E os descendentes híbridos não deixam nenhum vestígio mecânico.
+5270|São fortes, rápidos, resistentes a doenças,\nmas totalmente indetectáveis.
+6416|não, isso tá tudo errado...
+6887|A Faye provavelmente nem sabia disso até o Amada pegá-la.
+7862|Mas ignorância não é defesa,
+8278|e o alto escalão quer que ela seja eliminada.\nEla é uma violação direta da Cláusula 21.
+8732|Seu filho da puta!
+9161|Sem ela, a gente nem teria chegado até aqui!
+9600|Fale por você, sargento.
+10425|Eu vou te matar. Me solta. Me solta!
+11342|Dan... 
+13188|A festa ainda não acabou.
+14206|A extração tá a caminho, e o heliporto ainda tá bem lá na frente.
+14582|A gente não tem tempo pra discutir,
+14774|sacou?
+15161|Ainda não terminei com você, comandante.
+16078|Cresça, Marshall.
+16934|Uma capela? No meio de uma empresa?
+17865|É, bom, não se anima muito,
+18314|eles devem rezar pro Amada.\nÉ ele que brinca de Deus por aqui.
+18855|Bom, parece limpo.
+21719|Ela não é humana, cara. Você tem que esquecer ela.
+22721|A Faye não é uma lata-velha.
+23233|Você ouviu o Charlie: nenhum vestígio mecânico.
+444|Exatamente. O que torna ela mais perigosa.
+1448|Perigosa?
+1807|Pra quem, Bo?
+1985|Ela salvou a minha vida, cara!\nEu não vou abandonar ela pra um experimento doentio do Amada!
+2356|Escuta o que você tá falando!
+2507|A mãe dela era uma lata-velha! 
+2663|Isso faz da Faye uma lata-velha, e de você um... 
+2837|Um comedor de lata-velha!
+3243|Repete isso! Repete, porra!
+4162|Ô, vocês dois!
+5188|Vocês são casados há muito tempo?
+5344|Fiquem quietos e venham aqui ajudar!
+5583|Merda...
+6014|Charlie... o que exatamente você espera encontrar?
+7289|Tô com um mau pressentimento sobre isso.
+7477|Agora... força!
+7863|Hein? Um cadáver, quem diria?
+8733|Muito engraçado.
+9073|O que me interessa mais é 
+9258|quem é este... e por que ele tem lugar de honra aqui.
+10501|E quem liga?
+10903|Deve ser o pai do Amada, sei lá.
+11343|Só me dá um segundo enquanto analiso o DNA.
+12218|O quê? Isso não pode estar certo.
+13271|O quê? Não é o pai dele?
+14207|Não,
+14583|é o Amada.
+14775|Yoji Amada.
+15162|Acho que esse seu brinquedinho quebrou.
+15599|A gente viu o Amada faz umas duas horas!
+16158|Eu...
+17123|Merda! Lá vem!
+10346|Amada...?
+11176|Na verdade, você estava certo, sargento.
+11587|O corpo no caixão é o meu pai.
+12132|Isso é conversa de merda.
+12564|Ninguém tem DNA idêntico ao do pai.
+13091|Acho que ele não tá falando de pai biológico, Charlie. \nEscaneia ele.
+14027|Tive que matá-lo. Foi... 
+14486|necessário para a minha sobrevivência.
+15070|É só um robô básico, controlado à distância.
+15420|A unidade central deve estar por perto.
+15984|Escutem, e eu lhes direi a verdade.
+16429|Talvez então \nvocês entendam que eu já alcancei a vitória.
+18764|Quarenta anos atrás,
+19095|Alexander Bergen roubou a obra da vida do Dr. Amada.
+19653|Patentes e invenções que mudariam a robótica para sempre.

@@ -1,0 +1,242 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+3071	2020020001	Yo, Dan! You're heading that way, remember?{t91}		
+3178	2020020002	Hey, Dan, you've got the other side, okay?{t85}		
+3274	2020020003	Sergeant, you're supposed to be going that way.{t79}		
+3376	2020020004	Dan, you're supposed to be going the other way.{t99}		
+3468	2020020005	Monsieur, you are not supposed to go this way.{t98}		
+3555	2020020006	Hey! You're going the wrong way!{t74}		
+11121	2020030001	Screw it, let's just keep going.{t70}		
+11208	2020030002	So much for that plan. Let's just go.{t87}		
+11296	2020030003	Well, that blows it. Let's just head in together.{t79}		
+11378	2020030004	Fine, come along with me, if you have to.{t79}		
+11459	2020030005	Very well. Let us change the original plan\nand head in together.{t147}		
+11539	2020030006	Guess we're gonna take them together, then.{t68}		
+19583	2020040001	Get your ass back there!{t59}		
+19682	2020040002	Hurry up, get back!{t53}		
+19770	2020040003	Fall back, double time!{t64}		
+19851	2020040004	Come on, get back!{t57}		
+19934	2020040005	Please, head back quickly.{t75}		
+20021	2020040006	Get back there, now!{t59}		
+8311	2021000001	Leave this to me, bro.{t56}		
+8394	2021000002	I'll take care of this, Dan.{t56}		
+8489	2021000003	Leave it to me, Sergeant!{t54}		
+8577	2021000004	Just leave this to me, Dan!{t60}		
+8681	2021000005	Allow me, monsieur.{t67}		
+8776	2021000006	Dan, I'll handle this.{t61}		
+16560	2021010001	I'll take care of these guys, Dan. Okay?{t78}		
+16665	2021010002	Dan, I'll take care of these units. Sound good?{t91}		
+16763	2021010003	I'll act as a decoy, Sergeant. Sound like a plan?{t98}		
+16872	2021010004	I'll take these guys, Dan. You good with that?{t94}		
+16968	2021010005	I shall take care of the enemy, monsieur. D'accord?{t100}		
+17070	2021010006	Leave these guys to me. I've got this.{t84}		
+17410	2021011001	I'll keep these scrap-heads occupied.\nJust leave it to me!{t99}		
+17511	2021011002	I'll keep them busy. Just you watch.{t73}		
+17596	2021011003	Let me handle them, Sergeant. I'll keep them busy.{t76}		
+17701	2021011004	I'll keep the enemy busy. No problem.{t85}		
+17802	2021011005	I shall act as decoy, monsieur. Trust me.{t115}		
+17903	2021011006	Let me keep 'em busy. Here goes!{t89}		
+1921	2021020001	Hey, you! Scrap-head! I'm over here!{t79}		
+2013	2021020002	Hey, over here! Let's dance!{t90}		
+2107	2021020003	Hey, somebody order a whole bunch of bullets?{t82}		
+2205	2021020004	Gimme your best shot!{t58}		
+2298	2021020005	I dare you to try a counterattack.{t91}		
+2380	2021020006	C'mon, you wimps! Take your best shot!{t98}		
+2697	2021021001	Yo, over here! Gimme your best shot!{t102}		
+2783	2021021002	Where do you think you're shooting? I'm over here!{t102}		
+2864	2021021003	Is that all you've got?!{t53}		
+2968	2021021004	Come on, at least make it a challenge!{t78}		
+3072	2021021005	I am over here. You should adjust your aim.{t116}		
+3179	2021021006	Is that all you got? Pathetic!{t88}		
+10027	2021030001	Hey! I said I got this, bro!{t81}		
+10116	2021030002	Dan, I said I could handle it!{t63}		
+10210	2021030003	Sergeant, I told you I would handle this!{t79}		
+10289	2021030004	Hey, didn't you hear me? I've got it covered!{t93}		
+10377	2021030005	This was supposed to be my duty, monsieur.{t87}		
+10457	2021030006	Hey, that's my job!{t72}		
+7159	2022000001	Dan, can you take care of those guys?{t72}		
+7240	2022000002	Dan, I need you to take care of them!{t72}		
+7321	2022000003	You take those ones, Sergeant!{t57}		
+7413	2022000004	Sorry, Dan, can you handle those guys?{t94}		
+7512	2022000005	I leave that to you, monsieur.{t68}		
+7618	2022000006	Hey Dan, take those guys out!{t74}		
+7716	2022000007	Hey! Those guys are all yours!{t75}		
+15354	2022010001	Dan, keep those guys occupied for a bit!{t87}		
+15451	2022010002	Dan, I need you to keep them occupied for me!{t86}		
+15536	2022010003	Sergeant, keep the enemy busy!{t68}		
+15627	2022010004	Hey Dan, can you keep those guys busy for a while?{t101}		
+15722	2022010005	Monsieur,\nif you would draw the enemy's attention, s'il vous-plait.{t115}		
+15813	2022010006	Dan, I need you to draw their attention!{t79}		
+15921	2022010007	Keep 'em occupied, all right?!{t59}		
+16193	2022011001	Hey! Pin these fuckers down!{t84}		
+16278	2022011002	Keep the enemy pinned down, Dan!{t74}		
+16371	2022011003	Sergeant, I need suppressing fire!{t86}		
+16466	2022011004	Dan, hold them off with your fire!{t116}		
+16561	2022011005	Hold the enemy here, s'il vous-plait.{t82}		
+16666	2022011006	Sorry, Dan. Can you pin the enemy down for me?{t97}		
+16764	2022011007	Some suppressing fire, might be good!{t82}		
+767	2022020001	You can do it, man! Just keep it up!{t74}		
+860	2022020002	Just a little more! Are you okay?{t73}		
+934	2022020003	I need you to keep at it a little longer, Sergeant.\nStand tough!{t118}		
+1017	2022020004	You holding up okay, Dan? Keep it up!{t99}		
+1111	2022020005	I need more time, monsieur.\nPlease keep up your efforts.{t115}		
+1207	2022020006	You okay?! Hang in there!{t66}		
+1300	2022020007	That's the ticket! Keep it up!{t67}		
+8943	2022030001	Yeah bro, you're like a one-man army!{t84}		
+9025	2022030002	Nice job, holding out by yourself for that long.{t89}		
+9110	2022030003	You're one hell of a tough soldier, Sergeant.{t85}		
+9205	2022030004	Good job, Dan. You really held out then.{t95}		
+9286	2022030005	I am glad to see you are well, monsieur.{t80}		
+9373	2022030006	I knew I could count on you.{t66}		
+6040	2023000001	Use the rocket launcher, man!{t71}		
+6121	2023000002	Dan! Use the rocket launcher!{t74}		
+6204	2023000003	Sergeant, use your rocket launcher!{t71}		
+6286	2023000004	Rocket launcher time, Dan!{t72}		
+6365	2023000005	Might I suggest the rocket launcher, monsieur?{t92}		
+6453	2023000006	Hey, Dan! Try the rocket launcher!{t71}		
+6545	2023000007	Use the rocket launcher!{t54}		
+14152	2023010001	Use the remote explosives! Do it!{t101}		
+14242	2023010002	Dan! Try using the remote explosives!{t97}		
+14338	2023010003	Sergeant, use the remote explosives!{t87}		
+14425	2023010004	Use the remote explosives, Dan!{t85}		
+14521	2023010005	Remote explosives seem prudent in this situation.{t110}		
+14616	2023010006	Dan, use your remote explosives!{t87}		
+14712	2023010007	Use remote explosives!{t63}		
+22757	2023020001	Use some kiss grenades, Dan!{t70}		
+22865	2023020002	Dan, use kiss grenades!{t67}		
+22976	2023020003	Sergeant! Try using kiss grenades!{t84}		
+23075	2023020004	Dan, use kiss grenades!{t80}		
+23178	2023020005	Try kiss grenades, monsieur.{t83}		
+23274	2023020006	Dan! Kiss grenades!{t68}		
+71	2023020007	Kiss grenades, now!{t55}		
+7808	2023030001	Use a decoy, bro!{t64}		
+7899	2023030002	Dan! Use a decoy!{t58}		
+7985	2023030003	Sergeant, this calls for a decoy!{t81}		
+8063	2023030004	Use a decoy, Dan!{t71}		
+8140	2023030005	A decoy would be most effective now, monsieur.{t105}		
+8222	2023030006	Try using a decoy!{t56}		
+8312	2023030007	Hey! Use a decoy!{t61}		
+16106	2023040001	Dan, use the EMP grenades!{t89}		
+16194	2023040002	Use EMP grenades, Dan!{t79}		
+16279	2023040003	Switch to EMP grenades, Sergeant!{t80}		
+16372	2023040004	Try EMP grenades, Dan!{t72}		
+16467	2023040005	I suggest using EMP grenades, monsieur.{t106}		
+16562	2023040006	Time for EMP grenades!{t63}		
+16667	2023040007	Use your EMP grenades!{t67}		
+1391	2023050001	Use grenades, Dan!{t66}		
+1484	2023050002	Dan, use grenades!{t56}		
+1569	2023050003	Ready your grenades, Sergeant!{t64}		
+1664	2023050004	Use your grenades, Dan!{t68}		
+1750	2023050005	I recommend grenades.{t74}		
+1832	2023050006	Dan! Use grenades!{t65}		
+1922	2023050007	Use grenades!{t50}		
+9638	2023060001	Time for the ol' machine gun, bro!{t80}		
+9713	2023060002	Dan, use your machine gun!{t67}		
+9789	2023060003	Use your machine gun, Sergeant!{t74}		
+9869	2023060004	Dan! Use the machine gun!{t103}		
+9954	2023060005	Use your machine gun, monsieur.{t87}		
+10028	2023060006	This calls for machine guns!{t70}		
+10117	2023060007	Hey, use your machine gun!{t65}		
+17904	2023070001	Use your shield, man!{t61}		
+18004	2023070002	Dan, use your shield!{t56}		
+18097	2023070003	Shield up, Sergeant!{t54}		
+18187	2023070004	Use your shield, Dan!{t92}		
+18268	2023070005	I suggest making use of your shield.{t98}		
+18343	2023070006	Dan, put your shield up!{t54}		
+18425	2023070007	Use your shield!{t49}		
+3275	2023080001	Break out your sniper rifle!{t70}		
+3377	2023080002	Use your sniper rifle, Dan!{t68}		
+3469	2023080003	Use your sniper rifle, Sergeant!{t78}		
+3556	2023080004	Dan! Sniper rifle!{t67}		
+3642	2023080005	Your sniper rifle would be effective.{t92}		
+3722	2023080006	Dan, use your sniper rifle!{t68}		
+3813	2023080007	Get out your sniper rifle!{t59}		
+11209	2023090001	Use smoke grenades, man!{t73}		
+11297	2023090002	Dan, use smoke grenades!{t63}		
+11379	2023090003	Use smoke grenades, Sergeant!{t71}		
+11460	2023090004	Dan, drop a smoke grenade!{t76}		
+11540	2023090005	You may want to deploy smoke grenades.{t97}		
+11619	2023090006	Okay, Dan, time for smoke grenades!{t83}		
+19771	2023100001	Man up and use the minigun!{t75}		
+19852	2023100002	Use the minigun, Dan!{t64}		
+19935	2023100003	Sergeant, I think the minigun would be nice about now!{t102}		
+20022	2023100004	No time for subtlety! Use the minigun!{t112}		
+20110	2023100005	Might I suggest the minigun, monsieur?{t103}		
+20201	2023100006	Could you switch to the minigun? Thanks!{t98}		
+5032	2023110001	There's one over here. Use it!{t69}		
+5128	2023110002	There's one right here. Hurry up!{t72}		
+5218	2023110003	Over here! Hurry up and get it!{t70}		
+5295	2023110004	Use the one that's over here! Come on!{t89}		
+5376	2023110005	There is one over here that can be of use.{t89}		
+5452	2023110006	Over here, man. Come use it!{t73}		
+13129	2023120001	Come and take mine, bro!{t58}		
+13221	2023120002	You can use mine! Take it!{t61}		
+13306	2023120003	Use mine, Sergeant! Get over here!{t82}		
+13392	2023120004	Here, you can use mine! Come and take it!{t92}		
+13481	2023120005	I will allow you to use mine. Please take it.{t109}		
+13574	2023120006	Here, use mine! Come get it!{t83}		
+21562	2023130001	Guess my suggestions don't matter, huh?{t78}		
+21663	2023130002	Guess you're too good for my advice.{t74}		
+21750	2023130003	Didn't you hear my suggesti-- Oh, forget it!{t99}		
+21860	2023130004	You don't always know best, Dan.{t71}		
+21945	2023130005	I feel like my suggestion was still valid.{t100}		
+22042	2023130006	Hey, don't ignore your fellow soldiers!{t85}		
+22142	2023130007	So much for making suggestions.{t73}		
+6832	2023140001	Fine! Just use it, Dan!{t67}		
+6915	2023140002	Good, now use it!{t45}		
+6999	2023140003	That's the ticket! Now, let's see how this goes.{t92}		
+7080	2023140004	Good! Now let's kick some ass!{t82}		
+7160	2023140005	Excellent. Let us now gain the tactical advantage.{t126}		
+7241	2023140006	That's what I like to see! Now use it!{t91}		
+7322	2023140007	Good! Now use it!{t54}		
+5033	2024000001	Incoming!{t58}		
+5129	2024000002	Hostile spotted!{t53}		
+5219	2024000003	Sergeant, we've got incoming!{t72}		
+5296	2024000004	We've got a hostile!{t64}		
+5377	2024000005	Another machine inbound, monsieur.{t84}		
+5453	2024000006	We've got incoming.{t47}		
+5529	2024000007	Another one, huh?{t45}		
+12913	2024010001	Multiple enemies, Dan! Get ready!{t78}		
+13024	2024010002	Dan, multiple contacts!{t69}		
+13130	2024010003	Incoming hostiles. Get ready.{t64}		
+13222	2024010004	We've got enemies, Dan.{t63}		
+13307	2024010005	Standard enemy formation approaching.{t94}		
+13393	2024010006	Hey Dan, we've got hostiles incoming.{t86}		
+13482	2024010007	Hostiles...{t42}		
+21563	2024020001	We've got a heavy!{t67}		
+21664	2024020002	Look out, Dan, here comes a heavy.{t68}		
+21751	2024020003	We've got a tough one coming in.{t61}		
+21861	2024020004	Well, this is going to suck.{t72}		
+21946	2024020005	A tough opponent is in our way.{t90}		
+22043	2024020006	One of these bastards, huh? Great.{t90}		
+22143	2024020007	I hate these things...{t61}		
+6638	2024030001	Uh-oh. Dan, we've got trouble.{t91}		
+6739	2024030002	Stay alert, Dan. Don't slip up against this one.{t94}		
+6833	2024030003	Major threat inbound, Sergeant. Look sharp.{t92}		
+6916	2024030004	This is gonna be one tough fight, Dan!{t87}		
+7000	2024030005	This battle will be a difficult one.{t91}		
+7081	2024030006	We've got one tough sunovabitch incoming.{t82}		
+7161	2024030007	This is not going to be easy.{t70}		
+14899	2024040001	Shit, they've got reinforcements!{t95}		
+15002	2024040002	Dan, enemy reinforcements!{t68}		
+15100	2024040003	The enemy's sent reinforcements, Sergeant!{t81}		
+15191	2024040004	Enemy reinforcements, Dan!{t77}		
+15275	2024040005	Enemy reinforcements have arrived.{t90}		
+15355	2024040006	Uh-oh! Enemy reinforcements, coming our way!{t108}		
+15452	2024040007	Damn! Reinforcements!{t64}		
+175	2024050001	Reinforcements, bro!{t70}		
+279	2024050002	Look out! Reinforcements!{t64}		
+387	2024050003	Sergeant, we have enemy reinforcements!{t82}		
+480	2024050004	We've got enemy reinforcements!{t80}		
+573	2024050005	The enemy has dispatched reinforcements.{t99}		
+669	2024050006	Heads up! Reinforcements!{t77}		
+768	2024050007	Enemy reinforcements!{t55}		
+8490	2024060001	Man, how many more of these guys are there?!{t92}		
+8578	2024060002	More reinforcements? No way!{t97}		
+8682	2024060003	Damn, this is overkill!{t58}		
+8777	2024060004	They just keep coming!{t64}		
+8859	2024060005	Another enemy reinforcement group has arrived.{t112}		
+8944	2024060006	Shit! More reinforcements!{t71}		
+16668	2024070001	Whoa! Here comes a big'un!{t87}		
+16765	2024070002	Uh-oh, we've got another big one!{t83}		
+16873	2024070003	We've got a big one coming in, Sergeant!{t70}		
+16969	2024070004	Dan, we've got a big mother coming in!{t85}		

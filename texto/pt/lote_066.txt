@@ -1,0 +1,193 @@
+2202|Dan, pode me dar uma mãozinha rapidinho?{t68}
+2295|Sargento, posso ter uma assistência aqui?{t81}
+2378|Dan, uma ajuda ia bem.{t71}
+2448|Monsieur, poderia me ajudar?{t85}
+2536|Dan, pode me ajudar?{t70}
+170|Mano, você já tá fazendo o bastante. Tenho que fazer a minha parte!{t97}
+274|Eu dou conta! Preocupe-se com você!{t90}
+382|Obrigado, Dan! Daqui eu assumo.{t71}
+475|Eu termino o resto sozinha, valeu!{t82}
+566|Eu mesmo cuidarei das coisas.{t67}
+662|Tô de boa, deixa eu limpar a minha própria bunda aqui!{t85}
+9462|Cabe a mim resolver isso!{t71}
+9544|Eu mesma vou dar um jeito nisso...{t82}
+9633|Muito bem, esta fica por minha conta!{t74}
+9707|Beleza, eu mesma cuido das coisas!{t83}
+9783|Eu me virarei sozinho.{t70}
+9865|Beleza, eu mesmo limpo a minha própria bagunça!{t89}
+9950|Vou dar um jeito nisso de algum modo.{t60}
+18788|Chega, cara. Não vou pedir de novo.{t69}
+18883|Tudo bem. Eu mesma cuido disso.{t86}
+18962|Dava no mesmo você não estar aqui. Não se preocupe comigo.{t99}
+19035|Beleza, deixa comigo!{t58}
+19130|Por favor, desconsidere.\nEu não deveria ter esperado que um humano ajudasse.{t129}
+19221|Tá bom, eu não esperava nada desde o começo.{t102}
+22355|Valeu, cara! Obrigado!{t59}
+22455|Certo, conto com o seu apoio!{t74}
+22555|Muito bem, conto com você!{t66}
+22661|Beleza, você é o meu apoio!{t67}
+22749|Contarei com o seu apoio.{t68}
+22857|Tô contando com você pra me dar cobertura!{t69}
+22968|Não demore pra ajudar.{t56}
+7408|Beleza, resolvemos isso. Valeu, mano.{t82}
+7507|Isso deve bastar. Obrigada pela ajuda.{t88}
+7615|Acho que esse foi o último. Fico lhe devendo, sargento.{t103}
+7710|Pegamos eles? Valeu pela ajuda.{t97}
+7803|Parece que estamos fora de perigo. Obrigado.{t92}
+7894|Essa foi difícil. Valeu por ajudar.{t107}
+7981|E pronto. Obrigado pela ajuda.{t95}
+2695|Beleza, daqui eu vou na retaguarda.\nDan, você pode ir na frente?{t123}
+2780|Vou recuar para dar apoio, Dan. Pode ir na frente?{t99}
+2859|Dan, você vai na frente e eu lhe dou cobertura. Certo?{t89}
+2962|Dan, pode ir na frente? Eu te cubro.{t82}
+3067|Assumirei o papel de apoio.\nDan, por favor, vá na frente.{t124}
+3173|Beleza, tô recuando pra dar apoio.\nMostra o caminho, Dan.{t116}
+3268|Agora você vai na frente.\nEu cuido da sua retaguarda. Pode ser?{t96}
+10770|Beleza, eu vou na frente e você fica na retaguarda.{t86}
+10848|Tudo bem, eu lidero. Dê cobertura, por favor.{t90}
+10938|Então eu vou na frente. Você recua para dar apoio.{t95}
+11025|Beleza, eu vou na frente. Não deixa de me cobrir.{t98}
+11117|Então eu os guiarei. Apoio, s'il vous plaît.{t103}
+11204|Beleza, eu lidero. Cobre a nossa retaguarda, tá?{t105}
+11291|Então você cuida da minha retaguarda. Eu vou na frente.{t78}
+19222|Beleza, você vai na frente, mano!{t57}
+19311|Certo, você lidera. Vamos!{t75}
+19397|Muito bem, a frente é sua.{t55}
+19487|Beleza, tô confiando a liderança a você.{t81}
+19581|Enfin, o senhor vai na frente!{t89}
+19680|Beleza, então. A liderança é sua!{t72}
+19768|Certo, você é o nosso homem da frente.{t83}
+4566|Nem precisei pedir. Nunca mude, irmão.{t87}
+4652|Acho que eu nem precisava ter pedido.{t73}
+4745|Ações falam mais alto que palavras. Obrigado.{t85}
+4843|Valeu por já ir de cara.{t56}
+4936|As suas ações falam por si, oui? Tenha cuidado.{t120}
+5030|Eu devia ter poupado o fôlego. O show é seu.{t115}
+5125|Não precisa falar, né? Eu devia ter imaginado.{t109}
+12506|Ô, anda logo.{t50}
+12606|Você não vai? Agora ficou com medo?{t83}
+12700|Qual é o problema? Você deveria liderar.{t83}
+12797|Você não tá na frente? Anda logo.{t87}
+12909|O seu papel é ir na frente, monsieur.{t107}
+13019|Amarelou? Vai logo.{t85}
+13125|Qual é o problema? Você não vai?{t63}
+7236|As coisas fluem quando você vai na frente. Respeito, mano!{t111}
+7318|Você não perdeu o jeito, Dan.\nÉ fácil dar cobertura a você.{t107}
+7409|Excelente execução, sargento. Continue assim!{t91}
+7508|Bons movimentos, parceiro.\nÉ um conforto saber que você tá na frente.{t108}
+7616|Mais uma ótima atuação.\nO senhor na frente me dá confiança.{t153}
+7711|Ainda bem que a gente tá do mesmo lado.\nNinguém te segura.{t113}
+16461|Que movimentos, parceiro! Quero ver mais disso.{t94}
+16555|Ajudou muito você ir na frente, Dan.\nEspero que faça isso de novo.{t115}
+16661|Boa tática, sargento. Ficou fácil de acompanhar.{t89}
+16759|Bom trabalho. Ajuda quando você assume o comando.{t90}
+16868|Uma ótima atuação, monsieur,\nque inspira confiança.{t144}
+16965|Ora. Você é melhor do que eu pensava.\nEspero que continue assim.{t113}
+17067|Mandou bem. Espero que faça de novo.{t88}
+2781|Ô, você arrebentou. Eu tava errado sobre você.{t104}
+2860|Você se saiu melhor do que eu esperava.{t69}
+2963|Nada má a tática. Continue assim.{t90}
+3269|Você foi surpreendentemente bom.{t74}
+3370|O senhor conduziu bem a dianteira.\nTalvez seja mais útil do que o previsto.{t153}
+6281|Cara, chega! Eu vou na frente!{t71}
+6361|Você não quer ir. Entendo.{t77}
+6450|Está nervoso? Então deixe para lá.{t80}
+6540|Você não ia na frente? Ah, esquece.{t110}
+6634|Muita conversa e nenhuma ação. Entendo. Por favor, desconsidere.{t140}
+6736|O quê, agora você não vai? Tá bom!{t90}
+6828|Tem tanto medo assim de ir primeiro? Então não vai.{t105}
+1565|Beleza, eu vou na frente. Você me cobre, mano.{t93}
+1660|Dan, eu vou na frente. Dê cobertura, por favor.{t101}
+1745|Muito bem, eu vou na frente. Você fica no apoio, sargento.{t100}
+1829|Dan, eu vou primeiro.\nFica atrás de mim e me dá cobertura, beleza?{t131}
+1919|Eu irei na frente, monsieur.\nPoderia me dar apoio?{t108}
+2011|Beleza, eu lidero. Me dá cobertura, pode ser?{t89}
+2104|Eu vou na frente aqui. Você é o meu apoio. Pode ser?{t105}
+9708|Beleza, você vai na frente. Eu fico na retaguarda.{t87}
+9784|Certo, então eu fico atrás. Você pode ir na frente.{t111}
+9866|Muito bem, recuo para dar apoio. Vá na frente.{t90}
+9951|Beleza, você lidera. Eu cuido do apoio.{t88}
+10025|Entendo. Então o senhor pode ir na frente.{t92}
+10114|Beleza, a frente é sua. Eu te cubro.{t74}
+10208|Então você vai na frente. Eu me contento com o apoio.{t103}
+18092|Beleza, me dá cobertura.{t60}
+18184|Certo, conto com o seu apoio.{t85}
+18264|Muito bem, dê cobertura.{t57}
+18341|Só cuida da minha retaguarda.{t55}
+18423|Muito bem. Por favor, dê-me apoio.{t77}
+18518|Beleza, o apoio é seu.{t76}
+18611|Ótimo, você cuida da minha retaguarda.{t59}
+3371|O quê? Você vai na frente?\nVocê tá me ouvindo, pelo menos?!{t105}
+3465|Ei! Não pule para a frente assim!\nEstá prestando atenção?!{t118}
+3553|Volte para a fila, sargento! Mantenha a formação!{t95}
+3640|Não vai pra frente! Você é o meu apoio!{t103}
+3720|Vocês, humanos... Criaturas tão teimosas.{t99}
+3812|Espera! Fica atrás de mim! Plano não significa porra nenhuma pra você?{t116}
+3912|Ei! Eu tô na frente! Você não tá ouvindo?{t99}
+476|É, isso tá com cheiro de emboscada. Dan, vai dar uma olhada.{t118}
+567|Tenho um mau pressentimento.\nDan, deixo a frente com você.{t141}
+663|Há algo errado aqui.\nSargento, faça um reconhecimento à frente e informe.{t116}
+761|É o lugar perfeito pros latas-velhas se esconderem.\nDan, pode ir primeiro?{t139}
+855|O nível de risco para quem vai na frente é alto aqui.\nDepois do senhor, monsieur.{t153}
+930|Pode ter inimigo aqui. Dan, vai dar uma olhada.{t104}
+8574|Cara, esses jovens de hoje! Beleza, deixa pra lá. Eu cuido disso.{t143}
+8678|Ah, então agora é "primeiro as damas".{t87}
+8773|Reconhecimento não é a sua praia, hein? Permita-me demonstrar.{t117}
+8856|Primeiro as damas, é? Bom, muito, muito obrigada.{t156}
+8940|Um trabalho desta natureza normalmente caberia a um robô,\nnão é mesmo...{t134}
+9023|Então eu vou. Coragem é com a Resistência mesmo.{t140}
+22456|Vamos fechar a formação. Dan, entra em formação. Beleza?{t116}
+22556|Vamos entrar em formação e avançar como uma unidade.\nPode ser?{t111}
+22662|O que acha, sargento? Em formação?{t76}
+22750|Dan, a gente devia entrar em formação nessa?{t82}
+22858|Não seria mais eficiente lutar em formação?{t110}
+22969|Ei, a gente entra em formação e luta. Beleza?{t103}
+7410|Beleza! Formação, então!{t73}
+7509|Entendido. Entrando em formação!{t78}
+7617|Entendido! Todos! Em formação!{t88}
+7712|Entendido. Grupo, formação!{t81}
+7804|Ordem confirmada. Entrando em formação.{t86}
+7895|Entendido. Entrando em formação.{t83}
+15718|Ei, a gente se vira igual sozinho. Vamos nessa.{t93}
+15811|Então vamos só continuar.{t61}
+15918|Muito bem, manteremos a tática atual.{t92}
+16013|Ah, tá. Então é assim que a gente vai lutar.{t85}
+16102|Muito bem. Preservemos o status quo.{t104}
+16189|Beleza, a gente continua assim.{t75}
+16556|O quê? Má ideia? Então deixa pra lá.{t102}
+16662|Ah, não gostou? Tudo bem,\nentão não se preocupe com isso.{t104}
+16760|Vou entender isso como um "não". Esqueça.{t95}
+16869|Ah, é? Não quer? Então tudo bem.{t87}
+16966|Discorda? Então está bem.{t95}
+17068|O quê? Não gostou? Beleza.{t98}
+1013|Beleza! Entrem em formação!{t92}
+1107|Vamos! Entrem em formação!{t64}
+1205|Em formação!{t47}
+1296|Em formação! Vamos!{t74}
+1387|Entrando em formação.{t73}
+1480|Vamos entrar em formação!{t59}
+9284|Nem valeu a pena entrar em formação.{t87}
+9371|Entrar em formação foi exagero.{t86}
+9463|Não precisávamos ter formado para isso.{t62}
+9545|A gente podia ter feito isso sem formação.\nFoi mais fácil do que parecia.{t111}
+9634|A oposição não justificava uma formação. Peço desculpas.{t121}
+9709|Era só isso? Nem valia a pena formar.{t103}
+17508|Formem, pessoal! A gente vai pra defesa!{t80}
+17592|Todos em posição. Vamos segurar este ponto!{t88}
+17698|Todos fiquem perto! Não deixem o inimigo passar!{t102}
+17796|Posições defensivas!\nSegurem a linha, não deixem eles passarem!{t123}
+17898|Todos os combatentes,\nreúnam-se e assumam posições defensivas.{t145}
+17999|Formem, todo mundo!\nA gente tem que segurar essa posição de qualquer jeito!{t113}
+18342|Segurem a linha! Segurem a linha!{t87}
+18424|Vamos segurar a linha, custe o que custar!{t76}
+18519|Segurem a linha, homens!{t56}
+18612|A gente tem que segurar a linha!{t64}
+18700|Devemos segurar a linha a todo custo.{t93}
+18789|É tudo ou nada! Segurem a linha!{t80}
+2861|Beleza, acabou. Vamos desfazer a formação.{t92}
+2964|Correu bem. Podemos desfazer a formação.{t79}
+3068|Excelente. Desfaçam a formação, todos.{t78}
+3174|Bom trabalho, pessoal. Vamos desfazer a formação.{t81}
+3270|Objetivo cumprido. Desativando o modo de formação.{t117}
+3372|Beleza. Acho que acabou a formação.{t96}
+21149|Ô, a gente tá exposto demais.\nTudo bem se a gente recuar, Dan?{t124}

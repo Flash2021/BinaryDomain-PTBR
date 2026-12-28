@@ -1,0 +1,199 @@
+11968|O que você disse? Não entendi.{t73}
+21553|Qual é, ninguém ia nem saber\nse a gente matasse ele aqui. É perfeito!{t146}
+16955|Calma. Eu só tava brincando.{t91}
+21934|Então para com isso.{t45}
+12327|Uou. Só porque a Amada levou a sua garota,\nnão vai ficar estranho comigo.{t117}
+17313|Vocês são tão esquisitos um quanto o outro.\nNão vou aturar essa merda.{t126}
+22033|Então deita aí, seu filho da puta. Mas não me culpa\nquando alguém te der um tiro pelas costas.{t159}
+8128|Qual é, pensar no quê? Todo mundo ia ficar melhor\nse a gente desse um jeito nesse filho da puta aqui mesmo.{t191}
+12597|Fica quieto, Shindo. É óbvio que o sargento não tem interesse\nnos seus joguinhos idiotas.{t160}
+17403|Ah, relaxa. Tô brincando. Meio brincando.{t145}
+3807|O que isso quer dizer?\nÀs vezes eu não te entendo.{t110}
+3635|Logo quando eu achei que a gente tinha saído do lixão...\nagora isso?{t151}
+8129|Eu digo pra gente sair daqui antes de cair em outra emboscada.{t112}
+12598|Um beco sem saída...{t52}
+17404|Espera, acho que pode ter uma saída.{t101}
+22232|Ahhhh!{t46}
+3808|Parece que eu tava certo. Vamos andando.{t98}
+19125|Vamos logo explodir a porra\ndaquela antena no telhado.{t116}
+19307|Não temos muito tempo. É melhor irmos para o telhado.{t84}
+19391|Vamos logo pro telhado!{t75}
+755|Merda. Era só o que faltava.\nMais um pé no saco do caralho!{t148}
+926|Não temos tempo para isto! Acabem com eles rápido!{t88}
+10107|Muito bem, todo mundo pro elevador.{t81}
+14507|Beleza, pro elevador.{t69}
+14705|Certo, para o elevador, pessoal.{t75}
+19215|A gente não tem muito tempo. É melhor correr!{t87}
+19392|Não temos muito tempo. Andem!{t76}
+19574|Quanto tempo falta? É melhor a gente correr!{t91}
+1103|Só faltam dez minutos!{t57}
+5761|Faltam cinco minutos. Depressa!{t67}
+10199|Por Deus, só falta um minuto?!{t78}
+14990|Faltam trinta segundos! Nada bom!{t82}
+19672|Faltam dez segundos! Inferno!{t81}
+1381|O tempo acabou... Chegamos tarde demais!{t75}
+16956|Precisamos nos apressar e ficar na frente da antena.{t83}
+17058|Ainda não deu, a gente tem que ficar na frente dela.{t97}
+21650|O que está fazendo?! Vamos, por aqui!{t69}
+21737|Vamos, a antena é por aqui.{t72}
+10451|Vem, seu vira-lata sarnento!{t75}
+11369|Senta! Ha!{t66}
+14329|A porra da porta não abre.{t74}
+14508|Não adianta. Está trancada!{t71}
+14605|Parece que não vai abrir.{t104}
+19031|Pelo jeito a gente vai ter que apagar esse vira-lata sarnento primeiro!{t101}
+19216|Teremos que cuidar deste primeiro!{t71}
+19308|A gente não vai chegar a lugar nenhum se não der um jeito\nnesse vira-lata raivoso.{t109}
+22964|Merda! Sai de cima dele, vira-lata sarnento!{t88}
+23167|Por Deus! Dan, aguente firme!{t75}
+23266|Sai de cima dele, seu cachorro! Tô indo, Dan!{t103}
+4467|Tá tudo bem? Tem que tomar mais cuidado, irmão!{t91}
+4649|Nunca baixe a guarda! Este é duro!{t103}
+4741|Tá tudo bem?\nIsso tá virando um baita desafio.{t125}
+8848|(grito forte){t253}
+7977|Aah! Cachorro, não tenho tempo pra brincar com você!{t124}
+8130|Mmmph! Alguém tire esta maldita coisa de cima de mim!{t104}
+8215|Socorro! Acho que ele não tá sendo amigável...!{t121}
+12328|Tô tentando! Aguenta aí...!{t67}
+12499|Aguente! Vamos tirá-lo daí!{t75}
+12599|Pega a minha mão! A gente vai te tirar daí!{t93}
+17234|Rói esse osso, vira-lata!{t65}
+17405|Abaixem-se!{t48}
+17503|Sai de cima dele, seu vira-lata!{t61}
+21935|Dan! A gente precisa de mais poder de fogo, irmão!{t98}
+22133|Dan! Dê uma mão aqui!{t70}
+22233|Dan! Ajuda a gente!{t71}
+3636|Tô legal. Valeu, irmão.{t76}
+3809|Agradeço, obrigado.{t76}
+3906|Você salvou a minha vida. Obrigada.{t98}
+8131|Esse cachorro não sabe a hora de desistir!{t67}
+8306|Lá vem ele de novo! Atenção!{t82}
+8479|Ele tá voltando! Cuidado!{t83}
+16181|Para de brincar com esse vira-lata, irmão! A gente não tem tempo!{t93}
+16361|Aquele vira-lata já nos custou tempo demais. Depressa!{t117}
+16454|A gente já perdeu tempo demais com essa coisa!\nAnda logo, por favor!{t105}
+21049|Esse vira-lata tá chamando reforço!{t83}
+21347|Cuidado! Ele está chamando reforços!{t87}
+21450|Tsc, acho que ele tá pedindo ajuda!{t85}
+1741|Dan, estamos atrasados!\nAcabe com ele usando as minas remotas!{t113}
+6276|Eu distraio o cão. Você planta as minas remotas!{t90}
+10765|Muito bem, então, plante-as ali!{t67}
+15528|Estas são as minas de detonação remota.{t71}
+20287|Aqui, seu vira-lata! Vou lhe ensinar bons modos!{t101}
+1916|Então eu mesmo faço.{t43}
+6534|Mantenha-o ocupado até eu terminar. Conto com você.{t96}
+11020|Podia ao menos confirmar.{t64}
+15713|Enfim, preciso que você plante aquelas minas.{t90}
+6733|Venha cá para que eu possa lhe dar as minas remotas!{t84}
+11112|Depressa!\nNão podemos começar até que eu as entregue a você!{t106}
+16006|Dan, venha cá, agora!{t79}
+20761|Ah, droga! Teremos que bolar outro plano.{t103}
+6989|Ei, por que a demora?\nNão vou aguentar muito mais!{t114}
+11370|Plante aquelas minas ali, agora!{t79}
+16182|Muito bem. Vou atrair este desgraçado até lá!{t92}
+20860|Detone as minas ao meu sinal!{t84}
+2532|Agora! Mande-o para o inferno!{t66}
+7072|Isso! Deve resolver!{t68}
+11532|Ei! O seu tempo foi péssimo!{t76}
+16455|Parece que teremos que tentar de novo.{t72}
+21142|Plante mais minas ali enquanto eu o distraio!{t90}
+2775|Por Deus! Isto não vai funcionar.\nTeremos que pensar em outra coisa.{t108}
+7313|O que está fazendo?! Distraia o desgraçado, agora!{t98}
+11782|Muito bem, as minas estão no lugar!{t69}
+16551|Dan, preciso que você atraia aquele vira-lata até aqui!{t103}
+21348|Vou detonar as minas quando ele estiver no alcance!{t73}
+2957|O que está fazendo?!{t46}
+7504|Atraia aquele desgraçado até aqui, agora!\nEstou pronto para mandá-lo de volta ao inferno!{t128}
+16756|Lá vai! Saia daí, Dan!{t82}
+21651|Saia daí! Vai explodir!{t72}
+12159|Parece que teremos que tentar de novo.\nDesta vez você planta as minas, Dan.{t123}
+17059|Plante-as ali enquanto eu distraio o desgraçado.{t88}
+21846|Aqui estão as minas de detonação remota. Agora, vamos!{t98}
+9859|Rachael, não dá para pegar esse desgraçado com uma RPG?{t104}
+14606|Ele é rápido demais.\nPreciso de alguém pra distrair ele, pra eu ter um tiro limpo.{t137}
+19309|Ei, Dan, dá pra chamar a atenção dele\nchegando um pouco mais perto?{t118}
+1010|Tô contando com você.{t51}
+5605|Eu mando bala nele assim que você fizer ele parar.{t89}
+10108|Ah, é. Meio perigoso demais.{t72}
+14799|Esquece que eu sugeri.\nVou ter que me virar sem o lança-foguetes!{t137}
+19479|Também não gostou dessa ideia, né?\nMeio perigoso demais.{t118}
+5854|Que foi? Ideia ruim?\nAcho que você tem razão. Meio perigoso demais.{t155}
+14991|Perfeito, Dan! Agora dá pra mirar!{t82}
+19761|Quase travando a mira...{t58}
+1473|Você foi um cachorrinho muito, muito malvado!{t92}
+6029|Foi brilhante, Dan! A gente deu uma lição nele mesmo!{t106}
+18087|Ô, isso aqui é um cano de gás.{t81}
+18259|Isto é um cano de gás.{t50}
+18337|É um cano de gás.{t52}
+22847|Aposto que dá pra usar isso pra machucar aquele filho da mãe pra valer.{t95}
+23062|Talvez possamos usá-lo contra aquele desgraçado!{t86}
+23168|Pode ser útil pra atacar aquele vira-lata!{t86}
+4468|É disso que eu tô falando, irmão!{t60}
+4650|Assim é que se usa a cabeça, Dan!{t69}
+4742|Jogada brilhante, Dan!{t60}
+8935|Cara, isso deve ter doído pra caramba!{t61}
+9103|Isso certamente causou algum dano!{t95}
+9198|Isso deve ter feito um estrago!{t66}
+7402|Hã? Aquele cano...\nA gente pode usar ele como escudo...{t122}
+7607|Hum? Talvez possamos usar aquela tubulação como proteção...!{t121}
+7705|É isso! Aquela tubulação pode servir de escudo...!{t113}
+11864|Ha ha! Cachorro de merda não me alcança agora!\nEi, cadela! ... VAI SE FODER!{t184}
+12057|Heh! Aquele cão desgraçado não serve pra nada agora!{t98}
+12160|E aí?! Os cachorrinhos não podem fazer nada agora!{t121}
+16655|Uou... Calma, cachorrinho!{t120}
+16957|Tsc! Parece que não o programaram com bons modos...!{t111}
+17060|O quê!? Coisinha persistente...!{t96}
+21451|He he! Cadê a sua moral, hein?!{t79}
+21652|Você não é dos mais espertos, hein?{t72}
+21738|Hehe! Tô aqui, cachorrinho!{t101}
+3064|Ah, merda! O gás...!{t78}
+3263|Droga! O gás está vazando...!{t78}
+3365|Argh! O gás tá vazando...!{t80}
+7608|Tenho que sair daqui, senão eu tô frito! Saindo, mano!{t100}
+7797|Não é mais seguro aqui... Muito bem, saindo!{t97}
+7888|Tá perigoso demais aqui agora. Saindo!{t95}
+12058|Você é esperto pra caralho, parceiro!\nEsse cachorro de merda não te pega aí!{t133}
+12248|Pensou rápido, sargento!\nEle não vai conseguir alcançá-lo aí!{t99}
+12329|Bem pensado, Dan! O vira-lata não te pega aí!{t96}
+16860|Dan! O gás tá vazando! Vai explodir!{t108}
+17061|O gás está vazando, sargento!{t67}
+17150|O gás tá vazando, Dan! Vai explodir!{t106}
+21653|Merda! Sai daí, porra!{t79}
+21847|Saia daí agora, sargento!{t65}
+21936|Dan, sai daí agora!{t76}
+11611|Dan, você tem umas bombas adesivas, né?\nVamos tentar com elas!{t134}
+16362|Eu vou tentar distrair ele.{t54}
+21232|Enquanto isso, tenta grudar uma nele\ne explodir esse desgraçado em pedaços, beleza?{t150}
+2776|Tô contando com você.{t56}
+7403|Beleza, seu vira-lata sarnento, eu brinco com você!{t91}
+11865|Ah. Então acho que\na gente vai ter que bolar outro plano.{t114}
+16656|É tão grave assim?{t65}
+21452|Ah, deixa pra lá. Vou pensar em outra coisa.{t91}
+11970|Agora, Dan, agora!{t62}
+16861|Gruda a bomba! Rápido!{t68}
+21654|Rápido! Gruda nele!{t85}
+3264|Não vou aguentar muito mais!{t64}
+7889|É agora!{t47}
+12249|Aaaaaaah!!!{t93}
+17151|Sinceramente, Dan, achei que tava tudo acabado.{t101}
+21848|Bomba grudada? Beleza, então!{t77}
+3457|Distância segura!{t64}
+7978|Essa deve ter doído.{t48}
+12416|Você grudou nele direitinho, Dan!{t77}
+16958|Filho da puta! Ainda não morreu!{t86}
+17152|Ainda está se mexendo! Não temos tempo para isto!{t103}
+17314|Ainda tá se mexendo?! O nosso tempo tá acabando!{t102}
+21849|A gente tem que acabar com isso rápido, irmão!{t81}
+22034|Este vira-lata não sabe a hora de desistir!\nTemos que acabar com ele, Dan!{t141}
+22134|Vamos mandar ele pra casinha de cachorro lá no céu!{t100}
+3458|Parece que dá pra passar por aquela porta agora!{t78}
+3637|Parece que podemos passar por aquela porta agora.{t68}
+3718|Acho que a trava da porta foi desativada.{t82}
+8849|Dan, vá para a antena, agora!{t81}
+8936|Vai pra aquela antena, agora, Dan!{t80}
+13299|Se você não destruir aquela antena, acabou!{t85}
+13383|A gente já tá morto\nse você não destruir aquela antena!{t104}
+17062|Dan, ande logo e dê uma mão!{t78}
+17153|Dan, anda logo e ajuda!{t66}
+21850|Vai abandonar um amigo que precisa de ajuda!?\nAnde logo e ajude!{t123}
+21937|Você não pode simplesmente abandonar o Bo! Ajuda!{t82}

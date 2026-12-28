@@ -1,0 +1,210 @@
+21453|Dan, você pode cuidar da Faye depois!\nPrimeiro precisamos acabar com os outros!{t135}
+2779|Dan, deixa a Faye pra depois!\nAgora a gente tem que se preocupar com essas vadias!{t133}
+2959|Dan, a Faye pode esperar! Acabe com os outros!{t93}
+3065|Dan, a Faye pode esperar! Acaba com os outros!{t103}
+7314|Esse era o último deles?{t55}
+7505|Parece que esse era o último.{t58}
+7611|Acho que esse era o último deles.{t64}
+11973|Ngh...{t41}
+16658|A vadia tá se escondendo! Ô, Faye, desiste de uma vez!{t122}
+16864|Não adianta se esconder! Só sobrou você!{t111}
+16959|Não adianta, Faye. Vamos acabar logo com isso, pelo bem de todos nós.{t125}
+1561|Porra, vadia, você é boa!{t77}
+6197|E tem um cheiro bem gostoso pra uma lata-velha!{t87}
+10685|Sempre galanteador, Bo.{t59}
+15529|Impressionante, Faye. Melhor do que um humano faria!{t112}
+20199|Sei lá, você é um alvo fácil, velhote.{t99}
+2099|Por que tudo isso, Faye?! Você planeja acabar com todos nós?{t113}
+6538|Nem mais nem menos do que vocês teriam feito conosco.{t93}
+10846|Aquele impostor do caralho voltou!{t74}
+15912|Vai ver ele tá pronto pra desistir.{t61}
+21050|Guarde as minhas palavras, Rust Crew.{t109}
+2692|Os meus irmãos robôs vão suplantar a humanidade um dia.{t160}
+7315|O progresso é inevitável.{t118}
+11200|Talvez, mas você não estará lá para ver!\nAcabe com ele, sargento!{t153}
+7799|A unidade central que controla o Amada tá lá dentro?{t90}
+12060|Sim, estamos quase lá. É melhor se prepararem.\nQuem sabe o que vamos encontrar?{t142}
+16960|Dan, me avise assim que estiver pronto.{t77}
+21655|Muito bem, então. Se estiver pronto, vamos.{t72}
+3265|Bom homem. Em frente!{t57}
+7800|Muito bem, apenas me avise quando estiver pronto.{t64}
+12330|Ainda não está pronto? Bem, é melhor se apressar.{t96}
+17235|Para mim você parece pronto. Vamos!{t68}
+18958|Não esperava lutar contra você de novo tão cedo.\nQue honra.{t132}
+470|Bom, eu não esperava te ver viva de novo.\nPrometo acabar com a sua dor de vez dessa vez.{t193}
+5371|Nunca imaginei a sua traição. Você me decepciona!{t122}
+9628|Você julga as pessoas pior do que eu pensava,\nCharlie Boy!{t117}
+14510|Não quer reconsiderar? Eu realmente não queria lutar com você!{t116}
+18959|Eu ia adorar,\nmas agora não tem mais volta!{t123}
+1011|Não consigo compreender uma decisão como esta.\nÉ incompreensível.{t142}
+5372|Heh heh,\nnem a porra de um robô consegue me entender.{t153}
+9779|Porra, tô impressionado.\nVocês, filhos da mãe da Rust Crew, são os mais duros que já enfrentei.{t174}
+14511|Qual é, só isso?!{t81}
+19219|Pelo jeito isso vai ser mais difícil do que eu pensava.{t82}
+928|Vai precisar de muito mais do que\nisso pra acabar com o Grande Bo Malvadão!{t117}
+5527|Merda! Uma granada de fumaça!{t76}
+5606|Tsc! Uma granada de fumaça!{t69}
+5679|Por Deus! Uma granada de fumaça!{t65}
+5763|Ah, inferno, uma granada de fumaça!{t70}
+5857|Eles lançaram uma granada de fumaça.\nProssigam com cautela.{t117}
+10021|Qual é, de novo?! Sai do alcance dela!{t98}
+10109|De novo?! Eu odeio mesmo esses caras!{t92}
+10202|De novo isto?! Maldito pônei de um truque só!{t107}
+10282|De novo?! Sai de perto da fumaça!{t98}
+10371|Que simplório, usar a mesma tática de novo.{t102}
+14609|Ô, esse filho da mãe entrou em curto! Vamos detonar ele!{t101}
+14800|Esse entrou em curto! Acabe com ele, agora!{t93}
+14889|Parece que esse entrou em curto! É a nossa chance!{t97}
+14992|Esse entrou em curto! É a nossa chance!{t97}
+15091|Uma das unidades deles entrou em curto.\nDevemos destruí-la enquanto podemos.{t138}
+19394|Não adianta atacar pela frente.\nPega esse rabo por trás!{t123}
+19482|Um ataque frontal não vai funcionar. Acerte por trás!{t100}
+19576|Não parece que um ataque frontal vá funcionar.\nVá por trás!{t120}
+19675|Tá protegido demais na frente. Vai por trás dele!{t110}
+19763|Ataques frontais são ineficazes.\nRecomendo atacar por trás.{t145}
+1105|Eles tão indo atrás do Dan!{t63}
+1201|O Dan está em perigo!{t49}
+1292|O Dan é o alvo!{t59}
+1383|Eles tão atrás do Dan!{t54}
+1476|O Dan está sendo visado!{t71}
+5680|Eles tão indo atrás da Faye!{t63}
+5764|A Rachael está em perigo!{t57}
+5858|A Faye é o alvo!{t55}
+5950|Eles tão atrás da Faye!{t57}
+6031|A Faye está sendo visada!{t75}
+10203|Eles tão indo atrás do Cain!{t62}
+10283|O Cain está em perigo!{t52}
+10372|A Rachael é o alvo!{t58}
+10452|Eles tão atrás do Cain!{t60}
+10527|A Rachael está sendo visada!{t75}
+14801|Eles tão indo atrás da Rachael!{t63}
+14890|O Charlie está em perigo!{t55}
+14993|O Cain é o alvo!{t54}
+15092|Eles tão atrás do Charlie!{t54}
+15181|O Charlie está sendo visado!{t77}
+15913|Eles tão indo atrás do Charlie!{t65}
+16008|O Bo está em perigo!{t50}
+16097|O Bo é o alvo!{t53}
+16185|Eles tão atrás do Bo!{t51}
+16269|O Bo está sendo visado!{t73}
+20384|Aqui é Alfa. Indo apoiar Bravo imediatamente.{t100}
+2100|Alfa falando. Indo apoiar Delta agora.{t95}
+6632|Aqui é Alfa. Indo apoiar Eco.{t88}
+11113|Aqui é Bravo. Indo apoiar Alfa.{t100}
+15807|Aqui é Bravo. Indo apoiar Delta.{t96}
+20590|Aqui é Bravo. Indo dar cobertura a Eco agora.{t101}
+2199|Aqui é Delta. Indo cobrir Alfa.{t94}
+6824|Delta falando. Indo apoiar Bravo agora.{t114}
+11287|Aqui é Delta. Indo apoiar Eco agora.{t108}
+16009|Aqui é Eco. Vou apoiar Alfa.{t88}
+20862|Eco falando. Dando cobertura a Bravo agora.{t105}
+2444|Aqui é Eco. Dando cobertura a Delta agora.{t105}
+2610|Aqui é Bravo. Vou apoiar Alfa agora.{t93}
+3639|Aqui é Bravo. Indo apoiar Delta.{t98}
+4560|Bravo falando. Vou dar um apoio pra Eco.{t91}
+7073|Alfa falando. Concentrando todo o fogo no alvo.{t102}
+11451|Bravo falando. Saturando o alvo de tiros.{t124}
+16270|Delta falando. Cobrindo o alvo de tiros.{t111}
+21051|Eco falando. Concentrando todo o fogo no alvo.{t114}
+22235|Bravo falando. Vou encher esse filho da mãe de bala!{t88}
+2611|Certo, executando o plano B no alvo.{t94}
+7232|Executando o plano B no alvo.{t85}
+11613|Hora de executar o plano B no alvo.{t98}
+16457|Atenção. Executem o plano B no alvo.{t119}
+17589|Plano B! Vamos detonar esse filho da mãe!{t85}
+21235|Todas as unidades, plano C. Passem o rodo neles.{t95}
+2857|Todas as unidades, passem o rodo neles com o plano C.{t91}
+7405|Certo, todas as unidades, plano C. Passem o rodo neles.{t136}
+11866|Atenção, todas as unidades. Hora do plano C. Derrubem eles.{t156}
+13013|Plano C! Passem o rodo nesses desgraçados!{t100}
+16098|Invejo a precisão e a disciplina\nnos movimentos deles.{t108}
+20959|Ficou maluco?!\nNão é hora de admirar as habilidades deles!{t127}
+2534|Hum, sim, é claro.{t84}
+6909|Eles vão encher a gente de bala! Protejam-se!{t91}
+6991|Barragem inimiga! Atenção, pessoal!{t79}
+7074|Barragem inimiga! Protejam-se!{t83}
+7153|Protejam-se! É uma barragem.{t84}
+7233|Eles estão desencadeando uma barragem. Devemos nos proteger.{t119}
+12061|Já que eles querem morrer, vamos fazer a vontade deles.{t96}
+21739|Cuidado, agora. Eles são mais duros do que esperávamos.{t94}
+3367|Bravo sofreu danos graves.\nFiquem atentos, pessoal!{t121}
+7890|Delta foi abatido?! Não esperava por essa.{t101}
+12331|Eco sofreu danos graves!\nEsses desgraçados vão pagar!{t127}
+17155|É só isso que vocês têm?\nNão achei que fosse ser tão fácil.{t107}
+21938|Merda, tô ferrado. Ei, preciso de reforço aqui!{t138}
+3461|Nãããããããão!{t46}
+8058|Bem corajoso enfrentar a gente desse jeito.{t130}
+12418|Entendido.{t53}
+17317|Eles não são nada maus. Todas as unidades, fiquem espertas!{t110}
+22236|Alfa foi abatido!\nQue diabos aquele imbecil estava fazendo?{t109}
+3719|Delta foi abatido! Quem são essas pessoas?!{t107}
+8308|Eco foi atingido! Inacreditável, porra!{t100}
+12697|Eles não são nada de especial. Isso é moleza total.{t105}
+17590|Merda, isso não tá nada bom. Me deem reforço!{t125}
+22351|Aaaaaaaaah!{t54}
+3908|É bom isso valer a pena.{t85}
+12904|Eles têm habilidade. Fiquem espertos, pessoal!{t96}
+17790|Bravo foi atingido?! Ah, eles são bons!{t103}
+22550|Delta! Merda!{t65}
+4187|Eles abateram Eco?! Eu não entendo!{t106}
+8669|Isso é tão fácil que nem tem graça.{t88}
+13212|Fiz uma cagada das grandes. Todas as unidades, me deem reforço!{t127}
+17992|Aaaaaaaaah!{t85}
+22848|Nada pessoal. Só estou cumprindo ordens.{t101}
+4369|Entendido.{t48}
+8850|Ah, vocês são bons. Então vale tudo, é?{t126}
+13384|Alfa tá fora? Patético.{t87}
+18178|Delta sofreu danos graves. Subestimamos eles.{t124}
+23063|Eco tá bem machucado. Isso não tá com cara boa.{t109}
+4561|Heh... Muito latido e nenhuma mordida.{t88}
+9106|Fiz a porra da cagada.\nFoi mal, pessoal, mas preciso de reforço aqui!{t139}
+13660|Nãããããããão!{t76}
+17694|Bem-vindos ao seu pior pesadelo, Rust Crew.\nPode vir!{t114}
+18422|Ra!{t40}
+22451|Entendido.{t38}
+63|Wrraarrr!{t76}
+4002|Todas as unidades, fiquem espertas. Esses filhos da mãe tão falando sério.{t120}
+4744|Aarrghraaaa!{t99}
+8567|Alfa foi pro saco!\nAquele babaca baixou a guarda.{t116}
+9280|Agh!{t37}
+13014|Delta foi atingido feio! Que porra ele tá fazendo?!{t112}
+13759|Uraaaggh!{t49}
+17892|Eco foi pro saco! Filho da puta!{t96}
+18606|Ra!{t47}
+22656|Qual é, vadias, vocês conseguem fazer melhor que isso.\nNão precisa se segurar!{t92}
+168|Wrraarrr!{t63}
+4274|Merda! Preciso da porra de um reforço aqui!{t98}
+5026|Aarrghraaaa!{t95}
+6032|Nãããããããão!{t79}
+9539|Agh!{t65}
+14049|Uraaaggh!{t53}
+18879|Ra!{t34}
+471|Wrraarrr!{t46}
+9629|Agh!{t41}
+14233|Uraaaggh!{t59}
+657|Wrraarrr!{t58}
+5449|Aarrghraaaa!{t88}
+9861|Agh!{t29}
+14512|Uraaaggh!{t50}
+4097|Cara, não acredito que tudo isso tá acontecendo\nporque você se apaixonou por uma piranha lata-velha.{t160}
+5027|Você escolheu aquela vadia robô em vez do seu próprio país?!{t93}
+8670|Eu te avisei, irmão. Devia ter deixado a IA da Amada em paz.{t121}
+9540|Você é um traidor da humanidade!{t68}
+13118|Mas você não conseguiu. Agora olha pra gente!{t79}
+14144|Desiste! Se rende!{t57}
+17993|Lembra quando a gente tava só começando, irmão?{t77}
+18880|Não tem pra onde correr, mano, mesmo que você derrote a gente!{t102}
+22849|Você era um moleque teimoso,\nsempre desobedecendo ordens...{t116}
+658|Você vai ser um homem marcado,\nvivendo o resto da sua vida curta fugindo!{t120}
+4370|E agora, adivinha? Você não mudou nada!{t102}
+5291|Babaca idiota! Você fez uma cagada das grandes!{t97}
+8851|Foi mal, Dan, não aguento mais isso.\nChega de bancar a babá!{t135}
+13385|Você vai cair, irmão.\nE não vai me levar junto!{t107}
+18260|Ainda não sacou, né?\nNão se morde a mão que te alimenta!{t122}
+23064|Bom, não dá mais pra bancar a sua babá!{t70}
+4562|Você vai cair, irmão.\nE não vai me levar junto!{t106}
+9019|Toda a merda que você me fez passar...{t60}
+13569|Chega de bancar a babá! Você vai cair!{t78}
+18338|Lembra da primeira vez que você levou um tiro, irmão?{t80}
+64|Você achou que ia morrer!\nMal foi um arranhão!{t108}
+4842|Depois disso você ficou bom mesmo em fugir...\nNé, Survivor?!{t139}

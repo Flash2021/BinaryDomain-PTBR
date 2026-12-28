@@ -1,0 +1,291 @@
+14375|Você é bem indeciso, né?\nSempre demora pra caramba pra responder.{t125}Que tal decidir rápido, pra variar?{t75}
+15309|Você sempre decide tipo bam, na hora.\nIsso é maneiro sem ser exibido.{t156}
+20054|Ungh!{t23}
+20998|Gah!{t29}
+21980|Ugh!{t29}
+23016|Ah!{t56}
+800|Merda!{t31}
+1701|Uuh...{t68}
+2570|Hah hah...{t140}
+3589|Argh...{t66}
+4512|Hah... hah...{t73}
+5403|Huh!{t25}
+6312|Hah!{t24}
+7186|Hrgh!{t60}
+8087|Yah!
+8169|Ha!{t32}
+9048|Recarregando!{t43}
+9894|Sem munição!{t42}
+10711|Experimenta essa!{t58}
+10800|Fogo!{t37}
+17350|Isso foi muito bom!{t48}
+17445|Você não é nada mau!{t53}
+17542|Boa!{t39}
+17835|Isso serve!{t38}
+17940|Nossa, você é bom!{t46}
+18456|Estou sem palavras!{t82}
+18555|Uau! De onde saiu isso?!{t82}
+18648|Dan, olha só você!{t59}
+19347|Desculpa por todo o trabalho.{t62}
+19432|Fico te devendo uma!{t46}
+19523|Obrigada pela ajuda!{t45}
+19624|Obrigada.{t36}
+20236|Depois eu te compenso!{t56}
+20330|Essa foi por pouco. Obrigada!{t63}
+20428|Ufa... Obrigada, Dan.{t76}
+21283|Você é inútil.{t50}
+21394|E você se diz homem?{t67}
+21497|Isso é o melhor que você consegue?{t68}
+21597|Tenta fazer a sua parte aqui!{t77}
+22280|Não há nada pior que homem que só fala.{t96}
+22400|Sai daqui. Você não vale nada.{t91}
+22493|Ei, é bom você melhorar o seu jogo!{t78}
+23|Ei, cuidado!{t46}
+110|Aiii! Você está pisando em gelo fino!{t87}
+214|Ei, está tentando me matar?!{t65}
+318|Ei, o que você está tentando fazer?!{t58}
+1055|Cão ianque! Atirou em mim de novo!{t155}
+1149|De que lado você está, afinal?!\nPor que continua atirando em mim?!{t119}
+1958|Aguenta, já estou indo!{t60}
+2048|Você está bem? Já estou indo!{t82}
+2819|Ack... Parece que eu falhei.{t92}
+2900|Isso é ruim... Não consigo me mexer.{t103}
+3008|Preciso de ajuda aqui.{t57}
+3848|DAN!!!{t38}
+3948|Bo!!!{t36}
+4037|Charlie!!!{t39}
+4135|Rachael!!!{t39}
+4223|Cain!!!{t37}
+4316|Shindo!!!{t45}
+4781|Inimigo à frente!{t39}
+4881|Inimigo à direita!{t37}
+4970|Inimigo à esquerda!{t39}
+5068|Inimigo atrás!{t43}
+5160|Inimigo em cima!{t40}
+5247|Inimigo embaixo!{t41}
+5323|Inimigo às doze horas!{t56}
+5404|Inimigo às três horas!{t54}
+5480|Inimigo às nove horas!{t55}
+5639|Recua um pouco! Daqui não consigo te cobrir!{t87}
+5714|Não vai tão na frente!{t57}
+6486|Cuidado!{t35}
+6671|Corre!{t34}
+7449|Levei tiros demais.\nPreciso descansar um pouco.{t94}
+7552|Levei muito dano.\nMe deixa descansar um pouco.{t102}
+8341|Obrigada por esperar!{t48}
+8429|Agora estou bem. Voltei para mais!{t98}
+9232|Está indo bem!{t40}
+9316|Eu diria que está a nosso favor!{t69}
+9397|Vamos acabar com eles rápido!{t65}
+10145|Não desiste ainda!{t42}
+10235|Isso não está com cara boa.{t56}
+10311|Vamos abrir caminho a bala!{t63}
+10969|Isso vai ensinar eles!{t42}
+11053|Isso!{t35}
+11148|Isso serve!{t41}
+11236|Isso!{t39}
+11321|Haha!{t53}
+11815|Hihi! Essa foi fácil!{t78}
+11907|Foi tão fácil que deu tédio!{t73}
+12009|Hehe. Eles não são páreo para mim!{t81}
+12842|É bom tomar cuidado da próxima vez!{t54}
+12951|Você me deve uma! Depois eu cobro!{t74}
+13797|Esses são dos bons.{t64}
+13898|Estamos em desvantagem.{t50}
+13998|Seu...!{t46}
+14092|Um inimigo poderoso.{t54}
+14747|Isso é insano!{t57}
+14845|Estamos mortos se não fizermos algo rápido.{t84}
+14929|Isso é ruim. É melhor fazermos alguma coisa.{t78}
+15756|É agora, Dan! Você tem que aguentar!{t92}
+15849|Estamos quase lá! Aguenta!{t80}
+15955|O inimigo está vacilando! Aguenta!{t84}
+16704|Estão todos amontoados! Joga uma granada!{t86}
+17632|Aquele franco-atirador atrás da gente só dá problema.\nMelhor derrubar ele primeiro!{t142}
+18649|Usa o lança-foguetes! Nenhuma das minhas armas faz efeito!{t110}
+19524|Eu tinha medo de que isso acontecesse.\nTalvez da próxima vez você me ouça.{t126}
+19625|Viu o que acontece quando você não me ouve?{t69}
+20429|Chame de intuição feminina,\nmas saiu exatamente como eu planejei!{t120}
+20533|Foi um plano perfeito ou não foi?!\nDeixa os presentes de agradecimento para depois!{t135}
+22494|Não vi isso vindo. Acho que errei essa.{t111}
+22596|Esse foi um conselho muito ruim da minha parte.{t100}
+12952|Não temos mais tempo!{t58}
+13166|Rápido!{t36}
+14930|Fica esperto! Ainda não acabou!{t70}
+15040|Olha! Ainda está de pé!{t65}
+15850|Hm? Não me empurra.{t70}
+15956|Ei, isso é perigoso.{t57}
+16056|Ahn, dá licença?!{t57}
+16909|Ah, não, ele está na nossa cola!{t69}
+17004|Tsc, o inimigo achou a gente.{t67}
+17836|Agora, enquanto ele não pode se mexer!{t70}
+17941|É a nossa chance! Ele não está se mexendo!{t77}
+18735|O inimigo caiu nessa! É a nossa chance!{t88}
+18829|Agora, enquanto o inimigo está distraído!{t74}
+19808|Mas que--? Isso não vai funcionar.{t80}
+19884|Droga! Isso nunca vai funcionar.{t73}
+20721|Tenta mirar primeiro!{t59}
+20805|No que você estava tentando acertar, soldadinho?{t79}
+21697|Agora! Deixou o inimigo confuso!{t88}
+21785|Agora, Dan, enquanto o inimigo está todo confuso!{t88}
+22795|Ah, não! Não funcionou!{t67}
+22903|Não aconteceu nada. Acho que não funcionou.{t84}
+516|Dan, usa isso para se proteger dos tiros!{t90}
+607|Um escudo! Usa para desviar os tiros!{t92}
+1424|Vai!{t35}
+1521|Fogo!{t38}
+2414|Ei, fala baixo!{t56}
+2484|Quieto! O inimigo vai ouvir a gente!{t77}
+2571|Não faz barulho!{t52}
+3315|*suspiro* Cansei de ser sua babá.{t86}
+3410|Ei, esqueceu onde a gente está?{t63}
+3503|Ficou louco? Não é hora de brincadeira.{t102}
+5161|Temos companhia! Fica esperto!{t61}
+5324|Espero que esteja pronto para companhia!{t61}
+5405|Atenção! O inimigo!{t56}
+6072|Limpo.{t36}
+6943|Me segue.{t37}
+7837|Por aqui!{t34}
+7927|Vamos!{t36}
+8803|Aonde você pensa que vai?!{t51}
+8884|Ei, por aqui!{t47}
+9662|Quer que eu simplesmente te deixe aqui?!{t61}
+9736|Vamos andando!{t41}
+14278|Eu quase morri lá atrás.\nFoi porque você me ignorou, senhor Survivor.{t155}
+14376|Não ajudar parceiros morrendo é a sua política,\npelo jeito, senhor Survivor. Vou guardar isso.{t149}
+15225|Você demora demais para responder.\nNo campo de batalha, a gente não tem esse tempo.{t170}
+16139|Você sempre responde na hora, mas...\nSerá que pensa mesmo antes de responder?{t153}
+20903|Ungh!{t28}
+21893|Gah!{t32}
+22904|Angh!{t31}
+702|Urph!{t62}
+1608|Ah, inferno!{t41}
+2485|Uuh...{t31}
+3504|Hah hah...{t190}
+4415|Argh...{t50}
+5325|Hah... hah...{t81}
+6230|Huh!{t28}
+7107|Hah!{t26}
+8015|Hngh!{t77}
+8966|Yah!{t33}
+9049|Ha!{t36}
+9813|Recarregando!{t36}
+10641|Sem munição!{t36}
+11488|Tome isto!{t39}
+11647|Fogo!{t35}
+18293|Vamos ver mais disso!{t51}
+18372|Você está fazendo um ótimo trabalho!{t47}
+18457|Você é melhor do que eu pensava!{t49}
+18556|Eu sabia que podia contar com você!{t53}
+18650|Bom homem!{t38}
+19166|Excelente! Muito melhor do que eu esperava!{t86}
+19260|Ha ha ha! Muito bem!{t71}
+19348|Absolutamente brilhante, sargento!{t72}
+20055|Pensar que você me salvaria.{t64}
+20143|Desculpe... Desculpe...{t61}
+20237|Obrigado pela ajuda!{t41}
+20331|Fico lhe devendo uma.{t43}
+21190|Desculpe por lhe dar esse trabalho.{t57}
+21284|Agradeço a ajuda!{t52}
+21395|Obrigado. Pensei que estava tudo acabado.{t75}
+22181|Ianque inútil!{t55}
+22281|Isso é o melhor que você consegue?{t63}
+22401|Muita conversa e nenhuma ação, é?{t61}
+22495|Você precisa levar isto a sério!{t63}
+23214|Continue assim e seu novo apelido\nvai ser Baixa!{t97}
+24|É melhor começar a ser útil por aqui!{t94}
+111|Pare de brincar e lute, sargento!{t89}
+969|Cuidado, seu ianque desgraçado!{t61}
+1056|Ei, eu pareço o inimigo para você?!{t74}
+1150|Você está mesmo tentando me matar, não está?{t69}
+1243|Ei! Está tentando me matar?!{t82}
+1870|Ei! Preste atenção! Está atirando em mim de novo!{t98}
+1959|Você está mirando em mim, não está?!\nAinda não terminou de atirar em mim?{t101}
+2728|Estou indo buscá-lo! Não desista!{t70}
+2820|Você está bem? Estou indo!{t57}
+3673|Parece que estou numa enrascada aqui.{t66}
+3849|Nada bom... Não consigo me mexer...{t71}
+3949|Preciso de uma ajudinha aqui...{t50}
+4690|DAN!!!{t39}
+4782|Bo!!!{t38}
+4882|Faye!!!{t35}
+4971|Rachael!!!{t35}
+5069|Cain!!!{t36}
+5561|Cuidado! Inimigos bem à frente!{t64}
+5640|Cuidado! Inimigos à nossa direita!{t63}
+5715|Cuidado! Inimigos à nossa esquerda!{t63}
+5800|Cuidado! Inimigos atrás de nós!{t66}
+5899|Cuidado! Inimigos acima de nós!{t64}
+5989|Cuidado! Inimigos abaixo de nós!{t68}
+6073|Inimigo às doze horas!{t52}
+6152|Inimigo às três horas!{t55}
+6231|Inimigo às nove horas!{t56}
+6395|Você está avançando demais! Recue!{t70}
+6487|Não vá tão à frente!{t60}
+7357|Cuidado!{t36}
+7450|Saia daí!{t47}
+8252|Levei tiros demais.\nVou recuar por enquanto.{t118}
+8342|Sofri danos sérios.\nPreciso descansar.{t141}
+9138|Desculpe. Estou de volta.{t60}
+9233|Voltei. Retornando à luta.{t71}
+10056|Mantenha o foco. Quase lá!{t71}
+10146|A batalha é nossa se continuarmos assim!{t67}
+10236|Hora de acabar com eles!{t53}
+10878|Malditos desgraçados!{t52}
+10970|É melhor fazermos alguma coisa rápido!{t61}
+11054|Nunca se renda!{t50}
+11727|Muito bem!{t36}
+11816|É assim que se faz!{t48}
+11908|Ha ha ha!{t40}
+12010|Viu isso?!{t44}
+12103|Gostou dessa?!{t54}
+12741|No fim das contas, são só latas-velhas!{t68}
+12843|Ha ha ha! Que moleza!{t70}
+12953|Isso vai lhe ensinar!{t41}
+13703|Não tenho tempo para esse tipo de porcaria.{t70}
+13798|Você parece estar precisando de férias!{t68}
+14652|Nada bom!{t39}
+14748|Merda!{t33}
+14846|Eles são bons...!{t44}
+14931|Puta merda.{t41}
+15665|Desgraçados robóticos!{t66}
+15757|Só piora!{t64}
+15851|Meu Deus! Isso não está nada bom!{t57}
+16598|Este é o ponto de virada! Aguente firme!{t85}
+16705|Estamos quase terminando! Firmes!{t68}
+16800|O inimigo está enfraquecendo! Resistam!{t83}
+17543|Acabe com aquele bando de inimigos com uma granada!{t86}
+18458|Elimine aquele franco-atirador atrás de nós antes que seja tarde!{t101}
+19433|Minhas armas não fazem efeito! Tente o lança-foguetes!{t99}
+20332|He he he...\nParece que o tolo sou eu, por deixar você dar as ordens.{t120}
+20430|É isso que acontece quando você ignora meus conselhos!\nMaldito ianque!{t124}
+21285|Um plano perfeito!\nÉ só sentar e me deixar dar as ordens!{t123}
+21396|Exatamente como planejei! Sou incrível, não sou?!{t98}
+112|Não vi isso vindo. Bem inesperado...{t91}
+215|Merda! Foi um grande erro de cálculo da minha parte.{t104}
+13899|Rápido! O tempo está acabando!{t62}
+13999|Rápido, sargento!{t45}
+15758|Ei, isso ainda não acabou!{t83}
+15852|Ainda está ativo! Fiquem espertos!{t79}
+16801|Pare de empurrar aí atrás.{t61}
+16910|Ei! Nada de empurrar.{t60}
+17005|Você não vai me jogar na linha de fogo hoje.{t62}
+17736|Meu Deus, fomos vistos!{t67}
+17837|O inimigo nos descobriu!{t53}
+18651|Agora! Uma rajada nele!{t65}
+18736|Esta é a nossa chance de destruí-lo!{t65}
+19626|Robô estúpido! Fogo!{t77}
+19718|Está funcionando! Vá!{t62}
+20534|Não funcionou! Meu Deus!{t71}
+20631|Dan, isso não vai resolver!{t76}
+21498|Jogue NO alvo, sargento!{t85}
+21598|Meu Deus, esse não é o alvo!{t81}
+22702|Certo, o inimigo está descontrolado! Vá!{t97}
+22796|O inimigo está confuso! É a nossa chance!{t96}
+420|Meu Deus! Não fez efeito nenhum!{t82}
+517|Dan, acho que não funcionou!{t74}
+1337|Dan! Isso desvia os tiros!{t83}
+1425|Um escudo! As balas vão ricochetear em você.{t87}
+2242|Derrube todos!{t58}
+2415|Fogo!{t44}
+3219|Shhhh! Os inimigos vão nos ouvir!{t73}

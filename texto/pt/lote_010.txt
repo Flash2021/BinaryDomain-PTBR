@@ -1,0 +1,50 @@
+506|A população em geral raramente pode\nentrar no prédio. Só membros\nselecionados da elite da Cidade\nAlta, como grandes clientes e\nfuncionários do governo, têm\nacesso.
+596|É o verdadeiro coração da empresa.\nDesenvolve principalmente robôs\nencomendados pelo governo japonês,\nmas também faz P&D de novos\nprodutos, cujos protótipos podem ser\nvistos aqui. O acesso a esta área é\nrigidamente controlado por ser\numa área sensível.
+689|Área onde o lixo e os resíduos\nindustriais do desenvolvimento e da\nfabricação de robôs da empresa são\ncoletados e incinerados. Todo o\nprocesso é automático, então quase\nnão há motivo para humanos entrarem\naqui.
+879|Navios que fazem parte da Frota\nCentrada em Rede. O orgulho da\nMarinha dos EUA, esses navios são\ncontrolados de forma autônoma por uma\nIA integrada de apoio ao comando e\nprocessamento de dados, responsável\npela navegação e pelos ataques.
+956|Plano nacional de contingência para\nemergências. Se um navio NC recebe\na ordem de ataque, entra em modo de\nataque global, no qual os navios NC\natacam sozinhos regiões\ndo mundo inteiro no horário\nmarcado, enquanto continuarem\nrecebendo o sinal de prosseguir do\nQG Nacional de Comando e Controle\ndo Presidente a cada poucos minutos.
+1041|Aqui fica uma antena parabólica\ngigante construída com o objetivo\ndeclarado de transmitir atualizações\npara os robôs da Amada. Normalmente\nfica apontada para os satélites que a\nempresa divide com o governo japonês.
+1135|Instalação ultrassecreta da Amada\nCorp. Proibida até para os cargos\nmais altos, é chamada de "Capela" \npara ajudar a manter o segredo. \nO projeto não segue o de \nnenhuma grande religião. No centro \njaziam os restos de Yoji Amada. \nPainéis com "Dor", "Vida" e\n"Evolução" enfeitam a parte de fora\ndo caixão.
+1230|Termo criado pelo autor de ficção\ncientífica Isaac Asimov para designar\no medo da vida artificial e o desejo\nde criá-la. O nome vem do\npersonagem-título do famoso romance\nde Mary Shelley,\n"Frankenstein". Por coincidência,\nShelley teve a inspiração para\no livro em Genebra, na Suíça.
+1327|Forma de vida nascida de um humano\ne de uma Hollow Child feminina capaz\nde reproduzir. Os Hollow Children\nse espalharam por toda a sociedade\nhumana, mas só 108 híbridos são\nconhecidos. Por fora, parecem humanos,\nmas têm capacidades superiores e\npodem ser vistos como uma violação\ndas leis da Nova Convenção de Genebra\ncontra robôs semelhantes a humanos.
+13240|Fuzil de Assalto SOWSAR-17 SBMOD
+13324|Fuzil de Assalto Akagi 74
+13411|Fuzil de Assalto RAOW-R8
+13501|Submetralhadora HIG-PDW44
+13594|Submetralhadora Akagi 77
+13782|Fuzil de Precisão Yamato 50
+13882|Fuzil de Precisão RAOW-SR1
+13984|Schwarzlose M-489 SAW
+14080|Metralhadora Akagi-78
+14173|Espingarda HIG-S8
+14264|Espingarda Yamato 51
+14361|Espingarda RAOW-S7
+14445|Soldado 38P Auto
+14638|Pistola-Metralhadora LE-18
+15293|Lança-Foguetes Antirrobô HEMWL-3.8
+15374|Lança-Foguetes Nagato 79
+15557|Metralhadora Gatling Orochi G6
+15648|Lança-Mísseis Ikazuchi M6
+15743|Míssil Antiaéreo MCGM-76
+15942|Metralhadora Pesada 12,7 mm Hoga 69
+16039|Metralhadora 14 mm Nagato-44
+22893|Um sistema de arma portátil multiuso feito\npara operações conjuntas de equipes\nmultinacionais. Criado num projeto de\narmas com padrões táticos comuns pelo\nComando de Desenvolvimento de Equipamento\nTático de Operações Especiais dos EUA. Atende\na vários usos com acessórios montados\nsob o cano.
+23002|Um fuzil de assalto pirata que a Resistência\nfabricou nas fábricas lá da Cidade Baixa.\nConhecido pelo apelido de "Velho Fiel". Usa\ntecnologia de precisão avançada apesar do\nprojeto simples. Tem desvantagens na\nrecarga e na cadência de tiro, mas é\nextremamente confiável.
+23095|Um fuzil de assalto para robôs criado em\nconjunto, como arma padrão das unidades\nrobóticas, pela Pesquisa de Tecnologia de\nDefesa e pelo Instituto de Pesquisa de\nTecnologia de Segurança do Ministério do\nInterior. É otimizado para robôs, mas\ntambém pode ser usado por humanos.
+23200|Uma arma de defesa pessoal (PDW) criada\npela empresa suíça Hodler Industries para\ncombater robôs. Não tem a penetração de um\nfuzil de assalto, mas é muito fácil de usar\ne muito eficaz no combate a curta distância.
+10|Uma submetralhadora feita pela Resistência\ndepois de muito estudar armas do passado.\nConhecida pelo apelido de\n"Remendo", viola várias patentes\nde armas. Indispensável para a\nResistência pelo desempenho surpreendente,\npela robustez e pela durabilidade.
+96|Um fuzil de precisão enorme criado pela\nJugland Rifles para operações antirrobô,\nbaseado num fuzil que a empresa projetou para\ncompetições de tiro. Tem alto poder\nde parada, mas o recuo foi minimizado\ngraças à fina camada de material que\nabsorve o recuo em volta do cano. Aceita\nvários acessórios no trilho\nPicatinny.
+199|Conhecido pelo apelido de "Atirador", este\nfuzil de precisão é feito modificando fuzis que\na Resistência consegue contrabandear. O visual\ndiferente vem da mira feita sob medida e do\nreforço aplicado na boca do cano contra a\ndilatação térmica.
+305|Um fuzil de precisão criado pelo Instituto de\nPesquisa de Tecnologia de Segurança do Ministério\ndo Interior para uso por robôs. Como é usado\ncontra tumultos e contra a Resistência,\nfoi projetado com um pouco menos\nde poder de parada que os fuzis antirrobô.\nTem muita munição e é eficaz para\nabater membros da Resistência no meio da multidão.
+410|Uma metralhadora de esquadrão (SAW) muito\nconfiável, fabricada e vendida pela empresa\naustríaca Schwarzlose. Ganhou vários tipos de\nmunição especial, inclusive balas de\nsobrepressão (+P) contra robôs.\nElogiada pelo poder de fogo e pela\ndurabilidade. Muito eficaz em funções\nde apoio, como fogo de cobertura.
+507|Conhecida pelo apelido de "Touro Bravo", esta\nmetralhadora foi projetada pela Resistência\npara resolver a falta de poder de fogo que a\natormentava na linha de frente. Feita\nprincipalmente para perfurar a blindagem de\nrobôs, mas é leve o bastante para a ação\nrápida essencial na guerrilha.
+597|Fabricada pela empresa suíça Hodler Industries,\nesta espingarda é fornecida aos batedores\nda IRTA e a quem precisa dela em combate\nem ambientes fechados ou a curtíssima distância.\nApesar de pesada, é bem equilibrada e\ntem muitos fãs entre os soldados da linha de frente.
+690|Conhecida pelo apelido de "Dinamite", esta\nespingarda é uma versão modificada de uma\narma de caça que a Resistência contrabandeou.\nUsada em emboscadas urbanas e outras ações\na curta distância por ser fácil de usar, até para\ncombatentes mal treinados, e por derrubar\nfácil os robôs de segurança do Ministério.
+786|Uma espingarda criada pelo Instituto de\nPesquisa de Tecnologia de Segurança do Ministério\ndo Interior para robôs no controle de tumultos.\nAceita munição não letal, como balas de\nborracha e cartuchos de gás lacrimogêneo, mas\nàs vezes é carregada com munição muito letal,\ncomo flechettes, nos robôs de operações\nespeciais usados em ataques.
+880|Uma pistola semiautomática criada pela italiana\nSoldado Arms. Usada oficialmente pela IRTA.\nAlgumas operações de fiscalização da IRTA\nexigem que os agentes usem pistola como arma\nprincipal, e esta é a preferida por\npriorizar a durabilidade e o desempenho\nantirrobô.
+957|Conhecida pelo apelido de "Econômica", esta\npistola foi criada pela Resistência com\num projeto focado no custo-benefício.\nMontada com peças estampadas baratas,\nmas cada parte é reforçada para ficar\nmais resistente. Algumas são até contrabandeadas\npara fora, onde fazem sucesso pela facilidade de uso.
+1042|Uma pistola feita pela Hoga Industries para os\nrobôs de segurança da Cidade Alta. Criada nos\nanos 2060 como arma portátil para a segurança,\ncontinua sendo produzida sem mudanças\nna estrutura básica graças ao projeto\noriginal, uma obra-prima das armas\npara robôs.
+1136|Uma granada com o explosivo de nitroamina\nHNIW, que hoje pode ser produzido em massa.\nTem quase o dobro da força explosiva de\ngranadas de TNT. Uma tecnologia avançada\nde controle de polímeros espalha os\nfragmentos com eficácia na detonação.
+1231|Uma granada que gruda no alvo. Também\nchamada de Carrapicho, uma planta cujos\nfrutos grudam em tudo que tocam. Usa um\nadesivo ou um material tipo carrapicho que a faz\ngrudar em veículos, paredes ou outros alvos\nantes de detonar pouco tempo depois.
+1328|Uma granada com espoleta elétrica remota\nembutida. É detonada pelo envio de um código\ncriptografado de um transmissor descartável.\nO transmissor só funciona de perto,\ne a granada tem uma trava de segurança que\nsó permite a detonação depois de uma\nsequência especial.
+1415|Uma granada especial que espalha chaff de\nnanocarbono em forma de asa ao detonar,\ncausando interferência de rádio, bloqueando\npor um tempo a mira por ondas de rádio dos\nrobôs militares e confundindo os sinais\nde identificação amigo-inimigo (IFF).

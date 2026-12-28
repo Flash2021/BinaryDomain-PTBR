@@ -1,0 +1,146 @@
+13281|...É a resposta certa. Ótimo.{t77}
+18156|Certo, vamos. E evitem lutar contra aquela monstruosidade\nse possível! Entendido?{t155}
+22941|Se ao menos sempre concordássemos com tanta facilidade.{t87}
+4546|Entendo a sua relutância em recuar, sargento,\nmas simplesmente não estamos equipados para enfrentar aquela coisa.{t130}Então vamos.{t40}
+9001|Não me agradeça por uma decisão óbvia, sargento.{t60}Simplesmente não estamos equipados para enfrentar aquela coisa.\nVamos.{t119}
+13552|Vou fingir que não ouvi isso, sargento.\nPreciso que se concentre.{t112}
+18322|A nossa prioridade agora é passar despercebidos.{t60}Se conseguirmos contatar o Mifune sem sermos vistos\npelo caminho, tanto melhor. Vamos.{t157}
+23247|O senhor vai na frente, sargento. Acho que ainda precisa\nentender que isto é uma equipe, não a sua festinha particular.{t180}
+4631|Ei! Sargento! Concentre-se, sim?! Vamos, andando.\nNão podemos ficar parados o dia todo.{t151}
+9171|Eu me pergunto, sargento, se o senhor tem noção\nda gravidade da nossa situação.{t121}
+13739|Simplesmente não estamos equipados para enfrentar aquela coisa.\nAgora vamos.{t93}
+18495|Detecto sarcasmo? Espero que sim,\nporque não vou bancar a babá do senhor.{t154}
+4912|O quê, não gosta do seu apelido? Então peço desculpas.\nMas, francamente, deixe de se achar.{t162}
+13934|Guarde os agradecimentos para depois da missão, sargento. E outra coisa?\nIsso é meio esquisito.{t157}
+453|Francamente, sargento, eu é que deveria dizer isso ao senhor.\nA minha diligência não está em questão.{t145}
+14124|O que disse? Vamos, sargento, concentre-se.{t92}
+548|É mesmo? Então suponho que devamos todos entrar na fila\natrás do senhor, não é? O nosso especialista da casa?{t171}
+5354|Mas talvez devêssemos. Afinal,\nnão é à toa que o chamam de Survivor, certo?{t137}
+9765|Já chega, sargento! Controle-se, homem!{t95}
+839|Ah, nenhum comentário sarcástico para a ocasião?\nVamos, controle-se!{t117}
+14591|O senhor está tagarelando. Controle-se, homem!{t101}
+5434|Viu aquele troço?!\nUma aranha lata-velha do caralho!{t132}
+10007|Ninguém me falou porra nenhuma sobre isso, cara!\nEssa missão já era. A gente devia abortar!{t157}
+14690|Beleza, eu aviso o QG. A missão tá cancelada, todo mundo de acordo?{t130}
+19384|Então tá decidido.{t46}
+1187|O quê? Vocês dois estão loucos? O QG não vai nos tirar daqui agora!{t137}
+1371|Peraí, vocês piraram? Se a gente abortar,\no QG vai simplesmente largar a gente aqui!{t150}
+5746|Eles vão nos deixar aqui para apodrecer!\nIsso é inaceitável!{t112}
+5936|Eles não podem tirar a gente agora, já estamos fundo demais!\nVocês não vão me levar junto pro buraco!{t159}
+10185|Merda... Acho que você tem razão.\nSem recuar e sem se render, né?{t141}
+14787|Pelo jeito, o único caminho é passar por isso, irmão.\nMas a gente não vai lutar contra aquele filho da puta gigante, beleza?{t173}
+19563|Beleza, vamos andando. Mas não deixa eles te verem!{t98}
+1275|Se a gente chegar no Mifune sem ser visto, tá tudo certo.\nVamos.{t133}
+5840|O quê, você quer bater de frente com ele?\nVocê é doido, irmão.{t126}
+10438|A gente simplesmente não tem equipamento pra derrubar aquele troço,\ne ponto final. Vamos andando.{t147}
+15078|É, irmão, eu te entendo. Mas a gente tá aqui agora\ne tem que lidar com isso.{t126}
+1458|Essa merda também é sua, irmão. Agora fala sério\ne fica quieto.{t122}
+10512|Eu sei, irmão, e a gente vai passar por isso junto.{t95}
+20003|Qual é, cara, se concentra!{t61}
+6258|O que você disse? Olha, esquece. Não tenho tempo.{t122}
+10746|Se a gente chegar no Mifune sem ser visto, tá tudo certo.\nVamos.{t144}
+15515|Você não quer cair fora?{t50}
+20183|Merda... Acho que você tem razão.\nSem recuar e sem se render, né?{t146}
+1897|Pelo jeito, o único caminho é passar por isso, irmão.{t76}
+6519|Mas a gente não vai lutar contra aquele filho da puta gigante, beleza?{t93}
+10916|Valeu, irmão, mas agora não é hora.{t93}
+15690|Beleza, eu aviso o QG. A missão tá cancelada, todo mundo de acordo?{t136}
+16842|Cara, nunca consigo uma resposta direta sua\nquando eu preciso.{t96}
+21535|Beleza, eu aviso o QG. A missão tá cancelada, todo mundo de acordo?{t138}
+21729|Merda... Acho que você tem razão.\nSem recuar e sem se render, né?{t128}
+3342|Pelo jeito, o único caminho é passar por isso, irmão.\nMas a gente não vai lutar contra aquele filho da puta gigante, beleza?{t155}
+7871|Cara, nunca consigo uma resposta direta sua\nquando eu preciso.{t111}
+12312|Beleza, eu aviso o QG. A missão tá cancelada, todo mundo de acordo?{t123}
+12673|Uma aranha gigante, é?\nAcho que nenhum de nós esperava por isso.{t137}
+17487|Parece que o Ministério do Interior\nrealmente não nos quer aqui.{t115}
+22324|Eu sabia que estava fácil demais até agora.\nA segurança só vai ficar mais rígida.{t141}
+3786|Fico contente que você entenda. Se quisermos sobreviver,\ntemos que trabalhar em equipe.{t134}
+8375|Isso significa confiar uns nos outros por completo.{t60}Raça e nacionalidade não significam nada\nenquanto formos uma Rust Crew.{t135}
+12773|E estou contando com você, Dan.{t40}Esse apelido de Survivor\nsignifica alguma coisa, não é?{t100}
+17772|Ótimo. Então devemos ir. E não podemos nos dar ao luxo\nde enfrentar aquela aranha monstruosa, entendido?{t161}
+22642|Fiquem protegidos e evitem ser vistos. Se chegarmos ao\nMifune sem sermos detectados, vai dar tudo certo. Vamos.{t198}
+4078|Quer enfrentar a aranha?\nSei que você vive de bravata, mas isso é demais.{t153}
+8648|Temos que ficar fora de vista e chegar ao Mifune.\nVamos.{t115}
+13102|Está pedindo desculpas por quê?\nNão há tempo para isso.{t115}
+22728|Guarde as suas piadas para quem acha graça.\nNão há tempo para isso.{t133}
+8834|Agradeço o apoio, mas é desnecessário.\nEu pareço precisar de ajuda?{t137}
+18242|Vou considerar isso um sim. Vamos.{t85}
+23050|Do que você está falando? Não há tempo para isso.{t94}
+9002|Isso não tem graça, Dan. Não é hora para piadas.{t92}
+13553|Devemos ir. E não podemos nos dar ao luxo de enfrentar\naquela aranha monstruosa, entendido?{t129}
+18323|Desculpe, você não gosta desse apelido?\nEu só presumi.{t100}
+23248|Devemos ir. E não podemos nos dar ao luxo de enfrentar\naquela aranha monstruosa, entendido?{t132}
+4720|Não me agradeça, isso é estranho. Controle-se.{t103}
+13740|Dan, você não está em posição de me dizer como fazer o meu trabalho.\nControle-se.{t121}
+4913|Não tenho tempo para decifrar os seus resmungos, Dan.{t94}
+14035|Bem, pelo menos confiança não lhe falta.\nTalvez precisemos dela.{t103}
+18774|E estou contando com você, Dan.\nEsse apelido de Survivor significa alguma coisa, não é?{t135}
+454|Acalme-se e controle-se. Se quisermos sobreviver,\ntemos que trabalhar em equipe.{t151}
+14125|Lá se foi a sua bravata de sempre. Controle-se.{t112}
+642|Você não está falando coisa com coisa. Controle-se.{t87}
+20940|Parece que só há um caminho agora.\nE é subir por este prédio.{t146}
+5277|Estamos cercados por todos os lados.\nPelo jeito, a gente sobe por esse prédio.{t138}
+12403|Não há outro lugar para ir,\nentão vamos tentar subir por este prédio.{t111}
+21437|Dá pra sair pelo telhado aqui.{t66}
+21536|Vamos sair para o terraço.{t68}
+21633|Podemos sair para o terraço.{t61}
+2940|He he! Tá no papo!\nPelos telhados a gente chega na estação!{t150}
+3046|Olhe, dá para chegar à estação por este telhado. Vamos.{t113}
+3157|Certo, parece que podemos chegar\nà estação pelos telhados. Andando!{t124}
+12884|Merda! Ele vai mirar em nós se fizermos um movimento em falso!{t102}
+17874|Droga! A gente vai atrair fogo se se mexer!{t101}
+22434|Argh, não saiam da proteção. Só vão atrair fogo.{t106}
+3883|Porra! A gente vai ter que aguentar isso?!{t86}
+14788|O nosso objetivo é por aqui.{t70}
+14971|As coordenadas do objetivo ficam adiante.{t71}
+15079|Parece que o nosso objetivo fica bem ali.{t91}
+19466|Dan, abre aquela porta de aço!{t66}
+19663|Dan, abra aquela porta de aço.{t63}
+19750|Dan, abre as portas de aço, por favor.{t77}
+1276|Por aqui! Rápido!{t64}
+1372|Vamos ser rápidos.{t51}
+1459|Andando, pessoal!{t50}
+1548|Vamos rápido!{t48}
+22942|Merda! Hora do pior cenário possível.{t97}
+643|Esse filho da mãe tá vindo pra cá! Se esconde!{t91}
+1731|Ngh! Todos presentes?!{t77}
+2762|Temos companhia! Protejam-se, agora!{t86}
+3787|Uou! Isso pode ser um problema.{t96}
+4721|Ele tá vindo pra cá! Rápido, se esconde!{t86}
+5509|Droga! Esta equipe tem um azar terrível.{t102}
+6345|Lá vem! Escondam-se, rápido!{t72}
+7136|Que porra a gente devia fazer?{t66}
+9173|Inferno, um movimento em falso e estamos mortos.\nE agora?{t125}
+11008|Como a gente vai tirar\naquele monstrengo do nosso pé?{t100}
+12575|Duvido que consigamos derrubá-lo na força bruta.\nE agora?{t112}
+15252|Aqui é o QG. Respondam.{t66}
+17213|Estão todos me ouvindo?{t45}
+18324|É! Alto e claro!{t61}
+20368|Aqui é Charlie! Estamos ouvindo!{t60}
+22214|Estamos ouvindo!{t43}
+1188|Aqui é a Rachael! Tamo ouvindo!{t64}
+3534|Aquele é conhecido como Spider.\nFoi projetado para defender bases.{t147}
+5356|Parece que eles se deram ao trabalho de tirá-lo\nda defesa costeira só por vocês.{t125}
+8198|E aí, o que a gente faz?{t59}
+10186|E então, o que o senhor propõe que façamos?{t69}
+11849|Certo, e o que devemos fazer a respeito?{t71}
+13935|Beleza, e o que a gente faz?{t74}
+16338|Para sustentar o corpo, cada perna deve ter\num sistema de tração considerável.{t144}
+20090|Primeiro, encontrem esses sistemas de tração e destruam todos eles.{t92}
+21325|Destruir? Peraí, então a gente tá sozinho nessa?{t100}
+255|QG, está dizendo que teremos que nos virar sozinhos?{t80}
+2077|Destruí-los? Espera que façamos isso sozinhos?{t123}
+4260|Você tá dizendo que somos só nós, sozinhos?{t78}
+6423|Sim... Vocês foram escolhidos porque\neu achei que dariam conta. Boa sorte.{t160}
+11093|Não que eu estivesse esperando ajuda, mesmo.{t82}
+11183|Ele faz parecer fácil. Queria vê-lo tentar.{t105}
+11274|E mais uma vez ele fala como se fosse brincadeira de criança.{t86}
+11356|Ótimo. Não vai ser fácil, mas a gente não tem escolha.{t137}
+12989|Ouviu isso, irmão?\nA gente vai nos sistemas de tração das pernas.{t120}
+13191|Bem, sargento, o senhor ouviu.\nMire nos sistemas de tração das pernas.{t119}
+14972|Dan, você ouviu, não é?\nAs pernas. Mire nos sistemas de tração.{t127}
+17135|Dan, ouviu isso?\nConcentra nos sistemas de tração das pernas.{t127}
+18775|Merda! Esse troço tem uma blindagem dura!{t77}
+20573|Tem que fazer alguma coisa!{t64}
+22829|Não adianta!\nNão desperdice munição nessa blindagem dura!{t108}
+1460|Primeiro, essa blindagem tem que sair!{t78}

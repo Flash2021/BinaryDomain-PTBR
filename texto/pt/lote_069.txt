@@ -1,0 +1,206 @@
+16464|Dan, aquele é o nosso alvo!{t66}
+16559|Escutem! É aquele! Acaba com ele!{t75}
+1298|Ô, pessoal! Mirem naquele desgraçado!{t79}
+1389|Todos! Mirem naquela coisa!{t74}
+1482|Pessoal! Concentrem-se naquela coisa!{t77}
+1567|Equipe! Concentrem o fogo naquela coisa!{t93}
+1662|Miremos naquele inimigo, todos!{t97}
+1748|Todos juntos! Martelem aquela coisa!{t68}
+1831|É aquele! Acabem com ele, equipe!{t58}
+9546|Dan, mira no tanque de combustível!{t68}
+9635|Dan, mire no tanque de combustível!{t71}
+9710|Dan, destrua o tanque de combustível!{t74}
+9786|Dan! Mira no tanque de combustível!{t73}
+9953|Dan, atira no tanque de combustível!{t75}
+17799|Dan, mira no cilindro de gás!{t73}
+17900|Dan, mire no cilindro de gás!{t76}
+18001|Dan, destrua aquele cilindro de gás!{t75}
+18094|Dan! Mira no cilindro de gás!{t72}
+18265|Dan, atira no cilindro de gás!{t79}
+3176|Ô! Mira no alvo, cara!{t84}
+3272|Dan! Mire no alvo!{t69}
+3374|Preste atenção, sargento, e mire no alvo!{t99}
+3466|Dan! Concentra o fogo no alvo!{t73}
+3554|Dan, o senhor deve mirar no alvo.{t89}
+3641|Dan, trava a mira no alvo também!{t74}
+3721|Qual é! Mira direito!{t70}
+11119|Merda! Agora não dá pra acertar!{t65}
+11206|Não dá para acertar agora. Droga!{t98}
+11293|Merda. Sem linha de tiro limpa no alvo.{t88}
+11375|Tsc! Perdemos o alvo.{t80}
+11456|O alvo está encoberto.{t70}
+11536|Droga! Perdi o alvo!{t67}
+11616|Droga. Nada pra mirar.{t65}
+14056|Beleza, cara, vamos nessa. Tá pronto?{t76}
+14151|Dan, vamos. Pronto?{t57}
+14241|Muito bem, sargento. Tudo pronto?{t70}
+14337|Vamos nessa, Dan. Tá pronto?{t80}
+14424|Está pronto, monsieur?{t68}
+14520|Beleza, Dan, vamos. Pronto?{t82}
+22558|Vamos nessa!{t39}
+22665|Entendido. Vamos!{t59}
+22756|Certo! Vamos!{t44}
+22864|Beleza, soldado, lá vamos nós!{t74}
+22975|Confirmado. Avançando.{t70}
+23074|É, esse é o espírito. Vamos!{t100}
+7715|Então ao meu sinal.{t49}
+7807|Avançamos juntos, ao meu sinal.{t73}
+7898|Prepare-se para ir ao meu sinal.{t67}
+7984|Quando eu der o sinal, a gente ataca.{t90}
+8062|Por favor, sincronize a sua ofensiva com o meu sinal.{t93}
+8139|Ao meu sinal, beleza?{t61}
+8488|Três, dois, um... Vai!{t93}
+8576|Três, dois, um... Andando!{t102}
+8680|Três, dois, um... Agora!{t125}
+8775|Três, dois, um... Manda ver!{t141}
+8858|Três, dois, um... Iniciar ataque.{t137}
+8942|Três, dois, um... Vamos!{t147}
+15812|Beleza. Me avisa quando estiver pronto.\nE seja rápido.{t116}
+15920|Avise quando estiver pronto, mas seja rápido.{t73}
+16016|É só dizer quando, mas diga logo.{t80}
+16105|Então se prepara, mas, por favor, seja rápido.{t87}
+16192|Por favor, informe-me o quanto antes quando estiver pronto.{t103}
+16277|A gente não tem o dia todo. Me avisa quando estiver pronto.{t98}
+1299|Eles vão te ver, otário!{t60}
+1390|Abaixe-se antes que eles vejam você!{t63}
+1483|Ei! Está querendo levar um tiro?{t76}
+1568|Ei! Eles vão te ver!{t79}
+1663|Monsieur, o inimigo vai detectá-lo.{t86}
+1749|Ei, imbecil, tá querendo morrer?{t92}
+2106|Fala baixo, mano!{t47}
+2204|O que está fazendo? Fique quieto!{t76}
+2297|Sargento, silêncio!{t68}
+2379|Isso, avisa o mundo inteiro que a gente tá aqui.{t83}
+2450|Monsieur, por favor, mantenha silêncio.{t104}
+2538|Fica quieto! Você vai entregar a gente!{t92}
+9372|Merda, eles viram a gente.{t63}
+9464|Lá se foi a furtividade.{t60}
+9547|Droga, eles nos viram.{t48}
+9636|Ah, inferno, lá se vai o nosso disfarce.{t89}
+9711|O inimigo detectou a nossa presença.{t89}
+9787|Droga! Fomos vistos!{t73}
+17800|Pode vir, eu prefiro briga direta!{t88}
+17901|Tarde demais para sutileza! Acabem com eles!{t93}
+18002|Ah, bem, pelo jeito é hora de um tiroteio!{t98}
+18095|Já era. Hora de passar por cima!{t98}
+18185|A nossa posição foi comprometida.\nMudando para a ofensiva.{t143}
+18266|Isso simplifica as coisas... Armas liberadas! Fogo!{t127}
+2967|Ei, imbecil! Que porra você tá fazendo?{t68}
+3070|Ei! O que está fazendo?{t61}
+3177|Você não sabe seguir instruções?{t78}
+3273|Qual é, o que você tá fazendo?!{t69}
+3375|Monsieur, por favor, mantenha-se dentro dos parâmetros da missão.{t106}
+3467|Que porra é essa? Ei, qual é!{t89}
+11120|A gente não tem o dia todo, cara. Vamos!{t73}
+11207|Vamos, Dan, não há tempo a perder! Vamos!{t96}
+11294|Não podemos ficar aqui sentados, temos que ir!{t80}
+11376|Cansei de esperar. Vamos!{t77}
+11457|Não podemos nos dar ao luxo de esperar.\nProsseguindo com a missão.{t115}
+11537|Beleza, chega disso. Eu vou!{t83}
+12800|Beleza, cara, vamos nessa. Tá pronto?{t80}
+12911|Dan, vamos. Pronto?{t59}
+13021|Muito bem, sargento. Tudo pronto?{t69}
+13127|Vamos nessa, Dan. Tá pronto?{t76}
+13219|Está pronto, monsieur?{t62}
+13304|Beleza, Dan, vamos. Pronto?{t76}
+21244|Então ao meu sinal.{t50}
+21355|Avançamos juntos, ao meu sinal.{t67}
+21460|Prepare-se para ir ao meu sinal.{t66}
+21561|Quando eu der o sinal, a gente ataca.{t84}
+21662|Por favor, sincronize a sua ofensiva com o meu sinal.{t97}
+22141|Três, dois, um... Vai!{t77}
+22241|Três, dois, um... Andando!{t106}
+22358|Três, dois, um... Agora!{t133}
+22458|Três, dois, um... Manda ver!{t119}
+22559|Três, dois, um... Iniciar ataque.{t129}
+22666|Três, dois, um... Vamos!{t130}
+6544|Em frente!{t40}
+6637|Então vamos!{t42}
+6738|Certo, vamos lá!{t49}
+6831|Lá vamos nós!{t41}
+6914|Avançando.{t52}
+6998|É, vamos!{t55}
+14615|Beleza. Me avisa quando estiver pronto.\nMas anda logo.{t106}
+14711|Avise quando estiver pronto, mas seja rápido.{t80}
+14809|É só dizer quando, mas diga logo.{t78}
+14898|Então se prepara, mas tenta ser rápido.{t84}
+15001|Quando estiver pronto, por favor, informe-me o quanto antes.{t112}
+15099|A gente não tem o dia todo. Me avisa quando estiver pronto.{t97}
+70|A gente não tem o dia todo, cara. Vamos!{t82}
+174|Vamos, Dan, não há tempo a perder! Vamos!{t100}
+278|Não podemos ficar aqui sentados, temos que ir!{t74}
+386|Cansei de esperar. Vamos!{t81}
+479|Não podemos nos dar ao luxo de esperar. Prosseguindo com a missão.{t111}
+572|Beleza, chega disso. Eu vou!{t92}
+11617|Beleza, a gente ataca quando o Dan der o sinal.\nParceiro, é só falar "Go" quando for a hora.{t153}
+11698|Avançamos ao sinal do Dan, pessoal.\nSargento, quando estiver pronto, é só dizer "Go".{t140}
+11785|Ataquem sob o comando do sargento, homens.\nDan, é só dar o "Go" quando estiver pronto.{t132}
+11870|Certo. O Dan vai dar o sinal de ataque.\nQuando estiver pronto, é só dizer "Go".{t142}
+11976|Preparando o ataque para coincidir com o sinal do monsieur.\nAtacaremos ao "Go".{t156}
+12066|Beleza, Dan, a gente faz isso quando você mandar.\nÉ só dizer "Go".{t124}
+10531|Massa, uma máquina de venda! Se precisar\nde alguma coisa, é só soltar a grana.{t160}
+10616|É uma máquina de venda, Dan.\nSe precisar de algo, compre agora.{t116}
+10689|Sargento, uma máquina de venda.\nReabasteça-se enquanto pode.{t107}
+10772|Dan, olha! Uma máquina de venda. Se precisar de suprimentos,\npega aqui.{t145}
+10850|Uma máquina de venda, monsieur.\nO senhor pode repor o necessário.{t120}
+10941|Ei, é uma máquina de venda. Se quiser alguma coisa,\na hora de comprar é agora.{t128}
+11295|Dan, tem um terminal de suprimentos.\nReabastece o que precisar.{t125}
+11377|Dan, é um terminal de suprimentos.\nVocê pode usá-lo para repor o que precisar.{t143}
+11458|Sargento, há um terminal de suprimentos.\nHá algo de que precise se abastecer?{t125}
+11538|É um terminal de suprimentos,\nDan. Precisa comprar alguma coisa?{t143}
+11618|Monsieur, há um terminal de suprimentos. O senhor pode se reabastecer.{t121}
+11699|Olha aquele terminal de suprimentos.\nSe precisar de algo, a hora é agora.{t123}
+12067|Ei, parece que tem coisa à venda. Vai dar uma olhada.{t104}
+12164|Acho que estão vendendo alguma coisa.\nPor que não vai ver?{t102}
+12254|Sargento, acho que dá para comprar coisas ali.\nHá algo que esteja faltando?{t119}
+12336|Parece que dá pra comprar coisas aqui.\nTalvez você devesse se reabastecer.{t125}
+12423|Monsieur, recomendo adquirir o necessário\nneste momento.{t134}
+12508|Dan, parece que dá pra comprar coisas.\nPrecisa de alguma coisa?{t111}
+12912|Olha só, tem um terminal de suprimentos aqui também.{t98}
+13022|Dan, há um terminal de suprimentos aqui também.{t84}
+13128|Temos um terminal de suprimentos aqui também, sargento.{t81}
+13220|Olha, é um terminal de suprimentos.{t64}
+13305|Há um terminal de suprimentos, monsieur.{t84}
+13391|Olha, tem um terminal de suprimentos.{t66}
+18884|Vai comprar o quê, mano?{t50}
+18964|O que vai levar?{t39}
+19037|Do que precisa, sargento?{t48}
+19132|Vai comprar alguma coisa?{t48}
+19224|O que pretende adquirir?{t71}
+19313|Comprando alguma coisa?{t46}
+4281|O que você comprou, chefe? Nada constrangedor, né?\nVai dividir?{t149}
+4377|Terminou? Então vamos continuar.{t85}
+4476|Tem certeza de que tem o que precisa?\nNunca se está preparado demais.{t113}
+4568|Pegou tudo de que precisa?\nNunca se sabe o que pode ser útil.{t123}
+4654|Terminou, monsieur? Então prossigamos.{t105}
+4748|Pegou tudo o que precisa? Então vamos andando.{t78}
+5127|Ah, ei! Valeu, mano!{t70}
+5217|Ah, ei, muito obrigada.{t82}
+5294|Muito agradecido. Farei bom uso disto.{t74}
+5375|Obrigada. Agradeço muito mesmo.{t118}
+5451|É muita consideração sua, monsieur.\nTem o meu agradecimento.{t123}
+5528|Ah, ei, valeu! Agradeço.{t84}
+5864|Que porra é essa? Só tá olhando a vitrine?{t86}
+5956|Não precisa de nada? Tudo bem, então...{t84}
+6039|Tem certeza? Se precisar de algo, a hora é agora.{t98}
+6120|Não seja pão-duro se você realmente precisar de alguma coisa.{t96}
+6203|O senhor é um consumidor bastante econômico, ao que parece.{t98}
+6285|Não dá pra ser mão de vaca agora. Mas, ei, o dinheiro é seu.{t94}
+12165|Ah, ei, olha só isso.{t66}
+13023|Um terminal de suprimentos da Ammo Transit, é?{t82}
+13959|Parece que dá pra gastar os nossos créditos aqui.{t76}
+14810|Dan, experimenta essa coisa.{t60}
+15626|Ei, parece que funciona, afinal!{t73}
+16465|Deve ter mais dessas coisas por aí.\nFica de olho.{t99}
+9465|Eu vou pela esquerda.\nDan, você vem pela direita.{t96}
+9548|Eu vou pela esquerda. Dan, você entra pela direita, certo?{t113}
+9637|Sargento, flanqueie pela direita. Eu vou pela esquerda.{t88}
+9712|Dan, você entra pela direita enquanto\neu vou pela esquerda, entendeu?{t103}
+9788|Avançarei pela esquerda. Monsieur,\nse puder ficar com a direita, s'il vous plaît.{t132}
+9868|Eu vou pela esquerda. Dan, flanqueia pela direita!{t89}
+17801|Eu vou pela direita. Dan, fica com a esquerda, beleza?{t89}
+17902|Eu entro pela direita. Dan, venha pela esquerda!{t100}
+18003|Sargento, fique com a esquerda que eu flanqueio pela direita!{t91}
+18096|Dan, flanqueia pela esquerda. Eu fico com a direita!{t84}
+18186|Se o senhor puder flanquear pela esquerda, monsieur,\neu entrarei pela direita.{t135}
+18267|Eu vou entrar pela direita.\nDan, você dá a volta pela esquerda.{t105}

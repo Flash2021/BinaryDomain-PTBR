@@ -1,0 +1,273 @@
+6697|O de sempre. Vai.
+7575|É só ir na frente.
+8547|Certainement, monsieur.
+9424|Entendido. Vamos.
+10260|Que porra é essa--?
+10660|Abre essa porta!
+11172|Ela fechou com tudo! Não consigo abrir!
+12035|Não fui eu que fechei! Ela trancou!
+12975|Fechou sozinha, agora não abre!
+13919|A porta se fechou automaticamente, monsieur. Não posso ajudar.
+14956|Ela fechou com tudo na minha frente! Não consigo abrir de novo!
+15877|Merda! Então abre isso!\nTem lata-velha aqui dentro, e a gente vai seguir em frente!
+16823|Sem cobertura?
+17858|Como eu disse, o de sempre.
+18758|Sem cobertura?
+19648|Isso é sensato, monsieur?
+20741|Tô começando a achar que você quer morrer.
+21712|Confia em mim. A gente dá um jeito.
+20458|Que rápido. Nós acabamos de chegar.
+21421|Bem rápido, irmão. A gente chegou faz pouco.
+22522|Que rapidez. A gente chegou faz uns minutinhos.
+246|Bom, o segredo é o tempo certo. 
+628|Então, 
+821|que tal essa corda bamba?
+1179|É uma boa hora pra dizer que eu não gosto de altura?
+2173|Meio tarde pra isso, meu chapa. Meio tarde.
+3035|É hora de atravessarmos para aquele outro prédio.
+3525|Cain, é com você!
+3975|Qual é, você tem mesmo uma pistola de cabo escondida aí dentro?
+4999|Afastem-se, s'il vous plaît.
+6698|Tem que admitir,
+7125|sem ele a gente estaria encalhado.
+5831|Foi só isso que o Serviço de Inteligência deu ao senhor?
+6699|É mais do que eu esperava.
+7126|Eles são bem pão-duros quando o assunto é informação estrangeira. 
+7576|E isso é verdade? Um robô que parece humano?
+8032|Isso viola a Cláusula 21!
+8451|Viola, sim.
+8988|E todo mundo achou que eram os americanos,\nmas a Bergen nega tudo.
+9425|Claro que nega.
+10424|Mas aí esses palhaços aparecem em Tóquio, 
+10578|e, segundo a Inteligência, não são do Exército americano.
+10734|O armamento deles indica que são uma Rust Crew.
+11079|Uma Rust Crew?!
+11586|Mas então...
+12036|Então eles suspeitam que a verdadeira culpada é a Amada Corporation.
+12976|Não... A Amada não faria isso.
+13920|Então você confia mais em empresa grande do que eu. 
+14957|...Que diabos é aquilo?
+13826|Certo. Lá vou eu.
+14769|Pode deixar. Vai!
+7474|Vai, Bo, é só uma queda de algumas centenas de metros!{t102}
+8364|Por que você tem que dizer uma coisa dessas?\nPorra!{t86}
+9341|Uooooooooou...!{t75}
+10171|Beleza, caipira, só eu e você. Damas primeiro.{t166}
+10994|Ora. O cão ianque tem boas maneiras, afinal.{t110}
+11932|Merda! Vamos, rápido!{t68}
+12869|Estou indo!{t36}
+12391|E você, Cain?
+13354|Não se preocupe comigo, monsieur.
+14299|Como quiser. Au revoir!
+3871|Faye--!
+4806|Ah, entendi.
+5268|Salvar a garota. Né?
+5832|Ela é bem mais bonita que você, monsieur.
+6700|Ah, muito elegante.
+20828|Sargento?
+21809|Bem como eu planejei.
+22303|Agora pare aquele monotrilho!
+22813|É pra já, sargento. 
+42|Agora mesmo, senhor.
+6093|Ahn... sem pânico, pessoal!\nNão viemos atrás de vocês, e ninguém vai se machucar!{t158}
+6965|(gritos e berros de pânico)
+7950|Por que ninguém acredita em mim quando eu digo isso?{t100}
+8825|Se pararem o trem por controle remoto, \nviramos alvo fácil... {t85}Temos que tomar o controle da tração e manter o trem andando!\nVão para o primeiro vagão!{t173}
+22814|Lá vem!
+43|Eles seguiram a gente desde o terraço!
+535|Um de vocês vai garantir o sistema de tração!
+988|Eu fico aqui e seguro eles!
+3775|Vai! Vai!{t39}
+4807|Oui, monsieur.{t41}
+5663|Tô indo!{t38}
+16075|Esse é o último! Nada mal!{t79}
+17023|Vamos ver como o Cain está indo com\no sistema de tração!{t85}
+18055|Aqui é a Faye! Estou quase no primeiro vagão, rápido!{t101}
+18935|Reclama, reclama, reclama...!{t64}
+9595|Cain! Anda logo!
+11173|Cain.
+12762|Lá vem! Cuidado com a retaguarda!
+13723|Dan--!
+14770|Merda! Faye--!
+15685|Faye! Fala comigo! Diz alguma coisa!
+16621|Dan... Por favor.
+17655|Quê? Quê?!
+18579|...Para de gritar no meu ouvido, por favor.
+18936|Foi só um tiro no ombro.
+19093|Eu vou sobreviver.
+19457|É... Tá bom.
+20459|Merda, eles estão parando o trem.
+21422|Permita-me, monsieur.
+22424|Invadindo o computador central do transporte urbano. 
+22621|Iniciando injeção de código.
+135|Ele consegue fazer isso?
+1180|Injeção concluída.
+2073|Nada mal... pra um lata-velha!
+2924|Merci, monsieur.
+3526|Et maintenant... aumentando a velocidade.
+3976|Certo, agora só falta descobrir onde diabos a gente pode--
+4906|Zut alors! Reduzindo a velocidade!
+7577|Esse idiota vai levar a gente junto...!
+8452|A gente tem que sair daqui antes que nos cerquem!
+8905|Cain, segura a Faye!
+9426|Avec plaisir, monsieur.
+10262|Lá vai...!
+4158|Merda! Tarde deeeeeeeemais!
+19735|Ah, de novo?\nO que é preciso pra essas coisas ficarem no chão?{t138}
+20648|Ah, qual é. Vai começar a festa, né?{t101}
+21713|Nem quero ver o que é uma festa ruim pra você... Manda ver!{t142}
+13084|Dan, cuidado!
+14023|Rápido! Me sigam!
+15063|O Mifune me mandou! Vamos!
+15977|Acho que não vamos ter oferta melhor...
+16929|Não sei, não...
+17289|Ah, que se dane.
+17468|Por que não?
+6792|Ali! Vai!{t61}
+15064|Então você trabalha pro Mifune?
+15978|Não, eu trabalho com ele. 
+16427|Temos filosofias bem diferentes, mas alguns objetivos em comum.
+16930|Vocês dois odeiam latas-velhas.
+17859|Isso... e aquela escória do Ministério do Interior.
+18849|Eu sou o Shindo.
+19736|Dan...
+20164|e essa é a Faye, e aquele é o Cain.
+20649|O Mifune me disse que vocês são uma Rust Crew.
+21714|Você não devia dar ouvidos a fofoca.
+21915|E vocês?
+22716|Ah, a gente tem muitos nomes.
+22925|"Terroristas", diz o Ministério. A gente prefere "combatentes da liberdade".
+439|Que seja, ficamos te devendo uma.
+1444|Desculpa não termos ajudado antes,\nmas o sargento Kurosawa é que nem um cão de caça.
+1629|Quando ele entra no seu rastro, é difícil se livrar dele.
+2352|Kurosawa? Ele é policial?
+3238|O policial que tá atrás de vocês, é.
+3430|Ele trabalha pra Nova Ordem.
+4244|Ah, imagino que vocês também não sejam muito fãs deles.
+5182|"Nova Ordem"... tá mais pra "Pré-História"!
+6010|Eles estão afundando este país.
+6331|Levando a gente de volta a uma sociedade de camponeses!
+6512|É como se os últimos trezentos anos nunca tivessem acontecido.
+6966|E vocês vão impedir isso.
+7858|Ei, a gente pode não parecer grande coisa,\nmas ajudar vocês rende uma grana alta pra gente.
+8275|As coisas vão mudar.
+8727|E o Amada?\nVocês também têm treta com ele?
+9596|Claro.
+10078|Eles estão de conchavo com a Nova Ordem, praticamente unha e carne.\nAqueles filhos da--
+10497|Merda! Me sigam!
+8631|Reforços!
+9515|Droga! Isso é ruim...
+9916|Se eles chegarem na nossa base, estamos ferrados!
+10340|Então vamos garantir que não cheguem!
+10661|Dois de vocês vão na frente, 
+10819|eu seguro esses caras!
+11670|Vamos nessa!
+2267|Aquele gorila é um desgraçado duro na queda!
+6332|Só pode ser brincadeira!{t61}
+7206|Merda! A gente tem que parar aquela coisa!{t98}
+8108|Ele está indo para a base do Shindo! Temos que pará-lo!{t100}
+9070|O gorila está se aproximando da base do Shindo, monsieur.\nPrecisamos detê-lo.{t129}
+9917|Ah, valeu, gênio, mas eu já tinha percebido!{t94}
+18759|Ei! Aqui! Dá pra contornar por aqui!
+19649|Rapaz, ele parece estar se divertindo mesmo.\nIsso é que é satisfação no trabalho.{t175}
+20558|Essa é a última porta de aço.\nA gente tem que derrubar ele aqui!{t121}
+21520|Essa é a nossa última porta de aço. A gente tem que matar ele aqui!
+22622|Deixa comigo!{t49}
+12038|Você está atrasado. O que houve?
+12977|Demorou, hein!
+13921|Como eu disse, o segredo é o tempo certo.
+14024|Vamos, precisamos levar você a um médico.
+14113|Shindo, quanto falta pra sua base?
+14864|Menos do que você imagina, Daniel-san.
+15878|Faye?
+16824|Opa, opa, opa, calma aí, garota.
+17290|Como você tá?
+17758|Estou bem.
+20460|Shindo-san.
+20927|Achei que você não fosse voltar vivo.
+21423|Valeu pelo voto de confiança, Yoshiki.
+22623|Ei, você não tá ficando mais novo.
+23133|Devia deixar a gente carregar um pouco do peso por você.
+349|Não até você fazer o que fala, seu merdinha.
+1270|Que seja.
+2268|Bem-vindos à Resistência.
+3139|O quê, um pátio de veículos apreendidos no meio da cidade?
+4065|Acho que vocês chamam isso de "esconder à vista de todos".\nNão é tão ruim. 
+4245|Dá pra puxar a energia da cidade, e sempre tem--
+5094|Shindo.
+5499|A Faye precisa de ajuda. Cadê o seu médico?
+5923|É. Bom...
+6333|A gente, na verdade, não tem um. Temos kits médicos...
+6793|Tudo bem, eu mesmo faço. Só arruma um quarto pra gente.
+7681|Claro, ali dentro.
+9516|Obrigada...
+10341|Calma aí, caipira.
+10820|Guarda isso pra quando eu terminar de cutucar o seu ombro.
+6703|Sabe, você tem sorte de não ser nada grave.
+7578|Você tem sorte de eu estar lá pra levar o tiro por você.
+8453|Ei, eu não pedi pra você fazer isso.
+9427|Tire as patas, sargento.
+10263|Ah, desculpa, você ia se enfaixar sozinha com um braço só?
+10662|Você ainda tá machucada, sabia? 
+11080|Levei o tiro porque é o meu trabalho.
+12039|Levar tiro?
+12978|Proteger meus subordinados.
+13444|Você pode ser o segundo no comando, mas tecnicamente sou sua superior.
+13922|Pode ser,
+14396|mas eu sou maior.
+14958|Típico de americano.
+15879|E aí, o que uma moça como você faz no exército, afinal?
+16825|Todos os chineses são convocados aos catorze anos.
+17860|Mas imagino que a maioria não fique a carreira toda.
+18760|Eu gostei. Você entende isso, com certeza.
+19185|O Exército me deu um propósito.
+19650|Gente pra mandar.
+19989|Ah, merda. Eu... 
+20165|Desculpa, não quis lembrar você daqueles caras que você perdeu.
+20650|Tudo bem.
+21022|Quero dizer... Eles eram soldados.
+21209|Mas, mesmo assim, eram tão jovens... 
+21424|Você já perdeu membros da equipe?
+21622|Já.
+22624|Claro que já. Esqueci, você é o Survivor.
+350|É só um apelido idiota que o meu comandante me deu.
+1359|É porque você tem sorte... ou porque você é bom?
+2269|Me diga você, tenente.
+3140|Você não é nada mau... 
+3690|para um ianque.
+4159|Bom, você não é nada mal... pra uma plantadora de arroz.
+5095|É só isso que eu sou pra você?
+5500|Só uma camponesa chinesa burra com um fuzil?
+5924|Pronto. Só vai com calma, tá?
+6967|Você não respondeu à minha pergunta.
+7859|Não quis arriscar ofender uma oficial superior.
+8728|Eu poderia lhe dar uma ordem para responder.
+9682|Pra isso você não precisa de patente.
+13923|Monsieur...
+14865|A emoção humana é um mistério para mim. Devo me retirar?
+15880|É. Seria bom.
+16826|Ah!
+17759|Malditos latas-velhas.
+16728|Ei, espera aí! Me solta! Para!
+20461|Confia em mim.
+21425|Tem certeza de que ele vem?
+22523|Na verdade, eles já chegaram.
+247|Dan, o ianque. 
+726|Eu sempre disse que você era o esperto.
+1181|Mifune? O que você tá fazendo aqui?
+2174|Protegendo o meu investimento.
+2591|Você tá em condições de lutar?
+3036|Estou bem. Contra quem vamos lutar?
+3977|A Amada Corporation.
+4338|O Charlie-san mandou uma mensagem.
+4532|O ataque começa daqui a uma hora.
+5000|Arranjei um jeito de vocês entrarem.
+5834|Ah, puxa, valeu.
+6251|Porque o último foi uma maravilha.
+6704|Esse é melhor. 
+7127|A Amada terceiriza a coleta de lixo,\ne um dos motoristas de caminhão pode colocar vocês lá dentro.
+7682|E cadê esse motorista?
+8548|Ele já tá aqui.
+8989|Deixei ele entrar faz dez minutos.
+9428|Tá esperando a gente engordar a carteira dele.
+9832|Claro que esse dinheiro tem que sair de algum lugar.

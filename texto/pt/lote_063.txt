@@ -1,0 +1,197 @@
+3366|Fogo à vontade!{t56}
+3459|Descarrega nele!{t54}
+8056|Raaaaaah!{t85}
+8132|Morre, morre!{t47}
+12417|Seu idiota! Tente mirar primeiro!{t107}
+12500|Tá tentando me matar?!{t63}
+17154|Argggh!! Uuuuuuh!{t118}
+17315|Por Deus, o Bo não vai aguentar muito mais!{t88}
+17406|Merda, Bo! Isso não tá nada bom! Descarrega naquela coisa!{t152}
+6359|Melhor apertar o passo, irmão.\nVai lá e manda aquela antena pro inferno.{t118}
+10934|Ainda há tempo! Depressa!{t66}
+11021|Ainda dá tempo, mas você vai ter que ser rápido!{t101}
+15714|Bo! Merda!{t62}
+15805|Bo! Droga...{t72}
+20383|Dan, siga para a antena, agora!{t87}
+20487|A antena, Dan! Você tem que destruir ela.{t100}
+2097|Ainda há tempo! Depressa!{t77}
+2198|Ainda dá tempo se você for agora! Rápido!{t96}
+6630|Não há nada que você possa fazer pelo Bo agora!\nConcentre-se na antena!{t141}
+6908|Destrói a antena.\nA missão inteira depende disso!{t124}
+11199|Não deixe os seus sentimentos atrapalharem, Dan!{t79}
+11285|Você tem que esquecer o Bo por enquanto!{t83}
+7798|O lugar inteiro está desabando. Saiam daqui!{t93}
+11971|Bo, consegue correr?{t58}
+16862|Não se preocupa comigo!{t54}
+22035|Anda!{t48}
+16183|Merda, não dá pra passar!{t94}
+20762|Por aqui! Depressa!{t52}
+1199|Uou!{t44}
+6109|Ah, merda! Puta que pariu!{t69}
+10525|Este lugar não vai durar muito! Depressa!{t79}
+9367|Uooooah!{t73}
+13952|Dan! Levanta, esse lugar inteiro vai explodir!{t97}
+17692|Vamos, pula!{t56}
+19762|Continuem! Corram! Corram!!!{t91}
+1200|A porra do prédio inteiro tá desabando.{t91}
+1382|Apertem o passo!{t55}
+1474|A gente morre se não se apressar!{t67}
+5855|Que pesadelo do caralho, cara.{t70}
+6030|Isso é que é sair da frigideira e cair na porra do fogo!{t118}
+6110|Hoje tá sendo uma coisa atrás da outra!{t87}
+10526|Acho que o tremor tá piorando!{t73}
+15179|Este prédio não vai aguentar muito mais. É melhor nos apressarmos!{t101}
+19673|Eu não cheguei até aqui pra morrer desse jeito!{t81}
+1656|Então é melhor se apressar!{t70}
+6111|Merda... Vai mais devagar.{t155}
+10766|Mexe essa bunda gorda! E ainda se diz soldado?\nVocê tá muito fora de forma!{t161}
+15265|Eu faço qualquer coisa, até dieta, se eu sair vivo dessa.{t143}
+19929|Uou!{t60}
+20107|Inferno!{t45}
+20198|Ah, não!{t46}
+19217|Ufa. Acho que acabou.{t72}
+756|Certo, vamos para o heliponto, rápido.\nTemos um encontro com a unidade aérea.{t147}
+5448|Pare de se arrastar!{t74}
+9944|A gente precisa ir rápido!{t61}
+4558|Dan, espera um minuto.{t59}
+9104|Olha, sei que você deve ter ficado chocado com a Faye,\nmas... Você tá bem?{t169}
+13567|A gente também ficou chocado. Quer dizer, depois de tudo isso,\na Faye é uma lata... Ela não é humana.{t198}
+18420|Rolou alguma coisa entre vocês dois, não rolou?\nTá estampado na sua cara.{t142}
+23267|Mas escuta, você não pode pensar nela desse jeito.\nNão mais.{t134}
+4469|Ela tem razão, irmão.\nA Faye é o inimigo agora, simples assim.{t126}
+9199|Não gaste saliva, Bo.\nÉ óbvio que ele não está escutando agora. Vamos andando.{t157}
+13475|Entendido.{t42}
+18604|Escuta, não fica bravo,\nmas... Rolou alguma coisa entre vocês dois, não rolou?{t134}
+269|Tá estampado na sua cara.{t71}
+469|Ah, opa. Desculpa. Vou calar a boca.{t110}
+5212|Eu só tava preocupada, sabe?{t56}
+9368|Irmão, a Rachael só tá tentando dizer que a Faye não é mais\nnossa aliada. Ela é o inimigo agora, simples assim.{t190}
+757|Qual é, você pode ser sincero com a gente.\nRolou alguma coisa entre vocês dois, não rolou?{t147}
+5524|É, eu entendo.\nRolou alguma coisa entre vocês dois, não rolou?{t128}
+10281|O quê? Tá, esquece. Desculpa ter falado.{t130}
+14887|Eu sei. A gente também ficou chocado.\nQuer dizer, depois de tudo isso, a Faye é uma lata... Ela não é humana.{t228}
+19674|Você não precisa bancar o durão, Dan.{t79}
+1290|A gente também ficou chocado. Quer dizer, depois de tudo isso,\na Faye é uma lata... Ela não é humana.{t191}
+5949|Não, acho que você não tá bem.\nVocê não tá falando coisa com coisa.{t119}
+15090|Ei, pelo menos me responde. Tô tentando ajudar aqui.{t101}
+1475|O que isso quer dizer? Olha, esquece.\nO negócio é que...{t130}
+6196|A gente também ficou chocado. Quer dizer, depois de tudo isso,\na Faye é uma lata... Ela não é humana.{t173}
+20957|O heliponto deve ser por aqui.{t70}
+2691|Que porta estranha. Tem certeza de que é o caminho certo?{t120}
+7151|Não totalmente, mas não temos tempo para nos preocupar com isso.\nVamos entrar!{t128}
+6448|Aquele é o Amada? Que diabos está acontecendo aqui?!{t114}
+10935|Dá pra gente se concentrar na situação atual, por favor?\nA gente se preocupa com o Amada depois!{t157}
+15618|Acha que eu não sei disso!? Por Deus!{t87}
+20108|Aquele filho da puta tá tentando fugir!{t88}
+2008|Ele não tem para onde correr,\nentão vamos acabar primeiro com o inimigo à nossa frente!{t129}
+6536|Vamos nos separar! Dan, você fica com a Faye!{t86}
+11022|Nós cuidamos do resto. Entendido, sargento?!{t91}
+15806|Bom homem! Fico contente em ver que você caiu em si.{t92}
+20488|É disso que se trata ser soldado.\nNão me decepcione.{t114}
+2098|Quer dizer que vou enfrentar o Survivor?\nQue grande honra.{t131}
+6631|Estou indo atrás de você, Dan!{t63}
+11286|Que belo soldado você é!\nNão pode ficar se lamentando para sempre!{t112}
+16007|Esqueça. Nós derrubamos a Faye. Você cuida do resto!{t123}
+20763|Sem ressentimentos, Faye.{t60}
+2375|Digo o mesmo!{t58}
+6990|Está me escutando?{t49}
+2533|Do que você está falando?{t63}
+21233|Você ainda não entendeu, não é, Dan?!{t77}
+2777|Aquela coisa tem que ser eliminada!\nVocê e eu sabemos disso!{t122}
+7404|Abra os olhos!{t53}
+11783|Ei, eu mandei você cuidar do resto! Agora faça isso!{t126}
+16657|Precisamos daqueles hostis eliminados, agora!{t87}
+18516|Finalmente caiu em si, sargento?!{t62}
+19480|Muito bem, então, você cuida da Faye! Mas não faça besteira!{t109}
+21143|Nunca imaginei uma coisa dessas. Sem ressentimentos.{t104}
+2855|Digo o mesmo.{t60}
+7610|Você era um soldado tão bom. Que pena.{t115}
+11972|Pena que acabou assim, Charlie.\nAchei que você fosse uma pessoa mais sensata.{t160}
+17063|Por quê, Faye? Eu não entendo.{t97}
+21554|Hesitar pode ser fatal no campo de batalha.\nFoi você que me ensinou isso, Rachael!{t154}
+3171|(respirando ofegante) (geme){t258}
+7706|Ngggh...{t240}
+12059|Merda. A vadia sacou o equipamento de longo alcance.{t103}
+16863|Cuidado, ela vai te furar!{t76}
+21851|Nada bom. Ela está usando o fuzil de precisão agora.{t100}
+3460|Fique esperto ou ela vai derrubá-lo!{t87}
+8057|Puta merda. Ela trocou pro fuzil de precisão.{t105}
+12600|Ela vai te derrubar se você não tomar cuidado!{t80}
+12501|Já está na hora de acabarmos com isto.{t72}
+13476|Quem vai ficar de pé, o homem ou o robô?!{t99}
+14418|Você é lento demais, Dan! É só isso que você tem?!{t93}
+19218|Não se segure agora. Eu não vou me segurar!{t74}
+851|Ou é isso mesmo o melhor que você consegue?{t79}
+5526|Sei que não é verdade, Dan! Vamos!{t81}
+9945|Se quer me derrubar,\nprecisa lutar como homem!{t99}
+14706|Então o que é? Não quer lutar com uma mulher?{t89}
+19481|Mas eu não sou, sou? Sou uma lata-velha! O inimigo!{t116}
+1104|Esse é o espírito! Agora podemos lutar de verdade!{t105}
+5762|Blá, blá... Tarde demais para arrependimentos, Dan! Agora lute!{t116}
+10201|Sério? Mas eu sou uma lata-velha, Dan! O inimigo!{t126}
+14888|Qual é o problema, Dan?\nAlgum dilema rolando dentro dessa cabecinha bonita?{t130}
+19575|Você está aqui para me matar, não é?\nPara fazer valer o Código de Genebra!{t122}
+1291|Então não alivie nos golpes!{t70}
+5856|É tarde demais para arrependimentos! Hora de morrer!{t96}
+10370|Qual é o problema? Você não está aqui para me matar?{t86}
+15180|Vocês TODOS estão aqui para me matar, não é?\nFoi para isso que vieram!{t113}
+19845|Me poupe, Dan! Você não está aqui para me matar?{t99}
+6112|Você sabe que não dá para nós dois sobrevivermos a isto, Dan.{t79}
+10612|Então mire e atire! O que está esperando?!{t108}
+15266|E tudo o que posso fazer é lutar contra o destino.{t87}
+20017|Você faria o mesmo no meu lugar.\nEnfie o seu Código de Genebra no rabo!{t140}
+1742|O quê, então você está pronto para morrer por mim?{t69}
+6277|Porque é assim que isso vai acabar, Dan. É o destino!{t103}
+10767|Vai começar a festa, é?\nEu não ia querer de outro jeito!{t131}
+15442|Isso é algum tipo de piada doentia?\nEu vou continuar lutando, Dan!{t123}
+1917|Então você vai morrer por mim?{t63}
+23169|Não tem mais volta!{t83}
+4559|Que péssima hora!{t71}
+9105|Eu adoraria ter ouvido isso\nantes de tudo isso acontecer!{t108}
+13568|É tarde demais para isso!{t51}
+18421|Não se atreva a dizer o meu nome!{t68}
+23268|Ainda não se decidiu?!{t74}
+4743|Você não sabe a hora de desistir!{t66}
+9279|Por favor... Não diga o meu nome de novo.{t84}
+13758|Você não sabe a hora de calar a boca!{t69}
+18605|Não quero ouvir!{t57}
+270|A conversa acaba aqui!{t74}
+5025|Nem mais uma palavra!{t60}
+7979|A Faye tá nas cordas, irmão! Acaba com ela!{t75}
+8133|Agora, Dan! Atire na Faye!{t78}
+8216|Agora, Dan! Atira na Faye, agora!{t89}
+12502|Sem piedade para uma antiga paixão...\nAcho que é assim que se vira o Survivor, hein?{t153}
+17316|Mas ainda não acabou. Não vou cair tão fácil!{t117}
+22036|Que porra é essa, irmão?!{t55}
+22234|Você perdeu uma chance perfeita!{t80}
+22349|Qual é o seu problema?!{t53}
+3638|O quê, está com pena de mim?{t69}
+8307|Heh. Vou fazer você se arrepender disso!{t76}
+12601|Que porra é essa, mano?! Você ainda tá nessa?!{t94}
+12903|Ficou louco, Dan?! Me poupe!{t99}
+13012|O que você tá fazendo, Dan?! Me poupa!{t96}
+17504|Se você não vai atirar, eu atiro!{t66}
+17693|Deixe para lá, eu mostro como se faz!{t87}
+17789|Tá bom, eu cuido disso!{t71}
+22350|Merda, errei!{t59}
+22549|Ah, inferno! Tarde demais!{t75}
+22655|Merda, tarde demais!{t67}
+14330|Aquela vadia tá tentando te acertar com aquilo?{t85}
+14509|Acho que a Faye está tentando derrubar aquilo em você.{t81}
+14608|A Faye tá tentando derrubar aquilo na sua cabeça?{t77}
+16268|Dan! Cuidado, irmão!{t55}
+16456|Dan! Vai cair na sua cabeça!{t75}
+16552|Dan, vai cair na sua cabeça!{t78}
+20958|Dan! Acima de você!{t44}
+21144|Cuidado acima de você, Dan!{t58}
+21234|Dan, em cima de você!{t51}
+2609|Tem uma merda pesada caindo em cima de você!{t77}
+2778|Vai cair bem em cima de você! Saia daí!{t74}
+2856|Vai acertar a sua cabeça! Sai daí!{t93}
+7231|Ah, você é bom!{t48}
+11694|Mas o Survivor não vai sair daqui vivo!{t87}
+16364|Merda, essas vadias do caralho não aceitam um não!{t118}
+16553|Por Deus, elas são mais formidáveis do que eu pensava!{t96}
+16757|Nunca achei que fosse ser tão difícil!{t79}
+21145|Se preocupa com a Faye depois, irmão!\nVamos acabar com essas vadias primeiro!{t130}
+21349|Dan, a Faye pode esperar!\nPrecisamos acabar com as outras primeiro!{t105}

@@ -1,0 +1,231 @@
+9132|Seu comportamento é complexo demais para eu processar.{t122}
+9226|Sargento, você está emocionalmente instável.\nPor favor, tente se acalmar.{t153}
+9733|O mesmo vale para você.{t69}
+9809|Silêncio!{t62}
+9890|Não consigo compreender.{t68}
+9977|O motivo da sua raiva me escapa.{t96}
+10552|Pode confiar em mim. Dedicarei toda a minha força.{t108}
+10638|Muito obrigado. Vou me esforçar mais.{t97}
+10708|Aparentemente deixei você preocupado.\nFique tranquilo, estou intacto.{t141}
+10798|Muito obrigado.\nTentarei corresponder às suas expectativas.{t127}
+11484|A situação é difícil, mas estou bem.{t111}
+11562|Sim. Este é um momento decisivo.{t95}
+11643|Ainda estou bem.{t73}
+12643|Deixe comigo, por favor!{t73}
+13332|Estou de pé!{t54}
+14374|Sim. Farei o meu melhor.{t71}
+14459|Não há problema. Fique tranquilo.{t83}
+14558|Entendido. Farei o meu melhor.{t83}
+14651|Por favor, fique tranquilo.\nVocê também precisa se cuidar, sargento.{t128}
+14746|Estou bem. Sargento, é você que precisa se esforçar mais.{t132}
+15306|Sim. Deixe comigo.{t61}
+15389|Não vejo problema nesta situação.{t100}
+15482|Sim. Vou ficar bem.{t79}
+15570|Por favor, fique tranquilo. Estou bem.{t96}
+16221|Por favor, não se preocupe. Não há problema.{t99}
+16304|Os seres humanos são propensos à inconsistência.\nPor favor, não se preocupe.{t135}
+16399|Não há problema. Darei apoio.{t103}
+16502|Sargento, suas contribuições são sempre exemplares.\nTudo bem descansar de vez em quando.{t188}
+17266|Por favor, você precisa se concentrar.{t86}
+17345|Por favor, poderia levar isso a sério logo?{t87}
+17441|Você é capaz de muito mais.{t97}
+18212|Fiz o que se espera de mim.\nPor favor, não se preocupe com isso.{t128}
+18290|É meu dever ajudar os outros. Por favor, não se preocupe.{t119}
+18368|Sim, mas, por favor, não se preocupe com isso.{t89}
+18453|Normalmente causo tantos problemas a você.\nFico contente em ser útil.{t138}
+19068|Excelente, como esperado.\nSeus movimentos também foram excelentes.{t129}
+19161|Suas ações são excelentes. Por favor, mantenha esse nível.{t132}
+19254|Por favor, não se descuide. É perigoso.{t104}
+19344|Um verdadeiro herói. Meu apoio parece desnecessário.{t113}
+19962|A situação nos favorece. Devemos seguir em frente.{t107}
+20138|Sim. A situação tática é altamente positiva.{t123}
+20231|Sim. Devemos manter este ritmo.{t92}
+20328|Devemos buscar a vitória total agora.{t101}
+20995|Mas você não pareceu ter tanta facilidade.{t111}
+21086|Só as suas palavras impressionam.{t77}
+21185|Palavras assim deveriam ser ditas\nsó depois de um desempenho à altura.{t133}
+21280|Por favor, não seja tão displicente. Você arrisca a própria vida.{t115}
+21390|Sargento, você não contribuiu na batalha.\nSua afirmação é inadequada.{t147}
+21976|Por favor, você precisa ficar atento.{t76}
+22072|Por favor, concentre-se no inimigo.{t85}
+22175|Por favor, não baixe a guarda.{t98}
+22276|A situação é crítica. Por favor, tenha cautela.{t129}
+23010|Sim, a batalha foi mesmo brutal.{t87}
+23105|Foi uma batalha brutal. Vamos dar o nosso melhor de novo.{t121}
+23208|Sim. Os inimigos foram bem duros.{t87}
+106|Nos momentos difíceis,\neu darei apoio. Por favor, fique tranquilo.{t134}
+794|A situação não é muito difícil. Estamos bem.{t107}
+887|Essa frase não combina com você, sargento.\nParece incongruente.{t127}
+966|Você ainda deve ter muita disposição para lutar.\nPor favor, cabeça erguida.{t116}
+1052|Achei que a situação não fosse particularmente difícil.{t105}
+1146|Que ser humano infeliz. Por favor, seja mais forte.{t119}
+1696|Por favor, você precisa resistir.{t75}
+1780|A chance virá. Precisamos resistir.{t111}
+1866|Não podemos desistir. Vamos nos recuperar.{t93}
+2563|Você está bem? Vou resgatá-lo!{t95}
+3586|A situação está estável. Devemos aguentar.{t114}
+3670|A situação não parece ser muito difícil.{t117}
+3755|Não. O inimigo não é um desafio.{t110}
+3847|Então eu farei isso. Por favor, fique tranquilo.{t103}
+4508|Mesmo eu sendo um robô. Muito obrigado.{t108}
+4598|Muito obrigado.\nRedobrarei meus esforços para servi-lo.{t122}
+6309|Muito obrigado. Farei o meu melhor para agradar.{t110}
+6391|É mesmo? Fico honrado.{t74}
+6482|Não há de quê.\nEspero continuar agradando você.{t114}
+6581|Sim. Muito obrigado.{t65}
+7184|Não consigo captar o sentido.{t86}
+7265|Por favor. Concentre sua atenção no inimigo.{t104}
+7351|Isto é uma encenação?{t82}
+7446|Por favor, nosso combate é com o inimigo.{t98}
+8082|Por favor, não é nada. O inimigo exige nossa atenção.{t126}
+8165|Precisamos derrotar os inimigos antes de conversar.{t113}
+8247|Muito bem. Mas precisamos nos concentrar na batalha agora.{t119}
+8338|Não é motivo de preocupação. São inimigos.{t112}
+9045|Fico feliz que você esteja a salvo.{t70}
+9133|Você parece estar bem.{t75}
+9227|Fico feliz em ser útil.{t88}
+10142|Por favor, acalme-se. Precisamos ser meticulosos.{t117}
+10709|Eu darei apoio. Por favor, não se preocupe!{t109}
+11563|Não entendo o que você está dizendo.\nPor favor, não se preocupe.{t123}
+11724|Não há de quê. Embora eu não faça ideia do porquê.{t101}
+11812|Não há problema algum. Está tudo bem.{t102}
+11903|Não entendo o porquê, mas, por favor, não se preocupe.{t106}
+12006|Perdão? Sargento, sua memória parece instável.{t125}
+14460|Potência máxima!{t66}
+14559|Ataque com força total!{t70}
+15483|Sim, senhor!{t44}
+15571|Afirmativo!{t57}
+15663|Farei isso!{t61}
+15845|Compreendo.{t62}
+15951|Se é uma ordem.{t66}
+16052|Copiado.{t54}
+16135|Entendido.{t48}
+16222|Se é uma ordem direta.{t65}
+16400|Confirmado. Por favor, espere só um momento.{t100}
+16503|Entendido. Por favor, espere só um momento.{t96}
+17346|Tudo bem. Compreendo o meu papel.{t94}
+17442|Executando agora. Por favor, espere.{t98}
+17540|Por favor, fique tranquilo. Compreendo totalmente.{t115}
+17630|Executando agora.{t67}
+17731|Tudo bem. Compreendo.{t83}
+17938|Em execução. Por favor, espere.{t89}
+18369|Negativo!{t48}
+18454|Impossível no momento!{t91}
+18552|Farei isso depois.{t68}
+18729|Não posso cumprir.{t67}
+18825|Não concordo.{t61}
+18915|Impossível. Não pode ser feito.{t82}
+18992|Peço desculpas. Não é possível.{t88}
+19069|Lamento. Não é possível.{t91}
+19255|Não há inimigos visíveis.{t72}
+19345|Parece não haver inimigos em lugar nenhum.{t93}
+20139|Isso não é prioridade máxima.{t83}
+20232|Ordem inadequada rejeitada.{t94}
+21281|Em autorreparo.\nNão posso cumprir agora.{t119}
+21391|Recuperando-me de danos.\nSua ordem não pode ser executada.{t150}
+22277|Os inimigos são numerosos demais. Não posso.{t106}
+22398|Há inimigos demais. É impossível.{t118}
+20|Isso é perigoso. Por favor, reconsidere.{t102}
+107|Não é lógico. Por favor, pense melhor.{t128}
+1053|É hora de atacar. Recuar é mais perigoso.{t138}
+1147|Não deveríamos dar prioridade à destruição do inimigo agora?{t123}
+1955|Por favor, espere um momento.{t73}
+2046|Executando a ordem. Por favor, espere.{t94}
+2816|Ameaça hostil detectada. Por favor, espere mais um pouco.{t135}
+2898|Preciso neutralizar a ameaça inimiga. Por favor, tenha paciência.{t146}
+3756|Estou com dificuldade para mirar.{t102}
+3946|Este inimigo está se mostrando problemático.{t101}
+4779|Isso saiu conforme o plano.{t82}
+4879|A situação está se desenrolando da maneira ideal.{t127}
+4968|Foi uma liderança excelente.{t92}
+5637|A situação é favorável.{t87}
+5711|Foi uma boa ordem.{t72}
+5798|Sua decisão foi sensata.{t83}
+6483|Não funcionou como planejado.{t86}
+6582|Isso não deu certo.{t79}
+6669|Sua ordem resultou numa ação sem sentido.{t115}
+7447|Por favor, dê ordens mais adequadas à situação.{t124}
+7549|É um fracasso completo.{t80}
+7653|Sua ordem foi absurdamente errada.{t96}
+8339|Peço desculpas. Não consegui.{t87}
+8426|Sinto muito. A tentativa fracassou.{t104}
+8518|Peço desculpas. Cometi um erro.{t85}
+9228|Retomarei a operação.{t72}
+9312|Agora voltarei ao serviço ativo.{t94}
+10143|Não consigo acompanhar.{t60}
+10233|Estou no limite.{t71}
+10967|Execução da ordem concluída.{t98}
+11051|Vou encerrar o processo.{t86}
+11146|Encerrando a execução da ordem.{t82}
+11813|Execução da ordem concluída.{t77}
+11904|Vou encerrar o processo.{t75}
+12007|Encerrando a execução da ordem.{t71}
+12839|Cheguei ao ponto indicado, monsieur.{t98}
+12948|Deslocamento realizado.{t74}
+13056|Aguardando, monsieur.{t58}
+13163|O que devo fazer agora, monsieur?{t67}
+14927|Quê?{t34}
+15037|Precisa de alguma coisa?{t42}
+15133|Quê? Quer alguma coisa?{t70}
+15222|É? Quê?{t50}
+15307|Que foi, Dan?{t42}
+15390|Hã?{t33}
+15484|Quê?{t38}
+15572|O que você quer?{t45}
+15664|Quê? Algum problema?{t70}
+15846|Terminou? Vamos.{t78}
+15952|A gente conversa depois. Vamos.{t78}
+16053|Temos que seguir. Vamos.{t73}
+16136|De que adianta mais conversa? Vamos.{t88}
+16223|Guarda pra depois. Vamos indo.{t93}
+16401|Por que ainda tá tagarelando? Fica quieto um pouco.{t104}
+16905|Não pode esperar até depois?!{t58}
+16999|Guarda isso! Tô enrolado!{t74}
+17098|Fecha a matraca, tagarela!{t67}
+17831|Bom, quê?{t44}
+17939|E aí? Qual é a sua?{t75}
+18730|Cala a boca! Não aguento mais!{t92}
+18826|Já entendi! Agora dá pra ficar quieto?{t87}
+18916|Porra! Você nunca cala a boca?!{t80}
+19714|Ei, não fala comigo se não tiver motivo.{t98}
+19804|Não me enche à toa.{t61}
+19879|Não vai me responder?{t51}
+19963|Não vai responder?{t54}
+20050|Ótimo. Me ignora, então?{t74}
+20140|Não me enche se não for nada.{t69}
+20628|Fala isso de novo.{t51}
+20719|Hã? Disse alguma coisa?{t64}
+20801|Hã?{t34}
+20996|Hã? Fala de novo, mas com calma.{t98}
+21087|Hã? O que foi isso?{t71}
+21186|Quê? Fala de novo.{t66}
+21282|Não ouvi. Quê?{t68}
+21392|Fala de novo.{t50}
+21593|Como assim?{t45}
+21694|Isso foi inglês?{t46}
+21781|Não entendi.{t42}
+21889|Foi mal, cara. Não te entendi.{t73}
+21977|Hã? Nada do que você diz faz sentido.{t98}
+22073|Não sei o que você tá dizendo. Guarda isso.{t78}
+22176|Qual é a sua? Guarda isso até a gente terminar.{t83}
+22278|Qual é a sua? Deixa isso pra depois.{t84}
+22792|Quem, eu?{t51}
+22899|Quem, eu? O que você quer?{t76}
+23011|Chamou? O que você quer?{t73}
+23106|Queria falar comigo? Que foi, Dan?{t80}
+23209|Tá falando de mim? Qual o problema?{t85}
+21|Quê, eu? Quê?{t73}
+108|Quê, eu? O que você quer?{t75}
+212|Chamou? Sobre o quê?{t70}
+1423|Valeu. Ainda tenho muito gás.{t66}
+1518|Fácil demais. Mas pra mim é sempre.{t95}
+1604|Não sou ruim, né? Agora é sua vez de brilhar.{t112}
+1697|Não é nada comparado a você. Valeu mesmo assim.{t120}
+2332|Arigato!{t42}
+2479|Haha! Você está em boas mãos!{t81}
+2564|Consigo fazer muito mais que isso!{t69}
+3587|Yoshi! Tô no auge!{t92}
+4221|Beleza! Eu assumo daqui!{t89}
+5159|Não preciso que me animem. Não se preocupa com isso.{t96}
+5245|Eu fui praticamente uma merda. Não vem com essa baboseira alegre.{t126}
+5319|Não fala essas coisas\nse não estiver impressionado de verdade.{t100}

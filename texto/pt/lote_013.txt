@@ -1,0 +1,247 @@
+6386|Objetos destruídos com mísseis: 5
+6473|Objetos destruídos com mísseis: 10
+6570|Objetos destruídos com mísseis: 15
+6660|Abates seguidos: 5
+6857|Abates seguidos: 10
+6933|Abates seguidos: 15
+14083|Faça 10 abates com o SOWSAR-17 nos modos VS.
+14176|Faça 30 abates com o SOWSAR-17 nos modos VS.
+14267|Faça 50 abates com o SOWSAR-17 nos modos VS.
+14364|Faça 80 abates com o SOWSAR-17 nos modos VS.
+14448|Faça 100 abates com o SOWSAR-17 nos modos VS.
+14544|Faça 10 abates com o Akagi-74 nos modos VS.
+14641|Faça 30 abates com o Akagi-74 nos modos VS.
+14735|Faça 50 abates com o Akagi-74 nos modos VS.
+14835|Faça 80 abates com o Akagi-74 nos modos VS.
+14921|Faça 100 abates com o Akagi-74 nos modos VS.
+15028|Compre o RAOW-R8 num modo VS.
+15124|Faça 5 abates com o RAOW-R8 nos modos VS.
+15212|Faça 10 abates com o RAOW-R8 nos modos VS.
+15296|Faça 25 abates com o RAOW-R8 nos modos VS.
+15470|Compre o Raiden-80 num modo VS.
+15651|Faça 5 abates com o Raiden-80 nos modos VS.
+15745|Faça 10 abates com o Raiden-80 nos modos VS.
+15835|Faça 25 abates com o Raiden-80 nos modos VS.
+16041|Faça 10 abates com o HIG-PDW44 nos modos VS.
+16128|Faça 30 abates com o HIG-PDW44 nos modos VS.
+16214|Faça 50 abates com o HIG-PDW44 nos modos VS.
+16295|Faça 80 abates com o HIG-PDW44 nos modos VS.
+16391|Faça 100 abates com o HIG-PDW44 nos modos VS.
+16489|Faça 10 abates com o Akagi-77 nos modos VS.
+16586|Faça 30 abates com o Akagi-77 nos modos VS.
+16692|Faça 50 abates com o Akagi-77 nos modos VS.
+16788|Faça 80 abates com o Akagi-77 nos modos VS.
+16895|Faça 100 abates com o Akagi-77 nos modos VS.
+16991|Faça 10 abates com o Jugland R93 nos modos VS.
+17091|Faça 30 abates com o Jugland R93 nos modos VS.
+17178|Faça 50 abates com o Jugland R93 nos modos VS.
+17258|Faça 80 abates com o Jugland R93 nos modos VS.
+17336|Faça 100 abates com o Jugland R93 nos modos VS.
+17430|Faça 10 abates com o Yamato-50 nos modos VS.
+17530|Faça 30 abates com o Yamato-50 nos modos VS.
+17619|Faça 50 abates com o Yamato-50 nos modos VS.
+17722|Faça 80 abates com o Yamato-50 nos modos VS.
+17823|Faça 100 abates com o Yamato-50 nos modos VS.
+17930|Compre o RAOW-SR1 num modo VS.
+18025|Faça 5 abates com o RAOW-SR1 nos modos VS.
+18117|Faça 10 abates com o RAOW-SR1 nos modos VS.
+18205|Faça 25 abates com o RAOW-SR1 nos modos VS.
+18907|Faça 10 abates com o M-489 SAW nos modos VS.
+18987|Faça 30 abates com o M-489 SAW nos modos VS.
+19060|Faça 50 abates com o M-489 SAW nos modos VS.
+19154|Faça 80 abates com o M-489 SAW nos modos VS.
+19246|Faça 100 abates com o M-489 SAW nos modos VS.
+19335|Faça 10 abates com o Akagi-78 nos modos VS.
+19420|Faça 30 abates com o Akagi-78 nos modos VS.
+19510|Faça 50 abates com o Akagi-78 nos modos VS.
+19609|Faça 80 abates com o Akagi-78 nos modos VS.
+19706|Faça 100 abates com o Akagi-78 nos modos VS.
+19795|Faça 10 abates com o HIG-S8 nos modos VS.
+19872|Faça 30 abates com o HIG-S8 nos modos VS.
+19954|Faça 50 abates com o HIG-S8 nos modos VS.
+20042|Faça 80 abates com o HIG-S8 nos modos VS.
+20130|Faça 100 abates com o HIG-S8 nos modos VS.
+20221|Faça 10 abates com o Yamato-51 nos modos VS.
+20315|Faça 30 abates com o Yamato-51 nos modos VS.
+20411|Faça 50 abates com o Yamato-51 nos modos VS.
+20515|Faça 80 abates com o Yamato-51 nos modos VS.
+20619|Faça 100 abates com o Yamato-51 nos modos VS.
+20710|Compre o RAOW-S7 num modo VS.
+20793|Faça 5 abates com o RAOW-S7 nos modos VS.
+20892|Faça 10 abates com o RAOW-S7 nos modos VS.
+20990|Faça 25 abates com o RAOW-S7 nos modos VS.
+21175|Faça 5 abates com o Soldado 38P nos modos VS.
+21270|Faça 20 abates com o Soldado 38P nos modos VS.
+21377|Faça 50 abates com o Soldado 38P nos modos VS.
+21777|Faça 5 abates com o Shinano-80 nos modos VS.
+21884|Faça 20 abates com o Shinano-80 nos modos VS.
+21970|Faça 50 abates com o Shinano-80 nos modos VS.
+22266|Compre o LE-18 num modo VS.
+22385|Faça 5 abates com o LE-18 nos modos VS.
+22483|Faça 10 abates com o LE-18 nos modos VS.
+22585|Faça 25 abates com o LE-18 nos modos VS.
+11|Compre granadas de fragmentação num modo VS.
+98|Faça 5 abates com granadas de fragmentação nos modos VS.
+202|Faça 10 abates com granadas de fragmentação nos modos VS.
+308|Faça 25 abates com granadas de fragmentação nos modos VS.
+510|Compre granadas de atordoamento num modo VS.
+600|Lance 5 granadas de atordoamento nos modos VS.
+693|Lance 25 granadas de atordoamento nos modos VS.
+789|Lance 75 granadas de atordoamento nos modos VS.
+960|Compre bombas adesivas num modo VS.
+1045|Faça 5 abates com bombas adesivas nos modos VS.
+1139|Faça 10 abates com bombas adesivas nos modos VS.
+1234|Faça 25 abates com bombas adesivas nos modos VS.
+1418|Compre bombas remotas num modo VS.
+1512|Faça 5 abates com bombas remotas nos modos VS.
+1689|Faça 10 abates com bombas remotas nos modos VS.
+1773|Faça 25 abates com bombas remotas nos modos VS.
+1947|Compre minas direcionais num modo VS.
+2038|Faça 5 abates com minas direcionais nos modos VS.
+2134|Faça 10 abates com minas direcionais nos modos VS.
+2231|Faça 25 abates com minas direcionais nos modos VS.
+2326|Destrua 5 minas direcionais inimigas nos modos VS.
+2406|Destrua 10 minas direcionais inimigas nos modos VS.
+2475|Destrua 25 minas direcionais inimigas nos modos VS.
+2807|Compre granadas de fumaça num modo VS.
+2888|Lance 5 granadas de fumaça nos modos VS.
+2995|Lance 25 granadas de fumaça nos modos VS.
+3103|Lance 75 granadas de fumaça nos modos VS.
+3305|Compre o HEMWL-3.8 num modo VS.
+3404|Faça 5 abates com o HEMWL-3.8 nos modos VS.
+3494|Faça 10 abates com o HEMWL-3.8 nos modos VS.
+3579|Faça 25 abates com o HEMWL-3.8 nos modos VS.
+3747|Compre o Nagato-79 num modo VS.
+3839|Faça 5 abates com o Nagato-79 nos modos VS.
+3941|Faça 10 abates com o Nagato-79 nos modos VS.
+4028|Faça 25 abates com o Nagato-79 nos modos VS.
+4213|Compre o OROCHI G6 num modo VS.
+4305|Faça 5 abates com o OROCHI G6 nos modos VS.
+4402|Faça 10 abates com o OROCHI G6 nos modos VS.
+4498|Faça 25 abates com o OROCHI G6 nos modos VS.
+4772|Compre o IKAZUCHI M6 num modo VS.
+4867|Faça 5 abates com o IKAZUCHI M6 nos modos VS.
+4957|Faça 10 abates com o IKAZUCHI M6 nos modos VS.
+5055|Faça 25 abates com o IKAZUCHI M6 nos modos VS.
+5236|Compre o MCGM-76 num modo VS.
+5314|Destrua 5 objetos com o MCGM-76 nos modos VS.
+5394|Destrua 10 objetos com o MCGM-76 nos modos VS.
+5472|Destrua 25 objetos com o MCGM-76 nos modos VS.
+5627|Compre o escudo à prova de balas num modo VS.
+5701|Receba dano 50 vezes com o escudo nos modos VS.
+5787|Receba dano 100 vezes com o escudo nos modos VS.
+5887|Receba dano 250 vezes com o escudo nos modos VS.
+5977|Faça 5 abates com o escudo à prova de balas nos modos VS.
+6062|Faça 10 abates com o escudo à prova de balas nos modos VS.
+6144|Faça 25 abates com o escudo à prova de balas nos modos VS.
+6934|Vença Todos contra Todos 5 vezes.
+7019|Vença Todos contra Todos 10 vezes.
+7099|Vença Todos contra Todos 30 vezes.
+7180|Vença Mata-Mata em Equipe 5 vezes.
+7258|Vença Mata-Mata em Equipe 10 vezes.
+7342|Vença Mata-Mata em Equipe 30 vezes.
+7538|Vença Sobrevivência em Equipe 5 vezes.
+7646|Vença Sobrevivência em Equipe 10 vezes.
+7743|Vença Sobrevivência em Equipe 30 vezes.
+7831|Vença Operação 5 vezes.
+7920|Vença Operação 10 vezes.
+8008|Vença Operação 30 vezes.
+8080|Vença Demolição 5 vezes.
+8158|Vença Demolição 10 vezes.
+8239|Vença Demolição 30 vezes.
+8330|Vença Captura de Dados 5 vezes.
+8416|Vença Captura de Dados 10 vezes.
+8510|Vença Captura de Dados 30 vezes.
+8599|Vença Controle de Domínio 5 vezes.
+8701|Vença Controle de Domínio 10 vezes.
+8795|Vença Controle de Domínio 30 vezes.
+9655|Exploda 5 pontos de suprimentos inimigos.
+9728|Exploda 10 pontos de suprimentos inimigos.
+9803|Exploda 20 pontos de suprimentos inimigos.
+9883|Desarme 5 bombas.
+9971|Desarme 10 bombas.
+10045|Desarme 20 bombas.
+10137|Pegue os dados inimigos 5 vezes.
+10226|Pegue os dados inimigos 10 vezes.
+10395|Pegue os dados inimigos 20 vezes.
+10471|Recupere dados 5 vezes.
+10546|Recupere dados 10 vezes.
+10632|Recupere dados 20 vezes.
+10703|Tome o controle de um ponto 5 vezes.
+10791|Tome o controle de um ponto 10 vezes.
+10866|Tome o controle de um ponto 20 vezes.
+11396|Mais abates 5 vezes nos modos VS.
+11478|Mais abates 10 vezes nos modos VS.
+11557|Mais abates 20 vezes nos modos VS.
+11636|Mais assistências 5 vezes nos modos VS.
+11719|Mais assistências 10 vezes nos modos VS.
+11805|Mais assistências 20 vezes nos modos VS.
+11895|Mais tiros na cabeça 5 vezes nos modos VS.
+11998|Mais tiros na cabeça 10 vezes nos modos VS.
+12093|Mais tiros na cabeça 20 vezes nos modos VS.
+12188|Mais companheiros salvos 5 vezes nos modos VS.
+12278|Mais companheiros salvos 10 vezes nos modos VS.
+12363|Mais companheiros salvos 20 vezes nos modos VS.
+12444|Melhor proporção abates/mortes 5 vezes nos modos VS.
+12530|Melhor proporção abates/mortes 10 vezes nos modos VS.
+12633|Melhor proporção abates/mortes 20 vezes nos modos VS.
+12725|Seja o MVP 5 vezes nos modos VS.
+12827|Seja o MVP 10 vezes nos modos VS.
+12939|Seja o MVP 30 vezes nos modos VS.
+13326|5 abates com um tiro nos modos VS.
+13413|20 abates com um tiro nos modos VS.
+13504|50 abates com um tiro nos modos VS.
+13596|5 abates duplos nos modos VS.
+13688|15 abates duplos nos modos VS.
+13785|30 abates duplos nos modos VS.
+13885|3 abates triplos nos modos VS.
+13987|5 abates triplos nos modos VS.
+14084|10 abates triplos nos modos VS.
+14177|1 multiabate nos modos VS.
+14268|3 multiabates nos modos VS.
+14365|5 multiabates nos modos VS.
+14449|5 assistências nos modos VS.
+14545|25 assistências nos modos VS.
+14642|75 assistências nos modos VS.
+14736|150 assistências nos modos VS.
+14836|250 assistências nos modos VS.
+14922|5 tiros na cabeça com fuzil de assalto nos modos VS.
+15029|20 tiros na cabeça com fuzil de assalto nos modos VS.
+15125|50 tiros na cabeça com fuzil de assalto nos modos VS.
+15213|5 tiros na cabeça com submetralhadora nos modos VS.
+15297|20 tiros na cabeça com submetralhadora nos modos VS.
+15377|50 tiros na cabeça com submetralhadora nos modos VS.
+15471|5 tiros na cabeça com fuzil de precisão nos modos VS.
+15560|20 tiros na cabeça com fuzil de precisão nos modos VS.
+15652|50 tiros na cabeça com fuzil de precisão nos modos VS.
+15746|5 tiros na cabeça com metralhadora leve nos modos VS.
+15836|20 tiros na cabeça com metralhadora leve nos modos VS.
+15944|50 tiros na cabeça com metralhadora leve nos modos VS.
+16042|5 tiros na cabeça com espingarda nos modos VS.
+16129|20 tiros na cabeça com espingarda nos modos VS.
+16215|50 tiros na cabeça com espingarda nos modos VS.
+16490|5 tiros na cabeça com pistola nos modos VS.
+16587|20 tiros na cabeça com pistola nos modos VS.
+16693|50 tiros na cabeça com pistola nos modos VS.
+17259|5 kits de primeiros socorros usados em si mesmo nos modos VS.
+17337|15 kits de primeiros socorros usados em si mesmo nos modos VS.
+17431|30 kits de primeiros socorros usados em si mesmo nos modos VS.
+17531|5 kits de primeiros socorros usados em outros nos modos VS.
+17620|15 kits de primeiros socorros usados em outros nos modos VS.
+17723|30 kits de primeiros socorros usados em outros nos modos VS.
+17824|5 abates corpo a corpo nos modos VS.
+17931|20 abates corpo a corpo nos modos VS.
+18026|50 abates corpo a corpo nos modos VS.
+18118|5 vinganças nos modos VS.
+18206|15 vinganças nos modos VS.
+18282|30 vinganças nos modos VS.
+18358|3 abates em estado crítico nos modos VS.
+7018|Nº 1 em abates
+7098|Nº 1 em assistências
+7179|Nº 1 em tiros na cabeça
+7257|Nº 1 em resgates
+7341|Melhor A/M
+7437|MVP
+7537|Vitória
+7742|Derrota
+13503|Escudo à Prova \nde Balas

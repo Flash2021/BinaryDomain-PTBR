@@ -1,0 +1,81 @@
+﻿BINARY DOMAIN - TRADUÇÃO PT-BR v1.0
+===================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/BinaryDomain-PTBR
+
+Jogo original: Binary Domain, da SEGA / Ryu Ga Gotoku Studio (versão Steam).
+
+Esta é uma tradução NOVA, feita do zero, com instalador próprio. Não usa
+nenhum arquivo nem programa de traduções antigas.
+
+O QUE É INSTALADO
+Textos em português: todas as legendas da história e das conversas em
+combate, as respostas dos companheiros no Sistema de Consequências,
+menus, opções, tutoriais, loja, habilidades (nanomáquinas), armas,
+fichas de personagens, robôs e locais, dicas das telas de carregamento,
+conquistas, modo online e avisos. A tradução foi feita a partir do
+inglês, o idioma das vozes; nas cenas em que os personagens japoneses
+conversam entre si, o texto foi revisado com o japonês original. Cada
+personagem mantém o seu jeito de falar (o Cain continua formal e cheio
+de francês: "monsieur", "oui", "s'il vous plaît"). Sem cortes nem
+suavizações: palavrões, insultos e violência ficam com a força do
+original.
+
+Também foram traduzidas as imagens com texto, refeitas com as letras e
+as cores do próprio jogo: tela-título e menus, dificuldades, títulos e
+cartelas dos capítulos ("2080 D.C.", "TÓQUIO, JAPÃO"...), nomes das
+armas, ações de combate (TIRO NA CABEÇA, ABATE DUPLO...), créditos,
+loja, inventário, habilidades, salvar/carregar, pausa, fim de jogo,
+avisos de botão, tutoriais e telas do modo online.
+
+Continuam no original: os logotipos, o vídeo promocional que passa
+quando a tela-título fica parada, os nomes de modelos de armas e robôs,
+o nome de dificuldade SURVIVOR (é também o apelido do Dan na história),
+algumas telas de imagem do modo online e o que a Steam mostra fora do
+jogo. As vozes não mudam.
+
+As conquistas da Steam e o jogo salvo não são afetados.
+
+COMANDOS DE VOZ (MICROFONE)
+O reconhecimento de voz do jogo só entende INGLÊS. Fale os comandos em
+inglês ("Fire!", "Charge!", "Regroup!", "Cover me!", "Yes", "No"...),
+mesmo com o jogo em português. Na tela, as respostas aparecem
+traduzidas e o comando original fica entre aspas onde for preciso.
+O Sistema de Consequências também pode ser usado sem microfone,
+escolhendo as respostas pelo menu.
+
+TELA-TÍTULO: O ÍCONE COM "?"
+Na tela-título aparece "APERTE [?] PARA JOGAR". Na versão de PC o jogo
+sempre mostra "?" nessa tela quando se joga no teclado, qualquer que
+seja a tecla configurada; isso também acontece no jogo original em
+inglês. A tecla é a do "Start" (por padrão, BACKSPACE). No controle,
+aperte Start. A tradução não mexe nos controles nem nos ícones de botão
+(Xbox, PlayStation e teclado continuam iguais).
+
+COMO ESCOLHER O PORTUGUÊS
+O português entra no lugar do inglês. Deixe o jogo em inglês na Steam
+(Propriedades > Idioma > English), que é o padrão. As vozes podem ser
+em inglês ou japonês, como antes (opção "Voice Language" do
+"Configure Binary Domain").
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "BinaryDomain.exe" (ou clique em Procurar e selecione o
+   executável na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa. Ele guarda uma cópia dos arquivos
+originais (cerca de 100 MB) para poder desinstalar.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Binary Domain - Tradução PT-BR".
+Os arquivos do jogo voltam a ser os originais.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, basta executar o instalador de novo.
+Se ele disser que um arquivo não é da versão esperada, o jogo recebeu
+uma atualização e a tradução precisa ser ajustada.

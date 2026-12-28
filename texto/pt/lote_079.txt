@@ -1,0 +1,155 @@
+10537|Vamos, a gente devia ir andando. Bora.{t91}
+10623|Nossa, você é frio.\nMas acho que eu sentiria o mesmo no seu lugar.{t141}
+10694|Nossa, você é idiota?\nAcha que AGORA é uma boa hora pra me passar uma cantada?{t156}
+10779|Heh. Mais nada a dizer?{t86}
+10857|Ei, tudo bem. Eu sentiria o mesmo no seu lugar.{t96}
+10950|O que isso quer dizer mesmo?{t67}
+11128|Você tem razão. Eu estraguei tudo,\ne não tem desculpa. A gente pode ir agora?{t154}
+11215|Não se preocupa. Não vou vacilar assim de novo.{t97}
+11304|Prometo não te atrasar.{t75}
+11387|Olha, eu me sinto mal, e não vai acontecer de novo.\nNão sei o que mais te dizer além disso.{t186}
+11467|Me faz um favor e me deixa em paz.{t93}
+11548|Por que você tá pedindo desculpa do nada?\nFui eu que vacilei.{t130}
+11626|Ei, olha. Me faz um favor e me deixa em paz.{t111}
+11708|Tá. Valeu.{t64}
+11792|Desculpa,\nnão tô a fim de falar com ninguém agora.{t116}
+11879|Dá pra me deixar em paz?{t52}
+18796|Hah. Aposto que você diz isso pra todas as garotas.{t115}
+18889|Credo, você nem tá negando.{t86}
+18971|Tem que ter colhão pra me passar uma cantada, Survivor.{t91}
+19044|Pelo jeito eu sou a exceção à regra, então.{t75}
+19137|Hum. Ah, bom. Vamos, bora andando.{t123}
+19231|Ei, não precisa pedir desculpa.{t84}
+19321|Pra mim tanto faz.{t58}
+19497|Nem uma resposta?{t53}
+19591|Hum. Achei que você era divertido.{t94}
+19690|Hum? Não tô entendendo bem do que você tá falando.{t95}
+19691|Ei, eu sei. Não é como se eu estivesse fazendo corpo mole.\nVocê se concentra no seu trabalho.{t173}
+19781|Hum, sabe, às vezes até que é legal\nter companheiros de equipe.{t138}
+19857|Vamos. A gente ainda tem um longo caminho.{t76}
+19943|Hã? O que você quer dizer com isso?{t90}
+20029|Não pensa que pode fazer corpo mole só porque\né o mais experiente.{t108}
+20118|Que porra é essa? Meu Deus, qual é a sua?{t97}
+20207|E aí? Ei, não corta a conversa assim.{t130}
+4109|Ei, ninguém fica bem na fita o tempo todo, Dan.\nNão esquenta.{t112}
+4199|Tá. Então é isso.{t70}
+4288|Vamos, bora. Desculpas aceitas, tá?{t106}
+4386|Dan, tá tudo bem. Supera.{t79}
+4482|Qual é, sério, não seja um chato.{t82}
+4945|Ei, sem problema, contanto que você esteja falando sério.\nVocê tá, né?{t139}
+5227|Hã? Não tá falando sério? Ah. Então vai se foder.{t127}
+5303|Tá ficando difícil de aguentar isso.{t68}
+5385|Tudo bem. Vamos, bora.\nEu não levo jeito pra esse papo de consolar.{t156}
+5537|Só fica quieto, tá? Não te entendo.{t111}
+12076|Não precisa me agradecer. Tenho certeza de que você\nteria feito o mesmo por mim, né?{t138}
+12172|No fim das contas, só tô fazendo o meu trabalho.\nNão é como se você fosse especial nem nada.{t136}
+12262|Sério? Nossa. Você é um lixo.{t87}
+12345|Achei que você era diferente.{t56}
+12430|Eu disse que a gente tá de boa. Vamos.{t80}
+12516|Por que você tá tão quieto, Dan?{t58}
+12616|Tanto faz. Vamos.{t52}
+12810|Hum? Não tô entendendo bem do que você tá falando.{t132}
+12923|Tanto faz. Vamos, bora em frente.{t86}
+13032|Se você tem tempo pra ficar aí me agradecendo,{t60}tem tempo pra ficar atento, pra eu não\nprecisar ficar cuidando de você, tá?{t125}
+13139|Tudo bem. Não tô TÃO preocupada com você.\nVocê é o Survivor, afinal.{t159}
+13314|Eita, parece que eu toquei num ponto sensível.{t94}
+13400|Esse lance sentimental não é muito a minha praia.{t92}
+13491|Você tá batendo na porta errada, garoto.{t76}
+13583|Vamos, bora continuar.{t68}
+13674|Não precisa ficar quieto comigo, sabia?{t74}
+13772|Vocês americanos não têm modos mesmo.{t93}
+13868|Hã? Do que você tá falando?{t81}
+20604|Tá, beleza, você é bom.\nMas guarda essa batida no peito pra depois, tá?{t139}
+20694|Tudo bem. Um segredinho: eu também curto bater\nno peito de vez em quando.{t185}
+20780|Mas, por outro lado, você não quer acabar morto.{t101}
+20879|Hum. Você é insistente, hein?{t87}
+20974|Tá bom. Faz o que quiser.{t59}
+21063|Não tem como fazer você entender.\nTá bom, pode se gabar, então.{t120}
+21160|Credo, olha só pra você. Pelo menos responde.{t98}
+21254|Do que você tá falando? Tanto faz.\nFaz o que quiser.{t106}
+21469|Ei, Dan! Menos tapinha nas próprias costas\ne mais foco na missão.{t166}
+21570|Alguém já te disse que você fala demais?\nQuer dizer, você ainda é um bom soldado, não me entende mal.{t168}
+21672|Só se liga.{t56}
+21761|Não precisa ficar todo nervosinho.\nEu só tava mandando você tomar jeito.{t129}
+21869|Típico de homem.\nAposto que você também não escuta as suas namoradas.{t127}
+21954|Olha, tanto faz. Vamos andando.{t84}
+22051|Você não me ouviu? Vamos, me responde.{t105}
+22153|Juro por Deus que não faço ideia do que você tá dizendo.{t95}
+5875|Ei, qual é o problema?\nFinalmente ficou com o temor de Deus?{t118}
+5966|É natural.\nSe você não tivesse medo, acho que eu ficaria preocupada.{t116}
+6050|É bom levar um choque de realidade de vez em quando.{t93}
+6130|Não precisa bancar o durão.\nSe você não tivesse medo, acho que eu ficaria preocupada.{t118}
+6294|Não era eu que devia estar dizendo isso pra você?{t77}
+6557|Ei, é bom ter medo.\nSe você não tivesse medo, acho que eu ficaria preocupada.{t139}
+6748|Lá vai você, falando merda de novo feito um moleque qualquer.{t98}
+6842|Tanto faz. Vamos.{t69}
+6749|Tudo bem, Dan. Tô aqui pra te dar cobertura se os bandidos\natirarem em você, então fica à vontade pra levar tiro.{t211}
+6843|Dan, eu não falei sério. Você sabe disso, né?{t107}
+6924|É, imaginei.\nMas, ei, às vezes é bom desabafar.{t129}
+7008|Ninguém consegue manter a pose de durão 24 horas por dia.{t101}
+7087|Ei, essa fala é minha.\nBom, contanto que você esteja se sentindo melhor.{t115}
+7169|Vamos, bora andando.{t52}
+7331|Hã? O que isso quer dizer?{t86}
+13971|Opa, o que você tá dizendo? Tá falando sério?{t95}
+14066|Desculpa, Dan. Quer dizer, você é um bom companheiro e tal.{t114}
+14161|Mas nada além disso, sabe? Vamos deixar assim.{t103}
+14252|Ei, para de ser babaca.{t60}
+14347|Olha, você é um companheiro de confiança, tá?\nVamos deixar assim.{t118}
+14433|Seu cuzão. Fala sério.{t79}
+14628|Olha, só... Só fica quieto. É melhor assim.{t115}
+14820|De onde saiu isso do nada?\nTá falando sério?{t117}
+14908|Não, desculpa. Eu e você? Não vejo isso. Cai na real.{t146}
+15011|Às vezes você é meio babaca, sabia?{t85}
+15109|Toma cuidado,\nvocê pode acabar com uma bala no rabo um dia desses.{t136}
+15200|Esfria a cabeça. Só porque\neu sou mulher não quer dizer que eu não possa chutar o seu rabo.{t152}
+15363|E agora tá me ignorando?\nNossa, você não entende nada de mulher, né?{t160}
+22569|Mandou bem lá atrás, Dan. Você tomou a decisão perfeita.\nHeheh, eu e você formamos uma bela dupla, né?{t196}
+22675|Beleza, parceiro, vamos nessa! Você aponta, eu atiro!{t118}
+22766|Que jeito de cortar o barato, Dan.{t78}
+22874|O quê, você acha que eu não ajudei lá atrás?\nMeu Deus, que típico.{t147}
+22985|Ah, tá me ignorando? Essa é boa.{t102}
+288|Que belas decisões lá atrás, Dan.\nContinua assim, tá?{t132}
+395|Ei, só tô dando o crédito a quem merece.{t84}
+488|Tô começando a entender por que te chamam de Survivor.{t87}
+581|Hã? Foi algo que eu disse?{t87}
+675|Ei, você tá fazendo um bom trabalho. Não tenho do que reclamar.{t109}
+775|Opa, peraí.\nNada disso aqui, obrigada.{t111}
+942|O quê? Não tô conseguindo entender o que você diz.{t99}
+7726|Dan! Que ordens foram aquelas lá atrás?\nVocê podia ter matado alguém!{t133}Quer a nossa morte na sua consciência?!{t78}
+7818|É, pode rir à vontade! Meu Deus,\nvocê é um idiota de merda!{t140}
+7908|É? Então pensa antes de sair dando ordem\nda próxima vez! Sei que pelo menos isso você consegue.{t174}
+7995|Meu Deus, que vontade de te dar uma porrada agora.\nInferno!{t130}
+8070|Me responde, droga! Inferno!{t97}
+8149|Falando merda... Inferno!{t96}
+8404|Dan! No que você tava pensando, dando aquelas ordens?\nTá tentando matar a gente?!{t151}
+8498|Ah, é? Pode vir, Survivor!{t85}
+8586|Cuida das suas costas. Aqui o pessoal sofre\nacidente de fogo amigo o tempo todo, sabia?{t161}
+8689|Então aprende a fazer o seu trabalho, droga!\nAqui não tem segunda chance, entendeu?!{t162}
+8784|Ah, seu filho da puta. Me aguarde.{t107}
+8948|Fala alguma coisa, droga! Inferno!{t110}
+9029|Não entendo o que você tá tentando dizer, Dan.{t82}
+9115|Mas é bom você se ligar logo.{t62}
+15822|Uou, porra! Aquilo foi demais, Dan!\nAposto que você passou por muita coisa pra ter essa habilidade.{t203}
+15931|O que dizem de você... Não é só conversa, né?{t95}
+16025|Beleza, continua me impressionando, Survivor.{t102}
+16114|Ei, qual é. Não precisa ficar sem graça.{t91}
+16200|Ah, bom. Vamos, a gente devia ir andando.{t95}
+16286|Ei, não se preocupa comigo.\nNão vou te decepcionar.{t108}
+16773|O quê? Não consigo sacar o que você quis dizer com isso.{t98}
+16774|Mandou bem lá atrás, Dan. Aquilo foi de se ver.\nVai continuar mandando ver?{t191}
+16881|Foi o que eu pensei. Tô contando com você, Survivor.{t105}
+16975|Ei, isso não é do seu feitio.\nCadê aquela sua fodonice?{t137}
+17079|Mesmo assim, você fez um trabalho incrível lá atrás.\nSó queria que você soubesse.{t158}
+17166|Opa,\nvocê tem alguma rixa comigo?{t120}
+17325|Herói relutante, é?{t58}
+17416|Ah, bom. Vamos. A gente devia seguir em frente.{t102}
+1310|Dan, obrigada. Você salvou mesmo o meu rabo lá atrás.\nEu só tô te atrasando?{t219}
+1399|Entendi. Bom, prometo não vacilar de novo.\nDessa vez é sério.{t163}
+1493|Não precisa se preocupar em me magoar.\nEu sei o que você tá pensando de verdade.{t132}
+1578|Bom, prometo não vacilar de novo.\nDessa vez é sério.{t108}
+1672|Por que você tá pedindo desculpa?\nFui eu que vacilei lá atrás.{t114}
+1840|Não consegue nem falar com quem vacilou?{t82}
+2020|O quê? O que isso quer dizer?{t80}
+2115|Não entendi.{t53}
+2116|Valeu por me salvar lá atrás, Dan.\nVou fazer questão de falar bem de você pra Faye.{t164}
+2212|Ah, gostou dessa, né?\nCara, vocês homens são criaturas tão simples.{t172}

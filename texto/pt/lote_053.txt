@@ -1,0 +1,138 @@
+21224|Infelizmente, sargento, acho que só o senhor pensa assim.{t93}
+9185|O quê? Deixe para lá. Apenas preste atenção.{t84}
+20280|Acho que isso vai levar a gente pro telhado. Mas a essa altura\no lugar deve estar infestado de segurança do Ministério.{t177}
+1002|Porra, cara. Tá uma loucura do caralho\ndesde que a gente chegou na Cidade Alta.{t114}
+4829|A gente nem pode pensar em chegar no Amada agora.{t80}A primeira coisa que a gente tem que fazer é despistar esses desgraçados\nna nossa cola.{t118}
+8382|A gente precisa se unir e agir rápido.{t73}
+11855|Se a Amada Corp descobrir que a gente tá na cidade,\npode apostar que eles vão agir rápido.{t126}
+15702|Vão começar a destruir as provas das violações do Código de Genebra,\nreforçar a segurança...{t153}
+264|É, e aí o mundo fica infestado\nde Hollow Children.{t85}Não ia dar pra distinguir homem de máquina,\ne isso não é bom.{t129}
+3994|A primeira coisa é encontrar o esquadrão do Charlie.\nDepois a gente conversa.{t113}
+7599|Ei, irmão, eu te entendo.\nMas a gente tá na merda aqui, cara.{t129}
+11191|A primeira coisa é encontrar o esquadrão do Charlie.\nDepois a gente conversa.{t121}
+14981|Ei, não tô te culpando, cara. A primeira coisa é\nencontrar o esquadrão do Charlie. Depois a gente conversa.{t168}
+18781|Para com isso, cara. Não tem graça nenhuma.{t70}
+22736|A primeira coisa é encontrar o esquadrão do Charlie.\nDepois a gente conversa.{t110}
+3354|O quê? Você não tá falando coisa com coisa, cara. A primeira coisa é\nencontrar o esquadrão do Charlie. Depois a gente conversa.{t195}
+6984|O quê? Olha, cara, não tem mais nada que a gente possa fazer.{t99}
+6190|Acabou a brincadeira, irmão.{t57}
+9849|A gente precisa se unir e agir rápido.{t75}
+5597|Ei, se quiser agradecer alguém, agradece ao Ministério\ndo Interior.{t115}São eles que tão estragando os nossos planos pro Amada.{t89}
+4830|Beleza, sem objeções? Escuta.\nA gente precisa se unir e agir rápido.{t159}
+462|Ei, irmão,\npara de tagarelar um minuto e escuta.{t97}
+18950|Só tô te falando como é, irmão.\nPapo de merda não ajuda ninguém.{t126}
+3355|Ei, a culpa não é minha! Nem de longe! Mas escuta...{t118}
+7063|A gente nem pode pensar em chegar no Amada agora.{t75}A primeira coisa que a gente tem que fazer é despistar esses desgraçados\nna nossa cola.{t112}
+10600|É, imaginei que você ia dizer uma coisa dessas. Mas escuta...{t103}
+14319|A gente nem pode pensar em chegar no Amada agora.{t70}A primeira coisa que a gente tem que fazer é despistar esses desgraçados\nna nossa cola.{t114}
+18169|Ei, irmão, para de tagarelar um minuto\ne escuta.{t98}
+2771|Isto deve nos levar ao telhado. Mas, a esta altura,\no prédio inteiro estará sob o controle do Ministério.{t167}
+6434|... Tem sido uma situação impossível atrás da outra\ndesde que chegamos à Cidade Alta.{t186}
+10013|O fato é que, agora, não estamos em condições de capturar\no Amada. Primeiro temos que despistar os nossos perseguidores.{t191}
+13750|Precisamos nos reagrupar o quanto antes.{t69}
+17583|A Amada Corporation não vai hesitar em agir se\nperceber que há uma Rust Crew por perto.{t140}
+21336|Vão destruir as provas da violação do Código de Genebra\ne fortificar as defesas.{t151}
+5753|Exatamente. E vão continuar fabricando Hollow Children.{t110}
+9358|A humanidade vai ser dominada por esses robôs sinistros.\nNinguém vai saber quem é quem!{t160}
+12897|Primeiro, devemos nos juntar ao esquadrão do Charlie.\nConversamos depois.{t105}
+16747|Você deveria analisar a nossa situação de novo.\nNão estamos fora de perigo, nem de longe.{t142}
+20581|Primeiro, devemos nos juntar ao esquadrão do Charlie.\nConversamos depois.{t111}
+1281|Não estou culpando você. Primeiro, devemos nos juntar\nao esquadrão do Charlie. Conversamos depois.{t179}
+5113|Qualquer um consegue sentir pena de si mesmo, Dan.\nÉ preciso ser homem para agir.{t132}
+8660|Somos uma Rust Crew, lembra?{t50}Guardiões do Código de Genebra, a última esperança da humanidade,\nblá-blá-blá... Lembra?{t190}
+16087|Não é hora de bobagem, Dan.{t82}
+555|Como assim?\nEsqueça. Apenas escute.{t125}
+7968|Desculpe, Dan,\nmas não quero ouvir os seus planos alternativos agora.{t130}
+11441|Precisamos nos reagrupar o quanto antes.{t79}
+14598|Se quer bancar o palhaço, Dan,\nfaça isso em outro lugar. Agora escute.{t126}
+17684|Não me agradeça, agradeça ao Ministério\ndo Interior.{t90}São eles que nos impedem de chegar ao Amada.{t84}
+20673|Sem objeções. Certo. Precisamos nos reagrupar o quanto antes.{t130}
+19920|Dan, fique quieto agora. Apenas escute.{t92}
+19205|Só estou dizendo como as coisas são.\nVocê não pode negar.{t95}
+3709|A culpa não é minha, é? Agora escute.{t89}
+7309|O fato é que, agora, não estamos em condições de capturar\no Amada. Primeiro temos que despistar os nossos perseguidores.{t199}
+10840|Sim, bem, só você tem essa opinião.{t107}
+18506|O que está tentando dizer? Ah, esqueça. Apenas escute.{t125}
+22337|O fato é que, agora, não estamos em condições de capturar\no Amada. Primeiro temos que despistar os nossos perseguidores.{t196}
+3053|Parece que isso vai levar a gente pro telhado.{t60}O problema é que, a essa altura, o prédio inteiro deve estar fervilhando\nde segurança do Ministério.{t152}
+6818|Droga...\nNão para desde que a gente chegou na Cidade Alta.{t129}
+10447|A gente nem pode pensar em pegar o Amada ainda.\nA prioridade tem que ser despistar essa perseguição.{t177}
+14135|A gente tem que se reagrupar o quanto antes.{t81}
+17988|Se a Amada Corp souber que tem uma Rust Crew\nna porta dela, vai partir pra ação.{t152}
+21836|Vão destruir todo rastro das violações do Código de Genebra\ne trancar tudo na segurança do prédio.{t163}
+6106|É. E o mundo vai se encher de Hollow Children.\nE a culpa vai ser nossa.{t145}
+9696|Então vamos encontrar a turma do Charlie primeiro. Conversamos depois.{t122}
+13373|Você precisa reavaliar a nossa situação.\nA gente tá numa enrascada daquelas aqui.{t131}
+17221|Então vamos encontrar a turma do Charlie primeiro. Conversamos depois.{t117}
+20950|Relaxa, não tô te culpando.\nEntão vamos encontrar a turma do Charlie primeiro. Conversamos depois.{t174}
+1650|Você é campeão mundial de choramingo, sargento.\nNão é a sua melhor qualidade.{t130}
+9013|Eu realmente não tenho tempo pras suas piadas agora.{t88}
+16449|Como assim? Olha, esquece.{t90}
+1003|Tenho certeza de que o seu plano alternativo é fascinante, Dan,\nmas é tarde demais. Me conta depois.{t170}
+4734|A gente tem que se reagrupar o quanto antes.{t73}
+160|Se quisesse ser engraçado, sargento,\ndevia ter escolhido outra carreira. Agora escuta.{t153}
+22737|Não me agradece, agradece aos capachos do Ministério.\nSão eles que estão entre a gente e o Amada.{t163}
+21837|Nenhuma reclamação? Beleza, então escuta.\nA gente tem que se reagrupar o quanto antes.{t155}
+17397|Dan, cala a boca agora e escuta.{t82}
+12691|Só tô expondo os fatos. Não tô atrás de debate.{t109}
+20282|Se você acha que a culpa é minha, sargento,\nfique à vontade pra tentar sozinho. Agora escuta.{t165}
+1096|A gente nem pode pensar em pegar o Amada ainda.\nA prioridade tem que ser despistar essa perseguição.{t179}
+4831|É, bom, acho que só você pensa assim.{t116}
+8384|A gente nem pode pensar em pegar o Amada ainda.\nA prioridade tem que ser despistar essa perseguição.{t161}
+11857|O que você tá dizendo? Ah, esquece. Só escuta.{t114}
+15900|A gente nem pode pensar em pegar o Amada ainda.\nA prioridade tem que ser despistar essa perseguição.{t178}
+3452|Pelo jeito, agora é a minha vez.{t55}
+8050|Bo! Comece a subir!{t59}
+17307|Tá bom, tá bom.{t53}
+22226|Dan! Dê cobertura a ele!{t47}
+2606|Dan, comece a subir! Rápido!{t68}
+21447|Q-qual é o seu problema?{t55}
+2950|Q-quem... quem são vocês?{t99}
+7601|Mas que...?{t40}
+12052|Argh!{t113}
+20757|Parece que eles chegaram.{t70}
+1004|Temos companhia!{t47}
+5847|Monsieur, eu assumo a dianteira daqui em diante.{t92}
+14695|Tem certeza?{t41}
+19754|Afirmativo. Fiquem atrás de mim, s'il vous plaît.{t86}
+17886|Dan, rápido! Derrube-o antes que ele embarque no trem!{t107}
+22651|Rápido! Se eles tomarem este vagão, ficaremos encurralados!{t92}
+4180|Tudo bem, eu mesma faço.\nÉ pedir demais um pouco de ajuda?!{t120}
+8661|Que seja, apenas se concentre no inimigo!\nSe tomarem este vagão, ficaremos encurralados!{t133}
+13204|Lá se vai o americano macho. Controle-se!\nSe tomarem este vagão, ficaremos encurralados!{t168}
+17989|Dan, não é hora nem lugar.\nCale a boca e se concentre no inimigo!{t149}
+22842|Muito bem, então controle-se e faça!\nSe tomarem este vagão, ficaremos encurralados!{t144}
+4460|O quê? Deixe para lá, apenas controle-se!\nSe tomarem este vagão, ficaremos encurralados!{t165}
+9188|Ele está vindo atrás de nós, monsieur.\nDerrube-o antes que ele embarque no trem.{t148}
+13752|Se este vagão cair nas mãos do inimigo,\nnão teremos para onde fugir. Devemos destruí-los.{t179}
+18507|As suas palavras são frívolas, monsieur.{t74}
+161|Por favor, concentre-se.{t40}Se este vagão cair nas mãos do inimigo,\nnão teremos para onde fugir.{t134}
+4832|Fico lisonjeado que compartilhe tal informação,\nmonsieur. Mas, por favor, concentre-se.{t157}
+9359|Se este vagão cair nas mãos do inimigo,\nnão teremos para onde fugir.{t133}
+13945|O senhor precisa se concentrar, monsieur.{t55}Se este vagão cair nas mãos do inimigo,\nnão teremos para onde fugir.{t142}
+18691|O meu banco de vocabulário não é infinito, monsieur.\nPor favor, concentre-se.{t148}
+372|Se este vagão cair nas mãos do inimigo,\nnão teremos para onde fugir. Devemos destruí-los.{t182}
+14043|Falha detectada no vagão do monotrilho.{t77}
+14982|Iniciando o bloqueio de emergência de todas as portas\naté que a segurança seja confirmada.{t137}
+17222|Dan, mire na cabeça!{t60}
+17495|Devemos destruir a cabeça dele, monsieur.{t79}
+3626|Conseguimos! Isso deve nos dar um respiro!{t105}
+3895|Muito bem. As coisas devem ficar menos agitadas agora.{t105}
+12588|Protejam-se!{t39}
+12898|O senhor deve se proteger.{t58}
+17398|Mais lá fora!{t50}
+17784|Há outro lá fora!{t70}
+22227|Mire na cápsula de transporte!{t64}
+22545|Atire na cápsula de transporte, monsieur.{t87}
+3797|Dan! Espere! Primeiro temos que acabar com o inimigo!{t107}
+4090|Monsieur! Primeiro devemos eliminar o inimigo aqui!{t108}
+8298|Não dá. As portas foram trancadas.{t75}
+8563|Parece que as portas foram trancadas.{t81}
+11104|Aaah!{t40}
+16088|Aguente, monsieur!{t51}
+20582|Temos que sair daqui!{t59}
+20852|Recomendo evacuarmos, tout de suite.{t79}
+2003|Como?{t37}
+6901|Venham comigo!{t40}
+7143|Attendez!{t43}
+11105|Ah, só pode ser brincadeira.{t78}

@@ -1,0 +1,167 @@
+20669|Dan, que tal assim?\nVocê usa o Stinger para derrubar aquele helicóptero.{t133}
+6897|A Rachael e eu vamos nos separar e acabar\ncom os outros hostis. Que tal?{t129}
+20847|A Rachael e eu vamos nos separar e acabar com a ralé.\nEntendido?!{t119}
+2438|Vamos!{t42}
+7220|Ótimo! Vão!{t48}
+11520|Vamos!{t43}
+16258|Ei, a gente não tem tempo pra essa merda!{t92}
+20944|Você é o único! O Stinger é seu, cara!{t88}
+2765|Sem tempo para pensar! Apenas faça!{t71}
+7304|Além disso, que outra escolha temos?\nAgora use esse míssil!{t115}
+11684|Não quero ouvir essa porcaria agora.{t73}
+21221|Apenas cuide daquele helicóptero.{t66}
+2847|Ei, mexe esse rabo, irmão.\nUsa o Stinger pra detonar aquele helicóptero!{t145}
+12047|Ei, mexa-se, sargento!\nDerrube o helicóptero com esse Stinger!{t127}
+21538|Vamos,\nsoldadinho! O seu Stinger tem um encontro marcado com aquele helicóptero!{t116}
+7590|O que você tá fazendo, Dan?! Usa o Stinger!{t96}
+7694|Qual é o seu problema, Dan?\nSem o Stinger você não chega a lugar nenhum!{t123}
+7787|Por que a demora, Dan?! Use o Stinger e ataque!{t107}
+7873|O que você tá fazendo, Dan?! Usa o Stinger!{t84}
+10272|Opa, irmão, perdeu o seu brinquedinho?!{t76}
+10358|Você perdeu o Stinger?! Controle-se, soldadinho!{t105}
+10442|Como o senhor perdeu o Stinger?! Seu estúpido, descuidado--!{t134}
+10513|Tsc, como você conseguiu perder o Stinger?!{t97}
+12993|Tem outro Stinger aqui! Vem pegar!{t108}
+13107|Sorte sua que há outro aqui!\nVenha pegar!{t102}
+13198|Bem, há outro aqui! Venha pegar!{t82}
+13285|Pelo menos tem outro aqui! Vem pegar!{t92}
+15895|Anda logo e usa esse Stinger, irmão!{t86}
+15995|O Stinger, Dan! Use-o, agora!{t74}
+16084|Sargento, dispare esse Stinger, agora!{t91}
+16167|Rápido, Dan! Usa o Stinger!{t81}
+17045|Escute, Dan. Aquela unidade voa com quatro motores.{t107}
+21828|Destrua todos, e ela deve cair na hora.{t93}
+3344|Dan, está ouvindo? Aquela coisa voa com quatro motores.{t119}
+7962|Se você destruir todos eles, ela deve cair.{t88}
+12486|Dan, o inimigo tem quatro motores mantendo ele no ar.{t118}
+17388|Ele deve cair se você destruir todos os motores.{t83}
+18069|Isso não tá bom, irmão! Corre!{t87}
+18162|Ah, não! Corra, Dan, corra!{t87}
+18246|Somos alvos fáceis! Corra, Dan!{t91}
+18326|Corre, Dan! Ele vai atacar!{t88}
+18947|Merda.\nNunca vi um pé no saco dar tanta dor de cabeça.{t127}
+19108|Ele está carregando drones aéreos. Eu odeio mesmo aquela coisa.{t112}
+19202|Está carregando drones aéreos! Cuidado, agora!{t102}
+19300|Drones aéreos?\nTsc, já tô de saco cheio daquela coisa.{t137}
+19915|Dan! Inimigo às três horas! Espera,\nmelhor, às cinco horas.{t133}
+20005|Inimigos às seis e às dez horas!{t74}
+20095|Temos hostis às oito, três e doze horas.{t114}
+20186|Tem inimigos às onze e às duas horas!{t94}
+20848|Tem um às dez horas também!\nMerda! Eles tão por todo lado!{t121}
+20945|Espere! Há um às duas horas também!\nEstão por toda parte!{t107}
+21038|Estão vindo de todas as malditas direções!{t81}
+21126|Espera, tem às seis horas também!\nE vem mais!{t132}
+21829|Esses carinhas tão atrapalhando?\nEu limpo eles. Só espera!{t125}
+21925|Os pequenos estão atrapalhando você.\nEu cuido deles. Só aguente firme.{t117}
+22017|Aquelas unidades menores estão atrapalhando?\nVou abrir caminho. Aguente.{t111}
+22216|Esses carinhas tão no seu caminho!\nEu derrubo eles. Me dá um segundo.{t127}
+8047|Beleza! Agora! Atira!{t65}
+8117|É a sua chance!{t50}
+8201|Certo! Fogo!{t57}
+8292|Terminei! Atira!{t66}
+12404|Merda, esses babacas tão no caminho!\nDan, não atira até a gente limpar eles!{t162}
+12487|Dan, você não tem um tiro limpo!\nAtire depois que nós os eliminarmos!{t121}
+12579|Por Deus, eles estão no caminho!\nDan, não atire até que sumam!{t124}
+12677|Droga, eles tão no caminho!\nDan, atira depois que a gente limpar!{t131}
+22018|O que você tá fazendo?! Atira logo!{t75}
+22116|Qual é o seu problema?! Atire! Rápido!{t87}
+22217|Por que a demora?! Dispare logo!{t78}
+22329|Tá esperando o quê?! Rápido! Fogo!{t95}
+1733|Para de enrolar, cara!\nAgora a gente vai ter que fazer tudo de novo!{t128}
+1815|Acelere o ritmo! Agora, vamos tentar de novo!\nE dessa vez trate de atirar!{t149}
+1902|Algum problema, sargento?!\nNão deixe a próxima chance escapar!{t137}
+1999|O que você tá fazendo?! Tsc! Acerta da próxima vez!{t124}
+10833|Errou a vadia! Mas tranquilo. Você acerta da próxima vez!{t122}
+10919|Errou! Mantenha a calma.\nVocê acerta da próxima vez!{t132}
+11013|Errou! Relaxe, Dan. Você pega da próxima vez!{t122}
+11097|Errou?! Relaxa, Dan! Tenta de novo!{t119}
+12678|Danny Boy! Tem mais Stingers aqui!\nVem pegar!{t136}
+12781|Dan! Há mais Stingers bem aqui!\nVenha pegar!{t101}
+12890|Dan! Temos mais Stingers. Venha cá!{t107}
+12994|Dan! Dá pra pegar mais Stingers bem aqui! Rápido!{t122}
+17677|Ah, isso é bom. Perfeito para limpar os peixes pequenos.{t108}
+17776|Belo achado, Dan!\nIsso é ótimo para eliminar os inimigos menores!{t125}
+17878|Boa, Dan! Isso é perfeito contra os inimigos menores!{t114}
+22330|E os Stingers, irmão?!{t66}
+22438|E os Stingers, Dan?{t63}
+22539|Pretende disparar um Stinger em breve, sargento?{t92}
+22646|Dan, e os Stingers?{t58}
+3887|Conseguiu! Agora destrói os outros motores!{t106}
+3986|Isso mesmo! Agora destrua o resto dos motores!{t99}
+4083|Certo! Agora destrua o resto dos motores!{t95}
+4173|Conseguiu! Agora destrói os outros motores!{t96}
+12891|Isso! Tá funcionando! Faltam mais dois motores!{t107}
+12995|Está fazendo efeito! Faltam só mais dois motores!{t99}
+13108|Está funcionando! Faltam apenas mais dois motores!{t94}
+13199|Tá fazendo efeito! Acaba com os outros dois motores!{t108}
+22540|Olha só, Dan, esse otário tá todo fodido!\nAgora pega o último motor!{t149}
+22647|Agora, Dan, derrube-o! Pegue o último motor!{t101}
+22732|Está vendo, sargento?!\nMais um motor e ele é história!{t105}
+22834|Olha, ele tá nas últimas! Destrói o último motor!{t130}
+8653|Isso aí! He he, quanto maior o bicho,\nmais bala ele leva!{t156}
+13286|Não tinha certeza de que conseguiríamos. Nada mal.{t103}
+4451|Até eu estava ficando um pouco preocupado.\nMas a nossa tática prevaleceu.{t123}
+18408|Eu fiquei preocupada. Por um momento.\nA gente tá virando uma senhora equipe.{t124}
+4634|A nossa tática prevaleceu. Ufa... Maior nem sempre é melhor\nquando se trata de armamento.{t161}
+18501|Conseguimos. Nada mal, considerando o tamanho daquele.{t103}
+15696|Você é um idiota do caralho,\nsempre forçando a barra desse jeito!{t129}
+15798|No fim deu tudo certo, então vamos pegar leve com ele.{t86}
+15896|Não foi exatamente como planejado,\nmas um pouco de improviso não é algo ruim.{t130}
+15996|Bom, os fins justificam os meios, né?{t109}
+17678|Seria possível ser mais imprudente? Acabei de envelhecer 10 anos.{t130}
+7060|Cara, a gente tem mesmo que passar por aqui?\nTá fedendo a merda, literalmente.{t146}
+11596|O que você esperava? É uma estação de tratamento de esgoto.{t97}
+11685|Bom, nenhuma surpresa.\nAfinal, isso aqui É uma instalação de esgoto.{t148}
+16443|A Cidade Alta envia o esgoto para as favelas,\ncomo em qualquer outro lugar.{t115}
+16537|A Cidade Alta manda o esgoto pras favelas.\nÉ assim que eles mantêm tudo tão limpo.{t156}
+20946|Bom, eu vou vomitar\nse a gente não passar por aqui rápido.{t96}
+21539|Eeeca... Vamos mesmo passar por aqui?{t95}
+21731|Que nojo. A gente tem mesmo que ir por aqui?{t130}
+12148|Tudo bem, mas não aguento esse cheiro por muito mais tempo,\nentão vamos andando.{t128}
+12315|Bom, eu não aguento esse cheiro por muito mais tempo,\nentão vamos rapidinho.{t115}
+3703|Bem, É uma estação de esgoto.\nO cheiro vem junto.{t138}
+8293|Então é para cá que a Cidade Alta manda o esgoto...\nDeve ser por isso que ela é tão limpa.{t161}
+12679|Bom, eu vou vomitar se a gente não passar por aqui rápido.{t96}
+15255|Não gosto disso. O inimigo pode estar escondido em qualquer lugar.{t113}
+15340|Tenho um mau pressentimento.\nÉ o lugar perfeito para uma emboscada.{t120}
+15430|Tem alguma coisa errada.\nSerá que a gente tá caindo numa emboscada?{t140}
+19916|Ha ha, relaxa! Isso aqui é moleza, porra!{t138}
+20096|Sabe o que eu acho?\nAcho que você devia maneirar na paranoia.{t116}
+20187|Vai dar tudo certo. Você só precisa relaxar um pouco.{t99}
+1644|Espere! Tem alguma coisa ali!{t58}
+1734|Esperem! Há algo ali!{t82}
+1816|Espera! A gente não tá sozinho!{t83}
+6180|Merda, esses filhos da mãe vão explodir!{t98}
+6347|Agora robôs suicidas?! Fiquem atentos!{t102}
+6427|Cuidado, agora! Esses aí explodem!{t88}
+10677|Fiquem calmos! E não se afastem!{t76}
+10751|Calma. E nada daquela bravata ianque! Fiquem juntos!{t124}
+10834|Não vai sozinho. Mantém a calma e trabalha em equipe!{t111}
+15431|Cara... Foram todos? Pé no saco do caralho.{t122}
+15519|Coisinhas nojentas, acho que foram todas.{t101}
+15610|Certo, todos os hostis destruídos.{t77}
+15697|Beleza, esse foi o último.{t75}
+20097|Beleza, vamos subir essa escada.{t70}
+20273|Vamos subir a escada.{t51}
+20372|Agora, vamos subir esta escada.{t54}
+20475|Agora, escada acima.{t67}
+3345|Onde a gente tá?{t44}
+3445|Que lugar é este?{t52}
+3619|O que é isso?{t45}
+8048|Parece um tanque de contenção gigante.\nAcho que não está sendo usado agora.{t140}
+8118|Um enorme tanque de contenção, talvez?\nMas parece estar fora de serviço no momento.{t130}
+8202|Um tanque de contenção enorme? Mas não tá em uso agora.{t118}
+12316|É? Por isso tá tudo úmido e gosmento?{t116}
+12405|Não se vê tanques tão grandes com frequência.{t81}
+12680|É enorme mesmo, né?\nAposto que cabem dezenas de milhares de litros.{t168}
+17215|O quê, aqui é o cafofo daqueles sucateiros?{t102}
+17304|É daqui que vêm aqueles robôs sucateiros?{t89}
+17389|Parece que é daqui\nque vêm aqueles robôs sucateiros.{t97}
+17490|Parece que os robôs sucateiros têm a base aqui.{t94}
+22019|Qual é, cara, atacar não vai te levar a lugar nenhum!{t114}
+22117|Tsc, vocês não ganham nada atacando a gente!{t100}
+22218|Por Deus! O que esperam conseguir nos atacando?!{t113}
+22332|Por favor! Atacar a gente não vai levar vocês a lugar nenhum!{t112}
+3620|Robôs imprestáveis do caralho! Merda!{t97}
+3704|Quantos tipos diferentes de robôs existem?{t111}
+3792|Por Deus! Eu não esperava aquelas coisas!{t92}

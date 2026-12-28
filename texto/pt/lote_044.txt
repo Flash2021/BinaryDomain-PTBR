@@ -1,0 +1,205 @@
+3444|Não! A blindagem é dura demais!{t77}
+5357|Tem que arrancar a blindagem desse troço!{t71}
+6894|Não adianta! A blindagem é dura demais!{t91}
+8747|Concentrem-se em arrancar a blindagem primeiro!{t83}
+10590|Dan, aqui! Encontrei um lança-foguetes!{t94}
+14126|Dan, olha só! Um lança-foguetes!{t105}
+18243|Olha, Dan! É um lança-foguetes!{t83}
+21826|Aqui, Dan! É um lança-foguetes!{t80}
+2599|Use o lança-foguetes para destruir a blindagem!{t93}
+4261|Pulveriza a blindagem dele com esse lança-foguetes!{t101}
+6424|Usa esse lança-foguetes pra esmagar a blindagem.{t93}
+1898|Dan! Há foguetes aqui.\nLembre-se disso quando acabarem.{t114}
+7218|Dan! Achei uns foguetes aqui.\nCom certeza os seus vão acabar logo.{t134}
+12885|Achei uns foguetes, Dan.\nRecarrega aqui quando precisar de mais.{t114}
+18497|Dan, encontrei alguns foguetes.\nRecarregue aqui quando acabarem.{t106}
+997|Ô, tô vendo!\nAquele troço aceso é o sistema de tração, né?{t137}
+4914|Está visível! Aquela coisa brilhante é o sistema de tração!{t111}
+8649|Tô vendo! O sistema de tração é aquela parte acesa!{t108}
+11945|Está exposto! Aquela parte brilhante é o sistema de tração!{t113}
+17672|A perna quebrou!{t59}
+18589|Esse otário não vai se mexer tão cedo.\nÉ a nossa chance!{t128}
+21634|Certo, aquela perna está fora de combate.{t74}
+22729|Não vai conseguir se mexer por um tempo. É a nossa chance!{t108}
+4262|Essa perna não serve pra mais nada.{t68}
+5278|Parece que paramos ele! É a nossa chance.{t104}
+7785|Aí está uma perna de aranha quebrada!{t67}
+8650|Agora quero vê-lo tentar se mexer. É a nossa chance!{t100}
+9439|Ô, Dan! Olha só!{t72}
+11184|Tem um sistema de tração enorme no que pode ou não ser\na barriga dele! Explode isso!{t164}
+17136|Vejam! Um sistema de tração enorme na barriga!\nPrecisamos destruí-lo!{t140}
+18157|Espera, Dan! Olha!{t56}
+20941|Ele tem um sistema de tração enorme na barriga!\nVamos destruir!{t124}
+21730|Ei, Dan! Olhe!{t50}
+1461|Há um sistema de tração gigante no abdome dele.\nTemos que destruí-lo!{t130}
+5109|Cuidado! Ele tá levantando!{t80}
+7059|Ele está se levantando! Todos a postos!{t86}
+9086|Cuidado! Ele tá levantando de novo!{t76}
+10591|Ele está se levantando! Em posição, equipe!{t95}
+12313|Agora ele tá sentindo! Beleza, pessoal,\ncontinuem detonando aquele sistema de tração na barriga.{t170}
+16339|Está funcionando! Todos, concentrem-se em destruir\naquele sistema de tração na barriga.{t152}
+20270|É isso, a barriga!\nContinuem martelando o sistema de tração, pessoal!{t139}
+840|Está funcionando! Vamos, pessoal,\ndestruam aquele sistema de tração na barriga!{t141}
+4446|Gostou disso?! Ha ha! Tenta se mexer agora, vadia!{t145}
+6425|Muito bem! Isso deve mantê-lo imobilizado de vez.{t103}
+8291|Conseguimos! Ele não vai mais se mexer.{t104}
+9928|Ótimo! Ele não deve mais conseguir se mexer.{t107}
+11515|Só pode ser brincadeira! O bicho ainda se mexe?!{t112}
+13638|O quê?! Aquela coisa ainda está operante?{t101}
+15691|Peraí! Ele ainda tá se mexendo?!{t87}
+17383|Ele ainda consegue se mexer?!{t58}
+19198|Alguém tá de mau humor!\nA gente deve ter deixado ele puto! Ha ha ha!{t149}
+21326|Está ainda mais agressivo agora!\nTalvez o tenhamos subestimado.{t121}
+151|Isso tá ainda pior que antes.\nEle devia estar guardando o melhor pro final!{t148}
+1899|Isso está muito pior do que antes.\nAgora ele está jogando pra valer!{t121}
+3788|Cuidado, ele tem mira a laser!{t72}
+5510|Merda! Mira a laser!{t82}
+7587|Ahh! Um sistema de mira!{t78}
+9174|Ele está tentando travar a mira!{t58}
+10093|Uma mira a laser. Vai foder com a gente se travar.{t128}
+10187|Uma mira a laser. Aquela coisa é encrenca se travar a mira.{t119}
+10270|Uma mira a laser. Estamos encrencados se ela travar.{t103}
+10354|Uma mira a laser. Vai acabar com a gente se travar.{t127}
+11094|Dan! Ele está mirando em você! Proteja-se, rápido!{t104}
+12774|Dan! Ele te pegou na mira! Se protege agora!{t105}
+14973|Dan, ele te pegou na mira! Se protege! Rápido!{t119}
+16739|Dan! Ele está mirando em você. Rápido! Proteja-se!{t103}
+18684|Merda! Ele está mirando em mim!{t74}
+20369|Merda! Ele tá atrás de mim!{t67}
+22730|Droga! Ele tá me mirando!{t65}
+1189|Droga! O alvo sou eu!{t65}
+3158|Ufa, consegui despistar a mira a laser.{t93}
+4915|Foi por pouco, cara. Esse laser é difícil de despistar.{t112}
+6895|Quebrei a trava de mira.{t64}
+8554|A mira a laser se desprendeu de mim.{t73}
+9351|Atenção! Mísseis chegando!{t84}
+9440|Cuidado com aqueles mísseis!{t63}
+9528|Mísseis chegando! Corram!{t79}
+9609|Cuidado! Mísseis chegando!{t80}
+10355|Lá vêm eles! Mísseis!{t79}
+11946|Atenção! Mísseis!{t71}
+14219|Lá vem! Mísseis!{t69}
+15893|Mísseis chegando!{t59}
+2366|Mísseis chegando!{t64}
+4079|Atenção! Mísseis chegando!{t99}
+9610|Mísseis!{t40}
+11516|Merda! Mísseis! Todos para trás!{t105}
+13192|Mísseis chegando! Para trás!{t87}
+15428|Tsc! Mais mísseis chegando!{t77}
+17137|Mísseis chegando! Para trás!{t79}
+19104|Aí está a nossa chance!{t49}
+20845|É a nossa chance!{t56}
+23149|Aí está a nossa chance!{t54}
+1642|É a nossa chance!{t52}
+3618|Isso! Ele está imobilizado!{t74}
+5279|Pegamos! Ele não vai se mexer por um tempo!{t98}
+7301|Conseguimos! Ele não vai se mexer por um tempo!{t97}
+8917|Isso! Ele parou de se mexer!{t69}
+10747|Muito bem!\nSargento, pronto para atacá-lo de frente?{t116}
+14495|Era isso que eu queria ouvir! Ao ataque!{t89}
+15516|Mande uma rajada daí mesmo!{t63}
+16438|O que houve, sargento?! É a sua chance! Fogo!{t114}
+17384|Inferno, ele está de pé de novo! Recuar!{t103}
+18403|O senhor me decepciona,\nsargento! Achei que fosse um soldado!{t118}
+19296|Bom trabalho, sargento! Agora, recue!{t82}
+20184|Ora. Com medo, é? O senhor é patético, sargento!{t120}
+21219|Então eu o enfrento! Observe e aprenda!{t83}
+11766|Ei, Dan! Aonde pensa que vai?!{t91}
+12483|Olha só, irmão! Eles têm umas paradas bem boas.{t108}
+12775|Dan, olhe! Eles têm coisas muito boas.{t84}
+12886|Dan, olhe! Eles têm coisas bem úteis.{t98}
+12990|Olha, Dan! Eles têm umas coisas boas.{t91}
+13639|A gente tem que pegar uns desses suprimentos!{t81}
+13741|Vamos pegar alguns desses suprimentos!{t88}
+13836|Vamos pegar esses suprimentos!{t60}
+13936|Beleza, a gente vai pegar esses suprimentos!{t73}
+12235|Travou a mira no Bo!{t53}
+16164|Travou a mira no Dan!{t57}
+19913|Travou a mira na Rachael!{t60}
+740|Travou a mira na Faye!{t54}
+2517|Intercepte os mísseis!{t60}
+4263|Travou a mira no Charlie!{t70}
+7872|Travou a mira no Dan!{t70}
+11357|Travou a mira na Rachael!{t61}
+15253|Travou a mira na Faye!{t60}
+17138|Para os mísseis!{t66}
+19297|Travou a mira no Bo!{t60}
+23249|Travou a mira no Dan!{t55}
+3701|Travou a mira no Charlie!{t57}
+9175|Derrube os mísseis!{t64}
+10748|Travou a mira no Bo!{t56}
+14496|Travou a mira no Dan!{t59}
+18404|Travou a mira no Charlie!{t63}
+998|Vamos derrubar os mísseis!{t58}
+2941|Ufa, salvo.{t73}
+4632|Você me salvou.{t51}
+6713|Vocês me salvaram.{t69}
+8376|Ufa, a salvo!{t61}
+10188|Gwaaah!{t56}
+11767|Waaargh!{t70}
+14036|Waaah!{t46}
+15692|Iaaaah!{t42}
+9529|Certo, todos juntos agora! Fogo no sistema de tração da perna.{t113}
+16944|Agora! Fogo!{t59}
+18865|Todos, concentrem o fogo no sistema de tração da perna!{t117}
+1462|Agora! Atirem!{t53}
+3159|Hora de atacar, pessoal!\nConcentrem o fogo no sistema de tração da perna!{t144}
+10439|Fogo!!{t109}
+12484|Beleza, pessoal,\nconcentrem todo o fogo no sistema de tração da perna!{t154}
+12776|Que sorte! Ele perdeu o equilíbrio!{t92}
+14876|Isso! Ele perdeu o equilíbrio!{t86}
+16439|É isso aí! Ele se desequilibrou!{t86}
+18498|Perfeito! Ele se desequilibrou!{t71}
+20472|Dan! Saia daí! Vai ser esmagado!{t91}
+22435|Rachael! Saia daí! Vai ser esmagada!{t89}
+1190|Faye! Saia daí! Vai ser esmagada!{t92}
+3047|Bo! Saia daí! Vai ser esmagado!{t82}
+6809|Dan! Sai daí!\nEle vai te esmagar!{t95}
+8651|Charlie! Sai daí!\nEle vai te esmagar!{t107}
+10356|Faye! Sai daí!\nEle vai te esmagar!{t97}
+12147|Bo! Sai daí!\nEle vai te esmagar!{t103}
+15795|Dan! Saia daí! Ele vai esmagar você!{t96}
+17773|Charlie! Saia daí! Ele vai esmagar você!{t99}
+19564|Rachael! Saia daí! Ele vai esmagar você!{t97}
+21635|Bo! Saia daí! Ele vai esmagar você!{t97}
+2183|Dan! Que porra você tá fazendo?! Corre! Ele vai te esmagar!{t111}
+4080|Rachael! Que porra você tá fazendo?! Corre! Ele vai te esmagar!{t122}
+5841|Faye! Que porra você tá fazendo?! Corre! Ele vai te esmagar!{t118}
+7692|Charlie! Que porra você tá fazendo?! Corre! Ele vai te esmagar!{t129}
+11358|Certo! Ele está nas cordas. Só mais um pouco!{t103}
+13365|Ele tá perdendo força! Quase lá!{t87}
+14974|O aranhão tá todo fodido! Não vai demorar!{t110}
+17043|Ele está enfraquecendo. Só mais um pouco, pessoal!{t85}
+18866|(tosse){t205}
+18944|(tosse){t107}
+19020|(tosse){t130}
+19105|(tosse){t88}
+20667|Merda, espero nunca mais enfrentar um troço desses\nde novo.{t130}
+20752|Todos bem?{t38}
+20846|Ufa, parece que saímos dessa ilesos.{t105}
+20942|Não tô enxergando nada. Essa aranha é um saco até o fim.{t131}
+12674|E aí, cara. Tá bem sarado, hein. Mercenário, né?{t153}
+17673|A gente soube que vocês vinham. Pra ver o Sr. Mifune, né?{t119}
+22436|He he he.\nEntão seja sincero e direto com o homem.{t132}
+3983|Mentir pra ele não vai te levar a lugar nenhum.\nSe tentar passar a perna nele, vai pagar caro! Sacou?{t188}
+8555|Hã? Sério?{t55}
+12991|Foi mal. Te confundi com outra pessoa.{t95}
+17875|Qual é a sua? Não fala americano?{t99}
+22643|Cara, você é forte que nem um tanque.\nDeve comer bem pra ficar assim.{t171}
+4169|Oi, docinho. Procurando diversão?\nEu faço preço bom pra você.{t179}
+8652|Hi hi, pena que você tá com os amigos.\nEu não curto coisa em grupo.{t173}
+13193|Vem sozinho da próxima vez.\nQuem sabe eu até te dou uma de graça pra compensar.{t142}
+18158|Só olhando? Então pode seguir andando.\nVocê atrapalha o meu negócio.{t145}
+22943|Não é sempre que um cliente me faz corar.\nPena que você tá acompanhado, eu não faço grupo.{t204}
+13458|Só olhando? Que chato.{t86}
+18244|Não tenho tempo pra quem só fica olhando.{t76}
+4448|Esta área parece ser território do Mifune.{t86}
+8919|Em lugares assim, dá para farejar informações.{t94}
+13459|Dan, por que não vai explorar um pouco por conta própria?{t90}
+18405|Ótimo. Deveria mesmo.{t57}
+23250|Mas não se meta em encrenca. Não precisamos de aborrecimento.{t100}
+4722|Como quiser. Não vou forçá-lo.{t80}
+9176|Vamos, então, tente ter uma conversa de verdade.{t104}
+13742|Você deveria escutar quando alguém está falando com você.{t77}
+18499|Este é o território do Mifune. Não arrume encrenca.{t100}
+256|Acho que favela tem a mesma cara em qualquer lugar.{t96}

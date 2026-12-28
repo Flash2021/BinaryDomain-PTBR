@@ -1,0 +1,154 @@
+19665|E então, encontrou o elevador para os níveis de cima?{t97}
+10443|Você não está fazendo sentido nenhum para mim. Pare.{t108}
+19917|Qual é o seu problema? Eu só agradeci.\nNão precisa ser hostil.{t160}
+1646|E então, encontrou o elevador para os níveis de cima?{t92}
+6182|Não precisa pedir desculpas.\nTenho certeza de que você veio o mais rápido que pôde.{t122}
+10678|E então, encontrou o elevador para os níveis de cima?{t102}
+15341|Não, eu é que estou agradecendo. Vamos deixar assim.{t121}
+1818|O quê, eu disse algo errado?\nO meu inglês não é perfeito, mas... Ah, deixe para lá.{t186}
+10836|Tudo bem, não precisa dizer nada.{t85}
+20374|Desculpe, eu não entendo...?{t99}
+6815|Dan... Valeu por aquela.\nEu não quero mesmo morrer nesse buraco de merda.{t165}
+11276|Eu espero morrer em combate, claro. Mas não aqui.\nQualquer lugar é melhor que isso.{t170}
+15997|Enfim, achou o elevador pros níveis de cima?{t118}
+20754|Graças a Deus.\nPelo menos a gente não vai subir lances de escada a pé.{t132}
+6979|Eu sei. E, se ele estiver quebrado,\nvou voltar e meter uma bala na cara do Mifune.{t155}
+11361|Beleza, vamos andando. Eu quero muito sair daqui.{t103}
+16168|Ah, tira esse pau do rabo. Foi só uma piada.{t119}
+2602|Que gênio ruim você tem, sargento.\nFaz o favor de guardar pra você.{t131}
+11598|Não me agradece ainda. Espera a gente chegar lá em cima.{t93}
+21128|Ficar com pena de si mesmo não vai ajudar.\nSe controla.{t119}
+7305|Fico lisonjeada, sargento, mas não é bem a hora.{t98}
+11772|Vocês, ianques, têm mesmo o senso de humor\nmais estranho.{t102}
+16642|Que diabos isso quer dizer? Esquece.{t105}
+3049|Você não tá falando sério! Não tem elevador?!{t101}
+7593|Por favor, diz que você tá brincando!{t75}
+11773|Relaxa, garota. Claro que ele tá brincando.{t96}
+16847|Bom, eu não tô rindo.{t58}
+21640|Claro, se realmente não tiver elevador,\nvou voltar e meter uma bala na cara do Mifune.{t174}
+8049|Vamos, fala!{t55}
+12407|Achou o elevador ou não?!{t70}
+17046|Relaxa, garota. A gente vai achar.\nEu é que não vou subir quase um quilômetro de escada.{t130}
+22120|É bom mesmo.\nSenão eu volto e meto uma bala na cara do Mifune.{t121}
+8378|Espera, vai com calma. Só me diz...{t96}
+12894|Achou o elevador ou não?!{t74}
+17392|Relaxa, garota. A gente vai achar.\nEu é que não vou subir quase um quilômetro de escada.{t145}
+22542|É bom mesmo.\nSenão eu volto e meto uma bala na cara do Mifune.{t129}
+8837|Eu só te agradeci.\nNão precisa ser hostil.{t113}
+13367|Enfim, achou o elevador pros níveis de cima?{t95}
+18164|Tá pedindo desculpa por quê? Ah, esquece.{t107}
+4453|A grata aqui sou eu, sargento.\nNão me agradece até a gente chegar lá em cima.{t127}
+13462|O gato comeu a sua língua?\nNão tá acostumado com gente agradecendo?{t116}
+23253|O quê? Não entendi.{t71}
+5595|Vocês estão inspecionando a rota de fuga de emergência?\nIsso parece trabalho de robô. Eca! Vocês não tomam banho?{t244}
+14693|Opa, opa, que arma é essa? Fica longe de mim!{t119}
+1280|Tem alguma coisa fedendo. É você?{t135}
+10360|O que você quer?{t41}
+14978|Não fala com ele. Nem olha pra ele.{t102}
+19752|Por favor, senhor, receio que\nnão possa permanecer aqui vestido dessa maneira.{t150}
+6022|Por favor, retire-se imediatamente antes que cause\nmais desconforto olfativo aos outros clientes.
+10514|P-por favor, fique longe de mim ou eu chamo a polícia.{t105}
+1647|Vocês são desses trabalhadores estrangeiros temporários?\nQue vida terrivelmente difícil.{t189}
+15432|Quem são vocês? Olha, não liguem pra mim.\nEu não quero encrenca.{t141}
+1819|Nossa... Vocês não se parecem nada com as pessoas\nque costumam trabalhar aqui.{t140}
+13746|O quê? Ai, você tá fedendo demais!{t119}
+18502|Ela tem razão! Qual é o seu problema?!{t88}
+153|Fica longe de mim ou eu reclamo com os funcionários.{t107}
+4919|Sai de perto de mim!{t57}
+9355|Então vai! Sai daqui!{t80}
+13942|Qual é o seu problema?{t55}
+18688|Vou chamar um robô de segurança!{t74}
+368|Não aguento mais esse cheiro!{t75}
+9614|É melhor você ir embora agora! Eu chamo a segurança mesmo!{t114}
+14131|Vocês estão mesmo aqui\npra inspecionar a rota de fuga de emergência?{t123}
+18948|Sei não... Peraí, vocês não são de\numa dessas organizações suspeitas, são?{t241}
+5282|Ah. Merda.{t61}
+9770|S-só... Merda. Esquece. Eu nem tô aqui.{t138}
+14317|Ah. Ah, tá.{t79}
+19110|É que... Bom, então. Da próxima vez, não se vistam tão suspeitos.{t193}
+745|Eu sabia que tinha alguma coisa estranha em vocês.{t108}
+5437|Olha, seja lá o que vocês estão fazendo, eu sou um zé-ninguém.{t136}
+10010|Por que você tá vestido assim?{t55}
+14596|E essas armas? São de verdade?{t78}
+19385|Posso dar uma olhada?{t53}
+1000|Uou! Isso é que é arma!{t87}
+5671|Aposto que você arrumou isso lá nas favelas.{t74}
+10097|Mas não dá pra andar armado assim por aqui.\nÉ melhor esconder, rápido.{t126}
+14791|Qual é o problema? Eu gosto desse tipo de coisa.{t94}
+19471|Relaxa, eu não conto pra ninguém.{t90}
+1194|Vai ser o nosso segredinho. Só quero dar uma espiada.{t109}
+5845|Ei, espera aí.{t51}
+10361|Essas armas são de verdade mesmo, né?{t83}
+15081|Ou você é muito corajoso ou é maluco\npor trazer isso pra cá.{t115}
+19204|Nos meus tempos de escola, eu costumava me sentar em terraços\nde café como este com um bom livro e ler o dia inteiro.{t204}
+921|E você, Dan? Gosta de ler?{t88}
+5516|Tirando como acertar o olho de um homem a cem passos,\ntudo de útil que aprendi veio de um livro.{t164}
+10011|Primeiro item da pauta quando esta missão terminar:\nvoltar aos meus estudos.{t140}
+5672|Eu devia ter adivinhado.\nDeveria tentar, poderia ampliar os seus horizontes.{t162}
+6526|Veja a literatura chinesa antiga, cheia de ensinamentos que\nainda ecoam hoje. Ela me marcou bastante.{t196}
+7491|Mas, com toda a carnificina a que você sobreviveu, imagino\nque se vire bem sem ler livros, he he.{t171}
+10274|Por Deus, você tem a capacidade de atenção de um peixinho dourado morto.{t118}
+14880|Lugar bonito. Queria poder aproveitar.{t92}
+19753|Difícil acreditar que este lugar e as favelas lá embaixo\nficam no mesmo país.{t143}
+1375|Mas é igual no Reino Unido. A nossa vida é limpa e\nconfortável demais... A falta de cheiro não é natural.{t215}
+6023|É como se a gente fosse mantido vivo por máquinas.\nSabe o que eu quero dizer?{t127}
+10444|Grandes mentes pensam igual.{t62}
+15169|Você não é tão ruim quanto eu achava.{t56}
+19918|Não, eu não esperava que você entendesse. Deixa pra lá, então.{t116}
+1553|Desculpa se as minhas observações não te interessam.{t110}
+6183|Então você vai simplesmente me ignorar?{t66}
+10595|É tão tranquilo aqui. Nada a ver com as favelas.{t114}
+15170|Cara, chegar aqui foi um puta pé no saco.{t108}
+19838|Olha só pra eles.\nTomando o chazinho deles no colo do luxo, porra.{t138}
+1554|Isso me deixa puto de verdade.{t79}
+6104|Ô, Dan, que tal a gente dar um tiro?\nAposto que eles iam se cagar de medo.{t163}
+10596|Ha ha, aposto que você faria mesmo!\nÉ tentador, mas eu digo que é melhor ficar na moita por enquanto.{t203}
+15342|Ha ha ha. Você não achou que eu tava falando sério, né?{t119}
+20006|Merda... Quando eu me aposentar, quero muito disso aqui.{t157}
+6263|Qual é, cara, eu tava brincando!{t95}
+15522|Você tem razão, piada idiota.{t76}
+20275|Nem lembro a última vez\nque tomei uma xícara de chá.{t102}
+2084|Olhe só este lugar. E essas pessoas. Tão chiques.{t140}
+6625|Mas você não se interessa\npor moda e essas coisas, não é?{t128}
+11099|Imaginei.{t38}
+15800|Quero dizer, olhe só para você.{t62}
+20577|Ah, é mesmo?{t55}
+2187|Eu adoraria ver você à paisana.\nMas duvido que eu ficaria impressionada.{t125}
+6816|Tudo bem, desculpe se eu o estava entediando.{t83}
+11189|Que grosseria.{t43}
+16085|Eu teria me arrumado um pouco\nse soubesse que viríamos aqui.{t92}
+20948|A unidade francesa deve chegar logo.{t76}
+2520|Vamos esperar aqui.\nOu acha que devemos seguir em frente?{t102}
+7138|Hunf. Achei que você diria isso. Hm? Está ouvindo isso?{t153}
+11521|Muito bem, ficamos aqui.{t64}
+16343|Avise-me se tiver uma ideia melhor.{t81}
+21039|O quê? Algum problema?{t62}
+23153|Não adianta esperar aqui-- Hm?\nEstá ouvindo isso?{t111}
+6980|Olha esse lugar, comparado com aquelas favelas.\nDifícil acreditar que a gente tá no mesmo país.{t158}
+11362|Bom, acho que nem a Inglaterra é muito diferente.\nA desigualdade é global.{t154}
+16169|Pra onde quer que você vá no mundo, sempre\nencontra os pobres expulsos e marginalizados.{t152}
+20849|Os robôs andam por aí livres como bem entendem,\nenquanto as pessoas passam fome lá nas favelas.{t138}
+2521|Mas, quando tentam fazer alguma coisa,\nsão rotuladas de terroristas. Nada justo.{t157}
+7139|Mesmo assim, com o planeta meio inundado desse jeito,\nacho que não sobra muito tempo pra gentileza.{t149}
+11522|Você tem razão. Caramba,\nquando a gente terminar aqui, talvez eu até entre pra Resistência.{t147}
+16344|Os humanos sempre foram sobre a lei do mais forte,\nna verdade. Idealismo custa caro.{t175}
+21129|Não que as pessoas pareçam ligar muito\npra ideais hoje em dia.{t97}
+2767|Calma aí. Não é que eu esteja te culpando.{t86}
+7306|Só tô dizendo. Pensando alto.{t72}
+11774|Por que você tá pedindo desculpa?\nNão tô culpando ninguém.{t111}
+16538|Gente como a gente não pode fazer muita coisa.{t72}
+21331|É assim que o mundo funciona.{t62}
+2946|Ah, para de choramingar. Você preferia estar lá embaixo,\nmorrendo de fome nas favelas?{t127}
+16744|Ah, esquece. Queria não ter dito nada.{t104}
+21641|Você diz isso, mas não dá pra negar que tem alguma coisa\nerrada no jeito que o mundo funciona hoje em dia.{t150}
+7790|Mas não somos nós que estamos no poder, né?\nNão importa o que a gente faça, não dá pra mudar nada.{t159}
+17047|O que isso tem a ver com o que eu disse?{t81}
+21832|Ah, esquece. Queria não ter dito nada.{t94}
+3347|O quê? Nem é uma opinião tão ousada.\nÉ só olhar em volta, tem injustiça em todo lugar.{t167}
+17217|O quê, você não liga? É só olhar em volta,\ntem injustiça em todo lugar.{t136}
+8204|O quê? Só tô dizendo, olha em volta.\nTem injustiça em todo lugar.{t155}
+22220|É tão tranquilo aqui. Nada a ver com aquelas favelas.{t111}
+23254|Rápido! Para dentro daquela van!{t65}
+2680|A polícia japonesa nunca desiste, não é?\nEstou impressionado.{t140}
+7395|É melhor fazermos alguma coisa, e rápido.\nDan, suba lá e revide o fogo.{t124}
+11775|E você... Cain, não é? Dirija o mais rápido que puder.{t116}

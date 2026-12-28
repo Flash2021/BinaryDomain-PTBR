@@ -1,0 +1,284 @@
+10554|Cale a boca. Corte essa conversa de machão agora mesmo.{t97}
+11320|Seu lixo inútil!{t73}
+11404|Já chega!{t46}
+11487|Chega! Cale essa maldita boca!{t72}
+12194|Está tentando me animar?\nGuarde isso para os seus amigos.{t133}
+12285|Cale a boca. Não preciso ouvir isso. Guarde para você.{t109}
+13164|Eu sei disso. Mostre que tem fibra!{t86}
+13249|Isso vale para você. Derrube mais inimigos!{t109}
+14461|Isso mesmo! Hoje eu não vou morrer!{t104}
+15134|Pronto! Prove um pouco disto!{t81}
+16055|Não se faça de engraçadinho. Não tente bancar o meu amiguinho.{t130}
+16138|O que é isso? Siga o seu próprio conselho e se anime.{t121}
+16225|Cale a boca. Tente não ficar muito no meu caminho.{t116}
+17002|O quê, isto? Nada de mais.{t81}
+17102|Não me trate com condescendência! Isso é fácil.{t95}
+17184|Hunf! Apenas observe.{t77}
+18035|Guarde suas desculpas.\nSe acha que errou, é só compensar.{t161}
+18128|Trabalhe mais. Não preciso de mais peso morto.{t116}
+18917|Leve a sério! Isso é tudo que você consegue?{t87}
+18994|Só isso? Cadê a sua coragem?{t81}
+19807|Ajudei porque quis. Não se preocupe com isso.{t132}
+19882|Não posso deixar você morrer aqui. Não se preocupe com isso.{t124}
+20803|Bom trabalho. Continue assim para eu poder relaxar.{t118}
+20900|Está em forma, hein?\nParece que você se viraria bem até sozinho.{t155}
+21783|De fato. Vamos terminar isso rápido.{t84}
+21891|Sem dúvida. Cadê o desafio?{t86}
+22794|Não se gabe sem ter conquistado o direito. É patético.{t117}
+22901|Grande só nas palavras. Você é uma vergonha.{t131}
+23013|Você não fez porcaria nenhuma. Do que está se gabando?{t120}
+605|Fique esperto! Ainda não acabou!{t85}
+699|Mantenha o foco! Ou vai se ferrar!{t85}
+798|Então destrua mais!{t66}
+1519|Além de inútil, chorão.\nAté onde vai a sua patetice?{t159}
+1606|Quieto, senhor Passageiro. Você está atrapalhando.{t111}
+2412|Guarde o choro. Vamos sair daqui rápido.{t105}
+2481|Está se lamentando por isso? Isso não é nada.{t96}
+2566|Pare com isso, chorão. Me dá nojo.{t106}
+3409|Está difícil para mim também! Cale a boca!{t89}
+3501|Pare com isso, chorão! Cadê a sua fibra?!{t94}
+4313|Não desista! A ajuda está a caminho!{t80}
+5246|Chorando por isso? Frouxo!{t88}
+5321|Cale a boca! Melhor que isso não fica!{t98}
+5402|Então vá se esconder!{t48}
+7925|Pare com essa merda! Ou eu faço você parar.{t99}
+8014|Então é disso que você gosta, é?\nNão é comigo. Fique longe.{t147}
+8085|O que você está dizendo?\nOs vermes comeram o seu cérebro, foi?{t121}
+8802|Cale a boca! Não me faça vomitar.{t79}
+8882|Mas que--? Morra!{t69}
+8964|O quê? Minha arma está apontada para você!{t88}
+9735|Tudo bem. Agora mantenha o foco nos inimigos.{t90}
+9812|Acabe com os inimigos. Aí conversamos.{t83}
+9893|Guarde isso para você! Estamos em combate!{t85}
+10555|Hunf, você me deve uma.{t67}
+10640|Agora você está bem. Volte para a luta!{t92}
+11645|Já chega disso! Tenha cuidado!{t81}
+12368|Para o inferno com isso! Eu dou apoio! Arrebente!{t122}
+13333|Pelo quê? Não entendo você.{t98}
+13422|Não sei por quê, mas, se está se sentindo culpado, trabalhe mais.{t153}
+13516|Esqueça. Nem entendo do que você está falando.{t128}
+16226|Tome isto!{t49}
+17185|Certo!{t39}
+17269|Entendido!{t35}
+17349|Farei!{t38}
+17444|Câmbio!{t41}
+17631|Está bem!{t34}
+17833|Entendido.{t43}
+19071|Pare de se repetir. Eu ouvi.{t84}
+19164|O que parece que estou fazendo? Relaxe.{t90}
+19258|Tudo bem. Eu sei.{t61}
+19430|Eu sei disso.{t58}
+19521|Fazendo agora mesmo. Relaxe.{t77}
+19965|Nada feito.{t42}
+20053|Isso é receita para o desastre.{t71}
+20234|Não posso! Desculpe!{t53}
+20426|Esqueça!{t40}
+20531|Negativo. Não vai acontecer.{t62}
+20630|Desculpe, mas é impossível.{t76}
+20901|Não há latas-velhas por perto.{t72}
+21090|Inimigos, é? Onde?{t85}
+21979|Temos coisas mais importantes para fazer primeiro!{t91}
+22077|Esse é o curso de ação errado!{t68}
+23014|Me dê um tempo.\nNão consigo me mexer agora.{t86}
+23110|Nem pensar.\nEstou ferido demais.{t83}
+700|Eles têm muitos do lado deles. Sem chance.{t90}
+799|Isso é ridículo! São inimigos demais, droga!{t104}
+1699|Isso é conversa de louco. É arriscado demais.{t82}
+1782|Esqueça. Não vou morrer à toa.{t98}
+2567|Esta é a nossa chance! Não se segure!{t78}
+2639|Esqueça! Concentre-se em sucatear metal!{t86}
+3502|Espere.{t43}
+3588|Espere um pouco.{t42}
+6311|Haha! Como planejamos!{t83}
+6393|Muito bem! Está perfeito.{t66}
+7267|Bom. Isso serve.{t62}
+7354|É. Nada mal.{t77}
+8167|Merda. Não adiantou muito.{t72}
+8250|Hunf! Isso foi inútil.{t83}
+9047|Merda! É isso que são as suas ordens! Porcaria!{t103}
+9136|Qual é o seu problema? Isso foi uma total perda de tempo!{t98}
+9980|Merda! Erro meu.{t64}
+10054|Desculpe. Falhei.{t58}
+10799|Está bem. É hora de voltar.{t78}
+10877|Chega. Hora de lutar!{t73}
+11646|Não consigo!{t51}
+11726|Cheguei ao meu limite!{t53}
+12541|Está bem. Isso basta.{t56}
+12740|Está bem. Isso deve resolver.{t62}
+13610|Está bem. Isso basta.{t68}
+13702|Está bem. Isso deve resolver.{t73}
+13796|Está bem. Isso é o bastante para seguir.{t87}
+18371|Uuh!{t32}
+19259|Gah!{t39}
+20235|Ack!{t32}
+21189|Uuuuh!{t40}
+22180|Merda!{t57}
+22|Uuh...{t56}
+968|Hah hah...{t179}
+1869|Argh...{t61}
+2818|Hah... hah...{t98}
+3758|Huh!{t30}
+4688|Hah!{t29}
+5560|Hrgh!{t41}
+6485|Yah!{t38}
+6584|Ha!{t44}
+7355|Recarregando!{t38}
+8251|Sem munição!{t41}
+9231|Toma essa!{t49}
+9314|Fogo!{t40}
+2143|Bo!!!
+2240|Faye!!!{t46}
+2333|Charlie!!!{t48}
+2413|Rachael!!!{t45}
+2482|Cain!!!{t39}
+2568|Shindo!!!{t46}
+2640|Kurosawa!!!{t50}
+19165|Uuh!{t30}
+20142|Gah!{t33}
+21091|Ack!{t29}
+22078|Uuuuh!{t30}
+23213|Droga!{t46}
+890|Uuh...{t42}
+2641|Argh...{t49}
+3672|Hah... hah...{t95}
+4600|Huh!{t31}
+5479|Hah!{t30}
+6394|Hrgh!{t75}
+7268|Yah!{t41}
+7356|Ha!{t41}
+8168|Recarregando!{t42}
+9137|Sem munição!{t47}
+16597|Você não é nada mau!{t52}
+16703|Sempre dá pra contar com você!{t63}
+16798|Sensacional!{t48}
+16908|Manda mais!{t41}
+17003|Boa, irmão!{t52}
+17541|Uau! De onde saiu isso?!{t75}
+17734|Essa foi demais!{t58}
+17834|Danny Boy! Um puta astro, cara!{t96}
+18554|Você me salvou essa!{t51}
+18647|Foi mal o trabalho!{t56}
+18733|Muito agradecido!{t52}
+18827|Valeu!{t33}
+19431|Achei que tava morto!{t50}
+19522|Vou começar a te chamar de Velho Fiel!{t72}
+19622|Valeu, irmão. Achei que tava morto.{t87}
+20329|Que porra é essa?!{t45}
+20427|Para de palhaçada!{t55}
+20532|Pode ser pra hoje!{t52}
+20720|Quero ver aquela sua pegada de sempre!{t89}
+21393|É bom começar a fazer a sua parte!{t68}
+21496|Ei, é bom parar de coçar o saco!{t68}
+21595|Você tá atrasando a gente, babaca!{t73}
+22399|Ai! Porra!{t62}
+22492|Precisa de óculos ou o quê?!{t64}
+22595|Ei! Que que você tá tentando fazer?!{t56}
+22701|Tá tentando me matar ou o quê?!{t61}
+109|Ô! Você tá me acertando de novo, cara! Para com isso!{t90}
+213|Já tá feliz?!\nQuantas vezes você vai ter que atirar em mim?{t90}
+1148|Você tá bem?! Já tô indo!{t73}
+1242|Aguenta aí! Tô chegando!{t63}
+2047|Uuh... Preciso de uma ajudinha aqui.{t95}
+2144|Foi mal, mas preciso de uma ajudinha aqui.{t95}
+2241|Tô todo arrebentado.{t96}
+2899|Dan...!!!{t58}
+3007|Faye!!!{t60}
+3111|Charlie!!!{t65}
+3218|Rachael!!!{t63}
+3314|Cain!!!{t66}
+3947|Inimigo, às doze horas!{t58}
+4036|Inimigo, às três horas!{t51}
+4134|Inimigo, às nove horas!{t55}
+4222|Inimigo, às seis horas!{t55}
+4314|Inimigo em cima!{t48}
+4413|Inimigo embaixo!{t45}
+4510|Inimigo às doze horas!{t57}
+4601|Inimigo às três horas!{t57}
+4689|Inimigo às nove horas!{t58}
+4880|Melhor não se arriscar demais!{t73}
+4969|Tá querendo bancar o herói ou o quê?!{t64}
+5713|Cuidado!{t37}
+5799|Corre!{t45}
+6670|Levei porrada demais, cara.\nVou ter que ficar fora um tempo.{t169}
+6767|Tô bem arrebentado.\nVou ter que ficar fora um pouco, mano.{t107}
+7551|Foi mal, mano! Voltei pra ativa!{t96}
+7654|Ô, agora tô bem! Bora arrebentar!{t72}
+8428|Vamos acabar com isso!{t53}
+8519|Tá bonito!{t54}
+8606|Vamos passar o rodo neles!{t54}
+9315|Merda! Isso não acaba nunca!{t69}
+9491|Acho que a gente deu um passo maior que a perna.{t72}
+9574|Cara, eles não desistem!{t64}
+10234|Gostou dessa?{t53}
+10310|Toma!{t45}
+10404|Que nem tirar doce de criança!{t79}
+10480|Viu essa?!{t43}
+10556|Sem problema!{t52}
+11052|Haha! Viu essa?!{t69}
+11147|Nem suei!{t58}
+11235|Eles não são nada! Moleza do caralho!{t98}
+11906|Tá querendo morrer?{t65}
+12008|Descansa um pouco. Eu cuido disso!{t76}
+12950|Que merda...{t63}
+13057|Filho da puta!{t49}
+13165|Só pode ser brincadeira!{t49}
+13250|Isso não tá bom.{t45}
+13897|Não me alistei pra essa merda!{t77}
+13997|Que porra é essa, cara?!{t65}
+14090|Babaca do caralho!{t56}
+14844|Finca o pé, cara! Não recua!{t81}
+14928|Só mais um pouco! Aguenta firme!{t63}
+15038|O inimigo também tá rachando! Aguenta!{t90}
+15848|Os inimigos estão todos amontoados!\nAcaba com eles com uma granada!{t97}
+16799|Que tal acabar com aquele inimigo escondido atrás da gente?!{t88}
+17735|Meu estilingue não dá conta. Usa o lança-foguetes!{t98}
+18734|Odeio dizer isso, mas se você tivesse me ouvido...{t107}
+18828|Viu o que acontece quando não me ouve?{t71}
+19623|Cara, essa foi demais! Pelo jeito meu conselho é infalível!{t105}
+19717|Saiu bem como eu planejei. Espero que dê valor!{t106}
+21596|Foi mal. Pelo jeito meu plano era uma merda.{t91}
+21696|Foi mal. Esse conselho meu foi uma bosta.{t100}
+12102|Não dá tempo! Rápido!{t57}
+12195|Para de arrastar a bunda!{t70}
+14091|Ainda não morreu!{t46}
+14184|Atenção! Ainda não acabou!{t65}
+15039|Por que você tem que empurrar um homem desse jeito, cara?!{t79}
+15135|Não empurra! Tá querendo me matar?!{t78}
+15224|Sempre tem que me empurrar um pouco, né?!{t82}
+15954|Merda, fomos vistos!{t68}
+16227|Merda, o inimigo tá na nossa cola!{t76}
+17103|É a nossa chance! Fogo!{t82}
+17186|O desgraçado tá atordoado! É a nossa chance!{t93}
+18036|Funcionou que foi uma beleza! Vamos!{t69}
+18129|Agora, enquanto tá dando certo!{t65}
+18918|Não vai funcionar. Merda, por que tinha que ser isso?!{t97}
+18995|Essa falhou, Danny Boy!{t70}
+19883|Onde diabos você tava tentando jogar isso?!{t70}
+19966|Não faz efeito nenhum se você não jogar NO alvo!{t101}
+20804|Boa! O inimigo tá confuso. Vai!{t95}
+20902|Os bandidos estão pra todo lado! Vamos nessa.{t95}
+21784|Merda, nada feito, irmão.{t64}
+21892|Filho da puta! Não funcionou, irmão!{t93}
+22902|Dan, usa isso pra bloquear os tiros!{t75}
+23015|Isso deve segurar os tiros, Danny Boy!{t89}
+606|Arrebenta eles!{t54}
+701|Descarrega neles!{t54}
+1520|Fala baixo antes que o inimigo ouça a gente!{t79}
+1607|Merda! Fala baixo, pode ser?!{t66}
+1700|Para de fazer tanto barulho!{t70}
+2483|Ei, que porra você tá fazendo?!{t56}
+2569|A gente não tem tempo pra essa merda!{t71}
+2642|Ei, para de coçar o saco!{t58}
+4315|Cuidado! Temos companhia!{t52}
+4414|Inimigo! Prepara pra combater!{t77}
+4511|Temos companhia! Acorda!{t70}
+5322|Limpo.{t34}
+6151|Ô, me segue.{t52}
+7025|Aqui!{t47}
+7106|Mexe essa bunda!{t41}
+7926|Pra onde diabos você tá indo?{t50}
+8086|Ei, é por aqui!{t46}
+8883|Mexe essa bunda, pode ser?!{t54}
+8965|Ei, a gente tem que ir.{t48}
+13334|Ô, quando eu tava morrendo lá atrás,\no que você tava fazendo? Cara, que parceiro, hein.{t156}
+13423|Você não me ajudou quando eu tava morrendo lá atrás.\nVou lembrar disso.{t112}

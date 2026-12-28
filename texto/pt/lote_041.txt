@@ -1,0 +1,173 @@
+21321|Quando eu der o sinal, derruba o cabo com um tiro!{t95}
+22319|Agora, Dan! Derruba!{t75}
+23245|Derrube o cabo com um tiro quando eu mandar!{t72}
+915|Agora, Dan! Derrube-o!{t64}
+1729|Derruba aquele cabo quando eu mandar!{t81}
+2596|Agora, irmão. Derruba esse bichinho!{t99}
+3785|O que está fazendo?! Derrube aquele cabo!{t103}
+4818|Tá esperando o quê?! Derruba!{t86}
+5507|Por que a demora?! Derrube-o, agora!{t95}
+6342|Que porra é essa?! Derruba ele, rápido!{t100}
+7387|Isso! O senhor não é nada mau, sargento!{t93}
+8288|Agora podemos causar estrago.\nMire na parte onde a blindagem foi arrancada!{t139}
+9350|Isso! Belo tiro, Dan.{t73}
+10183|Mira na parte onde a gente arrancou a blindagem!\nConcentra o fogo ali!{t130}
+10830|Impressionante. Mais um feito incrível do Survivor.{t117}
+11764|Concentre o fogo onde não há mais blindagem!\nIsso deve causar estrago!{t129}
+12572|Essa foi demais! Você é o cara, Danny Boy!{t104}
+13548|Acerta onde ele tá sem blindagem!\nIsso deve resolver!{t108}
+14873|Por Deus, você estragou tudo!{t55}
+15890|Tsc, o que aconteceu?!{t70}
+16636|Hunf, boa tentativa.{t66}
+17483|Que porra foi essa?!{t57}
+18682|Sargento, reforços inimigos!{t67}
+19378|Eles tão mandando reforços!{t86}
+20571|Dan, reforços inimigos!{t81}
+21435|Eles estão reforçando as fileiras!{t67}
+22532|Não se preocupe, eu cuido disso!{t56}
+50|Deixa que eu cuido disso, irmão!{t60}
+1369|Deixa comigo. Eu dou conta.{t87}
+2076|Deixe comigo. Observe e aprenda, soldadinho.{t96}
+3042|Desculpe o incômodo, sargento!{t56}
+3879|Que bom ter você com a gente!{t61}
+5105|Valeu. Uma ajuda cairia bem!{t73}
+5744|Acho que uma ajuda cairia bem.{t62}
+6808|Por Deus, parece que não vai cair tão fácil quanto eu pensava.{t100}
+7690|QG, está me ouvindo?!{t55}
+8373|Merda, esse filho da mãe é duro na queda!{t77}
+9264|QG, tá na escuta?!{t76}
+10436|Tsc, desgraçado resistente. Impressionante.{t106}
+11272|QG, tá me ouvindo?!{t58}
+11944|Isso vai levar o dia inteiro se não fizermos alguma coisa.{t85}
+12988|QG! Está na escuta?!{t57}
+14588|Aqui é a base. Não precisa gritar, ouço vocês alto e claro.{t117}
+14968|Precisamos de informações sobre como derrubar um Grand Lancer!\nAlguma sugestão?!{t124}
+15790|Tem um Grand Lancer cabuloso aqui.\nComo a gente acaba com ele?{t117}
+17038|A gente tem um Grand Lancer teimoso nas mãos.\nComo dá pra parar ele?{t114}
+17769|Precisamos de informações sobre Grand Lancers.\nHá algum jeito de parar um?{t157}
+19379|Acho que posso ajudar. O nosso serviço de inteligência acabou\nde mandar dados sobre esse modelo.{t147}
+19748|Sempre um passo à frente. Pois bem, diga.{t86}
+20470|É? Então desembucha logo.{t85}
+21823|Bom trabalho, QG. O que descobriram?{t85}
+22639|Bom, estamos esperando. O que vocês descobriram?{t79}
+995|Parece que o sistema de tração fica na cabeça.\nDestruam isso e ele para na hora.{t191}
+1370|Na cabeça, é?\nE a maneira mais eficaz de acertá-lo ali seria...?{t110}
+2179|É? E qual é a melhor chance pra um bom tiro na cabeça?{t104}
+3341|A cabeça? E?\nComo você sugere que a gente acerte ali?{t116}
+4076|Não diga!\nMas como você sugere que façamos isso?{t120}
+5670|Deixo os detalhes com vocês. Boa sorte.{t104}
+6019|Por mim, tudo bem. Certo, equipe, ouviram o QG! A cabeça!{t116}
+6710|Então a gente tem que descarregar naquela cara feia? Ouviram, pessoal?\nO ponto fraco é a cabeça!{t168}
+7959|O QG faz parecer fácil.\nTodo mundo ouviu?! A gente mira na cabeça!{t160}
+8647|Ele fala como se fosse fácil.\nBom, vocês ouviram! Mirem na cabeça!{t137}
+9606|Então, como destruir o sistema de tração...{t90}
+10510|Ah! Sargento,\nvamos fazer o senhor saltar do telhado na cabeça dele.{t113}
+11354|Vamos atraí-lo até o prédio para\nfacilitar ao máximo.{t88}
+12233|Suba ao telhado e aguarde! Não me decepcione!{t108}
+13279|Sargento! Por que a demora?! Para o telhado, agora!{t95}
+14034|E aí, como a gente vai detonar o sistema de tração dele?{t83}
+14969|Já sei! Dan,\nacha que consegue pular do telhado na cabeça dele?{t124}
+15891|A gente leva ele até o prédio pra você!\nÉ só você acertar a hora do pulo.{t134}
+17039|Beleza, vamos nessa! Começa esperando lá no telhado. Sacou?!{t136}
+17974|Ainda tá aqui?! Leva esse rabo pro telhado!{t102}
+18940|Detonar o sistema de tração... Hmm...{t97}
+19912|E se alguém pulasse nele do telhado?\n...Dan, você é o homem certo para o serviço.{t143}
+20842|Vamos atraí-lo até o prédio.\nSó garanta que vai acertar a hora do pulo.{t124}
+21824|Vamos ver do que você é capaz, soldadinho.\nAguarde no telhado.{t112}
+22939|Dan?! Alô?! Pro telhado, agora!{t93}
+837|Destruir o sistema de tração... Hmm...{t90}
+1730|Ô, Dan, acha que consegue pular\ndo telhado na cabeça dele?{t123}
+2675|A gente garante que ele chegue bem perto do prédio.\nVocê espera a hora certa de pular!{t150}
+3617|Então, sobe no telhado e espera!{t87}
+4542|Dan! Tá esperando o quê? O telhado, lembra?!{t106}
+5430|Vai levar mais algum tempo para atraí-lo! Aguarde!{t96}
+6099|Vai levar mais um pouco pra levar ele até lá.\nRelaxa até lá!{t106}
+7056|Vai levar mais um pouco para atraí-lo. Aguarde!{t110}
+8196|Vai levar mais um pouco pra atrair ele até lá! Aguarda!{t102}
+7298|Dan! Fica aí de boa até o filho da mãe chegar perto!{t109}
+7388|Dan, aguarde aí! Espere até ele chegar perto o bastante!{t117}
+7485|Aguarde, sargento! Espere até o desgraçado chegar perto!{t105}
+7585|Aguenta aí, Dan! Tem que esperar até ele chegar perto o bastante!{t104}
+14589|Opa, irmão! Prédio errado!\nÉ o da frente!{t115}
+14688|O que você está fazendo, soldadinho?!\nTente o prédio da frente!{t112}
+14783|Não, sargento! O prédio da frente!{t74}
+14874|Não, Dan, prédio errado! É o da frente!{t103}
+22320|Agora, Dan! Pula, cara!{t55}
+22433|É a sua chance! Pule!{t76}
+22533|Certo, pule! Agora!{t79}
+22640|Beleza, agora! Pula!{t74}
+2843|Ô! Qual é, cara?\nComo você vai pular daí?{t108}
+2939|E como exatamente você planejava pular\ndaí?!{t94}
+3043|Ei, qual é o problema?\nDaí não há como o senhor pular!{t119}
+3155|Qual é o seu problema?! Daí não dá pra pular!{t95}
+10092|Dan! Bom trabalho, cara! Segura firme!{t87}
+14784|Agora! Manda todo o poder de fogo que você tem!{t103}
+15791|Boa! Segure firme!{t60}
+15892|Isso, sargento! Aguente firme!{t64}
+15992|Dan! Você tá indo muito bem! Segura firme!{t82}
+16840|Agora! Acerte com tudo o que tem!{t83}
+16941|Agora! Descarregue no desgraçado!{t75}
+17040|Agora! Manda tudo que você tem nesse desgraçado!{t86}
+17670|Dan! Não deixa ele te jogar, cara! Segura firme!{t68}
+17770|Segure firme, Dan! Não deixe que ele te derrube!{t84}
+17871|Não deixe que ele o derrube, sargento! É uma ordem!{t92}
+17975|Dan! Segura firme! Você consegue!{t87}
+21436|Dan! Tá bem, cara?!{t61}
+21532|Você está bem?! Não deu muito certo, né?{t83}
+21631|O senhor está bem, sargento?!{t53}
+21727|Essa foi por pouco! Você tá bem?!{t83}
+2180|Beleza, irmão, você tem outra chance!\nLeva esse rabo de volta pro telhado!{t121}
+2281|Vamos tentar de novo, soldadinho. De volta ao telhado!{t106}
+2361|Muito bem, sargento, o senhor tem outra tentativa.\nDe volta ao telhado!{t103}
+2516|Tenta de novo, Dan! O telhado tá te esperando!{t90}
+4077|Dan! O telhado, cara! Rápido!{t76}
+4166|Vamos, Dan, volte para aquele telhado!{t75}
+4257|Sargento! Volte para aquele telhado!{t79}
+4347|Dan! Volta rápido pro telhado!{t74}
+13098|Olha só! A blindagem soltou!{t90}
+16942|Concentra o fogo ali!\nAposto que dá pra fazer um estrago sério!{t117}
+20939|Ótimo! A blindagem saiu!{t67}
+1639|Mirem onde ela saiu! Concentrem o fogo!{t95}
+5431|Lá se vai! A blindagem descascou!{t86}
+9082|Mira onde não tem mais blindagem! Concentra o fogo!{t111}
+12401|Olhem! A blindagem daquela coisa se soltou!{t90}
+16252|Mirem onde não há mais blindagem! Concentrem o fogo!{t101}
+20089|Isso! O choque o deixou abobado!{t94}
+4543|É isso aí! Ele não consegue se mexer por causa do choque, ô!{t100}
+11846|Ele sentiu! Não consegue se mexer por causa do choque!{t96}
+19380|Funcionou! O choque o atordoou!{t75}
+3880|Ei! Viram isso? Está funcionando perfeitamente!{t97}
+10913|Hahah! Aquela coisa se encantou com ela!{t110}
+18771|Olha só! Ele tá sendo atraído pela isca!{t88}
+3156|Perfeito! Está funcionando muito bem!{t76}
+10437|Muito bem! Foi um excelente trabalho em equipe!{t96}
+13932|Bom trabalho, cara! Ele não vai a lugar nenhum tão cedo.{t114}
+17976|Derrubamos? Estou impressionada.{t84}
+11680|Bem. Isso certamente foi mais difícil do que o esperado.{t95}
+16534|Claro, se não conseguirmos dar conta do inimigo aqui embaixo,\nnas favelas, é melhor desistirmos de vez.{t130}
+21215|Tenho certeza de que isto não é nada comparado ao que\nenfrentaremos na Cidade Alta.{t109}
+2844|Ainda assim, se fosse um trabalho fácil, não teriam nos\nchamado. Então seguimos em frente. Certo?{t162}
+7389|Ótimo. Esta equipe foi escolhida\nporque cada um de nós tem habilidades distintas.{t135}
+11847|O senhor tem habilidades, não tem, sargento?{t77}
+16737|Então contaremos com você.\nAcredite ou não, tenho alguma fé em você.{t123}
+21216|Ô, olha só o queridinho da professora.\nGanhou um tapinha na cabeça, irmão.{t129}
+21322|Todos nós temos. Não que você pareça muito feliz com isso.{t106}
+21533|Um elogio do comandante.\nIsso é raro. Tenta sorrir de vez em quando.{t155}
+3044|Já chega.\nNão queremos deixar o nosso contato esperando.{t100}
+7691|Certo, vamos sair daqui antes que os reforços cheguem.\nFiquem atentos, pessoal.{t132}
+12145|Algum problema? Para mim, tudo parece bem.{t91}
+21728|Cresça, sargento. Não há necessidade de sarcasmo.{t89}
+7870|Não é hora de bate-papo.{t78}
+17134|Bem, chega de bate-papo.{t64}
+3441|O que foi isso? ...Deixe para lá.{t75}
+8113|Certo, vamos sair daqui antes que os reforços cheguem.\nFiquem atentos, pessoal.{t135}
+12482|Bem, espero que seja só sarcasmo.\nNão podemos carregar peso morto.{t126}
+17380|Acredite ou não, tenho alguma fé em você.{t91}
+8289|Ah, o famoso machismo americano.\nÓtimo, talvez precisemos dele.{t153}
+12672|Acredite ou não, tenho alguma fé em você.{t76}
+3881|Ah, o tipo forte e calado. Bem,\ndesde que mantenha a parte do "forte".{t170}
+8374|Acredite ou não, tenho alguma fé em você.{t77}
+22641|Desculpe, não entendi bem. Não importa,\nsó preciso que você lute.{t128}
+17977|Bem, isso certamente foi inesperado.\nVocê fala assim com todos os seus superiores?{t159}
+22827|Sinceramente, eu me pergunto se o seu cérebro sabe\no que a sua boca está dizendo.{t107}
+4348|Então acho que teremos de atribuir isso a\ndiferenças culturais. Você me deixa perplexo.{t159}

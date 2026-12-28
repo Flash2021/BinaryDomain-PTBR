@@ -1,0 +1,151 @@
+23147|Bem, já vejo que isto vai ser uma diversão só.{t89}
+9083|Então guarde para si. Preciso que esteja concentrado.{t102}
+18402|Sinceramente,\nvocê está falando por enigmas. Preciso que esteja concentrado.{t121}
+4719|Então volte correndo para a mamãe.\nNão há lugar para chorões nesta equipe.{t143}
+9265|Sinceramente, eu me pergunto se o seu cérebro sabe\no que a sua boca está dizendo.{t95}
+13834|Dan, ainda está conosco?{t62}
+18683|Droga, homem, acorde. Está me ouvindo?{t91}
+253|Sinceramente, você está falando por enigmas.\nPreciso que esteja concentrado.{t124}
+5008|Droga, homem, acorde. Está me ouvindo?{t82}
+9435|Isso levou mais tempo do que eu imaginava.{t80}
+13933|Mas, se não damos conta do combate aqui embaixo,\nnas favelas, já estamos atolados até o pescoço.{t130}A Cidade Alta vai ser muito mais perigosa.{t102}
+18772|Eu não esperava que a missão fosse tão difícil.\nE você, Dan?{t117}
+362|Acho que é por isso que chamam você de Survivor.\nE espero que não seja só conversa.{t150}
+5106|Ótimo, então vou contar com você. Você tem\numa boca grande, mas parece que dá conta.{t166}
+9690|Você não sabe receber elogio, né, Dan?\nTenta sorrir de vez em quando.{t135}
+14216|Já chega.\nNão queremos deixar o contato do Charlie esperando.{t106}
+18941|Certo,\nvamos andando antes que mandem reforços. Vamos.{t109}
+641|Algum problema? Devemos andar\nantes que mandem reforços. Vamos.{t155}
+5353|Não estou chateada, mas queria que você parasse de criar caso.{t90}
+9764|Certo,\nvamos andando antes que mandem reforços. Vamos.{t105}
+14405|Obrigada. Ouço muito isso. Já terminou?{t99}
+838|Nada a dizer, pra variar, Dan?{t64}
+9926|O quê? Deixe para lá. Apenas siga a minha liderança.{t105}
+19381|O quê, então você é só conversa? Acho que não.\nNão teriam mandado você para cá.{t155}
+1088|Então chega de falsa modéstia. Você tem\numa boca grande, mas parece que dá conta.{t161}
+14785|Não é bem o momento, Dan.\nSaiba apenas que vou contar com você.{t139}
+19561|Você tem uma boca grande,\nmas parece que dá conta.{t98}
+10353|Vou considerar isso um sim.\nEspero mesmo, porque vou contar com você.{t151}
+14970|Você tem uma boca grande,\nmas parece que dá conta.{t95}
+6100|Você não está falando coisa com coisa.\nQueria que você se concentrasse.{t100}
+1640|Talvez seja o meu inglês,\nmas mal consigo entender você.{t100}
+6257|Certo, vamos andando antes que mandem reforços.\nVamos.{t105}
+10673|Então acho que estamos todos em território novo.{t85}Confesso que esperava que um veterano como você\njá tivesse passado por muitos apertos.{t147}
+15427|É por isso que chamam você de Survivor, não é?\nOu está só sendo modesto?{t144}
+20181|Foi o que pensei. E vou contar com você.{t88}
+15689|Então vou ter que acreditar na sua palavra.\nMas, do meu ponto de vista, acho que posso contar com você.{t156}
+20367|Você tem uma boca grande,\nmas parece que dá conta.{t103}
+11091|Não seja ridículo. Eu já vi você lutar,\ne vou contar com você.{t134}
+6892|Vocês, americanos, não pensam antes de falar,\nnão é?{t103}
+11355|Então eu simplesmente não entendo você.{t64}
+16083|Talvez você devesse se limitar a lutar.{t68}
+20844|Você tem uma boca grande,\nmas parece que dá conta.{t93}
+11436|Você tem um sério problema de atitude, Dan.\nParece que hoje em dia qualquer um entra numa Rust Crew.{t180}
+21123|Em vez de pedir desculpas,\ntente não dizer besteiras, para começar.{t142}
+7299|Você não está fazendo sentido nenhum para mim, Dan.{t77}
+16535|O quê? O gato comeu a sua língua?{t66}
+11765|Ei, irmão. Você tá com cara de morto de cansaço.{t72}
+16637|Mas escuta, cara, se a gente já tá com problema aqui embaixo,\nnas favelas, tá fodido quando chegar lá em cima.{t178}
+21323|Isso aqui não é nada comparado ao que eles têm na cidade,\nsabe?{t104}
+3045|Esse é o meu garoto, sempre pronto pra briga.\nVou contar com você, irmão. Tá tranquilo?{t163}
+7586|Agora sim, esse é o Survivor falando.\nBem o que eu queria ouvir.{t130}
+12311|Se já terminaram a sessão de carinho, meninas,\né melhor a gente ir.{t119}
+16841|Tá se sentindo excluída, princesa? Precisa de um abraço?{t103}
+21632|Vamos, o contato do Charlie não vai ficar esperando pra sempre.\nVamos andando.{t120}
+3251|Então vamos sair daqui antes que apareçam\nmais latas-velhas.{t104}
+7783|O quê? Qual é, a gente tem que vazar antes que apareçam\nmais latas-velhas. Não tem motivo pra ficar aqui.{t179}
+12234|Não precisa pedir desculpa, irmão. Todo mundo erra.{t117}
+17041|Vamos, o contato do Charlie não vai ficar esperando pra sempre.\nVamos andando.{t129}
+21825|Ei, cara, pelo menos fala quando eu te faço uma pergunta.\nQue seja.{t141}
+8044|Como é? Você tá enrolando, irmão. Que seja.{t120}
+12402|Vamos, o contato do Charlie não vai ficar esperando pra sempre.\nVamos andando.{t121}
+17300|Qual é? Ficou com medo, foi?{t66}
+22114|Relaxa, irmão. O Big Bo tá na sua cobertura,\ne a gente vai resolver isso. Certo?{t174}
+17485|É, tô bem. Não é nada, sacou?{t99}
+22213|O Big Bo tá na sua cobertura,\ne a gente vai resolver isso. Beleza?{t106}
+17771|Ei, não vai ficar mudo comigo agora.{t87}
+17873|Que lenga-lenga é essa, cara?{t55}
+22726|Preciso que você se concentre, irmão. Igual aos velhos tempos.{t102}
+4350|O Big Bo tá na sua cobertura, e a gente vai resolver isso.\nCerto?{t122}
+23049|Não é isso que eu preciso ouvir, parceiro. Tô contando com você.{t104}
+4444|Ainda não precisa agradecer, cara.\nA gente tem um longo caminho pela frente.{t117}
+9000|E você sabe que eu tô contando com você, parceiro.\nIgual aos velhos tempos.{t125}
+13551|Cara, eu sei. Não precisa soletrar.{t89}
+18321|E você sabe que eu tô contando com você, parceiro.\nIgual aos velhos tempos.{t136}
+23246|Tem dia que parece que você tá falando grego comigo, cara.{t108}
+4630|Vamos, o contato do Charlie não vai ficar esperando pra sempre.\nVamos andando.{t133}
+16254|O encontro com o nosso contato é depois desta porta de aço.\nVamos indo.{t125}
+16336|O ponto de encontro com o nosso contato fica\ndepois desta porta de aço. Vamos.{t116}
+16437|A gente tem que encontrar o nosso contato\ndepois dessa porta de aço. Vamos.{t129}
+8290|Que lugar é este?{t51}
+12883|Algum tipo de depósito de suprimentos, pelo jeito.\nBem decadente, porém.{t136}
+17574|Uou, essa porta não vai abrir tão cedo.{t96}
+22535|Parece estar inoperante.\nTeremos que explodir a porta de algum jeito.{t142}
+8745|Charlie, que lugar é esse?{t72}
+4445|Não... Essa porta não parece que vai abrir.{t94}
+18067|Charlie, que lugar é este?{t55}
+22940|Esta porta não parece que vai ceder.{t85}
+18494|Parece um velho depósito de suprimentos ou algo assim.{t86}
+4819|O que você acha que a gente devia fazer?{t58}
+13637|Talvez um depósito de suprimentos ou algo assim?\nMas está bem decadente.{t127}
+4820|Deve haver algum jeito de abri-la. Vamos procurar.{t107}
+9526|Faye, onde a gente tá?{t58}
+9691|Ei, venham ver isto.{t57}
+14217|Este robô de serviço ainda tem um pouco de bateria.{t93}
+18864|Ô, vem cá, cara.{t67}
+452|Esse troço pode funcionar. A bateria ainda tá viva.{t99}
+5433|Ei, dá uma olhada nisso.{t69}
+9841|Esse robô ainda pode funcionar.\nTem até um pouco de bateria.{t143}
+19834|Bzzzzzt...{t42}
+1457|Bem-vindos. Obrigado pela preferência.{t73}
+6101|Necessitam do nosso serviço de carregamento?{t83}
+19382|Encha aquele tanque ali de combustível. E deixe-o cheio até a boca.{t103}
+916|A gente precisa que você encha aquele tanque ali. Até a boca, beleza?{t105}
+5745|Enche aquele tanque de combustível. Vê se enche até a boca.{t105}
+10674|Como desejar.{t47}
+14590|Vai demorar mais um pouco pra terminar de carregar.{t80}
+14786|Vai levar um tempo até o carregamento terminar.{t93}
+14875|Mantenham esta posição até o carregamento terminar!{t80}
+19383|Vamos matar o tempo encarando esses filhos da mãe!{t95}
+19465|É melhor eliminarmos qualquer ameaça enquanto isso!{t86}
+19562|Aniquilem qualquer um ou qualquer coisa que nos ameace!{t100}
+1896|Carregamento concluído. Obrigado pela preferência.{t121}
+6619|Alerta de perigo. Ativando sistema de segurança automático.\nTodas as funções serão interrompidas temporariamente.{t184}
+15793|Desativando sistema de segurança automático. Restaurando funções.{t135}
+15337|Tudo pronto. O tanque tá em posição!{t88}
+20269|Muito bem, o tanque de combustível está em posição. Tudo pronto!{t110}
+1994|Tudo pronto. O tanque tá onde a gente quer.{t83}
+6344|Merda, o tanque explodiu cedo demais!\nDan, vamos tentar de novo.{t155}
+10915|Inferno!\nEntão vamos repetir. Vamos acertar desta vez.{t108}
+15794|Não! Pelo jeito o tanque não aguentou.\nVamos tentar de novo!{t151}
+20182|Beleza! Vamos andando, pessoal!{t77}
+2181|Muito bem! Vamos em frente, pessoal!{t91}
+6893|Lá se vai! Vamos rápido.{t64}
+11092|Abriu! Vamos depressa!{t59}
+2364|Isso mesmo. Encha de novo.{t56}
+6712|É, enche até a boca mais uma vez.{t80}
+11273|Sim, mais uma carga completa, por favor.{t71}
+20665|Merda! Transporte!{t61}
+2598|Ei! Há um transporte!{t70}
+7058|Transporte inimigo!{t52}
+11437|Beleza, eu levo o tanque de combustível. Você cuida da minha retaguarda.{t130}
+21124|Certo, eu levarei o tanque de combustível.\nFiquem atentos a hostis.{t116}
+2760|Deixa que eu levo o tanque de combustível. Você fica de olho.{t99}
+7135|Tô com o tanque. Só me cobre!{t97}
+7300|Eu cuido disto, mas preciso que me dê cobertura!{t121}
+7390|Vou continuar levando o tanque. Espero que você me cubra!{t112}
+21324|Eles estão vindo com força total!{t63}
+2761|São muitos!{t57}
+7391|Esse filho da mãe tem cara de encrenca. É todo seu, irmão!{t123}
+21534|Por Deus... Este parece encrenca.\nEste é seu, sargento!{t126}
+12046|Parece um cliente durão. Vá pegá-lo, fera!{t107}
+12574|As nossas informações dizem que o Mifune está embaixo da estação.\nVamos para lá.{t121}
+17382|Parece que o Mifune está embaixo da estação.\nSigam para lá agora.{t124}
+4911|Por aqui! Vamos fugir pelo beco!{t85}
+9527|Equipe! Recuar para o beco!{t71}
+14218|Pessoal! A gente foge pelo beco!{t81}
+13101|Merda! Uma aranha enorme do cacete! Essa eu não esperava!{t124}
+17978|Parece que o Ministério do Interior está apertando\no cerco. Daqui em diante, a segurança só vai ficar mais rígida.{t178}
+22727|Bem, fico contente que você entenda.{t65}
+4258|EUA, Grã-Bretanha, China, quem for...\nNada disso importa enquanto estivermos nesta missão.{t142}Somos uma Rust Crew e temos que apoiar uns aos outros.{t94}
+8746|Por isso conto especialmente com você, sargento.\nAfinal, não é à toa que o chamam de Survivor, certo?{t166}

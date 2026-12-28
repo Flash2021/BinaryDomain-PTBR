@@ -1,0 +1,182 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+19607	27714	An "intelligent landmine" banned by\ninternational regulations. After the\nJapanese government withdrew into\nan isolationist foreign policy, they\nallegedly began ignoring global \nconventions and and began developing \nrobotic mines that explode within the \nproximity of specific targets.		
+19704	27715	Originally a prototype robot\ndeveloped as part of a research\nproject studying applications of\nanimal movement in robots. But the\nperformance level was so high that\nthe Ministry of Homeland Affairs\nadopted it as a scouting and\nreconnaissance robot for urban\nwarfare. Also deployed for riot\ncontrol because of its good mobility\nand offensive capabilities.		
+19793	27716	The most common general-purpose\nrobot seen in Japan. This\nautonomous support robot, which\nis widely used throughout the\nUpper City, has come to play an\nintegral role in Japanese society,\nincluding general office work,\nreception duties, housework, and\npublic sanitation.		
+19870	27717	An armored assault vehicle robot\ndeveloped with an emphasis on\nspeed to help thwart surprise\nattacks by Resistance guerillas.\nDesigned for outstanding\nacceleration on roadways, but the\nMinistry of Homeland Affairs also\nuses them for off-road applications\nthanks to their ability to travel over\nunpaved surfaces. Also employed by\nJapan's Ground Self-Defense Force.		
+19952	27718	An urban warfare robot equipped\nwith smoothbore guns. Reportedly\ndeveloped as a heavy weapons\nsystem with the flexibility to be\nrapidly deployed against urban\nguerillas in the Lower City. Features\nbalance control technology that not\nonly stabilizes it on uneven ground\nbut also reduces recoil when firing.		
+20040	27719	A robot developed by the Integrated\nRobot Strategic Concept, a project\noverseen by the Ministry of\nDefense. Designed for airborne\noperations in which they sow\nconfusion behind enemy lines or\nsuppress localized enemy\nresistance. They are dropped from\ntransports in tube form and enter\ncombat mode the moment they hit\nthe ground, fighting in organized\nformations.		
+20128	27720	This security robot for civilian use\nwas developed by Amada\nCorporation, but the technology it\nemploys has its roots in military\napplications. Believed to have\nextremely advanced offensive\ncapabilities. There are also reports\nof them being used to guard\nimportant individuals. Their close-\nrange combat program and fire\ncontrol system make them perfect\nfor such applications.		
+20219	27721	Developed by the Ministry of\nHomeland Affairs after they saw the\nadvanced performance delivered by\nthe Simian. Its unprecedented power\nis used in clearing away the\nbarricades and other obstacles\nanti-government forces erect, but\nthere are also heavily armored\nmodels that are deployed in assault\noperations on enemy bases.		
+20313	27722	A multipurpose robot manufactured\nby Amada Corporation. A wide\nvariety of special attachments has\nbeen developed, making it an\nextremely popular model. Highly\nrated for its ability to efficiently\ncontrol multiple arms and stay\nbalanced, even when working in\nhigh places. Used for such\napplications as work at\nconstruction sites and sorting\ncargo, but there are also some that\nhave been adapted for military use.		
+20409	27723	A large armored combat vehicle\nrobot that is even better at traveling\nover uneven terrain than a tank. Its\nspecially designed massive wheels\nenable it to smash through\nResistance barricades. And in\nbipedal standing mode, it can\nflexibly wield its arms, grabbing\nobjects and unleashing powerful\nphysical attacks.		
+20513	27724	A robot described as a short-range\nrecon model in classified\ninformation that has been obtained,\nbut little else is known. There are\nalso reports of it being used in spec\nops, particularly the assassination\nof Resistance leaders and political\nactivists opposed to the\ngovernment's isolationist policy.		
+20617	27725	An AI-controlled crane robot that\ndeveloped out of an overhead\nconstruction crane. Its multiple\ntentacle-like arms can sort and\ncarry large amounts of cargo. Some\nintel points to Amada Corporation\nusing this technology to develop a\nmulti-armed riot-control system.		
+20709	27726	A general-purpose robot\nmanufactured by Amada\nCorporation for permanent security\napplications. Unlike ordinary\nmodels sporting non-lethal\nweapons, those deployed to guard\nAmada's headquarters are heavily\narmed. They monitor and patrol\nwithin a designated area, using\nfacial recognition to identify\nintruders, at which point they shift\ninto attack mode.		
+20792	27727	This prototype currently under\ndevelopment at Amada Corporation\nis equipped with a charged particle\ngun that fires a powerful particle\nbeam from the robot's head. Still\nunfinished, but plans call for\nindependent power generators to be\nbuilt into its legs. Optical and\nacoustic sensors have been\ntentatively built into its head, but\nthey only provide limited targeting\nability due to inadequate tuning.		
+20891	27728	 \nLittle is known about the\ndevelopment of the Hollow Children.\nIt is thought, however, that numerous\nprototypes were constructed before\nthe technology was perfected. These\nfusions of life and machine are\ndefinitive proof of a treaty violation.		
+20988	27729	A top-secret security robot\ndeveloped by Amada Corporation\nfor close-range combat in confined\nspaces using motion technology\nbased on feline movement. Only\nused in special facilities due to the\nlimitations of its highly specialized\nfunctionality and mechanics.		
+21077	27730	Reinforced exoskeleton suit for\nspec ops, developed under the U.S.\nmilitary's Advanced Robotics Force\n2080 plan. The pilot uses a\nbrain-machine interface to control\nthe suit via brain waves. Intended\nfor use in both air-drop and ground\noperations, it possesses advanced\nmobility and maneuverability.		
+21173	27731	Improved version of the Cuirass-1\nexoskeleton suit used by the U.S.\nmilitary. It features enhanced\nfirepower along with a newly\ndeveloped integrated fire control\nsystem that dramatically boosts\ntargeting accuracy. It also has\nenhanced comm network\nperformance for extremely powerful\noperation command and data\nprocessing capabilities.		
+97	28000	Protect this area at all costs!		
+200	28001	Requesting reinforcements! 		
+306	28002	Secure the area!		
+411	28003	Regroup!		
+508	28004	Acquire explosives!		
+598	28005	Defuse the bomb!		
+691	28006	Acquire the data!		
+787	28007	Reclaim the data!		
+881	28008	Capture the area!		
+958	28009	Charge!		
+1043	28010	Sorry.		
+1137	28011	Thanks.		
+1232	28012	Don't worry.		
+1329	28013	Yes, that's it.		
+1416	28014	Affirmative!		
+1510	28015	No can do.		
+1596	28016	Hostile spotted.		
+1687	28017	Sitrep: Incoming enemies!		
+1771	28018	Quit hiding, and come out.		
+1856	28019	You spineless coward.		
+1945	28020	I know you're there.		
+2036	28021	All you can do is run!		
+2132	28022	Did you think you could defeat me?		
+2229	28023	Screw you.		
+2324	28024	You got what you deserved.		
+2404	28025	Goodnight.		
+2473	28026	You here to get killed again?		
+2556	28027	Don't be so cocky.		
+2630	28028	Victory is in sight.		
+2716	28029	We are not done yet.		
+2805	28030	I'm hit! Requesting assistance!		
+2887	28031	I'm surrounded! Requesting backup!		
+3101	28032	Avenge me!		
+3209	28033	Form up! Attack in close formation!		
+3303	28034	Focus on taking down the enemy!		
+3402	28035	Protect the supply point's perimeter!		
+3492	28036	I'm setting the bomb! Cover me!		
+3577	28037	The bomb is set! Hold off the enemy!		
+3661	28038	Disarm explosives!		
+3745	28039	I'm defusing the bomb! Defend the area!		
+3838	28040	I'm getting the enemy data! Cover me!		
+3939	28041	Enemy data obtained! Guard my escape!		
+4026	28042	Protect our squad's data!		
+4126	28043	Occupying Point A! Requesting backup!		
+4211	28044	Occupying Point B! Requesting backup!		
+4303	28045	Occupying Point C! Requesting backup!		
+4400	28046	I'm heading to Point A! Help me out!		
+4496	28047	I'm heading to Point B! Help me out!		
+4588	28048	I'm heading to Point C! Help me out!		
+4673	28049	Defend Point A with your life!		
+4770	28050	Defend Point B with your life!		
+4865	28051	Defend Point C with your life!		
+4955	28052	Spread out and attack separately!		
+5053	28053	Concentrate your fire!		
+5626	28060	Requests		
+5700	28061	Talk		
+5786	28062	Etc.		
+5885	28063	Custom		
+6060	28064	Taunt 1		
+6142	28065	Taunt 2		
+6222	28066	Taunt 3		
+6303	28067	Taunt 4		
+6569	28070	Ammo resupplied		
+6659	28071	Ammo running out!		
+6758	28072	Get it together!		
+6856	28073	Find the enemy!		
+7436	28080	Skill Settings		
+7536	28081	Quick Chat Settings		
+7644	28082	Clan Tag Settings		
+8700	28094	 days, 		
+8794	28095	 hrs, 		
+8957	28096	 min		
+9039	28097	 W, 		
+9127	28098	 L, 		
+9219	28099	 D		
+9306	28100	Play Time		
+9486	28102	Experience Earned		
+13986	28152	Assists		
+14082	28153	Headshots		
+14175	28154	Kill Streak (Best Record)		
+15123	28162	Successful Detonations		
+15211	28163	Successful Bomb Deactivations		
+15295	28164	Times Data Stolen		
+15376	28165	Times Data Recovered		
+15469	28166	Point Taken		
+15559	28167	Missions Activated		
+15650	28168	Missions Cleared		
+18719	28200	Score Earned		
+18906	28202	Best Score		
+18986	28203	Rounds Cleared (Best Record)		
+19705	28211	Assist		
+20041	28215	Consecutive Kills		
+20220	28217	Retook Strategic Point		
+20314	28218	Recovered Data		
+20410	28219	Recaptured Data		
+20514	28220	Detonated Bomb		
+20618	28221	Defused Bomb		
+20989	28224	Round Won!		
+21078	28225	Tied Round		
+21174	28226	Round Lost		
+21269	28227	Key Player in Win		
+21484	28229	Destroyed Hercules		
+21689	28231	Round Complete		
+21776	28232	Rescue		
+22894	28243	Planted Bomb		
+201	28249	Acquired Data		
+412	28251	Prevented Data Recovery		
+788	28255	Self-Destruct		
+959	28256	Backstabber		
+1044	28257	Double Kill		
+1138	28258	Triple Kill		
+1233	28259	Multi Kill		
+1330	28260	Headshot		
+1417	28261	Single-Shot Kill		
+1511	28262	Shield Kill		
+1597	28263	Shield User		
+1688	28264	Shield Master		
+1772	28265	Ironsides		
+1857	28266	Explosive Kill		
+1946	28267	Acquired Bomb		
+2037	28268	Bomb Support		
+2133	28269	Defusing Support		
+2230	28270	Defusing Prevented		
+2325	28271	Defended Data		
+2405	28272	Data Defender Kill		
+2474	28273	Data Recovery Support		
+2557	28274	Defended Strategic Point		
+2631	28275	Defender Kill		
+2717	28276	Revenge		
+2806	28277	Tough Kill		
+3102	28280	Kills: 10		
+3210	28281	Kills: 20		
+3304	28282	Kills: 30		
+3403	28283	Kills with assault rifle: 5		
+3493	28284	Kills with assault rifle: 10		
+3578	28285	Kills with assault rifle: 15		
+3662	28286	Kills with SMG: 5		
+3746	28287	Kills with SMG: 10		
+3940	28288	Kills with SMG: 15		
+4027	28289	Kills with sniper rifle: 5		
+4127	28290	Kills with sniper rifle: 10		
+4212	28291	Kills with sniper rifle: 15		
+4304	28292	Kills with light machine gun: 5		
+4401	28293	Kills with light machine gun: 10		
+4497	28294	Kills with light machine gun: 15		
+4589	28295	Kills with shotgun: 5		
+4674	28296	Kills with shotgun: 10		
+4771	28297	Kills with shotgun: 15		
+4866	28298	Kills with handgun: 5		
+4956	28299	Kills with handgun: 10		
+5054	28300	Kills with handgun: 15		
+5148	28301	Kills with rocket launcher: 5		
+5235	28302	Kills with rocket launcher: 10		
+5313	28303	Kills with rocket launcher: 15		
+5393	28304	Kills with Gatling gun: 5		
+5471	28305	Kills with Gatling gun: 10		
+5548	28306	Kills with Gatling gun: 15		
+5886	28310	Kills with shield: 3		
+5976	28311	Kills with shield: 5		
+6061	28312	Kills with shield: 8		
+6143	28313	Kills with explosives: 5		
+6223	28314	Kills with explosives: 10		
+6304	28315	Kills with explosives: 15		

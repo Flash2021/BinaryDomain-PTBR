@@ -1,0 +1,350 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+1419	38420	HIG-PDW44 Master I		
+1514	38421	HIG-PDW44 Master II		
+1600	38422	HIG-PDW44 Master III		
+1692	38423	HIG-PDW44 Master IV		
+1776	38424	HIG-PDW44 Master V		
+1860	38425	Akagi-77 Master I		
+1950	38426	Akagi-77 Master II		
+2041	38427	Akagi-77 Master III		
+2136	38428	Akagi-77 Master IV		
+2234	38429	Akagi-77 Master V		
+2329	38430	Jagland R93 Master I		
+2409	38431	Jagland R93 Master II		
+2560	38432	Jagland R93 Master III		
+2634	38433	Jagland R93 Master IV		
+2720	38434	Jagland R93 Master V		
+2810	38435	Yamato-50 Master I		
+2891	38436	Yamato-50 Master II		
+2998	38437	Yamato-50 Master III		
+3106	38438	Yamato-50 Master IV		
+3212	38439	Yamato-50 Master V		
+3308	38440	RAOW-SR1 User		
+3405	38441	RAOW-SR1 Master I		
+3497	38442	RAOW-SR1 Master II		
+3582	38443	RAOW-SR1 Master III		
+4216	38450	M-489 SAW Master I		
+4309	38451	M-489 SAW Master II		
+4406	38452	M-489 SAW Master III		
+4503	38453	M-489 SAW Master IV		
+4593	38454	M-489 SAW Master V		
+4679	38455	Akagi-78 Master I		
+4775	38456	Akagi-78 Master II		
+4872	38457	Akagi-78 Master III		
+4961	38458	Akagi-78 Master IV		
+5060	38459	Akagi-78 Master V		
+5153	38460	HIG-S8 Master I		
+5240	38461	HIG-S8 Master II		
+5317	38462	HIG-S8 Master III		
+5398	38463	HIG-S8 Master IV		
+5552	38464	HIG-S8 Master V		
+5632	38465	Yamato-51 Master I		
+5705	38466	Yamato-51 Master II		
+5792	38467	Yamato-51 Master III		
+5891	38468	Yamato-51 Master IV		
+5981	38469	Yamato-51 Master V		
+6067	38470	RAOW-S7 User		
+6147	38471	RAOW-S7 Master I		
+6227	38472	RAOW-S7 Master II		
+6306	38473	RAOW-S7 Master III		
+6476	38475	Soldado 38P Master I		
+6574	38476	Soldado 38P Master II		
+6663	38477	Soldado 38P Master III		
+6936	38480	Shinano-80 Master I		
+7022	38481	Shinano-80 Master II		
+7102	38482	Shinano-80 Master III		
+7345	38485	LE-18 User		
+7440	38486	LE-18 Master I		
+7541	38487	LE-18 Master II		
+7649	38488	LE-18 Master III		
+8242	38495	Frag Grenade User		
+8419	38496	Frag Grenade Master I		
+8512	38497	Frag Grenade Master II		
+8603	38498	Frag Grenade Master III		
+8797	38500	Stun Grenade User		
+8877	38501	Stun Grenade Master I		
+8959	38502	Stun Grenade Master II		
+9041	38503	Stun Grenade Master III		
+9221	38505	Sticky Bomb User		
+9307	38506	Sticky Bomb Master I		
+9392	38507	Sticky Bomb Master II		
+9488	38508	Sticky Bomb Master III		
+9656	38510	Remote Bomb User		
+9730	38511	Remote Bomb Master I		
+9806	38512	Remote Bomb Master II		
+9886	38513	Remote Bomb Master III		
+10048	38515	Claymore User		
+10140	38516	Directional Mine Master I		
+10229	38517	Directional Mine Master II		
+10306	38518	Directional Mine Master III		
+10398	38519	Mine Removal Master I		
+10475	38520	Mine Removal Master II		
+10550	38521	Mine Removal Master III		
+10871	38525	Smoke Grenade User		
+10963	38526	Smoke Grenade Master I		
+11045	38527	Smoke Grenade Master II		
+11229	38528	Smoke Grenade Master III		
+11400	38530	HEMWL-3.8 User		
+11482	38531	HEMWL-3.8 Master I		
+11560	38532	HEMWL-3.8 Master II		
+11639	38533	HEMWL-3.8 Master III		
+11806	38535	Nagato-79 User		
+11897	38536	Nagato-79 Master I		
+11999	38537	Nagato-79 Master II		
+12094	38538	Nagato-79 Master III		
+12280	38540	OROCHI G6 User		
+12365	38541	OROCHI G6 Master I		
+12448	38542	OROCHI G6 Master II		
+12534	38543	OROCHI G6 Master III		
+12729	38545	IKAZUCHI M6 User		
+12831	38546	IKAZUCHI M6 Master I		
+12943	38547	IKAZUCHI M6 Master II		
+13051	38548	IKAZUCHI M6 Master III		
+13246	38550	MCGM-76 User		
+13329	38551	MCGM-76 Master I		
+13417	38552	MCGM-76 Master II		
+13508	38553	MCGM-76 Master III		
+13691	38555	Bulletproof Shield User		
+13788	38556	Damage Receiver I		
+13888	38557	Damage Receiver II		
+13990	38558	Damage Receiver III		
+14086	38559	Bulletproof Shield Master I		
+14272	38560	Bulletproof Shield Master II		
+14368	38561	Bulletproof Shield Master III		
+15216	38570	Free For All Beginner		
+15300	38571	Free For All Veteran		
+15381	38572	Free For All King		
+15475	38573	Team Deathmatch Beginner		
+15562	38574	Team Deathmatch Veteran		
+15655	38575	Team Deathmatch King		
+15749	38576	Team Survival Beginner		
+15839	38577	Team Survival Veteran		
+15945	38578	Team Survival King		
+16045	38579	Operation Beginner		
+16132	38580	Operation Veteran		
+16218	38581	Operation King		
+16299	38582	Demolition Beginner		
+16393	38583	Demolition Veteran		
+16493	38584	Demolition King		
+16589	38585	Data Capture Beginner		
+16695	38586	Data Capture Veteran		
+16790	38587	Data Capture King		
+16896	38588	Domain Control Beginner		
+16993	38589	Domain Control Veteran		
+17094	38590	Domain Control King		
+18121	38600	Bomber I		
+18208	38601	Bomber II		
+18284	38602	Bomber III		
+18360	38603	Bomb Squad I		
+18446	38604	Bomb Squad II		
+18542	38605	Bomb Squad III		
+18636	38606	Data Carrier I		
+18721	38607	Data Carrier II		
+18816	38608	Data Carrier III		
+18909	38609	Data Recoverer I		
+18989	38610	Data Recoverer II		
+19063	38611	Data Recoverer III		
+19157	38612	Capturer I		
+19249	38613	Capturer II		
+19338	38614	Capturer III		
+19876	38620	Grim Reaper I		
+19959	38621	Grim Reaper II		
+20046	38622	Grim Reaper III		
+20134	38623	Support Leader I		
+20319	38624	Support Leader II		
+20415	38625	Support Leader III		
+20519	38626	Marksman I		
+20622	38627	Marksman II		
+20714	38628	Marksman III		
+20797	38629	Medical Expert I		
+20895	38630	Medical Expert II		
+20992	38631	Medical Expert III		
+21081	38632	Unrivaled I		
+21178	38633	Unrivaled II		
+21272	38634	Unrivaled III		
+21380	38635	Score Champion I		
+21487	38636	Score Champion II		
+21587	38637	Score Champion III		
+21887	38640	One Shot, One Kill I		
+21973	38641	One Shot, One Kill II		
+22067	38642	One Shot, One Kill III		
+22170	38643	Two Birds, One Stone I		
+22270	38644	Two Birds, One Stone II		
+22389	38645	Two Birds, One Stone III		
+22486	38646	Three of a Kind I		
+22589	38647	Three of a Kind II		
+22697	38648	Three of a Kind III		
+22790	38649	Four on the Floor I		
+22898	38650	Four on the Floor II		
+23008	38651	Four on the Floor III		
+23101	38652	Kill Assistant I		
+23205	38653	Kill Assistant II		
+14	38654	Kill Assistant III		
+101	38655	Kill Assistant IV		
+312	38656	Kill Assistant V		
+415	38657	Assault Rifle Specialist I		
+513	38658	Assault Rifle Specialist II		
+602	38659	Assault Rifle Specialist III		
+695	38660	Submachine Gun Specialist I		
+791	38661	Submachine Gun Specialist II		
+882	38662	Submachine Gun Specialist III		
+962	38663	Sniper Rifle Specialist I		
+1047	38664	Sniper Rifle Specialist II		
+1141	38665	Sniper Rifle Specialist III		
+1236	38666	Light Machine Gun Specialist I		
+1332	38667	Light Machine Gun Specialist II		
+1420	38668	Light Machine Gun Specialist III		
+1515	38669	Shotgun Specialist I		
+1601	38670	Shotgun Specialist II		
+1693	38671	Shotgun Specialist III		
+1777	38672	Handgun Specialist I		
+1861	38673	Handgun Specialist II		
+1951	38674	Handgun Specialist III		
+2477	38680	Back in the Fray I		
+2561	38681	Back in the Fray II		
+2635	38682	Back in the Fray III		
+2721	38683	Medic I		
+2811	38684	Medic II		
+2892	38685	Medic III		
+2999	38686	Close Combat I		
+3107	38687	Close Combat II		
+3309	38688	Close Combat III		
+3406	38689	Avenger I		
+3498	38690	Avenger II		
+3583	38691	Avenger III		
+3665	38692	Final Defiance I		
+3750	38693	Final Defiance II		
+3842	38694	Final Defiance III		
+4407	38700	5 Rounds Cleared		
+4504	38701	10 Rounds Cleared		
+4594	38702	15 Rounds Cleared		
+4680	38703	20 Rounds Cleared		
+4776	38704	25 Rounds Cleared		
+4873	38705	30 Rounds Cleared		
+4962	38706	35 Rounds Cleared		
+5061	38707	40 Rounds Cleared		
+5154	38708	45 Rounds Cleared		
+5241	38709	50 Rounds Cleared		
+10795	41001	Yeah?{t31}		
+10872	41002	What?{t29}		
+10964	41003	Yeah? Wassup?{t43}		
+11046	41004	Huh? Wassup?{t45}		
+11140	41005	Wassup, bro?{t40}		
+11230	41006	Hah?{t30}		
+11317	41007	Yeah? Sup?{t43}		
+11401	41008	Wassup?{t35}		
+11483	41009	Huh? Wassup?{t51}		
+11640	41011	Enough, man. Let's roll.{t55}		
+11721	41012	Enough talking, yo. Let's roll.{t71}		
+11807	41013	We're going. C'mon, now.{t55}		
+11898	41014	Yo, talking's not gonna get this done.\nTime to go, man.{t99}		
+12000	41015	Yo, we'll talk later. Let's roll.{t69}		
+12095	41016	Man, you're gonna keep talking? Cut it out already.{t97}		
+12535	41021	Kinda busy right now!{t57}		
+12637	41022	Got my hands full now!{t61}		
+12730	41023	Give it a rest!{t46}		
+13601	41031	Yeah, so what?{t43}		
+13692	41032	Yeah, so what's up?{t48}		
+14549	41041	I've had enough of you!{t52}		
+14645	41042	Okay, okay! Now give it a rest!{t77}		
+14739	41043	Go to hell, asshole!{t57}		
+15476	41051	Don't call me for no reason, yo.{t73}		
+15563	41052	What? Don't call me for no reason, yo.{t95}		
+15656	41053	No reply, huh?{t52}		
+15750	41054	Yo, no answer or what?{t61}		
+15840	41055	Ignorin' me now?{t53}		
+16046	41056	Yo, don't bug me for no reason.{t74}		
+16494	41061	Run that by me again.{t50}		
+16590	41062	Huh? Can't hear you.{t54}		
+16696	41063	What'd you just say?{t46}		
+16897	41065	Yeah? Chill, then talk.{t92}		
+16994	41066	Hah? What'd you say?{t57}		
+17095	41067	What? Say again, man?{t70}		
+17181	41068	Say what?{t36}		
+17262	41069	Say again, man?{t54}		
+17434	41071	What are you talking about?{t57}		
+17533	41072	I have no idea what you just said.{t83}		
+17622	41073	You messing with my head?{t54}		
+17725	41074	Yo, sorry. I don't get you.{t63}		
+17825	41075	What's the story, yo? I don't get you at all.{t92}		
+17932	41076	Don't get ya. Tell me later.{t65}		
+18029	41077	What're you saying? Just leave it, man.{t92}		
+18122	41078	The hell are you saying? Save it, man!{t88}		
+18361	41081	What, me?{t42}		
+18447	41082	Me? Wassup?{t50}		
+18543	41083	You call? Wassup?{t56}		
+18637	41084	Me? Wassup, bro?{t58}		
+18722	41085	Me? What do you want?{t57}		
+18817	41086	Huh? Me? Wassup?{t67}		
+18910	41087	You talkin' to me? What?{t66}		
+19064	41088	You called? What?{t53}		
+20225	41101	Thanks, bro. But ain't nuthin' to it for me.{t96}		
+20320	41102	No sweat, man.\nIt's the only natural result when I'm around.{t122}		
+20416	41103	I was cool, huh?\nThere's a lot or more of where that came from.{t120}		
+20520	41104	Thanks, bro. But it ain't nuthin' compared to you.{t93}		
+21179	41111	Thanks!{t39}		
+21273	41112	Just sit back and relax!{t69}		
+21381	41113	This ain't nuthin' yet!{t60}		
+22590	41124	Haha! I'm on a roll here!{t90}		
+15	41131	All right! Big Bo's on the job!{t90}		
+963	41141	Save your rah-rah bullshit, bro. Don't worry about it.{t106}		
+1048	41142	Is that so? I thought I sucked, myself.{t101}		
+1142	41143	Don't "Good job" me for that. Sounds like sarcasm, yo.{t117}		
+1237	41144	You're all talk. I didn't do squat worth praising.{t90}		
+1333	41145	That's good enough? I ain't counted on for much, am I?{t105}		
+1862	41151	My bad, bro. I'll get it done next time.{t87}		
+2042	41152	Don't trip, man. I know I messed up.{t75}		
+2137	41153	Sorry, bro. Got distracted. I'm okay now.{t98}		
+2235	41154	Sorry you had to see that weak performance, bro.\nI'm awake now, I swear.{t131}		
+2812	41161	Sorry...{t41}		
+2893	41162	Learned my lesson.{t53}		
+3000	41163	My bad, bro. Screwed up.{t68}		
+4031	41174	Caused you trouble. Sorry.{t61}		
+4681	41181	Bro, sorry. I'm done gettin' in your way. I'll take cover.{t105}		
+5633	41191	Why're you pissed? I don't get you, man.{t86}		
+5706	41192	Yo, what's with you? I ain't done nuthin' wrong.{t84}		
+5793	41193	Yo, why are you giving me this crap? Chill out, man.{t102}		
+5892	41194	Quiet, man. I've about had it with you.{t81}		
+5982	41195	You've always said some weird shit,\nbut... Yo, are you okay or what?{t130}		
+6477	41201	Want me to rip you a new one?!{t68}		
+6575	41202	Shut it! You insane?{t74}		
+6664	41203	Damn it, shut your hole!{t64}		
+6761	41204	What set you off, yo? I don't get you.{t95}		
+7346	41211	Thanks, bro. I'm cool. Nuthin' to worry about.{t94}		
+7441	41212	Yeah, I know, bro.\nI lost my groove a bit, that's all. No biggie.{t129}		
+7542	41213	Got you worried, huh, bro? Sorry, man.\nBig Bo's good to go.{t140}		
+7650	41214	Thanks, bro. I'll show you what I can really do. Bet on it.{t126}		
+8332	41221	Yup, bro, times are tough, but we gotta go on.{t107}		
+8420	41222	Yep. Don't you get careless, son!{t77}		
+8513	41223	Yeah, you too, bro. Don't you give up!{t87}		
+9489	41234	Damn! I ain't dyin' in place like this!{t92}		
+10049	41241	Aight! Bite on this!{t85}		
+10965	41251	Yo, I'm good. You keep your own spirit up.{t84}		
+11047	41252	Yo, I'm good. This is no big deal. Count on it.{t96}		
+11141	41253	Yo, I know. I can handle this easily. Bet on it.{t111}		
+11231	41254	Trust me, bro, I'm on it. You stay tough, too.{t93}		
+11318	41255	This ain't no big deal. Don't disrespect me, man.{t99}		
+11808	41261	Yeah, bro. Just watch me!{t65}		
+11899	41262	This ain't no big deal, bro.{t73}		
+12001	41263	Aight! I'm on it, man!{t56}		
+12096	41264	What am I, some rookie?{t58}		
+12731	41271	What, you're still hung up on that? Forget it, bro.{t91}		
+12832	41272	It's okay, bro. Pay me back on the field. No problem!{t119}		
+12944	41273	I knew you'd need me around for support.\nJust leave it to me.{t118}		
+13052	41274	Bro, if you're strugglin', I got your back,\njust like you got mine. Nuthin' to worry about.{t159}		
+13789	41281	Yo, time you get serious! C'mon, bro!{t88}		
+13889	41282	Why are you half-assin' this? Get serious.{t121}		
+13991	41283	Yo, what's with that? Gut it out, man!{t98}		
+14740	41291	Bro, it'd suck if you died on me. Don't worry about it, yo.{t112}		
+14838	41292	Yo, it's nuthin' new. Ain't nuthin' to it.{t93}		
+14924	41293	Yeah, you be grateful, bro.\nThe Survivor lives on because of Big Bo.{t154}		
+15032	41294	Haha, bro, you're always bailin' out my butt.\nThat's one favor repaid.{t168}		
+15657	41301	Yup, you sure are mighty, bro.\nYou keep that up, hear?{t108}		
+15751	41302	Yep, you were lookin' mighty fine.\nCourse, you can thank me for my awesome support.{t160}		
+15841	41303	Yep, you're on fire, bro. But don't you get careless now.{t123}		
+15946	41304	Haha, that's the Survivor.\nMakes life easier for Big Bo here. Thanks, yo!{t184}		
+16591	41311	Lookin' good. Keep it rollin'.{t89}		
+16791	41312	Aight, true enough. Let's mop it up, bro.{t109}		
+16898	41313	Couldn't agree more. This is too easy.{t94}		
+16995	41314	Keep hammering 'em, bro!{t72}		
+17623	41321	Hey, now. You sure you want to be saying\nthat after that sorry showing?{t114}		

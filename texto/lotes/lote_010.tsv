@@ -1,0 +1,51 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+506	27261	The general population is rarely\nallowed to enter the building. Only\nspecially selected members of the\nUpper City elite, such as major\ncustomers and government officials,\ncan gain access.		
+596	27262	Serves as the very heart of the\ncorporation. Primarily develops\nrobots ordered by Japanese\ngovernment, but also conducts R&D\non new products, prototypes of which\ncan be seen here. Access to this area\nis tightly controlled due to its\nsensitive nature.		
+689	27263	Area in which the trash and industrial\nwaste from the company's robot\ndevelopment and manufacturing is\ncollected and incinerated. The entire\nprocess is automated, so there is\nlittle need for humans to enter this\narea.		
+879	27264	Vessels that are part of the Network\nCentric Fleet. The pride of the U.S.\nNavy, these ships are autonomously\ncontrolled by an integrated command\nsupport and data processing AI that\nis responsible for their navigational\nand attack systems.		
+956	27265	National emergency contingency plan.\nIf an NC vessel receives the go\ncommand, it will shift into global\nattack mode, in which NC vessels\nautonomously attack regions\nthroughout the world at the specified\ntime, as long as they keep receiving\nthe go signal from the President's\nNational Command and Control HQ\nevery few minutes.		
+1041	27266	A gigantic parabolic antenna created\nwith the stated purpose of\ntransmitting update data to Amada's\nrobots is situated here. It is normally\npointed at the satellites the company\nshares with the Japanese government.		
+1135	27267	A top-secret Amada Corp. facility.\nOff-limits to even the most high \nranking personnel, it is called the \n"Chapel" to help maintain its secrecy. \nIts design doesn't reflect those of \nany major religion. In the center rested \nYoji Amada's entombed remains. \nPanels depicting "Pain," Life," and\n"Evolution" adorn the outside of his\ncoffin.		
+1230	27268	A term coined by science fiction\nauthor Isaac Asimov to denote a fear\nof artificial life and the desire to\ncreate it. The name itself is derived\nfrom the title character of Mary\nShelley's famous novel,\n"Frankenstein." Coincidentally,\nShelley received the inspiration for\nthe book from Geneva, Switzerland.		
+1327	27269	A life form born from a human and a\nfemale Hollow Child capable of\nreproduction. While Hollow Children\nhave thoroughly permeated human\nsociety, only 108 hybrids are known.\nOutwardly, they appear human, but\nthey possess superior abilities and\ncan be seen as a violation of the New\nGeneva Convention's laws against\nnear-human robots.		
+13240	27400	SOWSAR-17 Assault Rifle SBMOD		
+13324	27401	Akagi 74 Assault Rifle		
+13411	27402	RAOW-R8 Assault Rifle		
+13501	27403	HIG-PDW44 Submachine Gun		
+13594	27404	Akagi 77 Submachine Gun		
+13782	27406	Yamato 50 Sniper Rifle		
+13882	27407	RAOW-SR1 Sniper Rifle		
+13984	27408	Schwarzlose M-489 SAW		
+14080	27409	Akagi-78 Machine Gun		
+14173	27410	HIG-S8 Shotgun		
+14264	27411	Yamato 51 Shotgun		
+14361	27412	RAOW-S7 Shotgun		
+14445	27413	Soldado 38P Auto		
+14638	27415	LE-18 Machine Pistol		
+15293	27422	HEMWL-3.8 Anti-Robot RPG Launcher		
+15374	27423	Nagato 79 RPG Launcher		
+15557	27424	Orochi G6 Gatling Gun		
+15648	27425	Ikazuchi M6 Rocket Launcher		
+15743	27426	MCGM-76 Anti-Aircraft Missile		
+15942	27428	Hoga 69 12.7mm Heavy Machine Gun		
+16039	27429	Nagato-44 14mm Machine Gun		
+22893	27500	A multipurpose handheld firearm system\nintended for use in joint operations by multi-\nnational teams. Developed as part of a project\nfor weapons with common tactical standards\nby the U.S. Special Operations Tactical\nEquipment Development Command. Capable of\nresponding to a wide variety of uses by\nmounting attachments below its barrel.		
+23002	27501	A bootleg assault rifle that the Resistance\nproduced in factories down in the Lower City.\nKnown by its nickname "Old Faithful." Employs\nadvanced precision technology despite its\nsimple design. Although it has drawbacks in\nterms of reloading and its rate of fire, it is\nextremely reliable.		
+23095	27502	An assault rifle for robots jointly developed as\na standard issue weapon for robotics units by\nDefense Technology Research and the Ministry\nof Homeland Affairs' Security Technology\nResearch Institute. Its design and structure are\noptimized for use by robots, but it can also be\nused by humans.		
+23200	27503	A personal defense weapon (PDW) developed\nby the Swiss firm Hodler Industries for battling\nrobots. Lacks the penetrating power of an\nassault rifle, but is extremely easy to handle\nand highly effective in close-range combat.		
+10	27504	A submachine gun produced by the Resistance\nafter extensive research on firearms of the past.\nCommonly referred to by its nickname\n"Patchwork," it infringes on several weapons\npatents. An indispensible weapon for the\nResistance due to its unexpectedly advanced\nperformance, rugged design, and durability.		
+96	27505	An oversized sniper rifle developed by Jugland\nRifles for anti-robot operations, based on a\nrifle the company originally designed for\nshooting competitions. Although it boasts high\nstopping power, recoil has been minimized\nthanks to the thin covering of recoil-absorbing\nmaterials around the barrel. A wide variety of\naccessories can be mounted on its Picatinny\nrail.		
+199	27506	Known by its nickname "Sharpshooter," this\nsniper rifle is made by modifying rifles the\nResistance manages to smuggle in. It owes its\ndistinctive look to its specially made scope and\nthe reinforcing material applied to the muzzle\nto counteract thermal expansion.		
+305	27507	A sniper rifle developed by the Ministry of\nHomeland Affairs' Security Technology Research\nInstitute for use by robots. On account of its\nuse in riot control and anti-Resistance\noperations, it was designed with slightly less\nstopping power than sniper rifles for anti-robot\noperations. Holds a large number of rounds\nand is effective for sniping at Resistance\nmembers hiding in a crowd of people.		
+410	27508	A highly reliable squad automatic weapon\n(SAW) manufactured and sold by the Austrian\ncompany Schwarzlose. A variety of special\nammo has been developed for it, including\noverpressure (+P) rounds for use against\nrobots. Highly rated for its firepower and\ndurability. Very effective when used in\nsupporting roles, such as covering fire.		
+507	27509	Known by its nickname "Raging Bull," the\nResistance designed this machine gun as a\nsolution to the lack of firepower that had long\nplagued them on the front lines. Designed\nprimarily for penetrating robot armor, but it is\nalso light enough to enable the swift action\nessential in guerilla warfare.		
+597	27510	Manufactured by Swiss firm Hodler Industries,\nthis shotgun is supplied to IRTA team point men\nand others who need it for combat indoors or\nat extremely close range.\nThough rather heavy, it is well-balanced and\nhas a lot of fans among frontline soldiers.		
+690	27511	Known by its nickname "Dynamite," this\nshotgun is a modified version of a hunting\nweapon the Resistance smuggled in. Used in\nurban ambush attacks and other close range\napplications because it is easy to use, even for\npoorly trained Resistance fighters, and it can\neasily take out the Ministry's security robots.		
+786	27512	A shotgun developed by the Ministry of\nHomeland Affairs' Security Technology Research\nInstitute for use by robots in riot control.\nCompatible with non-lethal rounds, including\nrubber bullets and tear gas shells, but\nsometimes loaded with highly lethal rounds,\nsuch as flechettes, for use by spec ops robots\ndeployed for assault operations.		
+880	27513	A semi-automatic handgun developed by Italy's\nSoldado Arms. Officially used by the IRTA. Some\nIRTA surveillance operations call for operatives\nto be issued handguns as their primary\nweapon, and this is the weapon of choice for its\nemphasis on durability and anti-robot\nperformance.		
+957	27514	Known by its nickname "Economizer," this\nhandgun was developed by the Resistance\nusing a design focused on cost performance.\nAssembled from inexpensive presswork parts,\nbut each section is reinforced for added\nstrength. Some are even smuggled abroad,\nwhere they are popular for their ease of use.		
+1042	27515	A handgun made by Hoga Industries for use by\nsecurity robots in the Upper City. Developed in\nthe 2060s as a portable firearm for security\nduties, but it has continued to be produced\nwithout any modifications to its basic structure\nthanks to its initial design, which was a\nmasterpiece in weapons design for robots.		
+1136	27516	A grenade using the nitroamine explosive\nHNIW, which can now be mass produced. Packs\na little less than twice the explosive force of\ngrenades using TNT. Advance polymer control\ntechnology is used for effective fragment\ndispersal on detonation.		
+1231	27517	A grenade that sticks to its target. Also known\nas a Clotbur, a type of plant that produces burs\nthat adhere to whatever they touch. Employs an\nadhesive or a bur-like material that allows it to\nadhere to vehicles, walls, or other targets it is\nthrown at before detonating a short time later.		
+1328	27518	A grenade with a remote-operation electric fuse\nbuilt in. Detonated by sending an encrypted\ndetonation code from a single-use transmitter.\nThe transmitter only operates at short range\nand the grenade itself has a safety device that\nonly allows detonation after a special\nsequence is followed.		
+1415	27519	A special grenade that disperses wing-shaped\nnanocarbon chaff upon detonation, causing\nradio wave disturbances, temporarily blocking\nradio wave-based targeting used by military\nrobots and causing confusion in identification\nfriend or foe (IFF) signals.		

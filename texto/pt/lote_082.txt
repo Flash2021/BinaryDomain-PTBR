@@ -1,0 +1,152 @@
+1932|Boa! É isso que eu gosto de ouvir.{t75}
+2023|Beleza, vamos.{t63}
+2119|Patético.\nComo você conseguiu chegar aonde chegou?{t115}
+2215|Só preciso saber se você não vai\nconseguir fazer a sua parte.{t96}
+2310|Beleza, vamos. Já perdemos tempo demais aqui.{t95}
+2391|O quê, não tem nada a dizer? Ai, ai.{t91}
+2620|Ah, você tá arrependido? "Desculpa" não ganha batalha.\nSentar a porrada, sim. Entendeu?{t173}
+2707|É isso que eu quero ouvir. Seja homem!{t84}
+2793|Ou isso,\nou você tem um enchimento na cueca MUITO convincente.{t120}
+2875|Ei, opa, qual é?{t84}
+2981|Beleza, tá bom. Faz o que quiser.{t99}
+3084|Você tá me ouvindo, pelo menos? Quero ação, não palavras.{t109}
+3193|Podia pelo menos dizer alguma coisa.\nMeio que mata a conversa quando você não fala.{t156}
+3286|Hã... Tinha alguma palavra reconhecível\nno meio disso?{t127}
+9876|Ei, não precisa agradecer.\nNão é como se eu fosse deixar alguém morrer, né?{t133}
+9961|Exato. Por falar nisso,\nse um dia eu cair, é bom você salvar o meu rabo também.{t160}
+10127|Sério? Hum.\nEu não fazia ideia de que vocês americanos eram tão... duros.{t183}
+10221|Beleza, então. Não vou tentar te dizer como fazer as coisas.{t116}
+10299|Como eu disse, não precisa agradecer.\nSe quer me agradecer, me paga no campo de batalha.{t179}
+10696|O que você tá dizendo? Não consigo entender o que você quer dizer.{t114}
+10782|Bom, tanto faz. Vamos em frente.{t83}
+10697|Não precisa me agradecer.\nSó tenta não vacilar de novo, tá?{t112}
+10783|Então não precisa dizer mais nada.{t66}
+10859|Para com isso. Você tá agindo feito um bebê.{t87}
+10953|Olha, se a gente tá de boa, esquece isso de uma vez.\nNão quero chover no molhado.{t154}
+11035|E agora vai ficar calado comigo?\nÀs vezes acho que você precisa examinar a cabeça.{t148}
+11132|Hum? Do que você tá falando?\nBah, deixa pra lá. Vamos.{t148}
+18351|Tem alguém se divertindo!\nVocê quer um desafio maior, é isso?{t139}
+18434|É, beleza. Respeito essa atitude.{t110}
+18528|Sabe, contanto que isso não mate a gente.{t86}
+18622|O que aconteceu com toda aquela autoconfiança\nde um segundo atrás? Credo...{t130}
+18709|Por que você ficou puto do nada?\nNão te entendo.{t110}
+18800|Ei, não fica quieto comigo quando foi você\nque começou. Qual é a sua?{t169}
+19140|É, é isso aí. Tô contigo. Você e eu,\nno fim das contas a gente não é tão diferente, né?{t196}
+19234|Todo americano é igual a você?{t65}
+19324|Nunca fui muito fã dos Estados Unidos como país,\nmas caras como você? Pra mim você é gente boa.{t187}
+19409|Heh, você não aguenta merda de ninguém, né?\nGosto disso.{t153}
+19501|Você não é um cara ruim. Pra um americano.{t103}
+19595|Esse é o famoso humor americano? Porque nós,\njaponeses, temos dificuldade em entender.{t180}
+19695|Pelo jeito você vai ser o único rindo.{t71}
+19784|Difícil manter uma conversa sozinho, Dan.{t78}
+3566|O que foi isso, Daniel-san?{t58}Pareceu você choramingando feito uma vadia,\nmas eu devo ter ouvido errado, né?{t156}
+3650|Foi o que eu pensei.\nReclamar não vai mudar a merda em que a gente tá, afinal.{t126}
+3731|Você é patético, sabia? Meu Deus.{t97}
+3824|Bom, pelo menos o seu fogo voltou. Continua assim.{t113}
+4016|Ei, não me dispensa assim.{t81}
+4112|Que porra isso quer dizer?{t62}
+4485|Cara, você é um baixo-astral. Não vem ajuda nenhuma, tá?\nÉ só a gente. Então cala a boca.{t199}
+4576|Não me faz ter que te dar sermão, tá?{t84}
+4663|Você precisa falar todo pensamento\nque passa pela sua cabeça?{t93}
+4759|Quer saber?\nFaz o que quiser. Mas eu não tenho que gostar.{t136}
+4855|Ah, quer encarar? Então vem.{t92}
+4947|Chega de palavras vazias. Vamos ver ação.{t97}
+5043|Pronto, bem quietinho. Continua assim.{t140}
+11628|Opa, o que você acabou de dizer? Eu, hã...\nEu não sabia que você jogava nesse time, Daniel-san.{t217}
+11710|Entendi. Tô surpreso. Você não agia assim antes.{t150}
+11795|Olha, acho que fico lisonjeado, sei lá,\nmas eu não sou assim. Foi mal.{t189}
+11883|Ah, é? Sério? Não, tudo bem.\nEu devo ter ouvido errado.{t146}
+11986|Foi mal, não quis deixar as coisas constrangedoras.\nA culpa é minha.{t122}
+12079|Ei, para com isso! Não tem graça! Para de uma vez!{t148}
+12175|Quer saber?\nVou fingir que não ouvi nada.{t108}
+12265|Beleza? Então vamos andando.{t84}
+12348|O quê? Não deu pra entender.{t86}
+12432|Olha, deixa pra lá. Foi mal se eu deixei isso constrangedor.{t162}
+12433|Se era pra ser piada, eu não tô rindo.\nIsso é humor americano, Daniel-san?{t164}
+12518|Sério?\nEntão acho que eu não entendo mesmo os americanos.{t140}
+12618|Olha, não quero ser grosso,\nmas dá pra ficar quieto por enquanto?{t125}
+12712|Então que porra você tá tentando dize...{t71}
+12812|Olha, esquece, só me deixa em paz um pouco, beleza?{t162}
+12925|Tô quase cheio das suas merdas.\nArruma outro pra ser alvo das suas piadas.{t146}
+13034|O quê, agora ficou todo quieto? Quer saber?\nTalvez seja melhor assim.{t145}
+13141|Olha, só fica quieto.\nNada do que você diz faz sentido.{t150}
+20030|Boa decisão lá atrás! Você manja mesmo\ndo campo de batalha, hein?{t127}
+20119|Esse é o espírito! Agora vamos.\nA gente não vai ganhar essa luta batendo boca.{t148}
+20209|Hã? O quê? De onde saiu ISSO?{t99}
+20301|Tanto faz. Vamos logo.{t61}
+20401|Então vamos.\nA gente não vai ganhar essa luta batendo boca.{t107}
+20505|Não me ignora. Qual é!{t86}
+20607|O que isso quer dizer?{t55}
+20783|Bah. Tanto faz, vamos.{t85}
+20976|Boas decisões lá atrás, Daniel-san.\nQuer dizer que você pegou o ritmo?{t142}
+21064|Que bom ouvir isso.{t50}
+21161|Você é um baita soldado, sabia?\nTô contando com você.{t98}
+21256|Espero que isso queira dizer que eu ainda não vi\ndo que você é REALMENTE capaz.{t116}
+21365|Espero grandes coisas de você. Não me decepciona.{t118}
+21471|Nunca pensei que fosse conhecer um americano como você.\nGosto da sua atitude.{t123}
+21674|Hum? O que você tá tentando dizer?\nFoi mal, não deu pra entender.{t151}
+5462|Ei, Dan! Que ordens foram aquelas lá atrás?\nTá tentando matar a gente?{t160}
+5538|O quê?! Nem brinca com isso!{t96}
+5616|Você acha que todo japonês é maluco por camicase?\nIsso é pura ignorância.{t138}
+5694|Não? Então qual é! Se controla!{t103}
+5779|Desculpa não vai bastar.\nCria vergonha nessa cara, porra!{t107}
+5877|Fala alguma coisa, seu filho da puta de merda!{t93}
+5968|Não vem com essa merda pra cima de mim, ianque.{t75}
+6052|Porra! Que merda é essa?{t78}
+6213|Bom, Daniel-san, que bela encrenca as suas ordens\narrumaram pra gente lá atrás.{t144}
+6295|Vai assumir essa?{t63}
+6376|É, é bom você estar arrependido mesmo.{t81}
+6465|Não deixa acontecer de novo. Tô falando sério.{t97}
+6559|Você tem colhões, seu filho da puta.{t80}
+6653|Tá bom. Se é assim que você quer jogar.\nVou te fazer se arrepender dessas palavras.{t162}
+6751|Você não vai querer dizer coisas assim\njusto agora.{t99}
+6845|Meu Deus, seu filho da puta, cansei de você.{t92}
+6926|O quê, não tem nada a dizer?\nEu esperava pelo menos uma desculpa esfarrapada.{t157}
+7010|Esquece. Faz o que quiser.{t94}
+7089|O quê? Não entendo o que você quer dizer.{t108}
+7170|Esquece. Já tô de saco cheio de você mesmo.{t93}
+13402|Uou, mandou bem, Daniel-san! Você é tão bom quanto\ndizem mesmo. Nada consegue te derrubar.{t224}
+13492|Ei, não deixa subir à cabeça.\nMas, sério, bom trabalho.{t134}
+13584|Você é foda, cara.{t54}
+13676|Ah, bancando o modesto, é? Haha!\nMas, sério, bom trabalho.{t156}
+13870|Opa, por que você ficou puto comigo agora?\nEu só disse que você mandou bem.{t166}
+14163|Ei, qual é o problema? Fala alguma coisa.\nSério, bom trabalho.{t156}
+14349|Opa, ei, mais devagar. Não tô te entendendo.\nMas, sério, bom trabalho.{t187}
+14350|Você tem habilidade, Daniel-san.\nTenho que te dar crédito. Continua assim.{t150}
+22052|Daniel-san. Eu já era,\nse não fosse por você. Obrigado.{t124}
+22154|Você é incrível, sabia?{t75}
+22252|Nada mau pra um americano.{t69}
+22370|Qual é o problema? Eu só tava te agradecendo.{t85}
+22468|Não precisa ficar todo nervosinho por isso.{t73}
+22571|Não, eu é que deveria te agradecer.{t91}
+22876|Do que você tá falando? Não entendo.{t106}
+22987|(fraco) Valeu. Te devo a minha vida. Você tá bem?{t134}
+23084|Heh. Vai entender. Bom, não vou te atrasar de novo.{t138}
+23190|Vamos, eu recupero o fôlego.{t87}
+23285|É? Foi mal por isso.{t86}
+83|Eu não queria te arrastar comigo.\nMas não vou deixar acontecer de novo. Vamos.{t165}
+186|Pff. Você é duro, cara. Foi mal.{t116}
+397|Não me ignora. Tô tentando te agradecer.{t104}
+490|O que isso quer dizer?\nEnfim, foi mal, tá?{t124}
+7090|Daniel-san! O que você tá fazendo? Toma jeito!\nVocê ainda tá comigo?{t144}
+7171|Então age como tal! A gente tá sob as suas ordens.{t93}
+7248|Ei, isso não é um jogo, sabia? Droga.{t103}
+7333|Seu covardezinho de merda. Que bicho te mordeu?{t95}
+7426|Ei, qual é o problema?\nA sua boca parou de funcionar do nada, soldado?{t115}
+7997|Ei, o que deu em você naquela última luta?\nSe você se desligou, se liga de novo, já.{t233}
+8072|Você não foi só inútil lá atrás, sabia?\nVocê atrapalhou de verdade.{t133}
+8150|Para de agir feito amador.{t68}
+8232|Não é hora pra piada. Sei que você sabe disso.{t100}
+8323|Essa sua boca ainda vai te meter\nem encrenca um dia.{t94}
+8692|O que você tá dizendo?{t50}
+15364|Ei, Dan! Olha pra onde tá atirando!\nTem alguma rixa comigo?{t135}
+15640|Vou deixar passar. DESSA vez.{t77}
+15733|Ah, entendi. Agora tá tirando sarro de mim?{t111}
+15824|Não adianta falar com você.\nFaz o que quiser.{t111}
+16202|Tá mirando onde, seu filho da puta?\nTá tentando matar o próprio colega de equipe?{t128}
+16287|Grrah!{t67}
+16382|Isso foi só um tapa de leve.\nDa próxima vez você leva um de verdade.{t121}
+16477|Filho da puta!{t78}
+16575|Você é muito fodido da cabeça, sabia?\nCansei de você.{t122}
+16777|Isso foi só um tapa de leve.\nDa próxima vez você leva um soco de verdade!{t124}
+16884|Não foge de mim, porra!{t79}

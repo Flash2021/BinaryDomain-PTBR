@@ -1,0 +1,325 @@
+21027|Quer um cigarro?
+22006|Eu parei.
+22525|Essas coisas matam...
+23041|Não dá pra discordar.
+21813|Cuida dela, irmão...
+22308|Ela é mesmo... bonita.
+22818|Grita se estiver morto...
+445|Dan.
+1363|Eu tenho que ir.
+2277|Eu sei.
+7864|Sabe, mesmo que eu não mate você, outra pessoa vai matar.
+8280|Você vai ter Rust Crews no seu encalço pelo resto da vida.
+8734|Provavelmente.
+9601|Vou dizer que você desapareceu em combate.
+10083|Você tem duas horas até eu entregar o meu relatório.
+10503|Obrigada, Charlie.
+11346|Espera. Eu vou com você.
+12220|Não, Dan.
+12666|Eu tenho que fazer isso sozinha.
+12877|Além disso...
+12983|vocês, americanos, fazem barulho demais.
+13273|Faye, não seja burra! Você não pode...
+13729|você não pode se virar sozinha lá fora.
+14209|Adeus, Dan.
+14680|Se cuida.
+11751|O Ministério do Interior está desmontando\na Amada, conforme acordado pelo Conselho de Segurança. 
+12667|A IRTA vai supervisionar a destruição de todas as pesquisas e instalações\nrelacionadas à fabricação de Hollow Children.
+13730|E da IA também?
+14681|Sim, senhor. Vai tudo virar fumaça.
+15602|Sinto muito, Sr. Bergen. Tinha que ser feito.
+16627|Ah, eu entendo. Mas é uma pena.
+17569|E quanto a esses híbridos?
+18486|Genebra está atrás de 107 deles.
+18937|Rastrear a localização deles vai levar tempo, \nmas Rust Crews serão enviadas com ordens de eliminação o quanto antes.
+19460|Vamos mesmo considerar os híbridos como robôs?
+19905|Eles são completamente biológicos.
+20360|Mas não nasceram de humanos. Sr. Bergen,
+20833|a IRTA foi muito clara quanto a isso.
+20931|Além disso, o mundo não precisa de mais tensão racial.
+21311|E o centésimo oitavo híbrido?
+22309|A Faye Lee entrou na clandestinidade e continua foragida.
+22928|Mas ela não pode ficar escondida para sempre.
+142|Isso importa mesmo?
+633|Que mal uma mulher pode fazer?
+1084|Sr. Bergen...
+1364|E se aparecer outro Amada
+1543|e, desta vez, em vez de ficarem escondidos, \nos Hollow Children decidirem que somos uma ameaça?
+1988|Se isso acontecer... quem o senhor acha que eles vão procurar como líder?
+2927|Tenho a impressão de que isto não é o fim.
+7951|Isso não tá com cara boa...!
+8906|Pula!
+11508|Ei, tá tudo bem? Hein?
+11935|Quebrou alguma coisa?
+12394|Só a minha paz interior.
+12878|Vamos continuar.
+15603|Apertem os cintos, s'il vous plaît.
+16528|Ele tem um parafuso solto!
+17473|Tem certeza disso, ahn... é...?
+18584|"Cain", monsieur.
+19461|Uou! Olha pra frente! Olha pra frente!
+20361|Já pode olhar. Conseguimos.
+21427|A chance de colisão era de apenas sessenta e dois por cento.
+22426|"Apenas"?!
+143|A gente devia ter vindo a pé.
+13449|Dan, vem!
+14399|Voilà. Depressa, por favor, monsieur.
+446|Merda! Eles estão dando a volta por trás da gente!
+1450|Abre a traseira do reboque! A gente acaba com eles!
+2358|Eu dou cobertura!
+3244|Certo, vai!
+5191|Granada!
+6015|Filho da puta!
+6417|Alguém derruba esse desgraçado!
+6611|Fomos atingidos!
+6971|Arrancou uma das rodas! Volta pra cabine!
+7865|Comment allez-vous?
+8735|Vou sobreviver. Valeu, Cain.
+10504|Viu? Bem como eu planejei.
+11347|Ah, com certeza.
+12221|Isso aí!
+12765|Próxima parada, Amada Corporation!
+19191|Te peguei! Fica comigo, filho,
+19656|e você vai ser o Survivor por muito tempo!
+20169|Não... se ache... demais!
+20657|Você precisa malhar mais.
+21113|Dan...!
+19906|Vadia... lata-velha!
+21917|Faye...
+22427|Largue a arma, Dan.
+22929|Foda-se ela... Dan... atira!
+729|Não dê ouvidos a ela, soldado... atire!
+1632|Tá esperando o quê? Atira nela!
+2509|Não estou blefando! Eu faço!
+3612|Tá bom! Você venceu!
+4535|Dan... não faz isso!
+5427|Seu tolo... atire nela!
+6252|Não... o que você tá fazendo?!
+7211|Adeus, Survivor.
+8109|Até nunca mais, Survivor.
+8992|Este é o fim da linha, Survivor.
+9919|Foi por pouco, irmão!
+10738|Você está louco?!
+11589|Tá querendo me matar?!
+9603|Some daqui, rapaziada.
+10428|Dan...?!
+10822|Como você me achou?
+11266|Você precisa apagar melhor o seu rastro, caipira.
+12222|Talvez eu quisesse que você me achasse, ianque.
+13274|teste
+8455|Capítulo 1 ATAQUE E FUGA
+9345|Capítulo 2 EM BUSCA DE REFÚGIO
+10178|Capítulo 3 TERRENO HOSTIL
+11084|Capítulo 4 RECUSAR E RESISTIR
+11936|Capítulo 5 ARTIFÍCIO INTELIGENTE
+12879|Capítulo 6 NEGANDO O DESTINO
+539|O Big Bo caiu!{t50}
+634|Bo!{t38}
+730|Big Bo!{t49}
+828|O Bo está em perigo.{t58}
+1365|A Faye tá em apuros!{t46}
+1544|Faye! Você tá bem?!{t63}
+1809|A Faye caiu!{t51}
+1890|A Faye caiu.{t55}
+1989|A Faye caiu!{t41}
+2433|O Charlie caiu!{t45}
+2510|Charlie!{t39}
+2665|Charlie!{t42}
+2755|O Charlie foi atingido.{t53}
+3336|Rachael!{t37}
+3433|Rachael!{t36}
+3694|A Rachael está em perigo.{t61}
+4251|O Cain foi atingido!{t41}
+4339|Cain! Você tá bem?!{t70}
+4437|Merda! O Cain tá em apuros!{t67}
+4536|Cain! Você tá bem?!{t71}
+4812|O Cain foi atingido!{t46}
+5347|O Shindo foi atingido!{t46}
+5586|O Shindo está em perigo.{t69}
+5741|Shindo!{t33}
+6515|O Kurosawa tá em apuros!{t50}
+2434|Dan! Pronto pra brincar de médico?!{t108}
+2511|Dan, você pode ir ajudar?!{t71}
+2593|Sargento! Homem ferido, pode prestar socorro?{t81}
+2666|Dan! Ferido! Dá pra ajudar?!{t98}
+2756|Monsieur, pode prestar socorro?{t70}
+2840|Dan, foi mal. Dá pra ajudar?!{t77}
+2928|Ei, você. Topa ir ajudar?{t72}
+11509|Dan! Vai ajudar, cara!{t69}
+11590|Dan, você pode ir ajudar?{t61}
+11675|Dan, pode ajudar?{t58}
+11752|Dan? Dá pra ajudar?{t73}
+11841|Monsieur, pode prestar socorro?{t68}
+12042|Dan, dá pra ir ajudar?{t70}
+21028|Ô, Dan! Vai ajudar! Agora!{t91}
+21210|Dan, por favor, você tem que ir ajudar.{t82}
+21312|Sargento! Preste socorro! É uma ordem!{t94}
+21428|Dan! Vai ajudar!{t69}
+21527|Monsieur, o nosso camarada precisa da sua ajuda.{t103}
+21626|Ei, Dan! Vai ajudar! Rápido!{t78}
+10583|Você é o cara!{t46}
+10664|Estou contando com você. Obrigada!{t74}
+10739|Confio em você, Dan!{t50}
+10823|Valeu, Dan. Sabia que dava pra contar com você.{t101}
+10906|S'il vous plaît, monsieur.{t57}
+11003|Você é o cara!{t50}
+11085|O show é seu.{t40}
+19994|É com você, cara.{t50}
+20081|Obrigada.{t40}
+20170|É todo seu, sargento.{t52}
+20261|Valeu.{t38}
+20362|Vá, s'il vous plaît.{t55}
+20465|É todo seu, cara.{t49}
+6253|Não faz cagada, cara.{t51}
+6338|Não nos decepcione.{t68}
+6418|Não estrague tudo, sargento.{t69}
+6516|Não ouse falhar!{t65}
+6612|Muito bem, mas continuo preocupado.{t90}
+6706|Tem certeza, hein?! Dá o seu melhor!{t82}
+11348|É com você, cara.{t45}
+11429|Seja rápido, por favor.{t54}
+11510|Obrigado. É todo seu.{t55}
+11591|Valeu por fazer isso.{t57}
+11676|Deixo com o senhor, monsieur.{t62}
+11753|É com você!{t46}
+11842|Resolve isso.{t40}
+20834|Você consegue, cara.{t55}
+20933|Resolva isso.{t43}
+21029|Assuma o comando, sargento.{t52}
+21114|Tô te dando cobertura.{t51}
+21211|Conto com o senhor, monsieur.{t65}
+21313|Tô contando com você.{t49}
+7052|Mexe esse rabo, cara!{t46}
+7128|Rápido. Já tenho muito o que fazer aqui.{t80}
+7212|Ótimo! Vai logo!{t57}
+7290|Rápido! Vai!{t59}
+7383|Faça o seu melhor, s'il vous plaît.{t74}
+7479|Ótimo! Você sabe o que fazer. Vai logo!{t106}
+18938|Beleza, irmão.{t45}
+19014|Certo.{t39}
+19096|Entendido.{t36}
+19192|Tá.{t40}
+19286|Compreendo.{t54}
+19374|Tá, entendi.{t61}
+19462|Tá bom, tudo bem.{t50}
+5348|Tudo bem.{t35}
+5428|Ah.{t34}
+5502|Não dá, né...{t50}
+5587|Ah. É mesmo?{t55}
+5668|Entendo.{t45}
+5835|Saquei.{t51}
+14400|Cara, você é um inútil, sabia?{t71}
+14585|Eu sabia que você ia dizer isso.{t71}
+14682|Imprestável.{t43}
+14778|Eu devia saber que não dava pra esperar nada\nde você.{t106}
+14869|Ah, bem, não há o que fazer.{t71}
+14963|Qual é a desse cara?{t59}
+19743|Entendido.{t41}
+19907|Certo, entendido.{t58}
+19995|Certo.{t31}
+20082|Positivo.{t33}
+20171|Oui. Entendido.{t61}
+20262|Positivo.{t34}
+20363|Tá bom, entendi.{t53}
+6173|Sacou.{t33}
+6254|Positivo.{t44}
+6339|Positivo, sargento.{t45}
+6517|Oui, positivo.{t47}
+6613|Tá.{t38}
+15332|Sem vontade de trabalhar, hein?{t61}
+15421|Tente ser um pouco útil.{t75}
+15511|Seria bom se você obedecesse a uma ordem.{t86}
+15604|Então o que exatamente você sabe fazer?{t81}
+15687|Às vezes, espero demais dos humanos.{t91}
+15785|Ei, qual é...{t43}
+4340|Qual é, cara, tô ocupado aqui!{t63}
+4438|Dan! Só você pode fazer isso!{t88}
+4537|Dan! Estou um pouco ocupado no momento!{t82}
+4627|Não dá, Dan!{t58}
+4714|Mais non, não posso me desligar agora.{t85}
+4813|Qual é, você tem que ajudar!{t70}
+4908|Não. Impossível.{t56}
+13358|Me dá um tempo! Tô meio ocupado aqui!{t71}
+13451|Você não entende? Não consigo!{t75}
+13544|Sargento, é uma ordem.{t71}
+13633|Eu também tô num aperto!{t64}
+13732|Não seria aconselhável que eu fosse.{t91}
+13833|Cala a boca e vai!{t50}
+23042|Não seja cagão! Faz isso!{t75}
+23139|E você é que é o Survivor?!{t77}
+23235|Pense na equipe, sargento!{t74}
+47|Vai pra casa se não vai trabalhar!{t67}
+144|A sua utilidade parece limitada.{t83}
+359|Herói só na sua cabeça, né?{t72}
+12223|Ô, não me ouviu?{t57}
+12305|Não está me ouvindo?{t51}
+12395|Sargento, não me ouviu?{t62}
+12480|Dan, você tá escutando?{t67}
+12567|O meu volume de áudio estava baixo demais?{t86}
+12668|Não me ouviu?{t41}
+12766|Não tá escutando?{t49}
+21918|Ô! Tá me ouvindo?{t55}
+22007|Está me ouvindo?{t54}
+22104|Está escutando?{t45}
+22203|Tá prestando atenção?{t60}
+22310|Está me ouvindo?{t51}
+22526|Tá escutando?{t47}
+8035|Ei! Pelo menos responde, cara!{t71}
+8191|Pode pelo menos responder?{t71}
+8281|Sargento, responda, droga!{t78}
+8368|Dá pra pelo menos responder?{t63}
+8456|Uma resposta seria bem-vinda.{t79}
+8550|Ei, vai pelo menos responder?{t77}
+13093|Qual é? Ainda não decidiu?{t75}
+13275|Ainda não conseguiu decidir?{t55}
+13359|Não consegue decidir?{t43}
+13452|Decisão difícil?{t51}
+13545|O senhor não consegue decidir?{t58}
+13634|Não consegue responder?{t44}
+13733|Lento demais! Me responde!{t54}
+22930|Ô, responde, rápido!{t56}
+23043|Não estou recebendo resposta.{t62}
+23140|Tome uma decisão, rápido.{t57}
+23236|Dan, tá na escuta?{t50}
+48|Não houve resposta.{t69}
+145|Decide logo!{t51}
+8907|Ô! Tá me ouvindo?{t52}
+8993|Você está escutando, afinal?!{t74}
+9074|Está me ouvindo?!{t50}
+9164|Ei! Tá escutando?!{t61}
+9260|Está escutando?{t54}
+9346|Tá me ouvindo, afinal?!{t56}
+14029|O cara tá ocupado demais pra isso...{t62}
+14121|Você está ocupado demais até pra falar, tudo bem.{t93}
+14210|Parece que você também está ocupado.{t69}
+14307|Tá, sem tempo nem pra falar.{t79}
+14401|Parece que está ocupado demais para responder.{t86}
+14488|A coisa tá feia, pelo jeito.{t62}
+540|Que foi, ficou mudo agora?{t66}
+635|Não me ignore, por favor.{t60}
+731|Ficar calado não vai ajudar.{t63}
+829|Fala alguma coisa!{t50}
+910|Fui ignorado...{t59}
+990|Sem resposta, né?{t53}
+1085|Por que tão quieto?{t55}
+9684|Ô! Para de me ignorar!{t65}
+9759|Escute! Não me ignore!{t74}
+9835|Lento demais pra decidir!{t59}
+9920|Por que estou sendo ignorado aqui?{t68}
+10001|Ser ignorado não é agradável.{t90}
+10085|Ei, ei, me ignorando, é?!{t138}
+14870|Qual é? Ficou puto, foi?{t76}
+14964|Ah? Eu te deixei com raiva?{t75}
+15074|O que foi? Está chateado?{t64}
+15163|O quê, ficou bravo?{t53}
+15248|Talvez isso o desagrade?{t74}
+15333|O quê? Não gostou?{t73}
+1366|Qual é? Isso te deixou puto?{t59}
+1451|O que foi, não está contente com alguma coisa?{t78}
+1545|O que é? Está se opondo?{t68}
+1633|Por que não fala? Tá bravo?{t78}
+1723|Algum problema? Está insatisfeito?{t83}
+1810|E agora? Quer reclamar?{t77}
+1891|Te incomoda tanto assim?{t66}
+10429|O quê? Ficou tão puto assim comigo?{t80}
+10505|Então agora vou levar gelo porque te chateei?!{t113}

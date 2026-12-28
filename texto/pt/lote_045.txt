@@ -1,0 +1,187 @@
+5009|Dá até uma saudadezinha. Não acha?{t85}
+9441|Então você também acha? Esse lugar tem uma coisa\nque o nosso mundo moderno cheio de robôs nunca vai ter.{t186}
+10271|Pode ser barulhento e sujo, mas é estranhamente\nreconfortante. Quase me lembra de casa.{t182}
+14037|Não? Talvez dependa de onde você cresceu.\nÉ a minha primeira vez aqui, mas não parece.{t205}
+18776|É como se eu já tivesse estado aqui.\nQuase me lembra de casa.{t124}
+549|Nem sei por que me dei ao trabalho de contar isso pra você.{t99}
+1463|Gosto do clima daqui. Me deixa à vontade.{t114}
+4916|Que tal aquela gostosa ali,\nDan? Pode ser uma pechincha.{t120}
+9442|A gente ainda tem um tempinho.\nQuer dar uma aproveitada, parceiro?{t102}
+13937|He he, é, você é pegador. Esse é o meu garoto!{t128}
+18777|Vai lá falar com ela. Tô contando com você.{t92}
+455|Desde quando você ficou tão careta, porra?\nQue baixo-astral. Você é novo demais pra se preocupar.{t158}
+5110|Opa, opa, segura a onda, caubói.{t102}
+18945|Por que ficou mudo agora?\nEla não vai te morder, a não ser que você peça.{t147}
+5358|Porra, cara. Você não tem graça.{t71}
+9766|Tô pronto pra uma ação, he he he.{t97}
+14407|Ô, Dan. Como foi, irmão?{t76}
+19199|Ela topa pegar a gente?{t67}
+841|É?! Que maravilha!{t78}
+5511|Eu tenho que pegar um pouco disso!\nDeixa eu ir falar com ela agora!{t114}
+9929|Que barra. Ah, cara, ela tá partindo o meu coração.{t108}
+14592|Mesmo assim, me consola saber que você levou um fora\npor nós dois. Meus pêsames, cara.{t164}
+19298|Opa, calma, você não tá falando coisa com coisa.\nTalvez eu devesse dar um oi.{t138}
+1090|Por que você não fala nada?\nTá escondendo alguma coisa? Talvez eu devesse dar um oi.{t163}
+5747|Ah, qual é. Me conta, cara!{t72}
+10189|É esse trabalho do caralho.\nPreciso de uma motivaçãozinha gostosa pra continuar, cara.{t140}
+11438|Ei, cara, você não é daqui, né?\nTem dinheiro?{t168}
+16165|Não tô pedindo esmola.{t53}Tenho uma coisa boa pra vender.\nQuinhentos créditos e é sua.{t151}
+20943|He he he. Bom fazer negócio com você.\nAqui está.{t152}
+2518|Aproveita, otário.{t65}
+7219|Mais apertado que a sua mãe, hein.\nEu vou estar aqui quando você voltar.{t141}
+21220|Muito simpático, né? Ah, que seja.\nVolte quando mudar de ideia.{t174}
+2763|Aqui você leva o que leva. Sem reembolso.{t110}
+3789|Hm? Mudou de ideia?\nQuinhentos créditos e é tudo seu? E aí?{t187}
+11517|Ei, gata!{t50}
+16255|Hã, nada feito? O cliente tem sempre razão, gata.{t141}
+21036|Porra, Dan, desde quando puta tem critério?{t106}
+2600|Isso parte a porra do meu coração.\nPor que eu sempre me apaixono pelas difíceis?{t132}
+7393|Este lugar é bem animado,\nmas acho que eu nunca me encaixaria aqui.{t134}
+11850|E você? Você provavelmente gosta daqui.{t92}
+16638|Imaginei.\nVocê está com esse sorrisinho desde que chegamos.{t112}
+21438|E há tantas... damas de classe.\nBem, não se importe comigo, vá fazer o que tem que fazer.{t198}
+2942|Que surpresa.\nEspere, você não está dizendo isso por minha causa, está?{t135}
+7588|Eu sou uma garota moderna, sabia? Acha que eu me importo?{t102}
+11947|Vou considerar isso um sim. E há tantas...\ndamas de classe. Bem, não se importe comigo, vá fazer o que tem que fazer.{t282}
+16843|Não precisa ser grosso só porque eu tenho razão.{t79}
+21636|Eu realmente não gosto de nada disso.\nMas conheça o seu inimigo, eu acho.{t142}
+21327|O Mifune está esperando vocês. Estão prontos?{t89}
+2846|Então vamos.{t40}
+7486|Ainda não estão prontos?{t47}
+11948|Eu espero. Voltem quando estiverem prontos.{t76}
+16740|Hm? Algum problema?{t61}
+1373|Vamos, vocês já devem estar prontos.\nO Mifune está esperando, então vamos.{t187}
+21125|Quem são vocês?\nVocês não parecem ser da Resistência...{t89}
+23150|Vieram pra, hã, se divertir, né? He he he.{t141}
+2677|O único lugar que se mantém de pé\nnas favelas é bem aqui.{t117}
+7302|Dá pra arrumar quase qualquer coisa.\nPara o bem ou para o mal. Geralmente para o mal.{t155}
+11768|Desculpa, agenda cheia. Que pena, porque\neu daria uma amostra grátis pra um garanhão como você. Hi hi.{t226}
+21328|Não deixem o chefe esperando. Peçam pra Yuki levar vocês.\nAndando, andando.{t153}
+1277|Robôs iguaizinhos a gente?\nAonde o mundo vai parar?{t127}
+5842|De onde diabos eles vieram?{t62}
+10440|Não é que eu nunca tenha visto um cara morrer baleado.\nMas um robô se suicidando? Essa é nova.{t193}
+15167|Nunca nem ouvi falar de uma coisa dessas.{t71}
+19836|Não, fica longe. Não quero nada com vocês.{t133}
+1549|É melhor vocês sumirem rápido.\nA gente não precisa de unidade de segurança farejando por aqui.{t154}
+6103|Malditos americanos.\nSempre fazendo bagunça no quintal dos outros.{t150}
+10592|Bom, vão logo. Não deixem o chefe Mifune esperando mais.{t116}
+16440|Dan, forme dupla com a Yuki.\nEla vai guiá-lo até o metrô.{t99}
+2764|Não deixe que nada aconteça com ela, entendido?{t90}
+2943|Dan, vai com a Yuki.\nDeixa ela te guiar até o metrô, cara.{t134}
+11949|E é bom você manter ela segura. Sacou?{t90}
+12485|Dan, vá com a Yuki.{t62}
+17385|Ela vai levar você até o metrô. Só a mantenha segura, certo?{t116}
+10441|Desculpa, mas vou deixar os tiros com você!{t98}
+3884|Bom trabalho, Dan! Vamos continuar com o resto deles!{t92}
+12777|Nada mal, Dan! Vamos exterminar o resto!{t100}
+22644|Excelente trabalho, Dan! Vamos pegar o resto deles!{t99}
+13103|Uou! Isso tem pegada!{t92}
+13194|Isso deve ter sido ótimo!{t60}
+13283|Fazer as coisas no estilo ianque\ntem lá as suas vantagens!{t99}
+18778|Uau, Dan!\nVocê é mesmo um soldado incrível... Tô surpresa.{t124}
+456|E, olhando bem, você é até bonitinho.{t90}
+5111|Escuta, você pode ser o meu namorado.\nQuer sair comigo?{t112}
+9612|Ei, Dan,\nolhando bem... Você não é o meu tipo de sempre, mas...{t168}
+19021|Eu não me importaria de deixar você ser o meu namorado.\nQuer sair comigo?{t117}
+741|O quê? Sério? Você diz isso pra todo mundo, né?{t141}
+9842|Pensando bem,\neu não gosto de cara galinha.{t116}
+13640|Ah, coitadinho do Danny. Foi feito de bobo.{t143}
+13743|E essa é a escolha certa.\nA garota sabe julgar bem as pessoas.{t130}
+13938|Que provocadora. Coitadinho de você, Dan.{t110}
+19200|Ah, é mesmo?{t60}
+917|Ah, espera. Talvez você já tenha namorada!{t93}
+5512|É aquela moça de cabelo preto?{t88}
+9266|Tá falando da Faye? Essa é novidade pra mim, Dan.\nVocê é rápido!{t165}
+9352|Desculpe decepcionar. Não é verdade de jeito nenhum.{t114}
+9443|Está falando da Faye?\nIsso é totalmente fora de propósito. Inacreditável.{t123}
+10831|Sério? Eu tava pensando que ela parece ser o seu tipo.{t109}
+11682|Eu sabia. Azar o meu, né.{t97}
+14593|Você é horrível!{t53}
+19467|Meu Deus, onde eu estava com a cabeça?! Hunf!{t121}
+5199|Que porco.{t61}
+5280|Inacreditável. Desceu ainda mais baixo.{t91}
+5359|Escória da terra.{t71}
+10190|Por que ficou tão sem graça?\nAchou que eu tava falando sério?{t123}
+14877|Ah, qual é, você não percebeu que eu tava brincando?{t97}
+645|Ela só está brincando com você.{t71}
+5937|O quê?! Você vai simplesmente ir embora?!{t88}
+10357|Por aqui!{t47}
+15080|Rápido!{t37}
+19837|Você é lento demais! O que tá fazendo?{t87}
+1550|Espera!{t38}
+6178|Me espera!{t50}
+10593|Argh!{t51}
+15338|O que você tá fazendo?!{t55}
+20004|(gritinho rápido){t29}
+1732|Como tá indo?{t45}
+6259|Hum...{t71}
+10749|Hã? Droga...{t79}
+15429|Não abre!{t55}
+16441|Mas acho que tá quase!{t70}
+17386|Aposto que vai demorar.{t63}
+20271|É?{t32}
+1995|É mesmo?{t37}
+6520|Aham.{t36}
+11009|Isso! Vai!{t53}
+15693|Você consegue!{t56}
+20473|Continua assim!{t45}
+2078|Boa!{t44}
+6714|Isso foi incrível!{t65}
+11185|Tô impressionada!{t48}
+4170|Eles chegaram, Dan! Faz o seu trabalho!{t79}
+7960|Pra trás, mocinha. Isso vai ficar feio.{t109}
+8115|Para trás! Isto não é lugar para crianças!{t83}
+8199|Pra trás, Yuki, antes que você se machuque!{t83}
+13195|Os jet skis ficam depois daqui.{t64}
+22830|Tem um truquezinho pra abrir essa porta.{t73}
+4351|Só espera um segundo.{t49}
+8116|Encrenca, Dan! Temos companhia! E muita!{t97}
+12576|Dan, me ajuda aqui! Faye, protege a Yuki!{t100}
+3790|Dan, me ajuda aqui! Charlie, protege a Yuki!{t105}
+17674|Dan, me ajuda aqui! Rachael, protege a Yuki!{t110}
+4171|Atenção! Hostis chegando!{t75}
+8748|Dan, comigo! Faye, proteja a Yuki!{t84}
+18159|Acordem, pessoal! Lá vem!{t78}
+22944|Dan, preciso da sua ajuda aqui. Faye, protege a Yuki!{t116}
+13460|Dan, comigo! Rachael, proteja a Yuki!{t87}
+22945|Vem rápido!{t45}
+23151|Venham aqui! Rápido!{t60}
+23251|Anda logo!{t40}
+4449|Não consigo fazer isso sozinho! Vem cá!{t91}
+4633|Não consigo segurá-los sozinho! Venham cá!{t87}
+4723|Não consigo fazer isso sozinha! Rápido! Me ajuda!{t104}
+8921|Dan! Que porra é essa, cara?! Traz esse rabo pra cá!{t117}
+9087|Dan! O que está fazendo?! Depressa!{t74}
+9177|Dan! O que você tá fazendo?! Vem cá!{t106}
+13461|Não consigo fazer isso sozinho!{t58}
+13641|Não consigo aguentar sozinho!{t58}
+13744|Não consigo aguentar sozinha!{t62}
+23152|A porta ainda não abriu?!{t65}
+4821|Não. Ainda não.{t55}
+9178|Anda logo! Mexe-se!{t77}
+364|Ainda não. Aguente!{t47}
+18946|Quase. Aguenta!{t81}
+9767|Aquela porta ainda não abriu?{t55}
+19106|Merda! Acelera isso!{t62}
+5513|Essa porta ainda não abriu?{t63}
+14594|Rápido! A gente não vai aguentar muito mais!{t93}
+15339|Pronto! A porta abriu!{t75}
+19299|Beleza, Dan! Dá pra recuar!{t91}
+15254|Terminamos! Dan, recue!{t68}
+6260|Beleza! Vamos voltar rápido!{t62}
+7394|Ô, o que você tá fazendo?! Volta correndo!{t103}
+7487|O que você está fazendo?! Volte depressa!{t77}
+7589|O que o senhor está tramando?! Venha depressa!{t70}
+7693|Qual é o seu problema?! Volta!{t78}
+11518|Droga, essa é a ideia deles de rota segura?{t79}
+16340|Para mim, chega da yakuza. Nunca mais.{t101}
+21037|E, só para constar, esta trapalhada não é culpa minha.{t99}
+2678|O Mifune era o único contato que podíamos usar.\nEntão não me culpe por esta bagunça, certo?{t151}
+7303|Então vamos deixar isso para trás e seguir em frente.\nPrecisamos daqueles jet skis no metrô.{t137}
+11769|Pode discutir o quanto quiser, sargento,\nmas isto não foi obra minha.{t114}
+16639|Então vamos deixar isso para trás e seguir em frente.\nPrecisamos daqueles jet skis no metrô.{t128}
+21329|Você diz as coisas mais estranhas às vezes.\nMas agradeço a intenção.{t143}
+7488|Chega de sarcasmo, sargento.\nIsto não foi obra minha.{t108}
+16741|O senhor podia ao menos ter a cortesia\nde me responder, sargento. Deixe para lá.{t158}
+3048|O quê? Não entendi. Olhe, deixe para lá.{t99}
+12236|Sim, bem, o senhor não diria isso\nse já tivesse precisado negociar com eles.{t96}

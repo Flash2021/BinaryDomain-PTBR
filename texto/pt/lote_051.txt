@@ -1,0 +1,230 @@
+6529|Vamos sair antes que a maldita equipe de segurança\ninteira apareça.{t102}
+6627|Vamos ser rápidos.\nVai ficar bem feio se aparecer mais segurança.{t142}
+16645|Aperta o botão do elevador, irmão.{t72}
+16851|Dan, aperte o botão do elevador.{t67}
+16948|Dan, aperte o botão do elevador.{t71}
+17050|Aperta o botão do elevador, Dan.{t70}
+17143|Monsieur,\neste ascenseur possui um botão funcional, non?{t124}
+18593|Vamos ficar de boa até o elevador chegar.{t81}
+18689|Espere aqui até o elevador aparecer.{t79}
+18780|Fiquem aqui até o elevador chegar.{t69}
+18870|Espera aqui até o elevador chegar.{t67}
+18949|Devemos ficar aqui até o elevador chegar.{t88}
+260|De novo esses desgraçados da segurança!\nEncham eles de bala até o elevador chegar!{t146}
+369|A segurança está atrás de nós de novo.\nSegurem eles até o elevador chegar!{t127}
+460|Segurança?! Por Deus! Contenham o avanço deles até o elevador chegar!{t137}
+553|Segurança de novo, não!\nEnfrenta eles até o elevador chegar.{t140}
+646|Parece que a segurança chegou.\nDevemos enfrentá-los até que o ascenseur chegue.{t168}
+9447|Chegou! Entra!{t61}
+9531|Entrem, agora!{t54}
+9615|Todos para dentro! Agora!{t58}
+9694|Finalmente! Todo mundo pra dentro!{t79}
+9772|Embarquem imediatamente, por favor!{t71}
+3990|Fiquem de olho. Em todas as direções.{t88}
+4085|Atenção aos hostis. Em todas as direções.{t89}
+4175|Fiquem alertas. Olhos em todas as direções.{t91}
+4266|Fiquem espertos. Todas as direções.{t75}
+4354|Vigiem todas as direções.{t83}
+8466|Ô, pra onde diabos foi todo mundo?!{t68}
+8560|Ei, para onde foi todo mundo?{t68}
+8656|Ei, onde estão todos?!{t78}
+8751|Pra onde foi todo mundo?{t52}
+8838|Mesdames?! Monsieur?! Où êtes-vous?!{t96}
+13002|Cadê você, mano?{t49}
+13111|Dan, onde você está?{t55}
+13201|Dan! Onde você está?{t45}
+13290|Dan, cadê você?{t56}
+13368|Dan! Qual é a sua posição atual, monsieur?{t102}
+17781|Achei que tinha te perdido.{t49}
+17883|Ah, aí está você.{t43}
+17984|Aí está você.{t39}
+18071|Ah, aí está você.{t65}
+18165|Posição atual confirmada.{t75}
+4086|Vamos!{t38}
+4176|Vamos andando!{t42}
+4267|Vamos seguir!{t44}
+4458|Vamos!{t47}
+4550|Podemos avançar agora.{t69}
+8657|Próxima parada: aquele elevador!{t59}
+8752|Vamos para aquele elevador!{t65}
+8839|Sigam para aquele elevador ali!{t61}
+8923|Vamos pra aquele elevador!{t59}
+9006|Aquele elevador é o nosso próximo objetivo.{t95}
+20478|Tá todo mundo aqui. Subindo!{t79}
+20580|Estão todos aqui. Vamos subir.{t73}
+20670|Todos presentes? Ótimo. Vamos subir.{t100}
+20755|Tá todo mundo aqui. Vamos subir.{t81}
+20850|Estão todos aqui. Hora de subir.{t85}
+5846|Parece que temos que subir nesta coisa.\nVamos. Rápido!{t98}
+10193|Parece a porra de um parque de diversões.{t74}
+6187|Parece um parque de diversões.{t78}
+6188|Parece um parque de diversões.{t84}
+6721|Podem embarcar com confiança,\npois a capacidade máxima de carga é de 300 quilos.{t191}
+10755|Parece que a gente vai ter que andar nesse troço.\nAh, bom, sobe aí!{t123}
+2368|Parece que essa é a nossa única opção. Vamos, entre.{t106}
+16348|Essa parece ser a nossa única opção.\nA gente vai ter que entrar.{t122}
+7307|Uou, lá vamos nós.{t63}
+7396|É agora!{t46}
+7494|Lá vamos nós.{t42}
+7594|Lá vamos nós.{t43}
+7696|Sistema ativado.{t70}
+11686|Tem certeza de que isso é uma boa ideia?{t64}
+11851|Segurem os chapéus.{t51}
+16541|Cara, tô com um mau pressentimento.{t99}
+21443|Relaxem, é apenas um sensor de inspeção.{t98}
+2949|...Se bem que acho que\nisso também pode funcionar como alarme de segurança.{t109}
+7875|Hum, a gente não devia ficar um pouco preocupado?{t91}
+21643|Espere, tem certeza de que é uma boa ideia?{t76}
+12490|É um sensor de inspeção.\nEle não consegue detectar a estrutura celular humana.{t147}
+21928|Pelo menos é o que você diz.{t53}
+8205|Isso é algum tipo de sensor?{t63}
+12409|Isso não pode ser bom, né?{t65}
+22124|Parece algum tipo de sensor.{t83}
+13112|Isso não pode ser bom.{t50}
+4355|Isso não pode ser bom.{t58}
+8753|Ei, volta aqui!{t51}
+8841|Ei, aonde você pensa que vai?!{t68}
+8924|Mas que...?{t33}
+9007|Aonde você vai?{t48}
+13291|Aqui, mano!{t45}
+13369|Dan! Aqui!{t48}
+13463|Dan, aqui!{t49}
+13555|Dan, bem aqui!{t53}
+13646|Estou aqui, monsieur!{t64}
+18072|Eles tão saindo pelo ladrão.{t69}
+18166|Parece que temos companhia, e muita.{t95}
+18248|Que festa de boas-vindas.{t68}
+18412|Parece que eles estavam esperando a gente.{t64}
+22948|A gente tem que trocar de trilho! Mira no dispositivo de troca!{t111}
+23054|Precisamos trocar de trilho. Mire no dispositivo de troca!{t107}
+23154|Temos que mudar de trilho!\nMirem no mecanismo de troca!{t109}
+23256|O dispositivo de troca! Atira nele pra trocar de trilho!{t97}
+56|O trilho precisa ser trocado.\nMire no mecanismo de troca, s'il vous plaît.{t143}
+4459|Tem que mirar naquele dispositivo de troca.{t80}
+4551|Mire no dispositivo de troca.{t65}
+4637|Atire no mecanismo de troca.{t66}
+4730|Mira no mecanismo de troca.{t64}
+4825|O senhor deve mirar no mecanismo de troca.{t87}
+8925|Belo tiro, mano.{t51}
+9008|Muito bem, olho de águia.{t60}
+9091|Excelente tiro.{t44}
+9181|É assim que se faz.{t58}
+9270|Tiro preciso, monsieur.{t82}
+13464|Merda! Eles tão mesmo na minha cola!{t89}
+13556|Droga, estou sob fogo pesado!{t73}
+13647|Por Deus! Estou sob fogo pesado!{t81}
+13747|Droga, tô sob fogo pesado!{t66}
+13841|Estou sofrendo fogo inimigo contínuo.{t120}
+18249|Preciso de ajuda aqui, mano!{t58}
+18328|Que tal uma ajuda, Dan?!{t58}
+18413|Dan, preciso de reforço!{t71}
+18503|Dan, preciso de ajuda!{t60}
+18594|Solicito apoio de combate, monsieur.{t88}
+23155|Valeu, mano!{t46}
+23257|Bom trabalho!{t38}
+57|Bom homem!{t39}
+155|Tô contando com você!{t50}
+261|Contarei com o senhor!{t68}
+4552|Do que você tá falando, cara? Tô na merda aqui!{t105}
+4638|Você está brincando, não é?!\nEu já era se você não fizer alguma coisa!{t117}
+4731|Estou morto se você não fizer alguma coisa bem rápido!{t94}
+4826|Isso não vai acabar bem pra mim!{t72}
+4920|Segundo os meus cálculos,\na minha chance de sobrevivência está caindo rapidamente!{t158}
+13648|Não tô ouvindo! Repete aí!{t81}
+13842|Como? O que você disse?{t72}
+13943|Não consigo ouvir! Repita?{t70}
+14041|Não tô te ouvindo! Pode repetir?{t83}
+14132|Não consigo ouvi-lo com clareza.\nRepita, s'il vous plaît.{t122}
+4827|Você me salvou. Valeu mesmo!{t79}
+4921|Obrigada por isso.{t41}
+5015|Obrigado, meu caro. Fico lhe devendo uma.{t58}
+5112|Você me salvou. Obrigada!{t84}
+5202|O senhor me salvou. Merci beaucoup.{t79}
+13843|A gente ainda não tá no telhado?!\nQuanto mais a gente tem que subir?{t98}
+13944|Ótimo, estamos todos aqui. Agora vamos seguir.{t89}
+14042|Certo, estão todos aqui. Para cima!{t77}
+14133|A gente ainda não tá no telhado? Quanto falta?{t102}
+14222|Devemos subir mais para chegar ao telhado.\nMas estou confiante de que chegaremos.{t163}
+7697|Ainda não chegamos ao ponto de encontro.{t67}
+11852|Quanto mais a gente ainda tem que andar?{t66}
+17052|Parece que a gente ainda não chegou ao ponto de encontro.{t83}
+21544|Este lugar é um labirinto.{t71}
+3051|Todo mundo pra fora.{t43}
+3165|Vamos dar uma olhada lá fora.{t54}
+3254|Todos para fora.{t41}
+3449|Saiam, s'il vous plaît.{t63}
+7595|Ei, tem certeza de que a gente tá indo pelo caminho certo?{t71}
+12150|Se começarmos a levar tiro aqui, estamos encrencados.{t90}
+17220|Parece ser a nossa única escolha.{t62}
+22021|Espero que isso não ceda com o nosso peso.{t74}
+3352|Parece que a gente sobe pela escada.{t59}
+3450|Parece que subir é a nossa única escolha.{t73}
+3539|Escada acima.{t40}
+3624|Sobe.{t38}
+3706|Subam a escada, s'il vous plaît.{t82}
+5203|Pelo jeito é por aqui ou nada.{t63}
+5283|Este é o único caminho que podemos seguir.{t66}
+5363|Bem, parece que esta é a nossa única escolha.{t70}
+5438|Parece que esta é a nossa única opção.{t82}
+6981|Beleza, abriu. Vamos nessa, pessoal!{t81}
+7062|Certo, está aberto. Vamos.{t62}
+7141|Muito bem, está aberto. Andando.{t75}
+7223|Beleza, abriu. Vamos!{t77}
+8754|Intrusão de contaminante confirmada.\nNível de contaminante subindo.{t118}
+13202|Quarentena do Laboratório B concluída.{t76}
+18073|Iniciando processo de esterilização.{t76}
+22949|Ativando as unidades de esterilização A, B, C e D.{t147}
+3540|(tosse){t175}
+3625|(tosse){t128}
+3707|(tosse){t136}
+3795|(tosse){t127}
+8121|Não tô enxergando porra nenhuma.{t70}
+8206|Os meus olhos estão ardendo muito.{t87}
+8294|Por Deus, os meus olhos!{t56}
+8468|Não tô enxergando nada!{t58}
+12585|Acho que vou vomitar.{t60}
+12687|A minha cabeça está começando a girar.{t79}
+12785|Estou tonto.{t58}
+12896|Tô ficando tonta.{t64}
+17582|Aposto que é gás ozônio concentrado.\nA gente vai sufocar se não fizer alguma coisa.{t144}
+17682|Provavelmente gás ozônio altamente concentrado. Desse jeito,\nnão vai demorar para morrermos sufocados.{t177}
+17782|Gás ozônio altamente concentrado, sem dúvida.\nVamos sufocar se não fizermos alguma coisa.{t177}
+17884|Deve ser gás ozônio em alta concentração.\nMorte por sufocamento...{t147}
+17986|Gás ozônio altamente concentrado... Eu ficarei bem,\nmas a morte por sufocamento é iminente para os seres vivos.{t228}
+22733|Como parece haver quatro unidades emitindo gás,\ndevemos destruir todas antes que vocês pereçam.{t180}
+3893|O sistema do computador disse que eram quatro unidades.{t65}E aí, a gente destrói elas ou só respira fundo\ne fecha os olhos?{t121}
+3991|Teremos que destruir as quatro unidades de esterilização.{t116}
+4088|Pela mensagem automática, deve haver\nquatro unidades emitindo o gás. Destruam todas!{t165}
+8379|A gente tem que entrar\nnaquela câmara de ventilação ali!{t108}
+8469|Olhem, uma câmara de ventilação! Vamos entrar ali!{t99}
+8561|Há uma câmara de ventilação ali! Entrem!{t94}
+8658|Uma câmara de ventilação ali! Vamos entrar!{t114}
+8755|Há uma câmara de ventilação ali.\nVocês devem entrar imediatamente.{t137}
+17683|Rápido, fecha isso!{t55}
+17783|Feche isso logo!{t51}
+17885|Fechem, agora!{t58}
+17987|Fecha, rápido!{t49}
+22444|(respirando ofegante){t97}
+22544|(respirando ofegante){t169}
+22650|(respirando ofegante){t243}
+22734|(respirando ofegante){t160}
+22839|(respirando ofegante){t194}
+3992|Não adianta ficar aqui.\nA gente tem que destruir todas aquelas unidades.{t127}
+4178|Temos que destruir aquelas unidades.\nE descansar aqui não vai resolver.{t133}
+4268|Não adianta ficarmos aqui.\nTemos que destruir todas as unidades.{t144}
+4356|A gente tem que dar um jeito naquelas unidades.\nNão dá pra ficar só aqui.{t128}
+8562|Me deixa entrar, porra!{t67}
+8659|Abra!{t47}
+8756|Abra! Agora!{t61}
+8842|Me deixa entrar!{t53}
+13114|Que porra é essa?{t43}
+13203|Qual é o seu problema, Dan?!{t62}
+13292|Pelo amor de Deus, Dan!{t67}
+13370|Dan, o que você tá fazendo?{t85}
+8843|Beleza, menos um!{t73}
+8926|Essa é a primeira.{t55}
+9009|Muito bem, uma!{t47}
+9092|Já é uma.{t48}
+9182|Primeira unidade desativada.{t69}
+13293|Menos dois!{t50}
+13371|São duas!{t39}

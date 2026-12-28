@@ -1,0 +1,88 @@
+1595|Um dispositivo militar que engana os sensores\nópticos dos robôs inimigos usando uma curta\ngravação de imagem 3D a laser para projetar um\nholograma em partículas especiais. Difícil de usar\nem lugares com vento ou corrente de ar, porque\nprecisa de certo volume de partículas para\nprojetar a imagem.
+1686|Uma granada que gera um pulso \nde campo eletromagnético localizado \nque causa pane e danifica \nos circuitos eletrônicos próximos.  \nSistemas robóticos sem proteção\ninstalada ficam inoperantes.
+1770|Um lança-foguetes multiuso de ombro criado\npela Organização Europeia de Desenvolvimento\nIntegrado de Armas para a infantaria. Eficaz\ncontra veículos blindados e robôs, e também\ncontra aeronaves lentas em baixa altitude.\nGraças ao peso leve e à montagem rápida,\nàs vezes é usado por equipes de operações\nespeciais em missões de infiltração quando\nprecisam de mais poder de fogo.
+1855|Conhecido pelo apelido de "Flautista", este\nlança-foguetes portátil foi feito no começo pela\nResistência com materiais fáceis de conseguir,\ncomo canos de aço. Várias melhorias o\ntransformaram numa arma contra veículos\nblindados que virou peça-chave da\nResistência.
+1944|Uma metralhadora Gatling elétrica feita pela\nMitsuzawa Heavy Industries. Criada para as\nunidades robóticas de segurança do Ministério e\nalimentada pelas mesmas células de combustível\ndos robôs. Sua cadência de tiro assustadora às\nvezes é usada para reprimir a Resistência.
+2035|Criado pela Mitsuzawa Heavy Industries, este\nlança-foguetes dispara foguetes em sequência.\nEquipamento padrão dos robôs Hercules do\nMinistério. Eficaz em ataques e contra posições\ninimigas. Os foguetes de calibre pequeno\nsão mais fracos que os comuns,\nmas a capacidade de disparar um atrás do outro\no torna eficaz para dominar uma área\nespecífica.
+2131|Um míssil antiaéreo portátil feito pela empresa\namericana Millennium Dynamics. Usa guiagem\n"dispare e esqueça" com sensores acústicos e\ninfravermelhos combinados para derrubar\naeronaves em voo baixo, como helicópteros.\nServe para missões longas graças a uma\nbateria que se recarrega com células solares.
+2228|Um escudo à prova de balas usado pelos robôs\nde segurança do Ministério do Interior contra\ntumultos. Segura até balas de grosso calibre\ngraças a um projeto em camadas que combina\nfibras sintéticas de reforço com um material\ncomposto de partículas de metal e\nresina termoplástica.
+2323|Uma metralhadora pesada criada em conjunto\npela Pesquisa de Tecnologia de Defesa e pelo\nInstituto de Pesquisa de Tecnologia de Segurança\ndo Ministério do Interior contra alvos levemente\nblindados e aeronaves em voo baixo. Pode ser\nmontada em blindados e controlada à distância\ncom uma unidade especial. Muito usada como\narma de blindados ou na defesa de posições.
+2403|Uma bateria antiaérea antiquada que a\nResistência usa contra robôs grandes. O\nprojeto único usa pólvora e um mecanismo\nde blowback que dispara balas perfurantes\npelos dois canos ao mesmo tempo, mas demora\npara recarregar depois do tiro. O poder\nde ataque altíssimo é compensado pela\nnecessidade de recarregar na mão depois.
+8875|Drone V-501
+8956|Cápsula de Transporte V-3250
+9038|Robô de Vigilância Tipo L
+9126|Andador Pesado V-B5770
+9218|Robô de Reconhecimento em Enxame A-SR1344
+9305|Drone V-501-V
+9390|Soldado Pesado V-3500
+9485|Aeronave de Alta Mobilidade V-2300
+9568|V-R100 Widowmaker
+9654|Infiltrador V-550
+9726|Unidade Alfa série A-100
+9801|Fortaleza Móvel V-B62010
+9882|Drone Aéreo V-1520
+9969|Aeronave de Ataque V-3400
+10043|Mina Terrestre A-875
+10136|Agarrador A-750
+10303|Unidade Beta série A-300
+10393|Sistema de Assalto Rodoviário V-6000
+10469|Obuseiro Móvel T-R3180
+10544|Unidade Sentinela Móvel V-3100
+10630|Robô de Segurança A-1000
+10702|Aríete Urbano A-4500
+10789|Robô de Serviços Multiuso A-544
+10864|Sistema Rolo Pesado V-8900
+10958|Unidade de Operações Especiais A-44
+11041|Guindaste Inteligente \nA-IC545
+11137|Robô-Caixa de Segurança A-470
+11224|Sistema Robótico de Canhão de\nPartículas Carregadas A-X1004
+11312|Desconhecido
+11394|Guardião Tipo Canino A-K9
+11477|PE-08B\nExoesqueleto Motorizado
+11556|PE-08BE\nExoesqueleto Motorizado
+13502|Assault Shooter
+13595|Whirler
+13687|Watcher
+13783|Grand Lancer
+13883|Needle Bug
+13985|Rapid Shooter
+14081|Hercules
+14174|Iron Whales
+14265|Deadeye
+14362|Golem
+14446|Alfie
+14542|Spider
+14639|Condor
+14734|Iron Raptor
+14834|Creeper
+14919|Simian
+15026|Betty
+15122|Roadie
+15210|Artilharia Móvel
+15294|Tube Gunner
+15375|Jarhead
+15468|Gorilla
+15558|Crab
+15649|Tsar Runner
+15744|Shinobi
+15834|Medusa
+15943|Gunbox
+16040|Gaussius
+16127|Protótipo de\nHollow Children
+16213|Cerberus
+16390|Cuirass-1
+16488|Cuirass-Assault
+18281|Robô policial multiuso criado pela\nBergen Corp. A Amada Corporation os\nfabrica sob licença para o Ministério\ndo Interior. Muito usado em ações\npoliciais e espalhado por toda a\nCidade Alta. Usa um novo tipo\nexclusivo de célula de combustível,\ncujos detalhes são desconhecidos, que\npermite missões longas. Os robôs\ncompartilham dados entre si, o que\npermite ações táticas muito coordenadas.
+18357|Unidade aérea criada para melhorar\no tempo de resposta dos robôs\nmilitares e policiais. O tempo de voo\ne a velocidade são limitados, mas\nessas unidades são muito usadas para\nlevar robôs aonde são necessários.\nDá até para juntá-las em esquadrões\ncapazes de carregar robôs grandes.
+18443|Sistema aéreo não tripulado usado\nno Japão pela polícia e pelas\nForças de Autodefesa. Normalmente\nvoa em forma de anel, mas quando\nchega ao destino se divide em\ntrês partes, e cada uma entra\nem modo de reconhecimento autônomo.\nTem sensores ópticos, acústicos e\ninfravermelhos, além de outros\nsensores sobre os quais não há dados.
+18539|Robô militar grande criado dentro\ndo Conceito Estratégico Integrado de\nRobôs defendido pelo Ministério da\nDefesa. Projetado como uma plataforma\nmóvel alta, capaz de garantir um amplo\ncampo de visão até em áreas de\nconstruções densas, e feito para\ninvadir redutos da Resistência.
+18634|Robô de quatro patas para vasculhar\nespaços apertados. Criados pelo\nGrupo de Pesquisa de Robótica em\nEnxame da Amada Corporation, esses\nrobôs agem em conjunto por meio\nde uma rede de comunicação exclusiva.\nTambém são usados como batedores\nmilitares, e algumas versões trazem\num programa tático para atrapalhar\nas ações do inimigo.
+18718|Variante de alta mobilidade do\nAssault Shooter. Ao contrário do\nAssault Shooter, que o Ministério do\nInterior usa para manter a ordem nas\ncidades, o Rapid Shooter é feito para\nser enviado a áreas isoladas em\nemergências, sem apoio logístico.\nTem uma estrutura leve que\nprioriza a velocidade.
+18813|Robô de defesa nacional visto como\npeça central do Conceito Estratégico\nIntegrado de Robôs defendido pelo\nMinistério da Defesa.\nCriado como robô militar para\ndefender o país de invasões\nestrangeiras, e não para operações\nde segurança contra ameaças internas.\nGanhou vários acessórios de armas,\ninclusive armamento antitanque\ne antiaéreo.
+18905|Drone de combate aéreo projetado\npelo Ministério do Interior para\najudar a manter a ordem pública. Leva\naté seis Assault Shooters ou oito\nTube Gunners e consegue continuar\nno ar mesmo com um só motor\nfuncionando.
+18985|Robô criado para dar apoio de\nfranco-atirador em ataques. Cruza o\ntempo todo os dados dos próprios\nsensores com os dados da área de uma\nrede integrada para atualizar os\nalvos e disparar com precisão ideal.\nTido como o primeiro robô capaz de\nse prender em paredes e tetos.
+19058|Robô policial criado para ataques.\nTem várias camadas de blindagem\ncomposta de alto desempenho e\natuadores flexíveis reforçados.\nUsado na captura de guerrilheiros\nantigoverno e de criminosos\nviolentos. Acredita-se que ajam\nsozinhos usando um avançado\nprograma de combate corpo a corpo.
+19152|Robô de assistência projetado para\najudar as pessoas no dia a dia.\nFora de produção, esses robôs usam\num tipo antigo de bateria de\nníquel-hidrogênio e são bem lentos\ncomparados aos robôs de hoje por\ncausa da IA, que demora muito\npara tomar decisões. Há relatos\nesparsos de alguns ainda em uso\ngraças a peças tiradas de\noutros robôs.
+19245|Robô militar de várias pernas com um\nexcelente sistema de inteligência,\nvigilância e reconhecimento\n(ISR). O Ministério do Interior os usa\ncomo uma rede integrada de sensores\nespalhada pelo litoral e outras\náreas, mas as armas embutidas\npermitem que também sirvam\ncontra invasores. Também usado pelo\nCorpo de Robótica das Forças de\nAutodefesa Terrestres do Japão.
+19419|Drone de ataque não tripulado sem\nigual no mundo. Projetado para\natacar pessoas. A carga de armas\npode ser leve, mas tem excelente\nmanobrabilidade em baixa velocidade\ne altitude. Guerrilheiros que os\nviram em ação dizem que vários\ndrones agem juntos num esquadrão\ndifícil de detectar, porque atacam em\nsilêncio, planando de pontos\nmais altos.
+19509|Acredita-se que seja um robô de\nataque criado a partir de uma grande\naeronave de transporte não tripulada.\nUsado em barragens pesadas de fogo\nde supressão. Alguns são muito armados,\ncom vários canhões Vulcan ou\nminiguns, e também há relatos\nconfirmados de modelos que funcionam\ncomo porta-aviões de pequenas\nunidades aéreas não tripuladas.

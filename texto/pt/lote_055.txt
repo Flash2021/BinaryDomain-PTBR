@@ -1,0 +1,142 @@
+15999|Fica uma bebida por minha conta se a gente sair dessa!{t95}
+20010|Dan, eu ajudo você a recarregar.\nÉ só me avisar quando precisar de mais munição.{t122}
+20284|Chame-me quando precisar de mais munição.\nEu o ajudarei a recarregar.{t132}
+20378|Ei, eu ajudo a recarregar a arma quando precisar de munição.\nÉ só falar.{t137}
+15614|Chegou!{t43}
+15901|O inimigo chegou!{t61}
+16000|Temos companhia!{t52}
+18330|Dan! O que está fazendo?! Use a metralhadora!{t96}
+18596|Há algo errado, monsieur?\nUse a metralhadora, s'il vous plaît.{t145}
+18693|A metralhadora, Dan! Usa a metralhadora!{t97}
+9272|Dan! Qual é o seu problema?!\nSe você não usar a metralhadora, eu uso!{t147}
+9533|Monsieur, usarei a metralhadora\nse o senhor não desejar empregá-la.{t127}
+9618|Que porra é essa, Dan?!\nVou usar a metralhadora se você não usar!{t123}
+13947|Certo, vou trazer munição. Espere.{t93}
+14226|Oui, monsieur. Trarei mais munição.{t85}
+14323|Beleza. Mais munição chegando.{t82}
+15902|Acabei de recarregar para você.\nNão me chame até ela estar acabando.{t120}
+16173|Mas acabei de recarregar aquela arma para o senhor, monsieur.\nNão chame até que esteja acabando, s'il vous plaît.{t172}
+16261|Porra, acabei de recarregar essa merda.\nNão me enche até ela estar acabando.{t165}
+16853|Dan, terminei de recarregar a arma.{t68}
+17146|Recarga concluída, monsieur.{t75}
+17224|Beleza, terminei de recarregar a arma!{t86}
+18783|A minha munição está acabando. Dan, preciso de recarga aqui!{t112}
+19026|A munição desta metralhadora está acabando.\nMonsieur, poderia recarregá-la, s'il vous plaît?{t138}
+19115|Merda, a munição tá acabando.\nEi, Dan, que tal uma recarga?!{t135}
+3800|A base deles já era se ele avançar mais!\nAcerte com tudo o que temos!{t124}
+4269|O quartel-general deles está condenado se ele avançar mais.\nIntensifiquem o fogo!{t156}
+4361|Merda, a nossa base! Não, isso não vai acontecer!{t122}
+8472|Desse jeito, estamos acabados...!\nVocê não pode fazer alguma coisa?!{t111}
+8758|Estamos em grave perigo agora, monsieur.\nEspero algum aumento no ataque.{t138}
+8844|Tamo ferrado se isso continuar! Fogo...!\nContinua atirando!!!{t132}
+9360|Parece que finalmente ele se interessou por nós...\nQue honra...!{t120}
+9619|Parece que a gente tá irritando ele agora... Heh! Vem que tem!!!{t113}
+9699|Por favor, tenham cautela. Agora somos os alvos principais dele.{t127}
+10275|Ele trocou de alvo pra gente agora! Preparem-se pra diversão!!{t110}
+10520|O macaco idiota agora quer briga!\nVai pagar por mexer com a gente!!!{t128}
+10603|As leituras mostram que ele está mirando em nós.\nPor favor, não percam a concentração.{t154}
+11688|Funcionou melhor do que eu pensava! É a nossa chance!{t82}
+11957|C'est magnifique!\nEsta é a oportunidade perfeita para atacar!{t137}
+12053|Isso deu certo! Vamos acertar mais uns golpes!{t75}
+21226|Isso! Acertamos o braço dele! Continue!{t81}
+21546|Conseguimos desativar um apêndice.\nQueira continuar.{t148}
+21645|Isso aí! Arrancamos o braço dele!\nMas não afrouxa nem por um segundo!{t131}
+11859|Isso! A perna foi destruída!{t66}
+12151|O senhor tirou a seção da perna de combate.{t98}
+12245|Arrancamos a perna do desgraçado!{t66}
+20192|Dan, venha cá! Não consigo fazer isso sozinha!{t95}
+20482|Solicito a sua ajuda, monsieur.\nIsto é mais do que consigo dar conta.{t128}
+20583|Vem pra cá, Dan! Não dá pra fazer isso sozinho!{t97}
+6724|O inimigo está usando aquele contêiner como projétil,\nmonsieur!{t130}
+6819|Ele vai arremessar aquela coisa! Cuidado!{t89}
+16001|Argh! Me solta, seu macaco imundo do caralho!{t111}
+17685|Dan, o Shindo está em apuros! Você não pode fazer alguma coisa?!{t103}
+20379|Você salvou a minha vida. Eu achei mesmo que estava tudo acabado.{t144}
+20853|Valeu pela ajuda. Acho que agora te devo uma.{t95}
+2090|Dan! Vou salvar você! Aguente!{t74}
+2370|Estou indo resgatá-lo, monsieur.\nSó um momento.{t121}
+2440|Aguenta! Vou te tirar daí!{t91}
+6985|Parece que cheguei bem a tempo!{t84}
+7064|Bem na hora. Heh heh, agora você me deve.{t114}
+11107|Dan, atire na cabeça dele!{t63}
+11365|Mire na seção da cabeça do inimigo, monsieur!{t97}
+11443|Dan, mira na cabeça!{t72}
+16174|O senhor fez por merecer o título de Survivor!{t116}
+16262|Você se soltou sozinho. Tô impressionado!{t109}
+18171|Merda de lata-velha!{t110}
+23159|Está quente demais! Espere esfriar!{t83}
+163|A arma superaqueceu, monsieur.\nEla voltará a funcionar quando esfriar.{t148}
+268|Só superaqueceu! Espera esfriar!{t96}
+4642|A arma travou. Mantenha a calma e conserte!{t102}
+4925|A arma travou. Mantenha a calma enquanto a conserta.{t117}
+5019|A arma travou. Não pira, só conserta!{t96}
+3541|Certo, está recarregada! Atire!{t71}
+3801|Recarga concluída. Fogo à vontade.{t103}
+3897|Munição nova no lugar! Fogo!{t71}
+11603|Dan, isso é tudo o que temos!{t62}
+11860|Esta é a última munição, monsieur.{t86}
+11958|É tudo o que a gente tem! Mira direito!{t71}
+5441|Qual é a demora? Preciso de mais munição, agora!{t100}
+5674|Ainda preciso de mais munição, monsieur.\nPoderia fazer a gentileza?{t125}
+5755|Ei, ianque! Cadê a munição?!{t72}
+7065|Bem, aquele lata-velha foi bem persistente.{t97}
+11604|E você... Vejo que não tem problema nenhum em mandar\numa companheira ferida para o meio da ação.{t193}
+16350|Caso tenha esquecido, levei este tiro dando cobertura a você.{t112}
+21136|Ah, tudo bem.\nSerá que finalmente conseguimos despistá-los?{t133}
+2683|Parece que estamos correndo o tempo todo\ndesde que chegamos à Cidade Alta.{t115}
+7310|Mas não gosto do rumo que as coisas estão tomando.\nNem um pouco. E ainda não sei se podemos confiar no Shindo.{t187}
+11777|Claro que\nainda não sei até que ponto posso confiar em você também.{t116}
+16544|Vamos, devemos ir encontrar o Cain.{t74}
+21339|Quando soubermos que ele está bem, podemos tentar contatar o Charlie.{t102}
+2851|O quê, você confia mesmo no Shindo?{t67}
+7496|Ele está nisso pelo dinheiro. Sei que isso torna\nos motivos dele simples, mas também quer dizer que ele pode mudar de lado.{t141}
+11959|E nenhum de nós o conhece bem o bastante\npara confiar nele por completo.{t100}
+3167|Isso era para ser uma piada? E vamos deixar claro:\n"não é de confiança" vale para você também.{t159}
+7793|Você deveria saber disso.\nUm soldado acredita em apenas uma coisa: nas próprias habilidades...{t169}
+12152|...E imagino que essa atitude seja parte do\nmotivo de você ser o Survivor.{t104}
+3356|Bem, não se desculpe. Talvez não possamos confiar nele,\nmas pelo menos o Shindo está nos ajudando. Por enquanto.{t199}
+3628|Não sei bem o que você está tentando dizer.\nNão importa.{t116}
+17400|O quê? Acho que você não pode negar, Dan.\nMal paramos.{t145}
+22228|Mas não gosto do rumo que as coisas estão tomando. Nem um pouco.\nE ainda não sei se podemos confiar no Shindo.{t174}
+3712|Se isso era para ser uma piada, não estou com humor.{t99}
+8300|Mas não gosto do rumo que as coisas estão tomando. Nem um pouco.\nE ainda não sei se podemos confiar no Shindo.{t179}
+12899|O quê, você acha que estamos seguros agora? Não sei.\nAvançamos bem, mas...{t167}
+22546|Qual é o seu problema? Pare de brincadeira, por favor.\nAinda não estamos seguros.{t141}
+3996|E ainda não sei se podemos confiar no Shindo.{t85}
+8564|Desculpe, não entendi. Deixe para lá.{t112}
+13004|Mas não gosto do rumo que as coisas estão tomando. Nem um pouco.\nE ainda não sei se podemos confiar no Shindo.{t171}
+17887|Como você esquece rápido.\nÉ a última vez que levo uma bala por você.{t138}
+22739|Enfim,\nserá que finalmente conseguimos despistá-los?{t118}
+8759|Ah, muito obrigada.\nEu não salvei a sua vida uma vez?{t129}
+22952|Eu sei. Enfim,\nserá que finalmente conseguimos despistá-los?{t140}
+8929|Não se ache. Eu teria levado\na mesma bala pelo Charlie ou pelo Bo. Ossos do ofício.{t197}
+23160|Enfim, será que\nfinalmente conseguimos despistá-los?{t145}
+9095|O quê? Ah, deixe para lá. Enfim,\nserá que finalmente conseguimos despistá-los?{t169}
+18953|Aquele gorila era um macaco duro na queda. Mandou bem, Dan.\nVocê tá pegando fogo.{t142}
+557|Sabe, quando você terminar esse serviço,\nque tal a gente te contratar pra trabalhar pra nós?{t134}
+5286|A gente te recebe de carteira aberta.{t65}Um cara com as suas habilidades pode mudar\no jogo pra gente.{t109}
+9700|E a gente paga muito bem gente talentosa.\nO que me diz? Pode ser um belo negócio, né?{t186}
+14324|Pronto, fechado. Vou passar o recado pros meus chefes.{t105}
+19027|Mas primeiro vamos terminar esse serviço.\nA Faye e o Cain tão esperando a gente.{t147}
+748|O elevador é logo ali. Vamos.{t79}
+5366|O quê, não quer ver os seus amigos?{t86}
+9852|Não tô nem aí pros seus problemas pessoais.\nEu só recebo quando vocês estiverem seguros.{t146}
+14499|O elevador é logo ali. Vamos.{t83}
+19304|Do que você tá falando? Tá tudo certo, ianque.{t97}
+5600|Que pena, ianque. Aguenta e segue em frente.\nPelo menos a essa altura a gente já deve ter despistado eles.{t178}
+14698|Escuta, talvez seja diferente pros ianques, mas no Japão\nhomem não fala assim com outro homem. Certo?{t218}
+1196|O que você tá dizendo? Olha, esquece.{t107}
+10276|O quê, tô sendo direto demais pra você? Olha, não posso te obrigar.\nSó pensa no assunto.{t207}
+19756|O que isso quer dizer? Não tá interessado? Justo,\nnão posso te obrigar.{t185}
+1377|Mas primeiro vamos terminar esse serviço.\nA Faye e o Cain tão esperando a gente.{t150}
+6027|O quê? Só tô dizendo,\na gente ia gostar de ter um cara com o seu talento.{t144}
+15174|O quê? Todo aquele heroísmo lá atrás foi só sorte,\né isso? Porra, esquece.{t219}
+19922|Mas primeiro vamos terminar esse serviço.\nA Faye e o Cain tão esperando a gente.{t132}
+1558|O quê? Não tô te entendendo.{t95}
+6192|Só tô dizendo, a gente ia gostar de ter um cara com o seu talento.{t91}
+15259|O nosso oponente foi altamente desafiador, monsieur, non?{t110}
+19923|Mas o senhor está sem fôlego. Está bem?{t85}
+1738|Os dados do seu perfil indicam uma natureza habitualmente ousada\ne desafiadora. Este é um atributo positivo.{t190}Fico contente em ver que o senhor faz jus a ele.{t89}
+6271|Agora. Não detecto anormalidades nas proximidades.\nSugiro que alcancemos a Faye.{t182}
+10759|O senhor deveria saber, monsieur,{t38}que o ferimento que a mademoiselle sofreu\nno monotrilho ainda não parou de sangrar.{t148}
+15526|Também tenho dados insuficientes sobre o homem chamado Shindo.\nPortanto, a segurança da Faye é questionável em duas frentes.{t234}

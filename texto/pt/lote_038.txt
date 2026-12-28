@@ -1,0 +1,171 @@
+10432|Botão direcional esquerdo: alternar para ataque de força
+19830|Botão R2: mantenha pressionado para carregar
+6097|Botão R2: com a carga completa, solte para atirar
+14491|É disso que eu tô falando! Agora dá pra seguir em frente.{t104}
+19195|Esse bichão é poderoso pra caramba,\nmas gasta energia pra disparar.{t134}
+20176|Então não sai atirando que nem doido.\nGuarda pra quando precisar mesmo.{t145}
+913|Não dá pra disparar esse bichão sem energia.\nTem que carregar de algum jeito.{t152}
+5503|Dessa vez, sem errar!{t56}
+4164|Dan! Corre!{t50}
+8738|Vamos, mexe-se! Sem parar! Passa por cima deles!{t112}
+11351|Merda... Esses babacas nunca desistem?!{t83}
+18061|Ô! Qual é o seu problema?! Vamos!{t86}
+4628|Que porra é essa?! Pula logo!{t72}
+9077|Parado aí você não vai durar muito!{t94}
+16532|Cara, o lugar tá infestado de robôs de vigilância.\nSe eles virem a gente, já era.{t148}
+2842|Beleza, o plano é o seguinte: a gente avança na surdina,\nescondido nas sombras.{t176}
+16837|Que tal? Bom exercício, né?{t113}
+21726|Entrar em forma,\nsalvar o mundo... A gente sabe o que é prioridade.{t144}
+3247|Mas não tá quentinho.\nNão, pensando bem, que se foda o exercício.\nO negócio é voltar pra uma sopinha quente.{t276}
+5193|Eu tinha ouvido os boatos,\nmas não achei que o nível do mar tivesse subido tanto.{t129}
+7868|Merda! O navio-tanque tá escapando!{t75}
+12229|Rápido, antes que o portão feche!{t77}
+17129|Dan! O que você tá fazendo, cara?!{t88}
+21922|Não é hora de ficar de brincadeira!{t85}
+3436|Vem cá! Tô falando agora!{t80}
+4343|Agarra no navio-tanque, rápido!{t80}
+8038|Fácil, né? Agora é só relaxar. Segura firme, mano.{t140}
+17297|Beleza, serviço feito.{t88}
+21118|Tomara que do outro lado esteja um pouco mais tranquilo.\nMas eu duvido.{t145}
+22107|Beleza, vamos entrar.{t59}
+3695|Lento pra caralho!{t51}
+8284|Porra, não! A gente não vai conseguir!{t77}
+23143|Merda, ele te viu!{t63}
+4539|O que você tá fazendo?! Ele te descobriu, irmão!{t86}
+9078|Se esconde, rápido!{t44}
+13546|Dan, se esconde debaixo d'água!{t68}
+18398|Eles vão ver a gente se sair agora.\nFica quieto mais um pouco.{t111}
+23238|Dan, a gente tem que ficar escondido.{t79}
+4715|Fica parado ou eles vão ver a gente.{t76}
+9261|Dan, se protege, agora!{t65}
+13734|Merda, eles descobriram você!{t59}
+18588|Eu não falei pra ficar parado?!{t63}
+147|A gente não tem mais carta na manga, Dan, abaixa a cabeça!{t104}
+5006|Merda, reforços. Vamos vazar!{t89}
+9433|Ufa... Escapamos por pouco.{t94}
+14031|Agora a gente tem que correr pra recuperar o tempo perdido.{t85}
+18859|Pelo jeito,\no portão do mar vai abrir pra deixar o navio-tanque entrar.{t112}
+450|Aposto que dá pra pegar uma carona.{t58}
+5194|Tem que acertar o tempo direitinho ou a gente se fode.\nAgarra rápido. Pronto?!{t169}
+1813|É assim que se faz. Moleza.{t78}
+6421|Mesmo assim, foi meio espalhafatoso pra uma operação ultrassecreta.{t111}
+10829|Beleza... Vamos ficar na moita.\nA gente não faz ideia do que vai enfrentar aqui.{t145}
+11433|Dan, hora das pistolas de cabo.{t69}
+12398|Rápido, equipa.{t57}
+13360|Beleza, pensa nisso como o nosso elevador expresso.\nMira!{t136}
+15335|Beleza, lá vamos nós.{t52}
+639|Qual é, cara, engata isso! A gente não tem o dia todo!{t94}
+5349|A gente é alvo fácil aqui.\nEngata esse cabo, rápido!{t107}
+9762|Beleza, vamos passar por aqui sem perder tempo.{t84}
+8911|Ah, ei, é o meu aniversário, é?{t91}
+13361|Tô vendo que os convidados continuam chegando.\nPena que trouxeram armas em vez de presentes.{t148}
+23047|Dan! Granada neles!{t53}
+23239|Dan, aquele elevador é a nossa passagem!{t80}
+5195|Escuta. Dar comandos táticos é o segredo\npra sair daqui.{t135}
+9686|E aí, quer repassar como se faz?{t106}
+14213|Beleza, vamos repassar.{t65}
+19017|Só tô tentando ajudar.\nMas, se você prefere acabar logo com isso, por mim tudo bem!{t129}
+735|O quê? Não fica com vergonha.\nQue tal a gente repassar, só por garantia?{t150}
+5350|Beleza, hora do primeiro comando.{t74}
+9838|Quero que você diga "fire" agora.{t98}
+19196|Isso não é exatamente tática avançada, Dan. A palavra é "fire"!{t138}
+833|Qual é, dá a ordem pra atirar, cara.{t79}
+5588|Ah, esquece.{t52}
+10004|Daqui pra frente, é só dizer "fire" que tá feito, baby.{t124}
+14684|Beleza, agora a parte divertida.\nTenta gritar "charge" o mais alto que puder.{t175}
+19464|Uau, nunca tinha pensado nisso. Deixa comigo!{t107}
+1087|Dan, a palavra é "charge".{t86}
+5742|Qual é, eu quero partir pra cima!{t73}
+14871|Mas, daqui pra frente, uma ordem de avançar quer dizer\nque você quer chegar perto e rápido.{t139}
+19560|Mas, sabe como é, se preocupa um pouco com o seu parceiro.{t93}
+1274|A última tática que você precisa saber é "regroup". Tenta.{t124}
+6018|Saquei!{t33}
+10433|Não! Eu falei pra dizer "regroup".{t100}
+15164|Anda logo! Diz "regroup".{t80}
+19831|Ah, vai em frente então, né... Só não esquece\nde se comunicar quando for pra valer, beleza?{t163}
+1547|A gente tem que reagrupar quando você precisar da equipe\ndo seu lado.{t106}
+6098|Útil quando a gente se separa, lembra disso.{t96}
+10588|Tem um monte de outros comandos também,\nmas você vai aprendendo pelo caminho.{t130}
+16082|Durante o jogo, os comandos disponíveis ficam\nno menu Opções, em ***.
+20750|Às vezes, os membros da equipe podem recusar\nos comandos que você der.
+2435|Mas, quanto maior o nível de confiança deles,\nmenor a chance de recusarem comandos.
+6973|Se membros da equipe ficarem gravemente feridos ou\numa batalha der errado por causa de um comando seu,{}o nível de confiança deles vai cair.
+10352|Beleza, aperta esse botão aí, irmão.{t75}
+11270|Que recepção nada calorosa.\nPelo jeito, aqui é só trabalho e nada de diversão.{t150}
+12139|Beleza, lá vamos nós. Fica esperto.{t87}
+18768|Tá quieto pra cacete aqui. Fica de olho.{t113}
+19659|Merda! Eu sabia!{t51}
+22635|Dan, cuidado com o fogo da metralhadora!{t94}
+7774|Merda! Beco sem saída?!{t57}
+12140|Não tem algum jeito de passar por aqui?{t79}
+12568|Que porra é aquela? Algum tipo de painel de controle?{t90}
+22935|Isso aí, irmão, continua assim!{t71}
+736|Aposto que dá pra usar esse bichinho pra chegar do outro lado.{t98}
+1636|Deixa os inimigos comigo. Você se concentra naquele guindaste!{t104}
+2513|Saquei. Dá pra usar como ponte pro outro lado!{t124}
+4440|Opa, opa! Pro outro lado, irmão!{t79}
+8912|Bom trabalho! Vamos pro outro lado.{t101}
+18399|Por que tá demorando tanto, irmão?! Só faz!{t103}
+13930|Cara, eu preciso de um tempo desses babacas.{t84}
+15887|Beleza, nem sinal de mais latas-velhas.{t108}
+20660|Então sem pressa, irmão. Dá pra recuperar o fôlego.{t125}
+2359|A gente tá com certeza no caminho certo.\nLogo a gente sai daqui.{t119}
+6974|E aí, hora da atração principal.\nPronto pra festa?{t107}
+11352|É bom trabalhar junto de novo.\nDifícil acreditar que a gente ainda tá vivo depois de tanto tempo.{t173}
+16160|Mas tenho um palpite de que a gente vai sair dessa também.\nSacou?{t112}
+20838|Esse é o meu garoto. Vamos andando.{t73}
+2514|Se a gente ficar muito tempo por aqui,\neles vão mandar reforços.{t100}
+7131|Vai com calma agora. Nada de sair atirando correndo, tá?\nEsses latas-velhas são traiçoeiros.{t150}
+11512|Você vai na frente, irmão.{t54}
+16330|Qual é, cara, não brinca.\nIsso aqui é território inimigo.{t115}
+2758|Ah, cara, agora você tá me deixando sem graça.\nQual é, precisa de um abraço?{t117}
+11758|Ô, cara, que pesado.\nEu tô tentando ser o sensato aqui.{t121}
+16631|Não se preocupa comigo, cara.\nMantém o seu rabo longe de encrenca.{t104}
+2931|Qual é, perdeu a voz? Ah, esquece.{t98}
+11938|Que lenga-lenga é essa, cara? Esquece.{t82}
+21529|Não fica negativo comigo, Dan. Só tô tentando manter\no moral lá em cima, sabe? Mas que seja.{t170}
+12230|Opa, acordou com o pé esquerdo, foi?{t91}
+17034|Que seja, não tô escutando. Vamos andando.{t91}
+3338|Chega, cara. Já tô de saco cheio dessa merda.\nContinua assim e você vai ficar tirando bala minha do rabo.{t179}
+7953|Não precisa ficar emotivo comigo, irmão. São só\no Dan e o Bo, de volta pra chutar uns rabos robóticos.{t194}
+22010|Ah, agora você tá me deixando sem graça.\nQual é, precisa de um abraço?{t102}
+8193|Eu também te amo, irmão,\nmas isso aqui não é romancezinho de banca.{t111}
+22207|Que lenga-lenga é essa, cara? Esquece.{t91}
+12768|Fala direito, cara, você tá resmungando e o caralho.{t85}
+22429|O que foi? Eu falei alguma coisa errada?{t73}
+3981|Depois de todos esses anos, às vezes ainda não te entendo.\nMas tenho que dizer...{t128}
+17867|Não tem nada pra se desculpar, cara.\nTá tudo tranquilo até agora.{t130}
+8739|Qual é a sua, cara? Como eu disse,\na gente tá só começando aqui.{t117}
+13276|Depois de todos esses anos, às vezes ainda não te entendo.\nMas tenho que dizer...{t141}
+4344|Você leu a minha mente, irmão.\nÉ bom trabalhar junto de novo.{t120}
+8998|Você e eu,\na gente sempre teve um dom pra continuar vivo.{t109}
+18318|Fala direito, irmão.\nNão dá pra entender o que você tá resmungando.{t95}
+23240|Depois de todos esses anos, às vezes ainda não te entendo.\nMas tenho que dizer...{t135}
+10434|Ô, cuidado. Tem um cliente mal-encarado aqui.{t97}
+15075|Eles não param de vir!{t60}
+9434|Calma, irmão. Eles têm um monte de olhos lá fora.{t109}
+18860|Que tal? Blitz neles?{t69}
+543|Achei que você ia dizer isso. Tô pronto quando você estiver.{t92}
+1453|A gente vai assim que você abrir aquela porta.{t77}
+2360|Beleza, lá vamos nós! Fogo!{t98}
+5196|Saquei. Vamos com calma por enquanto.{t104}
+14214|Cria culhão, porra! Beleza, no meu sinal! Fogo!{t141}
+737|Hahah! Sucesso total!{t94}
+5351|Armas grandes e Big Bo: sempre uma combinação vencedora.{t125}
+9839|Então, não foi uma estratégia tão vencedora assim, né?\nUsa a cabeça da próxima vez!{t143}
+10090|Porra, cara! Bem pensado!{t64}
+14685|É a nossa chance! Passa o rodo neles!{t82}
+17868|Pelo jeito, a gente vai ter que abrir esse portão do caralho.{t101}
+18769|Ele só abre se a gente puxar essas alavancas juntos.\nBeleza, vamos puxar.{t148}
+22529|Temos companhia. E não tá com cara de amigável.{t106}
+2932|O portão tá fechando, mas bem devagar!{t86}
+7776|Então vamos fincar o pé e manter esses otários do lado de fora!{t89}
+11179|Ufa, essa foi por pouco.{t76}
+11678|Primeiro o mais importante! Se protege!{t80}
+16434|Merda. Isso é ruim. Tem que fazer alguma coisa...{t107}
+20178|Dan, olha só, lá em cima.{t79}
+21119|Parece que eles usam um guindaste aqui.{t72}
+22208|Aposto que dá pra usar ele pra jogar aquele contêiner\nem cima do desgraçado!{t107}
+1893|Tem que ter um painel de controle por aqui.\nVamos achar!{t119}
+6340|Bo, achei o painel de controle!{t70}
+1991|Beleza, usa ele pra jogar aquele contêiner em cima do filho da mãe.{t114}

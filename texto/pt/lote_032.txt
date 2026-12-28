@@ -1,0 +1,262 @@
+10264|Eu tenho cara de contador?\nPõe na conta do Charlie.
+11260|Era tudo que eu precisava saber.
+11671|É um prazer fazer negócio com vocês.
+12127|Queria poder dizer o mesmo.
+13085|Certo, Yoshiki. Mostra o caminho.
+14114|Yoshiki?
+14485|Qual é o problema?
+14673|Andou enchendo a cara de novo?
+15065|Todos vocês, fiquem onde estão.
+15979|Só pode ser sacanagem!
+17024|Não entendo...
+17962|Cuidado!
+19826|Shindo! O seu homem era um Hollow Child... 
+20259|Um lata-velha!\nTemos que sair daqui, agora!
+20742|Mifune!
+21715|Esquece ele! É atrás da gente que eles estão!
+22816|Isso é que é estragar o clima...!
+536|Shindo!
+1445|Vamos, por aqui!
+9342|O que tá acontecendo?{t45}
+10172|O que parece? Chega pra lá!{t77}
+10995|Não, não, não... Isso não fazia parte do trato!{t73}
+11836|Reclama com o Mifune... Se ele sair vivo daqui!{t112}
+12870|Eu dirijo, você cuida daqueles robôs!{t88}
+13827|Dan, rápido! Entra!{t76}
+14771|Tá esperando o quê? Vamos!{t72}
+15782|Rápido, Dan! A gente tem que sair daqui!{t83}
+10821|Certo, prontos pra ir?
+11672|Merda... Só dirige!
+2925|Opa, vai com calma aí, parceiro.
+3431|Ei, tudo bem?
+3872|Yoshiki...
+4808|Não se culpa.
+5183|Os Hollow Children são feitos pra enganar todo mundo... até eles mesmos.
+5342|É doentio pra caralho.
+5664|Ele tava com a gente fazia quase dez anos!
+6172|O Ministério sabia onde a gente estava o tempo todo!
+6607|Não, acho que o Ministério não está envolvido.
+7049|Aqueles robôs pesados eram modelos da Amada, não do governo.
+7475|Achei que a Amada era unha e carne com o Ministério.
+8365|Talvez não sejam tão próximos quanto pensávamos.
+9343|O que você tá tramando, seu filho da puta?
+10173|Vocês vieram atrás do Amada?
+10579|Vão apagar ele?
+10996|Não, a gente quer ele vivo.
+11081|Agora tá bem claro que é ele\nque vem violando a Nova Convenção de Genebra.
+11933|Ha! Eu sabia!
+12392|Vocês eram uma Rust Crew!
+12871|Ahn... Não.
+13828|Relaxa, ianque. Eu sei guardar segredo.
+14300|O Amada vai se arrepender de ter destruído o nosso esconderijo!
+14959|Porra. É aquele policial de novo!
+15881|São caminhões da Amada Corporation, senhor.
+16326|Deve ser para lá que eles estão indo.
+16827|Eu sabia!
+17861|Sabia, sim, senhor. Qual é o plano?
+18761|Quero todos os esquadrões disponíveis, todos eles,
+19186|desviados para a Amada agora mesmo!
+19651|Essa escória de Genebra chega e trata a nossa cidade\ncomo se fosse o campo de batalha particular deles.
+20077|Para mim, chega!
+20559|Lá se vai o jeito mais seguro de entrar!\nO Charlie precisa arrumar um contato clássico melhor!
+21623|Como você disse... 
+22101|o Mifune é só um bandido da yakuza à moda antiga.
+22625|Juro, se ele sobreviveu lá atrás, eu mato ele!
+351|Hoje é um ótimo dia pra morrer, ianque!
+906|Mostra pros tiras do que a gente é capaz!
+19458|Lá está... 
+19904|O prédio da Amada!
+20357|É... Acho que não tem como errar.
+21308|Base para Beetle 2. Estão ouvindo?
+22305|Beetle 2 para a base! Por onde o senhor andou, major?
+136|Tentando falar com vocês. O rastreador mostra vocês fora da Amada. \nO Charlie e os outros estão a caminho do encontro.
+1080|Entendido. Beetle 2 desligando.
+1984|Merda, cuidado!
+3873|Merda! Eles estão bloqueando a nossa rota!{t73}
+4809|Então vamos fazer eles se arrependerem.{t70}
+12763|Cain! Você consegue acessar as artilharias móveis?
+13724|Oui, mademoiselle.
+14674|Então faça isso e exploda aquele portão!
+15593|Dan, vá com o Cain! Eu dou cobertura daqui!
+17566|Assumi o controle da artilharia e transmiti o monitor de mira.\nAgora você pode controlar o canhão principal pelo seu PDA.
+18482|Excelente!
+19552|Dan, rápido!
+20462|Belo tiro!
+21426|Isso aí! Todo mundo pro portão!
+6513|Não acredito.
+7380|Mais uma parte do plano, senhor?
+8276|Quero ver se vai achar graça quando eu te mandar de volta pro trânsito. 
+9159|Sargento Kurosawa! Responda!
+10174|Comissário! Senhor!
+10997|Retire-se imediatamente!
+11425|Deixe o resto com a segurança da Amada! 
+11837|Senhor, esta é a minha jurisdição!
+12393|Que autoridade a Amada pode ter? 
+12872|Esta ordem vem direto do Ministério do Interior!\nAgora recue! 
+13829|Estou arriscando o pescoço aqui!
+14301|E quer que eu simplesmente vá embora?
+14772|Não cabe a você questionar ordens, sargento!
+15157|O Ministério reconhece a sua contribuição,\nmas agora você deve encerrar a perseguição!
+15417|Não entre no prédio da Amada!
+15783|...Sim, senhor... Ngg...
+16729|Dá pra acreditar nisso?
+17656|Acreditar no quê, senhor?
+18147|Desculpe, não ouvi nada; muita interferência no rádio.
+18675|Sabe, isso não vai ajudar nada a sua carreira. 
+19553|Tá brincando? 
+19990|Eu não perderia um confronto desses por nada.
+20463|Admito, policial, eu te julguei mal.
+21521|Permissão para falar livremente, senhor?
+22524|Concedida.
+248|Pra um detetive... você não é muito observador.
+1182|Cuidado, policial, o trânsito está a um passo.
+1721|Agora leve a gente pra dentro!
+3239|O nosso horário de atendimento já terminou por hoje. 
+3691|Por favor, deixe uma mensagem ou volte amanhã.
+5184|Dan! Abaixa!
+7860|São duas que você me deve.
+8729|Base para Beetle 2.
+9071|Vocês têm dois objetivos: 
+9256|primeiro, precisamos de provas de que a Amada está produzindo Hollow Children.\nSegundo, tragam o Amada... vivo. Entendido?
+9597|E se ele resistir?
+10498|Então usem a iniciativa.\nQualquer um de vocês consegue dominar um velho como aquele,
+10900|e precisamos detê-lo para interrogatório.
+11340|Quando estiverem com ele, vamos buscar vocês.
+12214|Entendido, base. Beetle 2 desligando.
+13186|Localizei uma instalação de produção experimental, monsieur. 
+13725|Bem no centro do complexo, no andar de P&D.
+14203|Parece bom. Vamos.
+15158|Espera.
+16076|Tô sentindo cheiro de lata-velha...
+17202|Não estou vendo nada...
+19737|Monitores de segurança. Isso pode ser útil.
+20651|Um de nós devia ficar aqui e coordenar.
+21111|Não adianta sair correndo às cegas.
+21716|Exatamente o que eu estava pensando.
+22717|Deixa comigo. Vou passando as novidades pelo rádio.
+440|Deixa o rádio ligado. Eu guio vocês.
+1446|Vou mantê-lo informado pelo rádio, monsieur. Bonne chance!
+2353|A gente se reencontra aqui em cima quando descobrir como é este lugar.
+2750|Enquanto isso, vocês dois vêm comigo. Foi mal.
+3240|Pelo jeito, a gente tirou o palitinho mais curto.
+4246|Eu nunca tive muita sorte.
+5185|Acabou a pausa, Shindo.\nVamos subir de elevador. Encontra a gente depois.{t132}
+6011|Acabou a pausa, Faye.\nVamos subir de elevador. Encontra a gente depois.{t122}
+6886|Acabou a pausa, Cain.\nVamos subir de elevador. Encontra a gente depois.{t142}
+7772|Beleza.{t31}
+8730|Entendido.{t37}
+9598|Compreendido, monsieur.{t50}
+13086|O que você acha que eles fazem aqui?{t62}
+14025|Não sei, e não me importa.{t107}
+21717|Silêncio demais aqui.
+22200|Cain, você está captando alguma coisa?
+22718|Oui, monsieur...
+23232|A necessidade de se abaixar!
+15066|E agora?
+15980|Parados, em nome da lei!
+16931|Vocês estão todos presos!
+17371|Agora, larguem as armas!
+17862|Alguma ideia brilhante?
+18851|Eu tava torcendo pra você ter um plano.
+19738|Devo me autodestruir, monsieur?
+20652|Cain, o seu senso de humor é péssimo.
+22719|Eu mandei largar as armas!
+22926|Eu preferia não matar vocês, 
+23134|principalmente a moça, 
+45|mas vou matar se não vierem por bem!
+907|O Beetle 1 e a equipe dele chegam até vocês em cinco minutos.
+1447|Cinco minutos tarde demais, major. Temos um problema aqui.
+2354|É o seu chefe?
+2751|Diz pra ele que todos os soldadinhos dele estão presos!
+3241|Vocês não podem se deixar capturar, sargento.
+4247|Só me dá um minuto. Vou pensar em alguma coisa.
+5186|Este é o último aviso!
+6012|Que diabos? Policial! O que está acontecendo?
+6968|Senhor, perdi o contato com o QG da polícia...
+7861|Major? O que está acontecendo?
+8731|Beetle 2... na escuta, não consigo... aconteceu... recebendo, câmbio?
+9599|Que se foda. 
+10079|Corre!
+10499|Eu não aconselharia isso.
+11341|Quem é você?!
+12215|Espera um segundo...
+13268|Amada?!
+14204|O que você fez com os meus robôs?
+15159|Você recebeu ordem de se retirar, sargento Kurosawa.
+15594|Do próprio ministro do Interior, nada menos.
+16157|E foi você que mandou ele fazer isso.
+17121|Não seja ridículo.
+17469|Aquelas crianças da Nova Ordem acham \nque, na minha idade, eu só quero ficar em paz. 
+17657|Na verdade, eu gosto de um pouco de companhia de vez em quando.
+19094|Chega dessa merda! Você vem com a gente, velho!
+19991|Largue a arma!
+20928|Por que você não faz o mesmo?
+22004|Aí poderemos todos conversar de maneira civilizada.
+23040|Para... por favor...
+727|O que você está fazendo com ele?
+1630|"Ele"? Uma escolha de palavras curiosa para um soldado da Rust Crew.
+1888|Concentrei a IA da máquina no conceito de "sofrimento".
+2592|Foi bem fácil: \nele é um modelo da Bergen, e eles roubaram muito do código de mim.
+3527|Me... ajuda...
+352|Dan, pare!
+822|Pare!
+8633|Droga, Amada, já chega!
+9517|Agora, não faça nenhuma besteira.
+9683|Viemos levar você com a gente pra Genebra.
+10342|Eu nunca faço besteira, sargento Marshall.
+10735|E por que Genebra está tão interessada em mim?
+11175|Acho que você sabe muito bem por quê.
+11673|Você criou Hollow Children! Violou a Cláusula 21!
+12128|Só isso?
+12476|Veja, você está deixando um velho nervoso.
+12661|Abaixe a arma.
+13087|Acho que não.
+14026|Não foi um pedido, sargento.
+15981|Faye!
+16932|Cain, seu filho da puta inútil.
+17963|Bonsoir, monsieur.
+16933|Dan! Para!
+17863|Por favor, para...
+18852|Ele devia ter parado...
+19187|Você estava chorando, 
+19372|ele devia ter feito alguma coisa...
+19739|É só um robô, meu amor.
+20078|Já acabou.
+20260|Me dá o taco...
+2271|Já não era sem tempo, bela adormecida.
+3141|Mas que... Um depósito de lixo?
+4066|Cadê a Faye?
+5001|O Amada levou ela; velho safado.
+5501|Largou a gente aqui.
+5925|Ele não levou o meu fone...
+6794|Também não levou todas as nossas armas.
+7208|Ei. Você consegue chamar alguém?
+7683|Não. Devemos estar fundo demais no complexo pra eu ter sinal.
+8634|Isso resolve um mistério.
+9518|Que diabos você tá fazendo aqui com a gente? Você é policial, né?
+10343|Eu também tô me perguntando isso.
+11261|O grande detetive, totalmente perdido! Hah!
+12129|Ah, e você tá se saindo muito bem, né?
+12477|Me diz, Shindo...
+12662|Como anda o seu esconderijinho? HEIN???!!!
+13088|Seu filho da puta!!
+13541|Perfeito.
+14115|Droga.
+15068|Ei, mocinhas!
+15418|Que tal a gente se concentrar em sair daqui\nem vez de ficar se estapeando que nem um bando de criancinhas?
+15595|Então, onde exatamente fica esse... esse lugar?
+15982|Deve ser um dos andares de baixo, com todas essas calhas.
+16327|Mas?
+16526|Por que eles deixaram a gente aqui, afinal?
+17025|Em vez de simplesmente matar a gente. Eu sei. 
+17470|Talvez eles tenham outros planos pra gente.
+17964|É... planos de deixar esses latas-velhas acabarem com a gente!
+19740|Tem certeza que não tem um robô na sua árvore genealógica?
+20743|É... Você faz umas loucuras incríveis, Dan.
+21718|Vai se catar. Eu nasci em Nebraska, tenho pai e mãe,\neu só malho muito, tá bom?!
+22720|Podem ser memórias falsas.
+137|Já vi filmes assim.
+629|Escuta! Droga,
+989|se eu fosse um lata-velha, o Amada podia ter me desligado 
+1183|que nem fez com o Cain!
+1541|.....Agora, vamos ao trabalho!

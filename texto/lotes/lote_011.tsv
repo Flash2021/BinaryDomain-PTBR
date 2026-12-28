@@ -1,0 +1,89 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+1595	27520	A military device that deceives an enemy\nrobot's optical sensors by using a short 3D\nlaser image recording to project a hologram\nonto special particles. Difficult to use in windy\nareas or anywhere there is an airflow because\nit requires a certain volume of particles to\nproject the image.		
+1686	27521	A grenade which generates a \nlocalized electromagnetic field \npulse that malfunctions and \ndamages nearby electronic  circuitry. \nRobotic systems without protective\nsystems installed will become inoperative.		
+1770	27522	A shoulder-fired multipurpose RPG launcher\ndeveloped by the European Organization of\nIntegrated Weapons Development for use by\ninfantry. Effective against armored vehicles and\nrobots, as well as low-altitude slow-flying\naircraft. Thanks to its light weight and quick\nset up, it is sometimes used by spec ops teams\nin infiltration missions when they need to\naugment their firepower.		
+1855	27523	Known by its nickname "Piper," this portable\nRPG launcher was originally produced by the\nResistance using materials they could readily\nobtain, such as steel pipes. Several\nimprovements have enabled it to evolve into an\nanti-armored vehicle weapon that is a\nmainstay among the Resistance.		
+1944	27524	An electrically operated Gatling gun made by\nMitsuzawa Heavy Industries. Developed for use\nby Homeland Affairs' robot security units, and\npowered by the same fuel cells used by robots.\nIts fearsome rate of fire is sometimes used in\nsuppressing Resistance forces.		
+2035	27525	Developed by Mitsuzawa Heavy Industries, this\nrocket launcher is capable of continuous RPG fire.\nStandard equipment on the Ministry's Hercules\nrobots. Effective for assault operations and\nattacking enemy positions. The small caliber\nRPGs it uses are less powerful than ordinary\nRPGs, but its ability to fire one after another\nmakes it effective for bringing a specific area\nunder control.		
+2131	27526	A portable anti-aircraft missile made by the U.S.\nfirm Millennium Dynamics. Employs fire-and-\nforget guidance based on acoustic/IR\ncompound sensors and seekers for bringing\ndown low-flying aircraft, such as helicopters.\nCan be used on extended missions thanks to a\nbattery that charges via built-in solar cells.		
+2228	27527	A bulletproof shield used by the Ministry of\nHomeland Affairs' security robots in riot\ncontrol. Capable of stopping even large caliber\nbullets thanks to a layered design combining\nreinforcing synthetic fibers with a composite\nmaterial made from metal particles and\nthermoplastic resin.		
+2323	27528	A heavy machine gun developed jointly by\nDefense Technology Research and the Ministry\nof Homeland Affairs' Security Technology\nResearch Institute for use against lightly\narmored targets and low-flying aircraft. Can be\nmounted on armored vehicles and remotely\ncontrolled with the addition of a special unit.\nOften used as weapon mounted on armored\nvehicles or used in the defense of a position.		
+2403	27529	An outdated anti-aircraft machine gun battery\nthe Resistance uses against large robots. Its\nunique design incorporates gunpowder and a\nshell-case blowback mechanism that fires\narmor-piercing rounds from two barrels at\nonce, but it takes time to reload after firing. Its\nvery high attack power is offset by the need to\nmanually reload the ammunition afterward.		
+8875	27600	V-501 Drone		
+8956	27601	V-3250 Transport Pod		
+9038	27602	L-Type Surveillance Bot		
+9126	27603	V-B5770 Heavy Walker		
+9218	27604	A-SR1344 Swarm Recon Bot		
+9305	27605	V-501-V Drone		
+9390	27606	V-3500 Heavy Soldier		
+9485	27607	V-2300 High-Mobility Aircraft		
+9568	27608	V-R100 Widowmaker		
+9654	27609	V-550 Infiltrator		
+9726	27610	A-100 series Alpha Unit		
+9801	27611	V-B62010 Mobile Fortress		
+9882	27612	V-1520 Aerial Drone		
+9969	27613	V-3400 Gunship		
+10043	27614	A-875 Land Mine		
+10136	27615	A-750 Grappler		
+10303	27616	A-300 series Beta Unit		
+10393	27617	V-6000 Highway Assault System		
+10469	27618	T-R3180 Mobile Howitzer		
+10544	27619	V-3100 Mobile Sentry Unit		
+10630	27620	A-1000 Security Bot		
+10702	27621	A-4500 Urban Ram		
+10789	27622	A-544 Multipurpose Services Robot		
+10864	27623	V-8900 Heavy Roller System		
+10958	27624	A-44 Special Ops Unit		
+11041	27625	A-IC545 \nIntelligent Crane 		
+11137	27626	A-470 Security Box-Bot		
+11224	27627	A-X1004 Robotics Charged-\nparticle Gun System		
+11312	27628	Unknown		
+11394	27629	A-K9 Guardian Canine Type		
+11477	27630	PE-08B\nPowered Exoskeleton System		
+11556	27631	PE-08BE\nPowered Exoskeleton System		
+13502	27650	Assault Shooter		
+13595	27651	Whirler		
+13687	27652	Watcher		
+13783	27653	Grand Lancer		
+13883	27654	Needle Bug		
+13985	27655	Rapid Shooter		
+14081	27656	Hercules		
+14174	27657	Iron Whales		
+14265	27658	Deadeye		
+14362	27659	Golem		
+14446	27660	Alfie		
+14542	27661	Spider		
+14639	27662	Condor		
+14734	27663	Iron Raptor		
+14834	27664	Creeper		
+14919	27665	Simian		
+15026	27666	Betty		
+15122	27667	Roadie		
+15210	27668	Mobile Gun		
+15294	27669	Tube Gunner		
+15375	27670	Jarhead		
+15468	27671	Gorilla		
+15558	27672	Crab		
+15649	27673	Tsar Runner		
+15744	27674	Shinobi		
+15834	27675	Medusa		
+15943	27676	Gunbox		
+16040	27677	Gaussius		
+16127	27678	Prototype\nHollow Children		
+16213	27679	Cerberus		
+16390	27680	Cuirass-1		
+16488	27681	Cuirass-Assault		
+18281	27700	A multipurpose law-enforcement\nrobot developed by Bergen Corp.\nAmada Corporation manufacturers\nthem under license for the Ministry\nof Homeland Affairs. Widely used in\npolice actions and deployed\nthroughout the Upper City. Employs\na new proprietary type of fuel cell,\nthe details of which are unknown,\nenabling long deployments. Data is\nshared between robots, enabling\nhighly coordinated tactical action.		
+18357	27701	An aerial unit developed for\nenhancing the response time of\nmilitary and law enforcement\nrobots. Its flight time and speed are\nlimited, but these units are widely\nused in transporting robots to\nwhere they are needed. They can\neven be combined into squads\ncapable of carrying large robots.		
+18443	27702	An unmanned aerial system\nemployed within Japan by law\nenforcement and the Self-Defense\nForces. Normally takes on a ring\nshape as it flies about, but when it\nreaches its destination, it splits into\nthree parts, each of which enter\nautonomous scouting mode. Has\noptical, acoustic, and IR sensors, as\nwell as other sensors for which no\ninformation is currently available.		
+18539	27703	A large military robot developed as\npart of the Integrated Robot\nStrategic Concept advocated by the\nMinistry of Defense. Designed as a\ntall mobile platform that can secure\na wide field of view, even within\nareas with dense construction, and\nintended for use in breaking into\nResistance strongholds.		
+18634	27704	A tetrapod robot for searching\nconfined spaces. Developed by\nAmada Corporation's Swarm\nRobotics Research Group, these\nrobots exhibit highly collaborative\nbehavior by means of a proprietary\ncommunications network. Also used\nas military scouts, with some\nversions loaded with a tactical\nprogram for impeding enemy\nactions.		
+18718	27705	A high-mobility variant of the\nAssault Shooter. In contrast to the\nAssault Shooter, which the\nMinistry of Homeland Affairs uses\nfor urban peacekeeping, the Rapid\nShooter is intended to deploy to\nisolated areas in emergency\nsituations without logistical support.\nIt is constructed with a lightweight\nframe that prioritizes speed.		
+18813	27706	A national defense robot seen as the\ncore component of the Integrated\nRobot Strategic Concept advocated\nby the Ministry of Defense.\nDeveloped as a military robot to\ndefend against invasions from\nabroad, rather than carry out\nsecurity operations against internal\nthreats. A variety of weapon\nattachments has been developed,\nincluding anti-tank and\nanti-aircraft weaponry.		
+18905	27707	An aerial combat drone designed by\nthe Ministry of Homeland Affairs to\nhelp keep public order. They can\ncarry up to six Assault Shooters or\neight Tube Gunner units and can stay\nin the air with even one operable\nengine.		
+18985	27708	A robot developed for sniper\nsupport during assault operations.\nConstantly crosschecks data from\nits own sensors with area data from\nan integrated data network to\nupdate target data and provide\noptimal sniper fire. Believed to be\nthe first robot with the ability to\nanchor itself to walls and ceilings.		
+19058	27709	A law enforcement robot developed\nfor assault operations. Features\nmultiple layers of high-performance\ncomposite armor and reinforced\nflexible actuators. Used in the\ncapture of anti-government\nguerrillas as well as violent\ncriminals. It is believed that they\nact autonomously using an\nadvanced close combat program.		
+19152	27710	An assistance robot designed to\nhelp people in their daily lives.\nNo longer in production, these\nrobots are powered by an old type\nof hydrogen-nickel battery, and they\nare rather sluggish compared to\nrobots available today due to their\nAI, which is quite slow when it\ncomes to decision making. There\nare scattered reports of some still\nin use thanks to parts scavenged\nfrom other robots.		
+19245	27711	A multi-leg military robot featuring\nan outstanding intelligence,\nsurveillance, and reconnaissance\n(ISR) system. The Ministry of\nHomeland Affairs operates them as\nan integrated sensor network\ndeployed along the coast and other\nareas, but their onboard weapons\nenable them to also serve as a\ncountermeasure against invaders.\nAlso employed by the Robotics\nCorps of Japan's Ground Self-\nDefense Force.		
+19419	27712	An unmanned attack drone without\nequal anywhere else in the world.\nDesigned for anti-personnel attacks.\nIts weapons payload may be on the\nlight side, but it exhibits excellent\nmaneuverability at low speeds and\nelevations. Guerillas who have seen\nthem in action claim that several\ndrones operate together in a squad\nthat is difficult to detect because\nthey attack silently by gliding down\nfrom higher elevations.		
+19509	27713	Believed to be a gunship robot that\nwas developed using an existing\nlarge unmanned transport aircraft.\nUsed for heavy suppressive\nbarrages. Some are heavily armed,\nincluding multiple Vulcan cannons\nor miniguns, and there have also\nbeen confirmed reports of models\nthat can act like carriers for small\nunmanned aerial units.		

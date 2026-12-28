@@ -1,0 +1,195 @@
+14881|Dan! Venha cá. Rápido!{t66}
+15173|Por aqui, monsieur, depressa.{t75}
+1282|Vamos, mexa-se!{t55}
+1555|Temos pouco tempo.{t69}
+8471|O que está esperando? Pule!{t77}
+8757|Não demore, monsieur. Pule!{t79}
+16450|(grunhe com esforço){t36}
+1909|Ah, ótimo. Saímos da frigideira...{t118}
+3798|Vamos! Dá para voltar para dentro por aqui!{t77}
+8208|(faz força){t207}
+12692|Consegui! Faye, vem!{t113}
+18077|Monsieur,\npodemos voltar ao interior por aqui. Posso?{t135}
+22338|Fique à vontade.{t54}
+4360|Primeiro você.{t44}
+8385|Exibido.{t48}
+23261|Dan! Há inimigos vindo dos dois lados.{t94}
+265|Monsieur, há unidades hostis chegando\npelos lados direito e esquerdo.{t160}
+4640|Devemos nos separar. Eu fico com a esquerda,\nposso deixar o lado direito com você?{t127}
+4923|Separarmo-nos aqui otimizará as nossas chances.\nEu fico com o lado esquerdo, se monsieur ficar com o direito?{t199}
+9189|Entendido, não me decepcione!{t65}
+9448|Merci, monsieur.{t48}
+13846|Certo, o lado esquerdo é seu. Eu fico com o direito!{t83}
+14136|Muito bem, então, monsieur. O senhor fica responsável\npelo lado esquerdo. Eu cuido do direito.{t153}
+18595|Deixe para lá! Eu fico com o lado esquerdo.\nVocê fica com o direito, entendeu?{t123}
+18874|Não computei. Talvez o senhor possa ficar\ncom o lado direito e eu com o esquerdo.{t152}
+266|Tsc, vamos!\nO inimigo já está no nosso cangote!{t111}
+556|Agora é tarde demais, monsieur.\nDevemos lutar como acharmos melhor.{t138}
+4924|Vamos, controle-se, soldadinho!{t72}
+5205|O senhor está bem?\nPrecisa manter o controle, monsieur.{t111}
+9449|Indo na sua direção!{t48}
+9697|Indo na sua direção, monsieur!{t68}
+13946|De algum jeito conseguimos.\nAgora vamos andar enquanto ainda podemos.{t118}
+14225|O ataque deles parece ter diminuído por ora.\nSeria sensato seguirmos em frente.{t148}
+15084|É apenas uma questão de tempo até sermos cercados.{t101}
+15703|Então é melhor sairmos daqui agora.{t68}
+16748|Droga, a porta de aço fechou.{t58}
+17053|A porta de aço desceu.\nIsso nos coloca em uma situação bem difícil.{t139}
+3896|Há um grande número lá embaixo.\nVou abatê-los daqui!{t116}
+11858|Deixe aquele atirador de elite lá atrás comigo.{t73}
+16749|Dan, eu eliminei aquele atirador de elite!{t63}
+17399|Um trem chegará em breve.\nDevemos embarcar nele se quisermos avançar.{t152}
+3453|Certo, vamos!{t54}
+21337|Olhe, uma catraca!\nDevemos conseguir sair por ali!{t112}
+1195|Muito bem, então.\nDevemos seguir para a catraca imediatamente.{t112}
+5206|O inimigo está aqui em número considerável.\nO que devemos fazer?{t128}
+9450|Chegamos longe demais para desistir agora.\nVamos abrir caminho na bala. Lá vai!{t140}
+19024|Dan, venha cá, rápido!{t61}
+19302|É perigoso demais aí, monsieur. Junte-se a nós aqui.{t109}
+19921|Destruímos a blindagem dele. Não pare!{t82}
+20951|Que robô resistente!{t61}
+21929|Dan, ele tem que ter um sistema de tração em algum lugar. Encontre-o!{t107}
+22951|Parece que ele não aguenta muito bem tiros na cabeça!{t85}
+4461|A cabeça, Dan! Mire na cabeça!{t72}
+13469|Espere, olhe ali!{t48}
+18508|Estou detectando uma leitura de alta energia\nna seção craniana dele.{t149}
+23158|Dan, concentre o fogo ali! Arranque a cabeça dele!{t104}
+4641|Ele entrou em pane! Esta é a nossa chance!{t82}
+9190|Cuidado! O efeito não vai durar muito!{t80}
+13753|Agora é a hora de concentrar o fogo!{t79}
+18782|Agora podemos partir para a ofensiva.\nConcentre o fogo, monsieur.{t136}
+162|Ele parece confuso. Pode ser a nossa chance!{t102}
+5114|Ele parece desnorteado. Esta é a nossa chance, monsieur.{t124}
+9616|Espere... Ele está agindo de um jeito estranho agora.{t70}
+14411|O comportamento dele mudou. Prossiga com cautela.{t122}
+18951|Ele não está se mexendo! Esta é a nossa chance!{t88}
+19206|O inimigo foi imobilizado!\nAproveite a chance, monsieur!{t140}
+5284|Conseguimos. Que robô resistente.{t93}
+10014|Oui, é de fato um modelo bem construído.\nTalvez a mademoiselle considere comprar um?{t191}
+14321|Não, obrigada. Quer dizer, onde eu ia colocar?\nAgora vamos continuar! Sem tempo para conversa fiada!{t164}
+7969|Aaah! Me solte!{t91}
+12589|Monsieur, a Faye está em perigo.{t70}
+22339|Opa!{t35}
+3627|Dan! Ele pegou o Cain!{t66}
+21225|Nada bom. Temos que ajudá-lo, Dan, rápido!{t100}
+21545|Ela está em perigo, monsieur. Devemos ajudá-la imediatamente!{t111}
+2772|Dan! Mire na cabeça!{t58}
+3054|Mire na seção da cabeça, monsieur!{t84}
+16649|Não há tempo! É melhor salvarmos ele, rápido!{t97}
+16950|Não podemos nos dar ao luxo de esperar. Devemos resgatá-la imediatamente!{t112}
+2951|Cuidado! Você está tentando salvá-lo, não matá-lo!{t102}
+3258|O senhor deve ter cuidado! Mire no inimigo.{t87}
+7495|Você salvou a minha vida.\nEu achei mesmo que estava tudo acabado.{t144}
+7879|Merci beaucoup.\nTemi estar a caminho do ferro-velho.{t132}
+11955|Não! É tarde demais!{t78}
+12244|É tarde demais!{t64}
+1556|Aguente, Dan, eu vou salvar você!{t67}
+6436|Por favor, aguente, monsieur!{t73}
+10682|Atire na cabeça dele, Dan! Talvez ele solte você!{t97}
+15613|Parece que cheguei bem a tempo!{t83}
+20100|Que bom que você está bem!{t66}
+1737|Bonito. Você é mesmo o Survivor.{t88}
+6628|Magnifique, monsieur.\nO senhor escapou com as próprias forças.{t136}
+9698|O que ele está tramando agora?{t58}
+9938|O que ele está tentando fazer agora?{t95}
+14322|Ele vai arremessar aquela coisa! Cuidado!{t79}
+14599|Ele pretende arremessar um objeto grande. Preparem-se para desviar.{t139}
+19025|Isso! Bom trabalho, soldadinho!{t82}
+747|Agora é a nossa vez!{t54}
+13754|Permita-me, monsieur. Eu cuidarei destes destroços!{t103}
+18692|Aqui! Vamos!{t58}
+267|Deixa o meu pessoal cuidar disso daqui pra frente!{t64}
+5018|Vem pra cá, agora!{t60}
+9451|Beleza, não vai demorar agora.{t63}
+2607|Merda, eles tão tentando passar por cima da gente.\nPelo jeito não vão deixar a gente em paz.{t145}
+7144|Foi mal, mas vou precisar da ajuda de vocês também. Vamos.{t113}
+11602|Parece que por enquanto acabou.{t67}
+16349|Dá pra chegar na nossa base por esse estacionamento.\nMe sigam.{t108}
+21338|(grita de dor){t58}
+11956|(grita de dor){t60}
+6437|Fechem o portão! Rápido!{t94}
+10925|Vem que tem, seu filho da puta!{t112}
+14696|Aqui! Por aqui!{t54}
+19387|Tem um tanque de combustível mais à frente.\nVocês podem ajudar usando ele pra parar aquela coisa!{t131}
+1097|Isso não vai adiantar nada! Por aqui, rápido!{t104}
+5115|Dan, me ajude a empurrar isto.{t60}
+5365|Monsieur, ajude-me a empurrar isto, s'il vous plaît.{t100}
+5440|Ei, me ajuda a empurrar isso.{t71}
+9617|Qual é o seu problema?! Rápido! Aquela coisa está vindo!{t100}
+9851|O tempo é essencial, monsieur. Devemos empurrar isto.{t108}
+9939|Que porra você tá fazendo?! Ela vai chegar a qualquer segundo!{t120}
+14137|As bombas estão posicionadas. Recuem!{t81}
+14498|A bomba está posicionada. Agora devemos nos afastar.{t112}
+14600|Beleza, assim tá bom. Todo mundo, recuando!{t94}
+18952|Dan, quando aquela fera chegar, use o controle remoto\npara explodi-la!{t102}
+19207|Monsieur, quando o hostil chegar,\nfavor utilizar o controle remoto para eliminá-lo.{t166}
+19303|Usa o controle remoto quando aquele desgraçado chegar,\nnão decepciona a gente!{t122}
+19841|Chegou! Agora, Dan!{t66}
+20101|Aí está! O controle remoto, monsieur!{t90}
+20191|Chegou!! Agora! Manda ver!!{t80}
+649|Dan, quando ele vier, atire no tanque de combustível!{t114}
+922|Senhor, quando a unidade inimiga se aproximar,\nfavor atirar no tanque de combustível.{t142}
+1005|Ei, quando aquele desgraçado vier, acerta o tanque de combustível.{t115}
+3454|Chegou! Fogo!{t57}
+3711|Inimigo confirmado. Fogo, s'il vous plaît!{t95}
+3799|O desgraçado chegou! Atira, agora!{t87}
+5285|Isso! Mas será que isso acabou com ele?{t83}
+5519|Magnifique, monsieur. Espero que isso o tenha destruído.{t115}
+5599|Não tinha como ser melhor! A questão é: ele morreu?{t124}
+5849|Droga, parece que não foi o bastante...{t82}
+7699|Filho da puta teimoso...{t62}
+10364|Mas tem mais tanques de combustível! Corram na frente!{t90}
+14412|Ah, não, você estragou tudo!{t58}
+14697|O plano falhou. Que decepcionante.{t103}
+14793|Você fez merda, babaca!{t68}
+15085|Merda! Bom, pelo menos tem outro tanque de combustível mais à frente!\nRápido!{t139}
+19208|Qual é, Dan! Que diabos foi aquilo?!{t79}
+19474|Monsieur, o seu senso de oportunidade é bastante questionável.{t105}
+19569|Ei, que porra você tá fazendo?!{t77}
+1557|Não podemos deixar ele passar!{t58}
+6107|Temos que parar ele custe o que custar!{t76}
+10601|O desgraçado não vai passar por mim.{t75}
+11442|Vocês não eram os melhores dos melhores?!\nPor favor, parem logo aquela coisa!!{t144}
+12319|Avancem!\nAquela coisa tem que ser parada de qualquer jeito!!{t112}
+13375|Droga!! Alguém para aquele monstro!{t102}
+15258|Rápido! Aqui!{t59}
+16260|Venham cá! Temos um explosivo mais potente.{t119}
+17223|Por favor, levem esta bomba antes que aquela coisa chegue!{t104}
+18170|Este é o controle remoto! Deixo a detonação com vocês!{t115}
+19114|Vou na frente ajudar com os perímetros de defesa.{t107}
+20008|Podemos usar isto pra parar ele!{t71}
+1651|Merda! Não se mexe!{t79}
+6269|Usem aquele dispositivo pra trocar o trilho!{t83}
+10757|Agora! Aquele robô tá quase aqui!{t97}
+15525|Tô meio ocupado no momento!{t73}
+20283|Gwaaah!{t49}
+1910|Valeu! Fico te devendo uma!{t145}
+6531|Rápido, carreguem isto! Não tem muito tempo!{t108}
+10365|As bombas!{t43}
+10602|Erro tático!{t63}
+10683|Merda, você estragou tudo!{t73}
+10926|Ack...{t41}
+15086|Funcionou desta vez?!{t49}
+15344|O robô inimigo foi destruído desta vez?{t89}
+15437|E aí, pegamos o desgraçado desta vez?!{t107}
+19755|Do que é feita aquela coisa?{t56}
+20009|Recomendo cautela.\nAinda estou detectando uma leitura de alta energia.{t147}
+20102|Filho da puta desgraçado! Morre logo!{t113}
+20377|Merda, nada ainda!{t69}
+2088|Merda! Você estragou tudo!{t73}
+6026|Fez merda de novo?! Patético!{t89}
+6270|Mais uma vez,\no inimigo estava fora do raio da explosão, monsieur.{t132}
+6438|Merda, você fodeu tudo de novo!{t89}
+10519|Nada bom! Ele vai chegar à base se não fizermos alguma coisa!{t102}
+10758|A situação é grave.\nÉ apenas questão de tempo até que ele entre na base deles.{t171}
+10841|Isso é ruim! Aquela porta não vai aguentar muito mais.\nÉ melhor a gente fazer alguma coisa!{t152}
+15998|Eu mostro o caminho!{t69}
+20674|Por aqui, rápido!{t59}
+8299|A gente tem que parar ele custe o que custar!{t79}
+12693|Não deixem ele passar de jeito nenhum!{t64}
+14794|Finalmente romperam a nossa defesa... Merda, temos que parar ele rápido!{t128}
+15704|E deem uma olhada naquela metralhadora.\nEla dispara munição perfurante especial.{t137}
+20481|Ela deve dar conta de derrubar aquele desgraçado!{t85}
+22445|Carreguem a metralhadora com aquela munição ali.{t84}
+2089|Também tem munição extra ali.\nUsem quanto quiserem.{t141}
+11106|Vou tentar derrubar aquele desgraçado antes que ele chegue aqui!\nMas se eu falhar, depende de vocês!{t181}

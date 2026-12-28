@@ -1,0 +1,155 @@
+22147|Dan! Qual é! Olha pra onde tá mirando!{t72}
+22244|Você tá morto, moleque! Últimas palavras?{t94}
+22363|Grrrahh!{t43}
+22463|Desculpas aceitas,\nvadia. Da próxima vez você não vai sair tão barato.{t128}
+22564|Palavras grandes pra um homem tão pequeno!{t98}
+22671|Da próxima vez você não levanta mais.{t74}
+22980|Tá fugindo, garoto?\nEsperto, cara. Ridículo pra caralho, mas esperto.{t163}
+23078|Cala essa porra dessa boca!{t76}
+23079|Seu filho da puta, por que tá atirando em mim?\nTá tentando matar o seu irmão, cara?{t149}
+23183|Ah, é? Beleza, entendi perfeitamente.\nSó cuida das suas costas, "irmão".{t173}
+23278|É melhor a gente não ter que repetir essa conversa.\nFicou claro?{t123}
+390|Você não tá falando coisa com coisa, cara.{t72}
+576|Porra! O que aconteceu com você?{t67}
+6460|Ei, Dan. Você tá quieto pra caramba.\nO seu queixo pediu demissão?{t132}
+6552|Pra mim tá tudo certo.\nNão que eu tivesse preocupado nem nada.{t111}
+6646|Beleza, só conferindo. Foi estranho\nconseguir ouvir os meus próprios pensamentos.{t156}
+6743|Não pede desculpa,\nsó dá um pouco de carinho pro irmão de vez em quando.{t132}
+6838|Credo, cara. O porra do herói silencioso.{t83}
+7003|O que isso quer dizer?\nVocê não tá falando coisa com coisa.{t111}
+7164|Quer saber? Esquece o que eu falei.\nTalvez você DEVA ficar de boca fechada.{t131}
+7327|Ô, Dan, por que tão quieto do nada?\nSó tô querendo alguma resposta aqui.{t159}
+7420|É que tô acostumado com você mais falante. Tá tudo certo.{t94}
+7520|Cara, não seja babaca. Cresce, porra.{t98}
+7627|Ah, é ISSO que você tem a dizer?\nQual é a sua, otário?{t115}
+7904|Como é que é? Fala coisa com coisa, cara.{t94}
+8145|Ei, mano, não tem nada a dizer ultimamente?{t95}
+14623|Ô, Dan, sem ofensa, mas dá pra, tipo, calar a boca um pouco?\nPreciso de um pouco de paz e silêncio.{t165}
+14719|Valeu, mano. Vamos.{t55}
+14815|Ah. Ótimo. Um comediante do caralho aqui.{t87}
+14903|Quer saber? Continua assim, engraçadinho.\nVai acabar levando um monte de tiro.{t126}
+15007|Ei, para com isso. Não seja babaca, mano.{t91}
+15104|Que bicho te mordeu, hein?{t57}
+15195|Ah, que paz. Valeu, mano, vamos.{t101}
+15279|Credo, cara,\nse vai ficar tagarelando, pelo menos fala de um jeito que dê pra entender.{t112}
+15455|Mano, você nunca cansa de ficar\nmexendo essa boca sem parar?{t103}Dá pra ficar quieto só cinco minutos?{t77}
+16283|Ô. Dan. Mano. Cala a boca. Sério.{t107}
+23279|Qual é, Dan. Não faço ideia do que você\ntá falando. Fala de um jeito que eu entenda.{t177}
+77|É, olha, isso aí tava bom.\nDá pra tentar continuar assim?{t114}
+180|Não, olha, isso eu entendi bem, mano.\nBom, tenta continuar assim, acho.{t164}
+283|Entendo as palavras que você diz, mas não o que você QUER DIZER.{t91}
+391|O que eu vou fazer com você?{t57}
+484|Pelo jeito a sua boca não funciona mesmo.{t66}
+577|Porra, o que eu vou fazer com você?{t67}
+771|Não, não dá. Não entendo uma palavra do que você diz.{t100}
+938|Beleza, respira fundo, baby,\ntenta mexer o queixo quando falar.{t133}
+1755|Ô, Dan, espera aí. O que você tá tentando dizer?\nFala de um jeito que eu entenda, cara.{t160}
+1836|Pronto. Agora sim, mano.{t72}
+1926|Ei, cara, não tô pedindo nada tão difícil assim.\nVamos, mano.{t139}
+2016|Entendo as palavras que você tá dizendo,\nmas não entendo o que você quer dizer.{t118}
+4571|Só estou fazendo o meu trabalho.\nCorte o papo e concentre-se na missão.{t110}
+4658|Muito bem, então.\nNão me entenda mal; eu agradeço o elogio.{t122}
+4753|Não estamos aqui para fazer piada.{t67}
+4850|Terminamos? Vamos em frente.{t70}
+4942|Tudo bem, não me escute. Olha,\ncontanto que você faça o seu trabalho, certo?{t144}
+5038|Sabe, uma resposta qualquer seria bom.{t81}
+5134|Não, não entendi uma palavra.{t66}
+5456|Poupe o fôlego. Podemos conversar o dia todo\nque isso não vai fazer o trabalho. Vamos.{t148}
+5532|Ótimo. Concentre-se na missão, sargento.{t89}
+5610|Não viemos até aqui para ficar de brincadeira.{t91}
+5689|Agora você está sendo ridículo.\nNão estou com humor para esse tipo de conversa.{t129}
+5775|Estamos indo.\nSe não aguenta isso, então fique para trás.{t123}
+5871|Eu disse para poupar o fôlego, soldado. Pare com isso.{t108}
+6046|Qual é o problema? Eu o constranjo?{t75}
+6208|O que exatamente está tentando dizer?{t81}
+6209|(friamente) Obrigada. É só isso? Podemos ir agora?{t102}
+6291|Certo, então vamos. Conversamos depois.{t90}
+6371|Olha, se importa se conversarmos depois?{t67}
+6461|Concentre-se na missão, sargento.{t64}
+6553|Isso vale mesmo a pena para ficar bravo?{t86}
+6839|O quê? Não entendi.{t69}
+6921|Estamos indo. Andando, soldado.{t84}
+12612|Sim, eu sei. No futuro, se eu estiver atrasando você,\napenas me deixe para trás. Entendido?{t166}
+12708|Ótimo.{t30}
+12806|Vamos.{t35}
+12919|Que conversa mole vindo de você, "Survivor".{t95}
+13029|Enfim, não importa.\nÉ mais provável que seja o contrário.{t144}
+13135|Ei, a situação não é TÃO ruim. E... Obrigada.{t149}
+13225|Desculpe. Estou bem agora. Vamos.{t88}
+13310|Estou falando sério. Se alguém não consegue acompanhar,\nmerece ser deixado para trás.{t130}
+13395|Não deixe as emoções atrapalharem a missão.{t77}
+13486|Eu errei lá atrás, eu sei. Desculpe.{t96}
+13578|Não vou cometer o mesmo erro de novo.\nE é a minha última palavra sobre o assunto. Certo?{t141}
+13669|Não, eu cometi um erro e reconheço.\nMas tudo bem, não vou insistir no assunto.{t147}
+13767|Não temos o luxo de perder tempo agora.{t87}
+13864|Por favor, não me trate como criança. É humilhante.{t88}
+13967|Vamos logo. Não podemos perder tempo aqui.{t83}
+14343|Não, você tem razão. Tem todo o direito de ficar bravo comigo\npor ter feito besteira lá atrás. Desculpe.{t184}
+21156|Já chega disso. Não preciso da sua pena!{t89}
+21250|Só para ficarmos de acordo.\nNão sou de ficar de amizadezinha.{t138}
+21361|Não é por mal.{t61}
+21465|Olha, não quero que a gente brigue por isso.\nApenas me deixe em paz.{t115}
+21567|Eu disse para parar com isso.\nOlha, apenas me deixe em paz.{t122}
+21756|O quê?\nNão entendo o que você está tentando dizer.{t113}
+22148|Eu pareço precisar de um tapinha na cabeça, soldadinho?\nDá para se concentrar na missão?{t151}
+22245|Espero que dê tudo de si.\nNão me decepcione, sargento.{t126}
+22364|Pelo jeito é demais esperar\nque você me faça um simples favor.{t113}
+22464|Vamos. Vamos logo.{t63}
+22565|Quer saber?\nEu ouvi bem da primeira vez.{t110}
+22762|Ah, agora está se fazendo de difícil.{t68}
+22870|Terminamos aqui. Vamos.{t63}
+22981|O que isso quer dizer? Não entendi.{t96}
+22982|Obrigada, mas se importa de não meter o nariz\nnos meus assuntos?{t115}
+23080|Nunca ouviu a expressão\n"o silêncio é de ouro"?{t109}
+23280|Claro. Apenas fique quieto, certo?{t84}
+181|Sério, apenas me deixe em paz. Não quero ouvir.{t115}
+392|Não tenho interesse no que você tem a dizer.\nOlha, esqueça. Vamos.{t139}
+6372|Não precisa se desculpar.\nApenas faça melhor da próxima vez.{t122}
+6462|Falar é fácil. É bom você fazer jus à sua reputação.{t111}
+6554|Lá se vai o grande "Survivor".\nQuando foi que você amarelou assim do nada?{t138}
+6648|Chega disso. Em frente.{t66}
+6745|Não precisa me agradecer.\nSó não quero ficar arrastando o seu peso morto.{t122}
+6922|O quê, nenhum comentário espirituoso?{t62}
+7004|Tanto faz, vamos logo.{t62}
+7084|O quê? Não entendi.{t59}
+7166|Só não faça isso de novo. E pare de pedir desculpas. Entendido?{t136}
+7244|Então é tudo o que tenho a dizer sobre isso.\nConversa não vai nos fazer vencer esta luta.{t137}
+7328|Vamos. Temos que continuar andando.{t76}
+7421|O quê, é pedir demais?\nNão gosto dessa atitude, sargento.{t142}
+7521|Esqueça.\nTentar fazer você entender é perda de tempo.{t120}
+7628|O quê, acha que está sendo engraçadinho?{t78}
+7724|Não se ache, "Survivor".{t71}
+7816|Dan, você ao menos me ouviu?{t66}
+7992|Desisti de esperar perfeição dos homens\nno começo da adolescência. Apenas mantenha o controle.{t179}
+14528|Não se preocupe com isso.\nSeria muito mais trabalhoso ver você morrer.{t130}Apenas pense antes de agir da próxima vez.{t95}
+14625|Hum... Já ouvi isso antes.{t86}
+14721|O quê, você NÃO vai pensar antes de sair dançando\nna linha de fogo?{t131}
+14817|Ótimo. O Survivor é um traque molhado.{t91}
+14905|Apenas tome cuidado. Tenho certeza de que você também não quer morrer.{t122}
+15280|Hã? Aonde você quer chegar?{t75}
+15456|Só estou fazendo o meu trabalho. Em vez de ficar\naí me agradecendo, você deveria fazer o SEU.{t171}
+15543|Tudo bem. Espero muito de você, Survivor.{t114}
+15636|Qual é o problema, não gosta de trabalho em equipe?\nEntão faça o que quiser.{t108}
+15730|Esse é o seu modus operandi, não é?{t60}
+15820|Só para deixar claro, "o seu trabalho" não é ficar de papo. Tome jeito.{t156}
+16022|O que foi isso? Não consegui entender.{t68}
+16284|Não fiz nada de especial. Apenas o meu trabalho.{t95}
+16377|Terminamos? Se sim, vamos continuar andando.{t93}
+23185|Não acha que deveria se conter um pouco? Temos\num longo caminho pela frente e não podemos vacilar.{t167}
+23281|Muito bem, então. Ótimo.{t56}
+79|O quê, achou isso engraçado?{t61}
+182|Você se tem em alta conta, hein.\nSó espero que seja merecido.{t133}
+285|É bom você me impressionar logo, Survivor.{t81}
+486|Esqueça.\nTentar fazer você entender é perda de tempo.{t111}
+772|Acho que não posso acusá-lo de falta de confiança, Dan.\nMesmo assim, esta missão é para valer. Você sabe disso, não é?{t225}
+863|Pode se gabar.\nContanto que entenda com o que estamos lidando.{t117}
+939|Vou supor que você não é SÓ conversa.{t81}
+1023|Muito bem.\nVamos ver até onde essa atitude leva você, não é?{t127}
+1117|Vamos. Estamos juntos nisso.{t83}
+1213|Ei, o que aconteceu com a pose de machão?{t78}
+1307|Por que parou aí?\nSe vai se gabar, pelo menos vá até o fim.{t151}
+1397|Do que você está falando? Não entendo.{t103}
+1575|Você teve que treinar essa atitude despreocupada?\nNão, você foi amaldiçoado com ela de nascença, não é?{t183}
+1670|Não fazem mais gente como você, Dan.{t100}
+1756|Suponho que daria para levar isso como elogio\nse você se esforçasse.{t108}
+1837|Hum.\nVocê deve ter tido uma infância interessante, então.{t109}

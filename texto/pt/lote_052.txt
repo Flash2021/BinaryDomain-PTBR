@@ -1,0 +1,129 @@
+13465|São duas!{t47}
+13649|Essa é a segunda!{t53}
+13748|Esta é a segunda de quatro.{t76}
+18167|Três já foram, falta uma!{t62}
+18250|São três. Só falta mais uma!{t77}
+18329|São três. Falta mais uma!{t89}
+18414|Essa é a terceira. Só mais uma!{t95}
+18504|Três de quatro. Falta mais uma.{t104}
+23055|Boa! O gás não vai mais incomodar a gente.{t103}
+23156|Bom trabalho! O gás parou.{t71}
+23258|Muito bem! Isso cortou o gás.{t81}
+58|Brilhante! Isso parou o gás.{t84}
+157|Très bien. Isso interrompeu a liberação de gás.{t101}
+9010|A porta! Abriu!{t80}
+9093|A porta abriu!{t51}
+9183|A porta está aberta!{t46}
+9271|A porta abriu!{t54}
+9356|A porta se abriu!{t63}
+13466|Tem certeza que tá bem? Que alívio. Agora, vamos nessa!{t136}
+13557|Que bom que você está bem. Vamos, rápido!{t98}
+13650|Fico contente em ver que está bem. Agora, andando!{t88}
+13749|Que bom que você tá bem. Vamos continuar!{t109}
+13844|Tem certeza de que está ileso, monsieur?\nEntão retomemos a nossa missão.{t148}
+1735|Dan, isto parece bem complexo.\nSó força bruta não vai bastar.{t171}
+6268|Vamos ter que ir passo a passo.\nPosso contar com você?{t118}
+10756|Seria uma boa hora para me mostrar\nque você não é só conversa.{t93}
+15435|Entendeu? Precisamos trabalhar juntos nisso.\nSe não confiarmos um no outro agora, vamos morrer.{t186}
+20190|Vou acreditar na sua palavra. A minha vida está nas suas mãos...\nE a sua, nas minhas.{t168}
+1820|Não é hora para piadas. A minha vida está nas suas mãos,\nsabia? Preciso que se concentre.{t166}
+6530|Não é hora para bobagem. Às vezes,\nDan, você é um parceiro terrível.{t159}
+11017|Não preciso ouvir isso agora.\nA minha vida está nas suas mãos, sabia? Preciso que se concentre.{t168}
+15700|Não só eu, Dan. Se qualquer um de nós falhar, morremos os dois.\nEstamos juntos nisso.{t175}
+20479|Está me escutando? A minha vida está nas suas mãos,\nsabia? Preciso que se concentre.{t145}
+2086|Eu não entendo você de jeito nenhum, Dan.{t72}
+6722|A minha vida está nas suas mãos, sabia? Preciso que se concentre.{t97}
+11101|Controle-se, Dan. Acalme-se e mantenha a calma.{t110}
+20671|Claro, mas não consigo fazer isso sozinha. Controle-se.{t119}
+6982|Pare de brincadeira! Isto é sério!{t93}
+20851|O que está dizendo? Controle-se, pode ser?{t101}
+7142|Isto parece um sistema complexo, sargento.\nPrecisaremos de mais do que força bruta aqui.{t151}
+11599|Vamos passo a passo.\nPosso contar com você, certo?{t102}
+16447|Ótimo, então é a hora perfeita para você\ndemonstrar que não é só conversa.{t134}
+21132|Temos que trabalhar juntos aqui.\nSe não, morremos. Entendido?{t129}
+2770|Muito bem, então. As nossas vidas estão nas mãos um do outro.\nVamos lá.{t119}
+7308|Não é hora de bancar o palhaço, sargento.\nEstou confiando a minha vida a você. Agora, vamos lá.{t166}
+11853|Do que diabos você está falando? Inacreditável.{t109}
+16646|Não é essa a questão.\nEstou confiando a minha vida a você. Concentre-se.{t122}
+21444|Se um de nós falhar, morremos os dois. Entendeu?\nPreciso que você seja mais que um espectador nesta.{t170}
+3052|Está me escutando?\nEstou confiando a minha vida a você. Concentre-se.{t125}
+7596|Desculpe, não entendi. Mas a questão é:\nestou confiando a minha vida a você. Concentre-se.{t156}
+12050|Controle essa merda agora mesmo, sargento!\nPreciso que se acalme e se concentre!{t143}
+16852|Temos que trabalhar juntos aqui.\nSe não, morremos. Entendido?{t95}
+21644|Chega dessas criancices, por favor,\nsargento. Concentre-se!{t113}
+12240|Do que você está tagarelando? Concentre-se, homem!{t83}
+21732|Merda, cara, isso é equipamento pesado.\nNão dá pra passar só na força bruta.{t160}
+3255|Beleza, a gente encara esse otário passo a passo.\nTá tranquilo?{t119}
+7877|Sabia que podia contar com você, irmão.{t66}
+12241|Sei que você sabe, mas a gente tem que trabalhar junto aqui, senão\na gente tá frito. Eu te cubro, você me cobre. Sacou?{t201}
+17145|É só o de sempre, meu chapa.\nA gente faz o que tem que fazer pra continuar vivo.{t142}
+21834|Não é hora de bancar o bobo da corte, cara. Se quiser manter\nesse apelido de Survivor, a gente tem que encarar isso.{t172}
+3451|Ah, que porra é essa, cara?\nPorra, você é o pior parceiro do mundo.{t143}
+7966|Não é essa a questão, meu chapa. Só cria coragem. Se quiser manter\nesse apelido de Survivor, a gente tem que encarar isso.{t191}
+12491|Se qualquer um de nós vacilar, os dois podem dizer sayonara.\nVocê também tá nesse jogo, cara.{t158}
+17394|Cara, você tá me ouvindo? Escuta, se quiser manter\nesse apelido de Survivor, a gente tem que encarar isso.{t186}
+22125|Cara, não entendo uma palavra do que você diz. Só cria coragem. {t130}Se quiser manter esse apelido de Survivor,\na gente tem que encarar isso.{t104}
+3708|Opa, opa, calma, cara! Não pira comigo!{t99}
+8207|Sei que você sabe, mas a gente tem que trabalhar junto aqui, senão\na gente tá frito. Eu te cubro, você me cobre. Sacou?{t216}
+12688|Fala sério, cara! Eu não tô de brincadeira!{t79}
+3894|O que você tá dizendo, cara? Só cria coragem.{t89}
+13294|Dan, isso aqui é uma armação bem traiçoeira.\nNão dá pra passar na marra.{t127}
+18074|A gente tem que lidar com isso passo a passo.\nPosso contar com você?{t108}
+22950|Bom, espero que não seja só bravata.{t90}
+4357|A situação é séria.\nA gente tem que trabalhar junto nisso.{t115}Se não der pra confiar um no outro por completo, a gente já era.{t108}
+8927|Beleza, então vamos nessa. A minha vida tá nas suas mãos,\n"Survivor".{t128}
+13467|Para de palhaçada.\nA minha vida tá nas suas mãos, "Survivor".{t120}
+18251|O quê...? Meu Deus, você é um parceiro terrível.{t104}
+23157|Essa não é a questão. A minha vida tá nas suas mãos,\n"Survivor".{t117}
+4553|Se qualquer um de nós vacilar, morremos os dois.\nEntão a gente tá junto nisso, até o fim.{t161}
+9094|Dan, tá me ouvindo? A minha vida tá nas suas mãos,\n"Survivor". Fica esperto.{t154}
+13558|Desculpa, não entendi...{t61}
+18505|Olha, a minha vida tá nas suas mãos, "Survivor". Fica esperto.{t112}
+158|Sargento, se acalma agora mesmo! Se controla!{t136}
+9357|Fala sério, pode ser?! Não é hora de palhaçada!{t116}
+263|O que você disse? Se controla, sargento!{t119}
+9532|Monsieur, o sistema é complexo.\nForça bruta não bastará aqui.{t163}
+14134|Devemos resolver os problemas um de cada vez.\nO senhor consegue fazer isso?{t134}
+19023|Très bien. Agora, cuidado com o gás. Eu ajudarei. Vamos?{t166}
+647|O senhor tomou uma excelente decisão ao me escolher.\nO gás não tem efeito nos meus circuitos.{t186}
+5364|Monsieur, acalme-se, s'il vous plaît.\nCertamente passaremos por isso, mas o senhor precisa relaxar.{t186}
+9773|Farei o possível para atender ao seu desejo, monsieur,\nmas primeiro devemos resolver a situação imediata.{t195}
+14410|Monsieur, está escutando? Concentre-se, s'il vous plaît.\nCertamente passaremos por isso, se o senhor mantiver a calma.{t213}
+19112|O senhor fala além da minha compreensão, monsieur.\nConcentre-se, s'il vous plaît.{t149}
+843|Não posso resolver esta situação sozinho, monsieur.\nEla requer a sua participação ativa.{t189}
+5517|Agora, cuidado com o gás. Eu ajudarei. Vamos?{t136}
+9936|Temo que o gás tenha afetado a sua mente, monsieur. Concentre-se,\ns'il vous plaît.{t151}
+14597|Agora, cuidado com o gás. Eu ajudarei. Vamos?{t129}
+19386|Agora, cuidado com o gás. Eu ajudarei. Vamos?{t132}
+1093|Não posso responder a tal capricho, monsieur.\nConcentre-se, s'il vous plaît.{t157}
+9011|Parece que isto nos levará ao telhado. Mas a esta altura o Ministério\njá deve ter o prédio inteiro cercado.{t149}
+12586|Inferno... Tem sido uma coisa atrás da outra\ndesde que chegamos à Cidade Alta.{t109}
+16448|Detesto dizer isso, mas acho que capturar\no Amada agora é a menor das nossas preocupações.{t134}
+20278|A nossa primeira prioridade é despistar esta perseguição.{t97}
+1001|Precisamos reverter esta situação\no quanto antes.{t98}
+4732|Se a Amada Corp souber que há uma Rust Crew na cidade,\nnão vai ficar de braços cruzados.{t117}
+8295|Eles vão destruir todas as provas das violações\ndo Código de Genebra{t80}e provavelmente reforçar as defesas,\npor via das dúvidas.{t100}
+11687|Se isso acontecer, a gente pode dar adeus a eles.\nA Amada não vai se expor de novo.{t183}
+11776|Se isso acontecer, acabou.\nA Amada não vai arriscar se expor de novo.{t149}
+11953|Se fizerem isso, acabou.\nA Amada não vai ser descuidada uma segunda vez.{t131}
+12051|Caso isso aconteça, a nossa missão será um fracasso.\nA Amada não será descuidada duas vezes.{t175}
+15701|Exatamente. E aí eles vão continuar produzindo\nHollow Children em algum lugar escondido.{t150}
+19472|Quando menos esperarmos, a humanidade terá sido substituída\npor esses latas-velhas.{t124}
+159|Vamos nos concentrar em reencontrar os outros. Depois conversamos.{t98}
+3993|Veja o quadro geral, sargento.\nNão estamos em vantagem aqui.{t113}
+11102|Não vou deixar o senhor desistir agora, não depois de chegarmos tão longe.\nVamos nos concentrar em reencontrar os outros. Depois conversamos.{t177}
+14980|Um pouco tarde para autopiedade, sargento.{t78}
+18871|Somos uma Rust Crew. Guardiões do Código de Genebra.\nA própria humanidade depende de nós.{t172}
+3256|Não é hora de brincadeira, sargento.\nVamos nos concentrar em reencontrar os outros. Depois conversamos.{t152}
+6899|Desculpe, sargento, não ouvi. Deixe para lá.\nVamos nos concentrar em reencontrar os outros. Depois conversamos.{t185}
+10516|O quê, tem uma ideia melhor? Não,\nnão quero ouvir. Talvez mais tarde.{t123}
+14223|Precisamos reverter esta situação\no quanto antes.{t96}
+13372|Que tal deixar de atrevimento, sargento?\nE prestar atenção.{t103}
+17395|Precisamos reverter esta situação\no quanto antes.{t86}Se a Amada Corp souber que há uma Rust Crew na cidade,\nnão vai ficar de braços cruzados.{t118}
+12689|Guarde os agradecimentos para a segurança do Ministério.\nSão eles os desgraçados que nos separam do Amada.{t153}
+15898|Sem objeções, sargento. Muito bem, escute.{t84}
+18872|Por favor, fique quieto, sargento. E preste atenção.{t88}
+22022|Estou apenas declarando os fatos, pura e simplesmente.{t83}
+9937|Não me culpe, sargento. Eu não causei esta situação,\nmas estou tentando nos tirar dela.{t160}
+13559|Detesto dizer isso, mas acho que capturar o Amada agora\né a menor das nossas preocupações.{t123}
+17396|A nossa primeira prioridade é despistar esta perseguição.{t98}

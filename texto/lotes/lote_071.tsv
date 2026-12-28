@@ -1,0 +1,246 @@
+ref	chave	EN	PT_antiga(vazio)	JP
+17071	2024070005	I have detected a rather large enemy.{t96}		
+17160	2024070006	Dan, there's one big, bad boy, coming our way!{t105}		
+2108	2024080001	Watch out for that sniper, man!{t74}		
+2206	2024080002	Dan, sniper! Look out!{t66}		
+2299	2024080003	We've got a sniper! Be careful!{t65}		
+2381	2024080004	Dan, we've got an enemy sniper!{t88}		
+2451	2024080005	It seems we have an enemy sniper.{t90}		
+2539	2024080006	Sniper! Take cover!{t68}		
+10118	2024090001	Transport headed our way, Dan.{t75}		
+10211	2024090002	Enemy transport incoming!{t65}		
+10290	2024090003	Sergeant, troop transport coming our way!{t91}		
+10378	2024090004	Enemy transport heading in, Dan.{t81}		
+10458	2024090005	Enemy transport detected.{t81}		
+10532	2024090006	Enemy transport! Watch out!{t78}		
+18613	2024100001	Uh-oh! Armored vehicle headed our way.{t97}		
+18701	2024100002	Armored vehicle inbound. Stay on your toes.{t89}		
+18790	2024100003	An armored, enemy vehicle coming our way!{t80}		
+18885	2024100004	Dan! Armored vehicle sighted!{t97}		
+18965	2024100005	The enemy have dispatched an armored vehicle.{t101}		
+19038	2024100006	Dan, look out! Armored vehicle!{t78}		
+3814	2024110001	We've got Surveillance Bots!{t61}		
+3913	2024110002	Dan, look out! Surveillance bots!{t72}		
+4005	2024110003	They've sent out surveillance bots!{t66}		
+4102	2024110004	Look! Surveillance bots!{t71}		
+4193	2024110005	Enemy surveillance bots headed for our position.{t111}		
+4282	2024110006	Watch out, we've got surveillance bots!{t84}		
+11871	2024120001	Condors headed our way! Take 'em out!{t84}		
+11977	2024120002	Watch out! Aerial drones incoming!{t77}		
+12068	2024120003	We've got aerial drones, Sergeant!{t69}		
+12166	2024120004	They've sent out aerial drones!{t80}		
+12255	2024120005	Enemy aerial combat drones headed this way.{t112}		
+12337	2024120006	Damn! Aerial drones!{t78}		
+20292	2024130001	Look out for that machine gun, bro!{t75}		
+20389	2024130002	Machine gun! Stay sharp!{t62}		
+20494	2024130003	Machine gun! Be careful!{t59}		
+20596	2024130004	Dammit, they've got a machine gun!{t97}		
+20686	2024130005	Machine gun confirmed. Proceed with caution.{t121}		
+20772	2024130006	Dammit! Enemy machine gun!{t73}		
+5684	2024140001	Shit! Sentry gun!{t77}		
+5769	2024140002	Dan, watch out for that sentry gun!{t65}		
+5865	2024140003	Look out! Sentry gun!{t57}		
+5957	2024140004	Enemy sentry gun. Stay on your toes!{t97}		
+6041	2024140005	There is an enemy sentry gun. Be careful.{t111}		
+6122	2024140006	A sentry gun? Shit!{t78}		
+3815	2025000001	Dan! You all right?{t56}		
+3914	2025000002	Dan, are you okay?{t48}		
+4006	2025000003	Sergeant! Are you all right?{t51}		
+4103	2025000004	Dan! Are you okay?{t74}		
+4194	2025000005	Monsieur, are you all right?{t63}		
+4283	2025000006	Dan! You okay?{t63}		
+4845	2025000012	Bo! Are you all right?{t54}		
+4938	2025000013	Bo! Are you okay?{t60}		
+5034	2025000014	Bo, you okay?{t61}		
+5130	2025000015	Bo, are you all right?{t62}		
+5607	2025000021	Faye! You okay?{t62}		
+5770	2025000023	Are you all right, Faye?{t48}		
+5866	2025000024	Faye! You all right?{t71}		
+5958	2025000025	Are you all right, mademoiselle?{t62}		
+6042	2025000026	Faye! Are you okay?{t73}		
+6454	2025000031	Charlie! Are you okay?{t63}		
+6639	2025000032	Charlie! You all right?{t55}		
+6834	2025000034	You holding up, Charlie?{t62}		
+6917	2025000035	Charlie, are you unhurt?{t76}		
+7414	2025000041	Rachael! You okay?{t59}		
+7513	2025000042	Rachael, are you all right?{t59}		
+7619	2025000043	Hey, Rachael! Are you all right?{t62}		
+7809	2025000045	Are you okay, Rachael?{t66}		
+8313	2025000051	Cain, you all right?{t55}		
+8395	2025000052	Cain! Cain, are you okay?{t72}		
+8491	2025000053	Hey, Cain! You all right?{t64}		
+8579	2025000054	Cain! Are you okay?{t70}		
+8778	2025000056	Hey, Cain! You okay?{t70}		
+9287	2025000062	Shindo! You all right?{t59}		
+9639	2025000065	Monsieur Shindo, are you okay?{t72}		
+11700	2025010001	Hang in there, Dan!{t57}		
+11786	2025010002	Dan, just hold on!{t54}		
+11872	2025010003	Sergeant! Hang on!{t46}		
+11978	2025010004	Stay with me, Dan!{t57}		
+12069	2025010005	Hold on, monsieur.{t56}		
+12167	2025010006	Hey, Dan! Just hang on!{t71}		
+12703	2025010012	Bo! Hang in there!{t54}		
+12801	2025010013	Hold on, Bo!{t43}		
+12914	2025010014	Bo, just hang on!{t63}		
+13025	2025010015	Bo, please hang on.{t77}		
+13665	2025010021	Hold tight, Faye!{t61}		
+13859	2025010023	Faye! Keep it together!{t61}		
+13960	2025010024	Hang in there, Faye!{t56}		
+14057	2025010025	Hold on, mademoiselle.{t70}		
+14153	2025010026	Faye! Stay with us!{t68}		
+14617	2025010031	Charlie! Hold on!{t56}		
+14713	2025010032	Hang in there, Charlie!{t53}		
+14900	2025010034	Charlie! Keep it together!{t61}		
+15003	2025010035	Charlie, hang in there.{t63}		
+15537	2025010041	Rachael! Just hang in there!{t78}		
+15628	2025010042	Rachael! Rachael, hold on!{t74}		
+15723	2025010043	Rachael! Hang on!{t47}		
+15922	2025010045	Rachael, please hang on.{t72}		
+16563	2025010051	Cain! Hang on!{t63}		
+16669	2025010052	Hang in there, Cain!{t50}		
+16766	2025010053	Hey! Cain! Hang on!{t57}		
+16874	2025010054	Cain! Hang in there!{t67}		
+17072	2025010056	Hey, Cain! Just hang on!{t79}		
+17597	2025010062	Shindo! Hold it together!{t64}		
+17905	2025010065	Hang on, monsieur Shindo.{t73}		
+20293	2025020001	I can lend a hand if you need it? Well?{t97}		
+20390	2025020002	If you need help? Just say the word, Dan.{t77}		
+20495	2025020003	If things are too tough for you, just ask for help!{t80}		
+20597	2025020004	Do you need my help? Things look kind of rough.{t100}		
+20687	2025020005	Let me know if I can be of assistance.{t80}		
+20773	2025020006	If I can help? You give the word!{t81}		
+5530	2025030001	Okay, man. Leave it to me!{t70}		
+5608	2025030002	Roger that. Here I go!{t59}		
+5685	2025030003	Acknowledged. I'll take care of it!{t66}		
+5771	2025030004	Okay then, let's do this!{t85}		
+5867	2025030005	Acknowledged. I will assist.{t76}		
+5959	2025030006	All right! You can count on me!{t65}		
+13666	2025040001	Okay, bro. Just don't overdo it.{t78}		
+13763	2025040002	Fine then, I guess. Just stay safe!{t86}		
+13860	2025040003	Okay, but don't try to be a hero.{t81}		
+13961	2025040004	You better not get yourself killed!{t77}		
+14058	2025040005	Then I shall keep to myself.\nPlease be safe, monsieur.{t131}		
+14154	2025040006	All right, then. Just don't overdo it.{t78}		
+22144	2025050001	Yeah, I'm fine. This ain't nothin'!{t93}		
+22242	2025050002	I'm okay. I can handle this!{t67}		
+22359	2025050003	It takes more than this to keep me down.{t66}		
+22459	2025050004	I'm fine. It'll take more than this to kill me.{t107}		
+22560	2025050005	The situation is still within my parameters.\nDo not worry.{t134}		
+22667	2025050006	Nah, I'm fine. I can handle this no problem!{t103}		
+7323	2025060001	Yeah, if you could lend me a hand here, man.{t85}		
+7415	2025060002	I'm not gonna lie, this is rough.\nThink you could help out?{t108}		
+7514	2025060003	Yeah, I'm not too proud to accept some help, here!{t76}		
+7620	2025060004	Sorry. Think you could bail me out?{t90}		
+7717	2025060005	I am afraid I am in need of assistance.{t101}		
+7810	2025060006	I hate to ask, but I could use a hand, yeah.{t90}		
+15453	2025070001	Yeah. Easy for you to say!{t66}		
+15538	2025070002	Don't worry, I'm fine!{t59}		
+15629	2025070003	I can handle it!{t42}		
+15724	2025070004	Yeah, yeah, I got it!{t64}		
+15814	2025070005	I will continue to perform to the best of my abilities.{t126}		
+15923	2025070006	I know! Don't worry about me!{t70}		
+2614	2026000001	There's a whole swarm of 'em! Take cover!{t84}		
+2698	2026000002	They're coming at us in force! Look out!{t77}		
+2784	2026000003	Multiple hostiles heading our way! Be careful!{t84}		
+2865	2026000004	They're making their numbers count! Stay sharp!{t99}		
+2969	2026000005	They are attacking us en masse. Please use caution.{t122}		
+3073	2026000006	They're all coming at us at once! Take them out!{t97}		
+10617	2026010001	Argh, this one's tough! Watch out!{t92}		
+10690	2026010002	This is a tough one! Don't let up!{t71}		
+10773	2026010003	Damn, this one's strong. Stay on your toes!{t92}		
+10851	2026010004	Don't underestimate this one! Be careful!{t101}		
+10942	2026010005	Please be careful. This one is not to be trifled with.{t125}		
+11027	2026010006	Man, this one's tough! Take it down!{t77}		
+19133	2026020001	Man, these things do not know when to give up!{t86}		
+19225	2026020002	These ones might give us trouble! Be careful!{t90}		
+19314	2026020003	I hate these things. Give 'em hell!{t95}		
+19400	2026020004	These things are really annoying! Keep at 'em!{t106}		
+19490	2026020005	This opponent is particularly persistent.\nExercise caution.{t161}		
+19584	2026020006	These things are real pests, huh? Don't let up!{t101}		
+4378	2026030001	Look out for missiles!{t66}		
+4477	2026030002	Watch for missiles!{t52}		
+4569	2026030003	Missiles! Watch out!{t61}		
+4655	2026030004	Keep an eye out for missiles!{t72}		
+4749	2026030005	Please stay alert for missiles.{t88}		
+4846	2026030006	Missiles! Look out!{t63}		
+12424	2026040001	Artillery! Be careful!{t74}		
+12509	2026040002	Watch out for artillery!{t57}		
+12608	2026040003	Watch out for cannon fire!{t61}		
+12704	2026040004	Heads up! Cannon fire!{t73}		
+12802	2026040005	We are coming under bombardment.\nPlease be careful.{t119}		
+12915	2026040006	Cannon fire! Look out!{t66}		
+20871	2026050001	Keep your eye on that big one, bro!{t71}		
+20968	2026050002	Watch out for the big guy, there!{t60}		
+21057	2026050003	That's a big one, all right. Be careful!{t78}		
+21152	2026050004	Look out for the big momma!{t73}		
+21245	2026050005	Exercise caution around that large enemy.{t111}		
+21356	2026050006	Whoa, that's a big one! Stay sharp!{t99}		
+6205	2026060001	Lasers! Look out!{t63}		
+6287	2026060002	They've got lasers! Watch out!{t63}		
+6366	2026060003	Watch out for the lasers!{t56}		
+6455	2026060004	Careful around those lasers!{t74}		
+6546	2026060005	The enemy is using lasers. Be careful.{t96}		
+6640	2026060006	Lasers! Watch out!{t65}		
+14243	2026070001	Sniper! Stay down!{t65}		
+14339	2026070002	Careful of the sniper!{t52}		
+14426	2026070003	Careful! Enemy's got a sniper!{t72}		
+14522	2026070004	Look out for that sniper!{t63}		
+14618	2026070005	Please exercise\nproper defensive caution around snipers.{t134}		
+14714	2026070006	Watch out for the sniper!{t56}		
+22977	2026080001	Crap, look out for grenades!{t81}		
+23076	2026080002	They've got grenades! Be careful!{t75}		
+23179	2026080003	Enemy's using grenades! Watch out!{t71}		
+23275	2026080004	Look out for those grenades!{t74}		
+72	2026080005	Please take the necessary action to\navoid enemy grenades.{t129}		
+176	2026080006	Don't let their grenades hit you!{t63}		
+7986	2026090001	Keep your eye on that machine gun!{t75}		
+8064	2026090002	Watch out for the machine gun!{t60}		
+8141	2026090003	Enemy machine gun. Use caution!{t80}		
+8223	2026090004	Don't let their machine gun draw a bead on you!{t92}		
+8314	2026090005	I advise caution around the enemy machine gun.{t103}		
+8396	2026090006	Look out for that machine gun!{t62}		
+16195	2026100001	Don't let them get too close! Keep your distance!{t98}		
+16280	2026100002	Keep them back! Take them out from a distance!{t87}		
+16373	2026100003	Hold them off! You don't want them to get too close!{t85}		
+16468	2026100004	Don't let them get near you!\nFight them off from range!{t114}		
+16564	2026100005	I recommend forcing the enemy\ninto a long-range firefight.{t133}		
+16670	2026100006	Don't let them close! Fight from a distance!{t93}		
+1570	2026110001	Don't get close! Take 'em out from a distance!{t101}		
+1665	2026110002	Keep back! Fight from long range!{t85}		
+1751	2026110003	Keep your distance! You don't want to get too close!{t97}		
+1833	2026110004	Fighting up close is suicide. Keep your distance!{t108}		
+1923	2026110005	Close-quarter combat is inadvisable. I recommend\nlong-range engagement with the enemy.{t194}		
+2014	2026110006	Don't get close! Stay back and fight!{t89}		
+1485	2027000001	Take out the sniper, bro!{t64}		
+1571	2027000002	Dan! Take out the sniper!{t69}		
+1666	2027000003	Sergeant, eliminate the sniper!{t74}		
+1752	2027000004	Take out the sniper, Dan!{t65}		
+1834	2027000005	Monsieur, neutralize the sniper, s'il vous-plait.{t111}		
+1924	2027000006	Dan! Take out the sniper!{t78}		
+9549	2027010001	Dan, take down the Hercules!{t83}		
+9640	2027010002	Dan! Take out the Hercules!{t69}		
+9714	2027010003	Sergeant, take out the Hercules!{t79}		
+9790	2027010004	Take out the Hercules, Dan!{t72}		
+9870	2027010005	Please take out the Hercules, monsieur.{t90}		
+9955	2027010006	Dan! Take out the Hercules!{t74}		
+18005	2027020001	Yo Dan, take out the surveillance bot!{t97}		
+18098	2027020002	Dan! Take out the surveillance bot!{t73}		
+18188	2027020003	Neutralize the surveillance bot, Sergeant!{t79}		
+18269	2027020004	Dan! Take down the surveillance bot!{t82}		
+18344	2027020005	Please eliminate the surveillance bot.{t86}		
+18426	2027020006	Dan, destroy the surveillance bot!{t89}		
+3180	2027030001	Wipe out those reinforcements, man!{t87}		
+3276	2027030002	Dan! Take out the reinforcements!{t74}		
+3378	2027030003	Sergeant! Take care of those reinforcements!{t81}		
+3470	2027030004	Waste those reinforcements, Dan!{t78}		
+3557	2027030005	Eliminate the enemy reinforcements, monsieur.{t100}		
+3643	2027030006	Dan, wipe out those reinforcements!{t92}		
+11298	2027040001	Hey man, take out that one!{t61}		
+11380	2027040002	Dan! Take him down!{t57}		
+11461	2027040003	Take down that one, Sergeant!{t61}		
+11541	2027040004	Dan! Get that one!{t72}		
+11620	2027040005	Monsieur, take out that enemy.{t82}		
+11701	2027040006	Dan! Waste that enemy!{t70}		
+19772	2027050001	Kill 'em all, bro!{t57}		
+19853	2027050002	Take them all out, Dan!{t57}		
+19936	2027050003	Sergeant, take out the whole bunch!{t68}		

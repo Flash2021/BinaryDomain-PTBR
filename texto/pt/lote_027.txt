@@ -1,0 +1,300 @@
+9400|Só continua andando. A gente conversa depois.{t109}
+9494|Não preciso que você puxe o meu saco. Agora vamos andando.{t115}
+9579|Mano, bajulação não vai te levar a lugar nenhum.{t103}
+9664|Foi mal te atrasar.{t68}
+9739|Qual é a porra do seu problema?!{t59}
+9815|Por que você tá tão puto?{t64}
+9897|Haha! Relaxa, irmão, a gente tá com tudo!{t70}
+9985|Digo o mesmo pra você! Só tenta acompanhar!{t94}
+10058|O melhor ainda tá por vir, irmão.{t68}
+10148|A gente vai se divertir pra caramba, irmão.{t75}
+10238|Agora tá bem? Então vamos seguir.{t100}
+10315|Ô, irmão, cuida da porra da sua bunda!{t79}
+10408|Eu vou na frente! Você vem atrás!{t101}
+10482|É. Agora vamos continuar.{t83}
+10559|Ô, para de agir que nem um maricas do caralho!\nCria um par de colhões!{t163}
+10643|Digo o mesmo pra você, irmão!{t62}
+10714|Não é hora, irmão!{t66}
+10804|Que porra você tá pensando?!{t64}
+10880|Agora não, a gente tem que seguir em frente!{t94}
+10973|Vamos por baixo d'água aqui.{t74}
+11057|Dan! Mergulha!{t76}
+11150|A gente fica assim até o inimigo sumir!{t85}
+11240|Huh... huh…{t188}
+11325|Huh... huh…{t152}
+17840|Que que você quer?!{t48}
+17943|Quê?{t44}
+18037|É? Quê?{t75}
+18131|Guarda pra depois!{t64}
+18216|Tô meio ocupado agora!{t69}
+18296|Parece que eu posso conversar agora?!{t82}
+18376|Ô, você queria alguma coisa ou não?!{t97}
+18462|Para de coçar o saco!{t67}
+18560|Merda!{t44}
+18654|Hã? Fala de novo!{t90}
+18738|Quê? Não tô ouvindo!{t84}
+18830|Não ouço porra nenhuma do que você tá dizendo!{t95}
+18919|Quê?! Guarda pra depois!{t76}
+18996|Do que você tá falando?!\nNão te entendo!{t109}
+19074|Isso não faz sentido nenhum!{t76}
+19170|Haha! É assim que eu faço!{t96}
+19265|Numa hora dessas tem que ir com tudo!{t96}
+19353|Ah, é!\nO Big Bo tá pegando fogo!{t104}
+19435|Não é hora pra isso!{t67}
+19527|Depois você beija o meu rabo preto!{t111}
+19628|Agora não dá pra fazer nada sobre isso!{t84}
+19719|Como se isso importasse agora!{t80}
+19809|Não diga, porra!{t99}
+19886|Haha! Se eu morrer, você morre também!{t116}
+19970|Pedir desculpa não vai adiantar nada agora!{t93}
+20060|Tem certeza que você tá bem, irmão?!{t70}
+20147|Ficou louco?!{t66}
+20241|Pirou de vez?!{t52}
+20335|Ainda não acabou!{t56}
+20433|Não vai amarelar agora!{t69}
+20536|A gente tem uma missão pra cumprir, irmão!{t78}
+20723|Ô, Dan, ficou maluco, irmão?!{t91}
+20808|Não é hora de piada!{t69}
+20906|Só pode ser sacanagem!{t91}
+21002|Agora não, irmão!{t64}
+4139|Esquece isso. Só olha pra onde você tá indo.{t103}
+4227|Vamos dar o fora dessa porra. Depois a gente conversa.{t111}
+4321|Não quero ouvir isso agora. Vai, acelera!{t109}
+4418|Não dá tempo pra essa merda!{t67}
+4514|Não é hora pra isso, irmão! Agora acelera!{t111}
+4605|Vaaaaai!{t66}
+13252|Não é hora, irmão! Você tem que parar essa água!{t120}
+13337|Fecha essa matraca e desliga logo a porra da água!{t118}
+13426|Não tenho tempo pra essa merda!\nVocê queria alguma coisa ou não?{t132}
+13519|Agora não, irmão! Você tem que desligar a porra da água!{t125}
+13613|Não vai rolar!\nPreciso que você desligue essa água, rápido!{t137}
+22907|Só corre, irmão, corre!{t72}
+23021|Dan, corre!{t68}
+23114|Esquece isso, Dan, corre!{t86}
+23217|Não dá tempo pra isso, corre!{t87}
+8888|Tá desabando!{t83}
+18217|Só corre, Dan, corre!{t73}
+18297|Corre, Dan!{t61}
+18377|Eu não vou morrer aqui!{t70}
+18463|Seja homem, irmão! Corre!{t64}
+18561|Que porra é essa?! Você quer morrer ou o quê?!{t91}
+13614|Não dá, irmão! Agora não!{t94}
+115|Foi mal. Vou me esconder aqui, fora do seu caminho.{t101}
+218|Como diabos você espera que eu faça isso agora?!{t90}
+321|Esquece isso, irmão. Só muda o trilho, rápido!{t110}
+12106|Não se preocupa com isso.\nSó se concentra em pilotar essa coisa.{t114}
+12198|Guarda isso até a gente sair daqui.{t76}
+12288|Dá um tempo.\nAgora vamos ver o quanto essas coisas correm!{t112}
+12371|Não quero ouvir! Só olhe para onde está indo!{t93}
+12458|Agora não, soldadinho!{t63}
+12542|Não é hora para isso. A gente precisa de velocidade, agora!{t104}
+12647|Lá vamos nós!!!{t44}
+21699|Agora não, Dan! Só desliga essa água!{t86}
+21789|Dá para calar a boca de uma vez e desligar a água?!{t96}
+21898|Bom, desembucha. Não tenho tempo para isso!{t90}
+21983|Não, Dan, a água! Você tem que desligar, agora!{t105}
+22082|Não dá! Agora anda logo e desliga a água!{t110}
+7840|Não para, Dan! Corre!{t69}
+7931|Corre, Dan!{t48}
+8018|Agora não, Dan! Corre!{t67}
+8173|Você precisa correr, agora!{t67}
+17272|Corre!{t45}
+12543|Desculpa, desculpa... Da próxima vez vou tomar mais cuidado.{t92}
+22186|Acho que não! Pelo menos agora não!{t86}
+8256|Vou me esconder aqui, fora do seu caminho. Desculpa.{t103}
+8344|Ah, tá! Você deve estar louco!{t78}
+8432|Não, você tem que se apressar e mudar o trilho!{t98}
+17636|Negativo. Estou encurralada aqui!{t84}
+17739|Dan! Se concentra em usar esse obuseiro!{t90}
+3950|Alô? Estou guiando aqui.{t81}
+13168|Quieto, senão ele vai te ouvir.{t71}
+13338|Shhh... Silêncio.{t60}
+13427|Não me chama se não precisar de nada.{t84}
+13520|Hm? Pode repetir?{t76}
+13615|Depois, Dan. Estou com dificuldade para te ouvir.{t93}
+13707|Quê? Não pode esperar?{t66}
+13802|Copiado!{t35}
+13900|Entendido!{t40}
+14001|Receio que não posso fazer isso.{t58}
+14094|Não dá para fazer isso agora.{t58}
+14186|Depois. Estou com as mãos ocupadas.{t71}
+14280|Não é hora para isso.{t58}
+20724|Esqueça isso.\nApenas preste atenção para onde está indo.{t110}
+20809|Podemos conversar quando tivermos escapado.{t74}
+20907|Quer calar a boca?! Apenas acelere, agora!{t107}
+21003|Não é a hora nem o lugar!{t78}
+21096|Por que faríamos isso agora?\nPrecisamos acelerar!{t112}
+21194|Ao ataque!{t52}
+6946|Não há tempo para isso! Desligue essa água, agora!{t101}
+7029|Não há tempo para conversa, sargento! Apenas desligue essa água, agora!{t101}
+7110|Bem, o que você queria?\nNão tenho tempo para os seus joguinhos!{t103}
+7189|Não, sua única preocupação é desligar essa água!{t113}
+7273|Não, sargento! Você tem que desligar a água, agora!{t115}
+16140|Não, Dan, corra!{t61}
+16229|Rápido, Dan, corra!{t57}
+16310|Não há tempo para isso! Corra!{t73}
+16407|Agora não é hora! Corra!{t83}
+2489|Está desabando!{t61}
+11490|Não pare, Dan, corra!{t74}
+11567|Rápido, Dan!{t48}
+11650|Vamos sair desta vivos!{t78}
+11730|Seja homem, sargento, corra!{t74}
+11819|Ei! Corra, a não ser que prefira morrer!{t103}
+7274|Receio que não! Pelo menos não agora!{t77}
+16602|Não vou mais incomodar você. Vou me esconder aqui.{t99}
+16709|Isso está fora de questão agora!{t70}
+16804|Esqueça isso. Mude o trilho, agora!{t98}
+5902|Esquece. Você precisa se concentrar no seu jet ski.{t118}
+5993|Vamos nos concentrar na fuga primeiro, que tal?{t94}
+6076|Me poupa. Não dá pra ir mais rápido?!{t89}
+6157|Esquece isso, só mantém os olhos na frente!{t86}
+6233|Agora não, Dan!{t50}
+6315|Isso não seria uma boa ideia agora. Só vai mais rápido!{t115}
+6399|Mais rápido!{t43}
+15041|Não é hora!\nAgora anda logo e desliga a água!{t126}
+15138|Por que você ainda tá falando?! Desliga a água. Rápido!{t115}
+15228|O que foi isso?!\nVocê queria dizer alguma coisa?{t97}
+15312|A água, Dan! Desliga! Rápido!{t103}
+15396|Não dá!\nVocê precisa desligar a água antes que seja tarde!{t119}
+1427|Dan, corre!{t54}
+1525|Corre, Dan, corre!{t59}
+1612|Não, Dan! Corre!{t61}
+1786|Você tem que correr! Agora, Dan!{t77}
+10644|Rápido, corre!{t52}
+20061|Dan! Corre!{t47}
+20148|Rápido, Dan, rápido!{t63}
+20242|Ainda não vou desistir!{t61}
+20336|Não, você tem que correr!{t63}
+20434|Desiste agora e acaba tudo aqui!{t88}
+15489|Agora não! Ficou louco?!{t60}
+1874|Me perdoa. Vou ficar escondida, fora do seu caminho.{t93}
+1964|Ficou louco?!\nComo é que eu ia fazer isso agora?!{t110}
+2052|Agora não, Dan! Anda logo e muda o trilho!{t102}
+14464|Pardon de novo, monsieur.\nTerei mais cuidado daqui em diante.{t106}
+10059|Pardon, monsieur.\nVou me esconder aqui e não incomodá-lo mais.{t123}
+10149|É impossível no momento, monsieur.{t106}
+10239|Pardon, monsieur, mas você precisa mudar o trilho imediatamente!{t114}
+19436|Impossível, monsieur.\nEstou conectado à bateria de artilharia.{t108}
+19528|Monsieur, você precisa dedicar seus esforços a controlar\na bateria de artilharia.{t134}
+5719|Pardon, monsieur,\nmas no momento estou dando apoio de navegação.{t128}
+14933|Oui, monsieur?{t41}
+15042|O que foi, monsieur?{t50}
+15139|Ele vai detectá-lo se você falar agora.{t91}
+15229|Monsieur, você precisa ficar em silêncio.{t90}
+15313|Evite me chamar sem motivo, s'il vous plaît.{t101}
+15397|Poderia repetir, s'il vous plaît?{t78}
+15490|Não consigo ouvi-lo, monsieur.\nDiga-me depois, s'il vous plaît.{t119}
+15575|Pardon, monsieur? Diga-me depois, s'il vous plaît.{t105}
+15668|Muito bem, monsieur.{t53}
+15760|Oui, monsieur.{t50}
+15854|Negativo, monsieur. Não posso fazer isso.{t96}
+15958|Isso é impossível no momento.{t77}
+16059|Talvez depois, monsieur? Agora tenho outra prioridade.{t108}
+16141|Essa ordem é inadequada\nnas circunstâncias.{t119}
+23115|Foi mal. De novo. Vou tentar tomar mais cuidado.{t102}
+23218|Lá vamos nós!!!{t50}
+4786|Foi mal, mas tô encurralado aqui!{t77}
+4884|Ei, se concentra em controlar esse obuseiro, pode ser?!{t104}
+13803|Me dá um tempo. Tô te guiando agora.{t109}
+219|Quê?{t40}
+322|Que que você quer?{t45}
+424|Ele vai te achar se você não fechar essa matraca.{t89}
+612|Quieto, seu idiota.{t65}
+706|Não me chama à toa.{t67}
+803|Hã? Fala de novo.{t88}
+891|Não tô ouvindo. Guarda pra depois.{t91}
+974|Hã? Guarda pra depois.{t82}
+1061|Copiado!{t36}
+1153|Entendido!{t37}
+1246|Foi mal, não dá.{t73}
+1339|Agora não vai rolar.{t60}
+1428|Tô meio ocupado agora. Talvez depois.{t102}
+1526|Agora não, Dan! Guarda pra depois.{t95}
+9054|Entendi
+10715|Com certeza
+10881|Não
+11651|Claro
+12648|Fogo!
+12846|Me cobre!
+15491|É
+16408|Copiado
+16508|Não dá
+18739|Puta merda
+19529|Seu idiota
+20337|Entendido
+20435|Espera!
+20537|Obrigado
+8433|Segura!
+10151|Anda!
+10975|Copiado!
+11059|Não dá!
+12012|Sem problema
+12107|Droga
+13169|Puta merda
+14934|Merda
+15043|Foi mal
+3012|OK!
+3115|Nem pensar!
+4141|Sem problema!
+4228|Seu idiota
+13170|Nem pensar
+16914|Entendido
+18921|É!
+19887|Espera
+6234|Idiota!
+6948|Ok
+11491|Imbecil
+6400|Te amo
+7112|Moleza
+7191|Droga!
+8257|Desculpa
+9403|Aguenta firme
+18742|Afirmativo
+19722|Negativo
+15143|Claro!
+9988|Demais
+12650|Ótimo
+5566|Negativo!
+18658|Para!
+21505|Droga
+3854|Maneiro
+5568|Entendido!
+7560|Seu idiota!
+18568|Não!
+3016|Moleza!
+5077|Recuar!
+17013|Socorro!
+7117|Entendi!
+7458|Ótimo!
+11737|Seu imbecil!
+11826|Aguenta
+22504|Valeu
+7369|Calma!
+9329|Idiota
+11333|Nem pensar
+620|Boa!
+7118|Te amo!
+9905|Valeu!
+14473|Porra
+1712|Socorro
+10888|Saúde
+11249|Gosto de você
+4150|Bom trabalho!
+6088|Bom trabalho
+17280|Puta merda!
+10655|Boa
+18307|Tô encrencado…
+7668|Vai!
+14947|Bom trabalho!
+15055|Aguenta!
+15409|Saúde!
+20920|Entendido!
+19731|Pronto!
+12386|A RUST CREW!
+12473|...
+4706|Tô encrencado
+10165|Bo
+19643|Ordens da Secretaria Executiva da Associação Internacional \nde Tecnologia Robótica.
+20552|Há 42 horas, o Conselho da IRTA aprovou\no envio da Rust Crew para entrar no Japão em segredo
+21613|e investigar denúncias de que a Amada Corporation desenvolve\nrobôs semelhantes a humanos.
+22613|Suas ordens: entrar pelo Dique da Baía de Tóquio\ne se infiltrar nas favelas da Cidade Baixa.

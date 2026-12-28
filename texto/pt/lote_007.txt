@@ -1,0 +1,218 @@
+7097|(Só para Dan)
+7178|(Só para Big Bo)
+7256|(Só para Rachael)
+7339|(Só para Charlie)
+7434|(Só para Faye)
+7534|(Só para Cain)
+7641|(Só para Shindo)
+11476|Megaforça
+11555|Melhoria de Bala
+11634|Melhoria de Cadência
+11716|Reforço Explosivo
+11802|Bolsa de Munição
+11891|Proteção contra Balas
+11995|Blindagem
+12089|Proteção contra Explosões
+12273|Compensação de Recuo
+12357|Melhoria de Golpe
+12439|Reação Rápida
+12524|Injeção Vital
+12627|Reforço de Esquiva
+12720|Passo Silencioso
+12823|Mão Rápida
+12935|Espaço de Equipamento
+13044|Porta-Bombas
+13151|Bolsa Médica I
+13236|Bolsa Médica II
+13321|Coleta de Pontos
+13408|Acúmulo de Pontos
+13498|Atacante Kamikaze
+13591|Investida Rápida
+13683|Carga Rápida
+20986|Nanomáquina que melhora a vida base.\nA vida aumenta 8%.
+21075|Nanomáquina que melhora a vida base.\nA vida aumenta 10%.
+21480|Nanomáquina que melhora a vida base.\nA vida aumenta 12%.
+21581|Nanomáquina que melhora a vida base.\nA vida aumenta 15%.
+21685|Nanomáquina que melhora a eficácia \nda cura. A recuperação automática ocorre a \n1,2 vez o ritmo normal.
+21771|Nanomáquina que melhora a eficácia \nda cura. A recuperação automática ocorre a \n1,5 vez o ritmo normal.
+21879|Nanomáquina que melhora a capacidade defensiva.\nA defesa aumenta 8%.
+21965|Nanomáquina que melhora a capacidade defensiva.\nA defesa aumenta 10%.
+22059|Nanomáquina que melhora a capacidade defensiva.\nA defesa aumenta 15%.
+22262|Nanomáquina que melhora a capacidade defensiva.\nA defesa aumenta 12%.
+22379|Nanomáquina que melhora a capacidade defensiva.\nA defesa aumenta 18%.
+22580|Nanomáquina que melhora a eficácia \nno corpo a corpo.\nO poder de ataque corpo a corpo aumenta 10%.
+22689|Nanomáquina que melhora a eficácia \nno corpo a corpo.\nO poder de ataque corpo a corpo aumenta 15%.
+22781|Nanomáquina que melhora a capacidade de esquiva.\nAumenta o tempo de esquiva de emergência em que \nvocê fica invulnerável por um instante.
+22888|Nanomáquina que melhora a capacidade de esquiva.\nAumenta o tempo de esquiva de emergência em que \nvocê fica invulnerável por um instante.
+22998|Nanomáquina que melhora a destreza manual.\nA velocidade de recarga aumenta 1,5 vez.
+23092|Unidade para guardar granadas. Aumenta em um o\nnúmero máximo de granadas.
+23197|A Confiança dos companheiros aumenta com mais facilidade.
+6|Unidade que permite levar mais kits de primeiros\nsocorros.\nAumenta em 1 a capacidade de kits de primeiros socorros.
+92|Unidade que permite levar mais kits de primeiros\nsocorros.\nAumenta em 2 a capacidade de kits de primeiros socorros.
+2803|Nanomáquina que melhora a vida base.\nA vida aumenta 20%.
+2885|Nanomáquina que melhora a vida base.\nA vida aumenta 25%.
+2992|Nanomáquina que melhora a vida base.\nA vida aumenta 30%.
+3298|Nanomáquina que melhora a capacidade defensiva.\nA defesa aumenta 20%.
+3487|Nanomáquina que melhora a eficácia \nno corpo a corpo.\nO poder de ataque corpo a corpo aumenta 20%.
+3572|Nanomáquina que melhora a eficácia \nno corpo a corpo.\nO poder de ataque corpo a corpo aumenta 25%.
+8078|Nanomáquina que melhora a capacidade de esquiva.\nAumenta a esquiva de emergência em 10%.
+8156|Nanomáquina que melhora a capacidade de esquiva.\nAumenta a esquiva de emergência em 20%.
+12440|Diminui o tempo para reanimar companheiros \nque estão em estado crítico.
+17334|Nanomáquina que melhora a concentração.\nAumenta a precisão dos tiros em 10%.
+17428|Nanomáquina que melhora a concentração.\nAumenta a precisão dos tiros em 15%.
+21481|Nanomáquina que melhora a eficácia \nda cura. A recuperação automática ocorre a \n1,8 vez o ritmo normal.
+3834|Nanomáquina que prolonga a vitalidade à beira \nda morte. Aumenta o tempo de movimento \nem estado crítico.
+11893|Nanomáquina que aumenta a vida base em 5%.
+11997|Nanomáquina que aumenta o poder de ataque \ndas balas em 10%.
+12091|Nanomáquina que aumenta a cadência de tiro \nem 1,2 vez.
+12185|Nanomáquina que aumenta o poder dos\nexplosivos em 1,3 vez.
+12275|Unidade que aumenta em 30% a munição que dá para levar.
+12359|Nanomáquina que aumenta a defesa contra \nbalas em 10%.
+12441|Nanomáquina que aumenta a defesa contra \nataques corpo a corpo em 20%.
+12526|Nanomáquina que aumenta a defesa contra \nexplosões em 30%.
+12629|Nanomáquina que aumenta a concentração, \nreduzindo o recuo ao atirar em 10%.
+12722|Nanomáquina que aumenta o poder de ataque \ncorpo a corpo em 20%.
+12824|Nanomáquina que aumenta a velocidade de movimento \nem 1,1 vez.
+12936|Nanomáquina que prolonga o estado crítico. \nPermite continuar ativo por mais tempo \nem estado crítico.
+13045|Nanomáquina que aumenta a velocidade de esquiva.
+13152|Permite se mover em silêncio.
+13237|Nanomáquina que aumenta a agilidade das mãos, \nacelerando a recarga em 1,3 vez.
+13409|Unidade para guardar granadas. Aumenta em dois o\nnúmero máximo de granadas.
+13499|Unidade que permite levar \nmais kits de primeiros socorros.\nAumenta em 1 a capacidade de kits de primeiros socorros.
+13592|Unidade que permite levar \nmais kits de primeiros socorros.\nAumenta em 2 a capacidade de kits de primeiros socorros.
+13684|Os pontos ganhos aumentam 1,1 vez.
+13880|Os pontos ganhos aumentam 1,3 vez.
+13982|Nanomáquina que aumenta a força no corpo a corpo \nem troca da capacidade de cura.
+14078|Nanomáquina que aumenta o dano das armas de\nlonge em troca da vida base.
+14171|Nanomáquina que aumenta a vida base em \ntroca do dano das armas de longe.
+21482|Vida +8%
+21583|Vida +10%
+21881|Vida +12%
+21967|Vida +15%
+22061|Recuperação x1,2
+22164|Recuperação x1,5
+22263|Defesa +8%
+22381|Defesa +10%
+22479|Defesa +15%
+22690|Defesa +12%
+22782|Defesa +18%
+22999|Ataque Corpo a Corpo\n+10%
+23198|Ataque Corpo a Corpo\n+15%
+7|Esquiva +10%
+93|Esquiva +20%
+196|Recarga x1,5
+302|Granadas +1
+407|Modificador de Confiança +5%
+504|Kits de Primeiros\nSocorros +1
+594|Kits de Primeiros\nSocorros +2
+3300|Vida +20%
+3399|Vida +25%
+3489|Vida +30%
+3742|Defesa +20%
+3936|Ataque Corpo a Corpo\n+20%
+4023|Ataque Corpo a Corpo\n+25%
+12937|Velocidade de Resgate x1,5
+17822|Precisão de Tiro\n+10%
+17928|Precisão de Tiro\n+15%
+21968|Recuperação x1,8
+4301|Duração do Estado\nCrítico +20%
+12361|Vida +5%
+12443|Dano das Balas +10%
+12528|Cadência de Tiro x1,2
+12631|Força Explosiva x1,3
+12724|Munição x1,3
+12826|Resistência a Armas de Fogo\n+10%
+12938|Resistência a Impacto\n+20%
+13047|Resistência a Explosões\n+30%
+13154|Absorção de Recuo\n+10%
+13239|Ataque de Curta Distância\n+20%
+13323|Velocidade de Movimento\nx1,1
+13410|Duração do Estado \nCrítico +50%
+13593|Sem Som ao \nSe Mover
+13685|Recarga x1,3
+13881|Granadas +2
+13983|Kits de Primeiros Socorros \n+1
+14079|Kits de Primeiros Socorros \n+2
+14172|Pontos +10%
+14263|Pontos +30%
+14360|Ataque Corpo a Corpo \n+50%\nRecuperação x0,5
+14444|Ataque de Longe +20%\nVida -20%
+14540|Vida +20%\nAtaque de Longe -10%
+22383|Tóquio
+22481|Restauração da Ordem Nacional
+22583|Dan (Dan Marshall)
+22692|Big Bo (Roy Boateng)
+22784|Via Expressa Metropolitana
+22891|Odaiba
+23000|QG (Major Philips)
+23093|PDA
+8|Células Bosônicas
+303|Bergen Corp.
+408|Alexander Bergen
+505|Casa Branca
+785|Inteligência Artificial (IA)
+878|Nova Convenção de Genebra
+955|Yoji Amada
+1040|Nova Ordem
+1134|IRTA
+1229|Rust Crew
+1326|Ministério do Interior
+1509|Roppongi
+1594|Código Morse
+1685|Centro Nacional de Comando de Segurança (CNCS)
+1769|Charlie (Charles Gregory)
+1854|Rachael (Rachael Townsend)
+1943|Faye (Faye Lee)
+2034|Equipe Britânica
+2130|MI6
+2227|Equipe Francesa
+2322|Equipe Chinesa
+2402|Equipe Americana
+2472|Cidade Alta
+2555|Survivor
+2629|Amada Corporation
+2715|Shibuya
+2804|Cidade Baixa
+3576|Jet Ski
+3660|Metrô
+4399|Shindo (Akira Shindo)
+4769|Via Expressa Elevada
+4864|Prédio Principal, Amada Corporation
+4954|Entrada, Amada Corporation
+5052|Área de Desenvolvimento de Robôs, Amada Corporation
+5147|Área de Sucata, Amada Corporation
+5234|Navio NC
+5312|Ordem Complan 0988: Modo de Ataque Global
+5392|Terraço, Amada Corporation
+5470|Capela da Amada Corporation
+5547|Complexo de Frankenstein
+5625|Híbrido
+17929|Capital do Japão. A sociedade ficou\nextremamente dividida por causa do\nProjeto Cidade Alta, lançado em 2030\ncomo resposta à subida do nível\ndo mar, uma ameaça global que\nse agravou no início do século\nXXI. Quem cai na pobreza sobrevive\ncomo pode lá embaixo, nas favelas,\ne a entrada dessas pessoas na Cidade\nAlta é terminantemente proibida.
+18024|Movimento liderado por um grupo\npolítico de direita chamado Nova\nOrdem, que surgiu nos anos\n2030. Diante dos medos da população,\nincluindo o encolhimento acelerado\ndo território, eles propuseram três\nobjetivos: proteger o país da\nsubida do mar, reerguer a economia\ncom a robótica e construir\numa nova ordem social.
+18116|Sargento de primeira classe da\ndivisão americana da IRTA. Serviu no\nExército dos EUA, mas achou sua\nvocação numa Rust Crew da IRTA.\nGanhou fama em incontáveis batalhas\ndesde o Exército, o que lhe rendeu\no apelido de "Survivor". É conhecido\nem toda a IRTA pelo apelido, mas\npoucos sabem seu nome verdadeiro.
+18204|Sargento de primeira classe da\ndivisão americana da IRTA. Serviu no\nExército dos EUA, mas encontrou sua\nverdadeira vocação numa Rust Crew\nda IRTA. Nasceu e cresceu na\npobreza, mas tem um corpo\nprivilegiado. É dedicado ao trabalho\nbem pago na Rust Crew. Amigo íntimo\ne parceiro de batalha de Dan desde\nos tempos de Exército dos EUA.
+18280|Rede de vias expressas com mais\nde 300 km em Tóquio e arredores.\nJá foi a espinha dorsal do trânsito\nda metrópole, mas trechos foram\nabandonados por causa da subida do\nmar e da construção da Cidade Alta.\nContinua se deteriorando por causa\nde cortes na manutenção. Na Zona\nAlagada, alguns trechos foram\nocupados ilegalmente por favelados.
+20889|Juggernaut: Autocura I
+20985|Juggernaut: Autocura II
+21074|Juggernaut: Autocura III
+21170|Juggernaut: Revestimento Antiprojétil I
+21265|Juggernaut: Revestimento Antiprojétil II
+21374|Juggernaut: Blindagem Multicamada I
+21479|Juggernaut: Blindagem Multicamada II
+21580|Juggernaut: Manto de Malha
+21684|Juggernaut: Impacto Corpo a Corpo I
+21770|Juggernaut: Impacto Corpo a Corpo II
+21878|Juggernaut: Impacto Corpo a Corpo III
+21964|Juggernaut: Bolsa Médica
+2471|Soldado: Reforço Vital I
+2554|Soldado: Reforço Vital II
+2627|Soldado: Reforço Vital III
+2713|Soldado: Autorreparo I
+2802|Soldado: Autorreparo II
+2884|Soldado: Pele à Prova de Balas I
+2991|Soldado: Pele à Prova de Balas II
+3096|Soldado: Pele à Prova de Balas III
+3204|Soldado: Regeneração Muscular
+3297|Soldado: Reforço de Esquiva
+3396|Soldado: Sobrevida Estendida
+3486|Soldado: Bolsa Médica
