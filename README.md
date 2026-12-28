@@ -50,11 +50,11 @@ Tudo o que é preciso para refazer ou corrigir a tradução, menos os arquivos d
 
 | Pasta | Conteúdo |
 |---|---|
-| `texto/` | A tradução no formato das ferramentas (`pt/lote_*.txt`: `ref|português`), as frases únicas do inglês (`unidades.tsv`), o texto original de cada entrada (`base.tsv`: inglês, japonês e francês), os lotes de trabalho, as cenas com inglês e japonês lado a lado e o glossário com o jeito de falar de cada personagem |
+| `texto/` | A tradução no formato das ferramentas (`pt/lote_*.txt`: `ref|português`), as frases únicas do inglês (`unidades.tsv`), o texto original de cada entrada (`base.tsv`: inglês, japonês e francês), os lotes de trabalho, as cenas com inglês e japonês lado a lado e o glossário com a ficha e o jeito de falar de cada personagem, quem fala em cada código de fala e as cenas em japonês |
 | `traducao/` | A mesma tradução em uma tabela só para leitura: `pt.tsv` (`ref`, chave, inglês, japonês e português) e o glossário |
 | `texturas/` | `trabalhos.tsv`: cada texto de imagem (posição, original, tradução, alfabeto e ajustes) |
 | `imagens/` | As texturas com texto: `original/` e `pt/` (PNG) |
-| `docs/` | Comparações original x tradução e, em `steam/`, o texto e a capa do guia da Steam |
+| `docs/` | Comparações original x tradução, as notas técnicas (`notas_tecnicas.md`: formato dos arquivos, descobertas e cuidados) e, em `steam/`, o texto e a capa do guia da Steam |
 | `ferramentas/` | Scripts Python: leitura e gravação das tabelas de texto (`stb.py`), pacotes PARC (`parc.py`, `parc_grava.py`), DXT5 (`dxt.py`), as imagens com texto (`tex_bd.py`, alfabetos tirados das letras do próprio jogo em `alfabetos/`), conferência dos lotes, montagem e teste do instalador |
 | `instalador/` | Script do Inno Setup, modelo, LEIAME e imagens do instalador |
 

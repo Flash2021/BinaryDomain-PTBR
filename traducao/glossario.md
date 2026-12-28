@@ -10,7 +10,10 @@ o áudio japonês fica separado em CS_VOICE_J.cpk (nenhum arquivo é igual entre
 
 ## Regras gerais
 - Só PT-BR; sem "tu" e sem ênclise lusitana; personagem formal = "você" culto.
-- Sem censura: palavrão, insulto, violência e morte com o mesmo peso do original ([[regra-sem-censura]]).
+- Ênclise ("Segurem-nos", "deixá-los") só na boca de quem fala formal: Cain, Charlie e oficiais. Personagem informal fala como no Brasil ("Segurem eles", "Deixa eu...").
+- Comandos de voz ficam em inglês, entre aspas ("fire", "charge", "regroup"): o reconhecimento de voz do jogo só entende inglês.
+- Nomes de conquistas e de itens usam o mesmo termo (ex.: "Mestre da Bomba Remota" = item "Bomba Remota").
+- Sem censura: palavrão, insulto, violência e morte com o mesmo peso do original.
 - Manter intactos: `{t123}` (tempo da legenda, inclusive no meio da linha), `\n`, `[[KIGOU:...]]`, `%d`, `%s`, `%08x`.
 - Quebras de linha: seguir o desenho do inglês (mesmo nº de linhas); linha de legenda até ~60 caracteres.
 - Honoríficos e palavras estrangeiras do original ficam: "Daniel-san", "monsieur", "oui", "mon ami".
@@ -20,6 +23,16 @@ o áudio japonês fica separado em CS_VOICE_J.cpk (nenhum arquivo é igual entre
 ## Personagens (gênero, voz, tratamento)
 IDs das falas de jogo (10 dígitos/5 dígitos 4Xnnn): 41=Big Bo, 42=Faye, 43=Charlie, 44=Rachael (segue a ordem dos rótulos 11–14).
 Faye: "estou/está/para", sem "tô/tá/pra". Rachael: solta, "tô/tá", "garoto". Charlie: culto, "está", imperativo formal.
+
+**Quem fala pelo código da chave:**
+- Falas de combate de 10 dígitos (10XXXXXXXX): o ÚLTIMO dígito é o falante — 1 Bo, 2 Faye, 3 Charlie, 4 Rachael, 5 Cain, 6 Shindo, 7 Kurosawa, 9 NPC/sistema.
+- Nos grupos de fala, o 2º dígito do grupo é o personagem, na mesma ordem (igual aos rótulos 11–17).
+- Grupo 205N/206N: N = falante; 2057 = Kurosawa; 2068 = Base (QG).
+- 900xxx = respostas do Sistema de Consequências (o que o Dan responde pelo microfone/menu).
+
+**Cain:** fica como na versão em inglês (formal e cheio de francês), mesmo o japonês não tendo o francês.
+
+**Cenas em que os japoneses conversam entre si** (revisadas com o japonês do `base.tsv`): C1_0250 (comissário e polícia), C2_0480 (porteiro e Yuki), C3_0710 (Kurosawa e o policial), C4_0860, C4_1260 e parte de C5_1340. Nas falas de Kurosawa em C5_1340 dirigidas ao Dan, vale o inglês. As legendas originais não marcam quando a fala é em japonês; a dublagem inglesa cobre todos, e o áudio japonês fica em CS_VOICE_J.cpk.
 
 | Personagem | Gênero | Origem | Jeito de falar |
 |---|---|---|---|
